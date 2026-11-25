@@ -1,0 +1,2590 @@
+{
+ "unit": "p2-08",
+ "lessons": {
+  "p2-08-l1": {
+   "words": [
+    {
+     "ro": "primăvară",
+     "he": "אביב",
+     "en": "spring"
+    },
+    {
+     "ro": "vară",
+     "he": "קיץ",
+     "en": "summer"
+    },
+    {
+     "ro": "toamnă",
+     "he": "סתיו",
+     "en": "autumn"
+    },
+    {
+     "ro": "iarnă",
+     "he": "חורף",
+     "en": "winter"
+    },
+    {
+     "ro": "anotimp",
+     "he": "עונה",
+     "en": "season"
+    },
+    {
+     "ro": "soarele",
+     "he": "השמש",
+     "en": "the sun"
+    },
+    {
+     "ro": "vânt",
+     "he": "רוח",
+     "en": "wind"
+    },
+    {
+     "ro": "ploaie",
+     "he": "גשם",
+     "en": "rain"
+    },
+    {
+     "ro": "ninsoare",
+     "he": "שלג (יורד)",
+     "en": "snowfall"
+    },
+    {
+     "ro": "Primăvara",
+     "he": "באביב",
+     "en": "in spring"
+    },
+    {
+     "ro": "E frig",
+     "he": "קר",
+     "en": "it's cold"
+    },
+    {
+     "ro": "Plouă",
+     "he": "יורד גשם",
+     "en": "it's raining"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p2-08-l2": {
+   "words": [
+    {
+     "ro": "ninge",
+     "he": "יורד שלג",
+     "en": "it's snowing"
+    },
+    {
+     "ro": "bate vântul",
+     "he": "נושבת רוח",
+     "en": "the wind is blowing"
+    },
+    {
+     "ro": "răsare",
+     "he": "זורחת",
+     "en": "rises"
+    },
+    {
+     "ro": "apune",
+     "he": "שוקעת",
+     "en": "sets"
+    },
+    {
+     "ro": "a plouat",
+     "he": "ירד גשם",
+     "en": "it rained"
+    },
+    {
+     "ro": "o să ningă",
+     "he": "יהיה שלג",
+     "en": "it will snow"
+    },
+    {
+     "ro": "la munte",
+     "he": "בהרים",
+     "en": "in the mountains"
+    },
+    {
+     "ro": "a nins",
+     "he": "ירד שלג",
+     "en": "it snowed"
+    },
+    {
+     "ro": "deseori",
+     "he": "לעיתים קרובות",
+     "en": "often"
+    },
+    {
+     "ro": "niciodată",
+     "he": "אף פעם",
+     "en": "never"
+    },
+    {
+     "ro": "preferat",
+     "he": "אהוב / מועדף",
+     "en": "favourite"
+    },
+    {
+     "ro": "o să plouă",
+     "he": "יהיה גשם",
+     "en": "it will rain"
+    }
+   ],
+   "guide": [
+    1,
+    3
+   ]
+  },
+  "p2-08-l3": {
+   "words": [
+    {
+     "ro": "frumos",
+     "he": "יפה",
+     "en": "nicely"
+    },
+    {
+     "ro": "încet",
+     "he": "לאט",
+     "en": "slowly"
+    },
+    {
+     "ro": "repede",
+     "he": "מהר",
+     "en": "quickly"
+    },
+    {
+     "ro": "tare",
+     "he": "חזק",
+     "en": "hard"
+    },
+    {
+     "ro": "ușor",
+     "he": "בקלות / קלות",
+     "en": "easily, lightly"
+    },
+    {
+     "ro": "Când",
+     "he": "כש־ / כאשר",
+     "en": "when"
+    },
+    {
+     "ro": "pentru că",
+     "he": "כי",
+     "en": "because"
+    },
+    {
+     "ro": "De ce",
+     "he": "למה",
+     "en": "why"
+    },
+    {
+     "ro": "De fiecare dată",
+     "he": "בכל פעם",
+     "en": "every time"
+    },
+    {
+     "ro": "umbrela",
+     "he": "המטרייה",
+     "en": "the umbrella"
+    },
+    {
+     "ro": "se joacă",
+     "he": "משחקים",
+     "en": "they play"
+    },
+    {
+     "ro": "afară",
+     "he": "בחוץ",
+     "en": "outside"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "soarele",
+   "he": "השמש",
+   "en": "the sun",
+   "tokens": [
+    {
+     "w": "soarele",
+     "he": "השמש",
+     "en": "the sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun) [accusative definite nominative singular]: sun",
+      "soarea (noun) [plural]: party"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Primăvara înfloresc pomii.",
+   "he": "באביב העצים פורחים",
+   "en": "In spring the trees blossom",
+   "tokens": [
+    {
+     "w": "Primăvara",
+     "he": "באביב",
+     "en": "in spring",
+     "base": "primăvară",
+     "dict": [
+      "primăvară (noun) [accusative definite nominative singular]: spring (season)"
+     ]
+    },
+    {
+     "w": "înfloresc",
+     "he": "פורחים",
+     "en": "they blossom",
+     "base": "a înflori",
+     "dict": [
+      "înflori (verb) [first-person indicative present singular]: to flower (to put forth blooms), bloom"
+     ]
+    },
+    {
+     "w": "pomii",
+     "he": "העצים",
+     "en": "the trees",
+     "base": "pom",
+     "dict": [
+      "pom (noun) [accusative definite nominative plural]: fruit tree; Tree",
+      "pomi (verb) [first-person indicative perfect singular]: obsolete form of pomeni"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Toamna cad frunzele.",
+   "he": "סתיו",
+   "en": "autumn",
+   "tokens": [
+    {
+     "w": "Toamna",
+     "he": "בסתיו",
+     "en": "in autumn",
+     "base": "toamnă",
+     "dict": [
+      "toamnă (noun) [accusative definite nominative singular]: autumn"
+     ]
+    },
+    {
+     "w": "cad",
+     "he": "נושרים",
+     "en": "they fall",
+     "base": "a cădea",
+     "dict": [
+      "cădea (verb) [first-person form-of indicative present singular subjunctive]: to fall"
+     ]
+    },
+    {
+     "w": "frunzele",
+     "he": "העלים",
+     "en": "the leaves",
+     "base": "frunză",
+     "dict": [
+      "frunză (noun) [accusative definite nominative plural]: leaf"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâine o să fie soare.",
+   "he": "מחר יהיה שמשי",
+   "en": "Tomorrow it will be sunny",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fie",
+     "he": "להיות (זה)",
+     "en": "be (it)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [subjunctive third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fie (noun): daughter",
+      "îi fi totuna (verb) [subjunctive third-person]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something",
+      "îi fi indiferent (verb) [subjunctive third-person]: to feel indiferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    },
+    {
+     "w": "soare",
+     "he": "שמש",
+     "en": "sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun): sun",
+      "soare (name): a surname",
+      "baie de soare (noun) [plural]: sun shower"
+     ],
+     "teacher": "שמש"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "יהיה",
+     "en": "it will be"
+    }
+   ]
+  },
+  {
+   "ro": "Vara e cald și mergem la mare.",
+   "he": "בקיץ חם ואנחנו נוסעים לים.",
+   "en": "In summer it's hot and we go to the seaside.",
+   "tokens": [
+    {
+     "w": "Vara",
+     "he": "בקיץ",
+     "en": "in summer",
+     "base": "vară",
+     "dict": [
+      "vara (adv): in the summer",
+      "vară (noun) [accusative definite feminine form-of nominative singular]: summer; female cousin"
+     ]
+    },
+    {
+     "w": "e",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "e (character): The seventh letter of the Romanian alphabet, called e and written in the Latin script.",
+      "e (noun): The name of the Latin script letter E/e.",
+      "e (intj): expression of annoyance, irritation; expression of boredom, indifference; expression of surprise, satisfaction, admiration",
+      "fi (verb) [form-of indicative informal present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "e (conj): and; but"
+     ]
+    },
+    {
+     "w": "cald",
+     "he": "חם",
+     "en": "hot",
+     "base": "cald",
+     "dict": [
+      "cald (adj): warm; scorching, hot- in the same context as words such as fierbinte; fresh, in the same context as words such as proaspăt",
+      "someșu cald (name) [canonical masculine]: a village in Gilău, Cluj County, Romania",
+      "balon cu aer cald (noun) [plural]: hot-air balloon"
+     ],
+     "teacher": "חם"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו נוסעים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "mare",
+     "he": "ים",
+     "en": "sea, seaside",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "חם",
+     "en": "it's hot"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri a plouat.",
+   "he": "אתמול ירד גשם",
+   "en": "It rained yesterday",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "plouat",
+     "he": "ירד גשם",
+     "en": "rained",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [participle past]: to rain buckets",
+      "ploua (verb) [participle past]: to rain (of rain: to fall from the sky)",
+      "plouat (adj): rained"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ירד גשם",
+     "en": "it rained"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine o să ningă la munte.",
+   "he": "מחר יהיה שלג בהרים.",
+   "en": "Tomorrow it will snow in the mountains.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ningă",
+     "he": "לרדת שלג (זה)",
+     "en": "snow (it)",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb) [subjunctive third-person]: to snow"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "יהיה שלג",
+     "en": "it will snow"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "בהרים",
+     "en": "in the mountains"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri a plouat toată ziua.",
+   "he": "אתמול ירד גשם כל היום.",
+   "en": "Yesterday it rained all day.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "plouat",
+     "he": "ירד גשם",
+     "en": "rained",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [participle past]: to rain buckets",
+      "ploua (verb) [participle past]: to rain (of rain: to fall from the sky)",
+      "plouat (adj): rained"
+     ]
+    },
+    {
+     "w": "toată",
+     "he": "כל",
+     "en": "all",
+     "base": "tot",
+     "dict": [
+      "tot (det) [feminine singular]: all, the whole; all, every; every",
+      "tot (pron) [accusative feminine nominative singular]: everything; everyone",
+      "din răsputeri (prep_phrase) [alternative rare]: with all one's might",
+      "o nimica toată (phrase) [alternative uncommon]: no big deal, a trifle, nothing"
+     ]
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ירד גשם",
+     "en": "it rained"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כל היום",
+     "en": "all day"
+    }
+   ]
+  },
+  {
+   "ro": "Soarele răsare la ora șase.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Soarele",
+     "he": "השמש",
+     "en": "the sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun) [accusative definite nominative singular]: sun",
+      "soarea (noun) [plural]: party"
+     ]
+    },
+    {
+     "w": "răsare",
+     "he": "זורחת",
+     "en": "rises",
+     "base": "a răsări",
+     "dict": [
+      "răsări (verb) [present singular third-person]: to rise, arise, spring, sprout; to appear, turn up; to rise"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "בשעה שש",
+     "en": "at six o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Soarele apune la ora opt.",
+   "he": "השמש שוקעת בשמונה.",
+   "en": "The sun sets at eight.",
+   "tokens": [
+    {
+     "w": "Soarele",
+     "he": "השמש",
+     "en": "the sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun) [accusative definite nominative singular]: sun",
+      "soarea (noun) [plural]: party"
+     ]
+    },
+    {
+     "w": "apune",
+     "he": "שוקעת",
+     "en": "sets",
+     "base": "a apune",
+     "dict": [
+      "apune (verb): to fade, decline; to set; to die"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "בשעה שמונה",
+     "en": "at eight o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Nu ninge niciodată.",
+   "he": "אף פעם לא יורד שלג",
+   "en": "It never snows",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "ninge",
+     "he": "יורד שלג",
+     "en": "it snows",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb): to snow"
+     ]
+    },
+    {
+     "w": "niciodată",
+     "he": "אף פעם",
+     "en": "never",
+     "base": "niciodată",
+     "dict": [
+      "niciodată (adv): never"
+     ],
+     "teacher": "אף פעם"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אף פעם לא יורד שלג",
+     "en": "it never snows"
+    }
+   ]
+  },
+  {
+   "ro": "Iarna este anotimpul meu preferat.",
+   "he": "החורף הוא העונה האהובה עליי.",
+   "en": "Winter is my favourite season.",
+   "tokens": [
+    {
+     "w": "Iarna",
+     "he": "החורף",
+     "en": "winter",
+     "base": "iarnă",
+     "dict": [
+      "iarnă (noun) [accusative definite nominative singular]: winter"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "anotimpul",
+     "he": "העונה",
+     "en": "the season",
+     "base": "anotimp",
+     "dict": [
+      "anotimp (noun) [accusative definite nominative singular]: season (each of the four divisions of a year)"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "preferat",
+     "he": "אהוב / מועדף",
+     "en": "favourite",
+     "base": "preferat",
+     "dict": [
+      "prefera (verb) [participle past]: to prefer",
+      "preferat (adj): preferred, of choice; favourite"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "העונה האהובה עליי",
+     "en": "my favourite season"
+    }
+   ]
+  },
+  {
+   "ro": "Sâmbătă o să plouă. (a ploua)",
+   "he": "בשבת יהיה גשם.",
+   "en": "On Saturday it will rain.",
+   "tokens": [
+    {
+     "w": "Sâmbătă",
+     "he": "בשבת",
+     "en": "on Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "plouă",
+     "he": "לרדת גשם (זה)",
+     "en": "rain (it)",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [present singular third-person]: to rain buckets",
+      "ploua (verb) [present singular third-person]: to rain (of rain: to fall from the sky)",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "ploua",
+     "he": "לרדת גשם",
+     "en": "rain",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "ploua (verb): to rain (of rain: to fall from the sky)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "יהיה גשם",
+     "en": "it will rain"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri a nins la munte. (a ninge)",
+   "he": "אתמול ירד שלג בהרים.",
+   "en": "Yesterday it snowed in the mountains.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "nins",
+     "he": "ירד שלג",
+     "en": "snowed",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb) [participle past]: to snow",
+      "nins (adj): snowy, covered with snow; white, hoary, gray"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "ninge",
+     "he": "לרדת שלג",
+     "en": "snow",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb): to snow"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ירד שלג",
+     "en": "it snowed"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בהרים",
+     "en": "in the mountains"
+    }
+   ]
+  },
+  {
+   "ro": "— De ce stați acasă? — Pentru că plouă.",
+   "he": "— למה אתם נשארים בבית? — כי יורד גשם.",
+   "en": "— Why are you staying at home? — Because it's raining.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "of / from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "stați",
+     "he": "אתם נשארים",
+     "en": "you stay (pl.)",
+     "base": "a sta",
+     "dict": [
+      "sta (verb) [indicative plural present second-person]: to stay; to stand; to sit"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "plouă",
+     "he": "יורד גשם",
+     "en": "it's raining",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [present singular third-person]: to rain buckets",
+      "ploua (verb) [present singular third-person]: to rain (of rain: to fall from the sky)",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "למה",
+     "en": "why"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "De fiecare dată când plouă, iau umbrela.",
+   "he": "בכל פעם שיורד גשם, אני לוקח/ת מטרייה.",
+   "en": "Every time it rains, I take my umbrella.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "(מילת יחס)",
+     "en": "(preposition)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "dată",
+     "he": "פעם",
+     "en": "time",
+     "base": "dată",
+     "dict": [
+      "dat (adj) [feminine singular]: given",
+      "data (verb) [indicative perfect singular third-person]: to date",
+      "dată (noun): an instance, occasion, time; destiny, fate; a date, a precise time",
+      "odată pentru totdeauna (adv) [alternative]: once and for all"
+     ]
+    },
+    {
+     "w": "când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "plouă",
+     "he": "יורד גשם",
+     "en": "it rains",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [present singular third-person]: to rain buckets",
+      "ploua (verb) [present singular third-person]: to rain (of rain: to fall from the sky)",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way"
+     ]
+    },
+    {
+     "w": "iau",
+     "he": "אני לוקח/ת",
+     "en": "I take",
+     "base": "a lua",
+     "dict": [
+      "lua (verb) [first-person indicative present singular]: to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "ii (verb) [imperfect indicative plural third-person]: to go",
+      "lua în seamă (verb) [first-person indicative present singular]: synonym of băga în seamă (“give attention”)",
+      "lua la pulă (verb) [first-person indicative present singular]: to make fun of, to fuck with, to take the piss"
+     ]
+    },
+    {
+     "w": "umbrela",
+     "he": "המטרייה",
+     "en": "the umbrella",
+     "base": "umbrelă",
+     "dict": [
+      "umbrelă (noun) [accusative definite nominative singular]: umbrella"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "בכל פעם",
+     "en": "every time"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place iarna pentru că ninge.",
+   "he": "אני אוהב/ת את החורף כי יורד שלג.",
+   "en": "I like winter because it snows.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "iarna",
+     "he": "החורף",
+     "en": "winter",
+     "base": "iarnă",
+     "dict": [
+      "iarnă (noun) [accusative definite nominative singular]: winter"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "ninge",
+     "he": "יורד שלג",
+     "en": "it snows",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb): to snow"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "Când e frig, mergem repede acasă.",
+   "he": "כשקר, אנחנו הולכים מהר הביתה.",
+   "en": "When it's cold, we walk home quickly.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "e",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "e (character): The seventh letter of the Romanian alphabet, called e and written in the Latin script.",
+      "e (noun): The name of the Latin script letter E/e.",
+      "e (intj): expression of annoyance, irritation; expression of boredom, indifference; expression of surprise, satisfaction, admiration",
+      "fi (verb) [form-of indicative informal present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "e (conj): and; but"
+     ]
+    },
+    {
+     "w": "frig",
+     "he": "קר",
+     "en": "cold",
+     "base": "frig",
+     "dict": [
+      "frig (noun): cold, frigidity; fever, chill",
+      "frige (verb) [first-person form-of indicative present singular subjunctive]: to roast; to fry; to bake"
+     ]
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we walk",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "repede",
+     "he": "מהר",
+     "en": "quickly",
+     "base": "repede",
+     "dict": [
+      "repede (adj): fast, quick, rapid",
+      "repede (adv): fast, quickly, rapidly",
+      "repede (name): a surname"
+     ],
+     "teacher": "מהר"
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "קר",
+     "en": "it's cold"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri a nins mult la munte.",
+   "he": "אתמול ירד הרבה שלג בהרים.",
+   "en": "Yesterday it snowed a lot in the mountains.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "nins",
+     "he": "ירד שלג",
+     "en": "snowed",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb) [participle past]: to snow",
+      "nins (adj): snowy, covered with snow; white, hoary, gray"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "a lot",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ירד שלג",
+     "en": "it snowed"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "בהרים",
+     "en": "in the mountains"
+    }
+   ]
+  },
+  {
+   "ro": "Când ninge, copiii se joacă afară.",
+   "he": "כשיורד שלג, הילדים משחקים בחוץ",
+   "en": "When it snows, the children play outside",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "ninge",
+     "he": "יורד שלג",
+     "en": "it snows",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb): to snow"
+     ]
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמם)",
+     "en": "(reflexive: themselves)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "joacă",
+     "he": "משחקים",
+     "en": "they play",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [present singular third-person]: to play; to gamble; to dance",
+      "joacă (noun): play",
+      "loc de joacă (noun) [plural]: playground",
+      "tovarăș de joacă (noun) [plural]: playmate",
+      "joacă de copii (noun) [alternative]: child's play"
+     ]
+    },
+    {
+     "w": "afară",
+     "he": "בחוץ",
+     "en": "outside",
+     "base": "afară",
+     "dict": [
+      "afară (adv): outside"
+     ],
+     "teacher": "בחוץ"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Azi nu plouă.",
+   "he": "היום לא יורד גשם.",
+   "en": "It isn't raining today.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "plouă",
+     "he": "יורד גשם",
+     "en": "it's raining",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [present singular third-person]: to rain buckets",
+      "ploua (verb) [present singular third-person]: to rain (of rain: to fall from the sky)",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâine o să fie frig. (a fi)",
+   "he": "מחר יהיה קר.",
+   "en": "Tomorrow it will be cold.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fie",
+     "he": "להיות (זה)",
+     "en": "be (it)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [subjunctive third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fie (noun): daughter",
+      "îi fi totuna (verb) [subjunctive third-person]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something",
+      "îi fi indiferent (verb) [subjunctive third-person]: to feel indiferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    },
+    {
+     "w": "frig",
+     "he": "קר",
+     "en": "cold",
+     "base": "frig",
+     "dict": [
+      "frig (noun): cold, frigidity; fever, chill",
+      "frige (verb) [first-person form-of indicative present singular subjunctive]: to roast; to fry; to bake"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "יהיה",
+     "en": "it will be"
+    }
+   ]
+  },
+  {
+   "ro": "Care este anotimpul dumneavoastră preferat? De ce?",
+   "he": "מהי העונה האהובה עליכם? למה? (פנייה מנומסת)",
+   "en": "What is your favourite season? Why? (formal)",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "מה / איזו",
+     "en": "what / which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "anotimpul",
+     "he": "העונה",
+     "en": "the season",
+     "base": "anotimp",
+     "dict": [
+      "anotimp (noun) [accusative definite nominative singular]: season (each of the four divisions of a year)"
+     ]
+    },
+    {
+     "w": "dumneavoastră",
+     "he": "שלך (מנומס)",
+     "en": "your (polite)",
+     "base": "dumneavoastră",
+     "dict": [
+      "dumneavoastră (pron): you (singular and plural, polite)"
+     ]
+    },
+    {
+     "w": "preferat",
+     "he": "אהוב / מועדף",
+     "en": "favourite",
+     "base": "preferat",
+     "dict": [
+      "prefera (verb) [participle past]: to prefer",
+      "preferat (adj): preferred, of choice; favourite"
+     ]
+    },
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "of / from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "העונה האהובה עליך (מנומס)",
+     "en": "your favourite season (polite)"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "למה",
+     "en": "why"
+    }
+   ]
+  },
+  {
+   "ro": "Anotimpul meu preferat este primăvara pentru că este soare și nu este foarte cald.",
+   "he": "העונה האהובה עליי היא האביב, כי יש שמש ולא חם מדי.",
+   "en": "My favourite season is spring, because it's sunny and not too hot.",
+   "tokens": [
+    {
+     "w": "Anotimpul",
+     "he": "העונה",
+     "en": "the season",
+     "base": "anotimp",
+     "dict": [
+      "anotimp (noun) [accusative definite nominative singular]: season (each of the four divisions of a year)"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "preferat",
+     "he": "אהוב / מועדף",
+     "en": "favourite",
+     "base": "preferat",
+     "dict": [
+      "prefera (verb) [participle past]: to prefer",
+      "preferat (adj): preferred, of choice; favourite"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "primăvara",
+     "he": "האביב",
+     "en": "spring",
+     "base": "primăvară",
+     "dict": [
+      "primăvară (noun) [accusative definite nominative singular]: spring (season)"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "soare",
+     "he": "שמש",
+     "en": "sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun): sun",
+      "soare (name): a surname",
+      "baie de soare (noun) [plural]: sun shower"
+     ],
+     "teacher": "שמש"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "cald",
+     "he": "חם",
+     "en": "hot",
+     "base": "cald",
+     "dict": [
+      "cald (adj): warm; scorching, hot- in the same context as words such as fierbinte; fresh, in the same context as words such as proaspăt",
+      "someșu cald (name) [canonical masculine]: a village in Gilău, Cluj County, Romania",
+      "balon cu aer cald (noun) [plural]: hot-air balloon"
+     ],
+     "teacher": "חם"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "העונה האהובה עליי",
+     "en": "my favourite season"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "כי",
+     "en": "because"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "יש שמש",
+     "en": "it's sunny"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place ploaia.",
+   "he": "אני אוהב/ת את הגשם.",
+   "en": "I like the rain.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "ploaia",
+     "he": "הגשם",
+     "en": "the rain",
+     "base": "ploaie",
+     "dict": [
+      "ploaie (noun) [accusative definite nominative singular]: rain"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri a nins la munte.",
+   "he": "אתמול ירד שלג בהרים.",
+   "en": "Yesterday it snowed in the mountains.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "nins",
+     "he": "ירד שלג",
+     "en": "snowed",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb) [participle past]: to snow",
+      "nins (adj): snowy, covered with snow; white, hoary, gray"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ירד שלג",
+     "en": "it snowed"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בהרים",
+     "en": "in the mountains"
+    }
+   ]
+  },
+  {
+   "ro": "Soarele răsare dimineața și apune seara.",
+   "he": "השמש זורחת בבוקר ושוקעת בערב.",
+   "en": "The sun rises in the morning and sets in the evening.",
+   "tokens": [
+    {
+     "w": "Soarele",
+     "he": "השמש",
+     "en": "the sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun) [accusative definite nominative singular]: sun",
+      "soarea (noun) [plural]: party"
+     ]
+    },
+    {
+     "w": "răsare",
+     "he": "זורחת",
+     "en": "rises",
+     "base": "a răsări",
+     "dict": [
+      "răsări (verb) [present singular third-person]: to rise, arise, spring, sprout; to appear, turn up; to rise"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בבוקר"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "apune",
+     "he": "שוקעת",
+     "en": "sets",
+     "base": "a apune",
+     "dict": [
+      "apune (verb): to fade, decline; to set; to die"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place toamna pentru că nu e foarte cald.",
+   "he": "אני אוהב/ת את הסתיו כי לא חם מדי.",
+   "en": "I like autumn because it's not too hot.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "toamna",
+     "he": "הסתיו",
+     "en": "autumn",
+     "base": "toamnă",
+     "dict": [
+      "toamnă (noun) [accusative definite nominative singular]: autumn"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "e",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "e (character): The seventh letter of the Romanian alphabet, called e and written in the Latin script.",
+      "e (noun): The name of the Latin script letter E/e.",
+      "e (intj): expression of annoyance, irritation; expression of boredom, indifference; expression of surprise, satisfaction, admiration",
+      "fi (verb) [form-of indicative informal present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "e (conj): and; but"
+     ]
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "cald",
+     "he": "חם",
+     "en": "hot",
+     "base": "cald",
+     "dict": [
+      "cald (adj): warm; scorching, hot- in the same context as words such as fierbinte; fresh, in the same context as words such as proaspăt",
+      "someșu cald (name) [canonical masculine]: a village in Gilău, Cluj County, Romania",
+      "balon cu aer cald (noun) [plural]: hot-air balloon"
+     ],
+     "teacher": "חם"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "Azi bate vântul tare.",
+   "he": "היום נושבת רוח חזקה.",
+   "en": "Today the wind is blowing hard.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "bate",
+     "he": "נושבת",
+     "en": "blows",
+     "base": "a bate",
+     "dict": [
+      "bate (verb): to beat (repeatedly hit for various purposes); to beat (give a beating); to have a fight",
+      "dumnezeu nu bate cu parul (proverb) [alternative]: what goes around comes around, sow the wind, reap the whirlwind, the chickens come home to roost",
+      "bate apa-n piuă (verb) [canonical]: to talk pointlessly",
+      "bate la ochi (verb) [canonical]: to be very obvious",
+      "se bate ca chiorii (verb) [canonical]: to fight like cat and dog"
+     ]
+    },
+    {
+     "w": "vântul",
+     "he": "הרוח",
+     "en": "the wind",
+     "base": "vânt",
+     "dict": [
+      "vânt (noun) [accusative definite nominative singular]: wind (movement of air)"
+     ]
+    },
+    {
+     "w": "tare",
+     "he": "חזק",
+     "en": "hard",
+     "base": "tare",
+     "dict": [
+      "tare (adj): hard, tough, solid; strong; loud, strong, powerful",
+      "tare (adv): strongly; fast; very",
+      "tară (noun) [plural]: defect, vice, flaw"
+     ],
+     "teacher": "חזק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נושבת רוח",
+     "en": "the wind is blowing"
+    }
+   ]
+  },
+  {
+   "ro": "Toamna plouă deseori.",
+   "he": "בסתיו יורד גשם לעיתים קרובות.",
+   "en": "In autumn it often rains.",
+   "tokens": [
+    {
+     "w": "Toamna",
+     "he": "בסתיו",
+     "en": "in autumn",
+     "base": "toamnă",
+     "dict": [
+      "toamnă (noun) [accusative definite nominative singular]: autumn"
+     ]
+    },
+    {
+     "w": "plouă",
+     "he": "יורד גשם",
+     "en": "it rains",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [present singular third-person]: to rain buckets",
+      "ploua (verb) [present singular third-person]: to rain (of rain: to fall from the sky)",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way"
+     ]
+    },
+    {
+     "w": "deseori",
+     "he": "לעיתים קרובות",
+     "en": "often",
+     "base": "deseori",
+     "dict": [
+      "deseori (adv): often"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu ninge niciodată în Eilat.",
+   "he": "באילת אף פעם לא יורד שלג.",
+   "en": "It never snows in Eilat.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "ninge",
+     "he": "יורד שלג",
+     "en": "it snows",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb): to snow"
+     ]
+    },
+    {
+     "w": "niciodată",
+     "he": "אף פעם",
+     "en": "never",
+     "base": "niciodată",
+     "dict": [
+      "niciodată (adv): never"
+     ],
+     "teacher": "אף פעם"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Eilat",
+     "he": "אילת",
+     "en": "Eilat",
+     "base": "Eilat"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אף פעם לא יורד שלג",
+     "en": "it never snows"
+    }
+   ]
+  }
+ ]
+}

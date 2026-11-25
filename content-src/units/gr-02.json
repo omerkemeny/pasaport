@@ -1,0 +1,243 @@
+{
+  "id": "gr-02",
+  "titleRo": "Substantivul: pluralul",
+  "title": {"he": "שם העצם: רבים", "en": "Nouns: the plural"},
+  "subtitle": {"he": "‎-i, -e, -uri ויוצאי דופן", "en": "-i, -e, -uri and exceptions"},
+  "icon": "👯",
+  "stamp": "Iași",
+  "skills": [
+    {"id": "nouns.plural", "area": "nouns", "title": {"he": "רבים", "en": "Plurals"}},
+    {"id": "nouns.plural-masculine", "area": "nouns", "title": {"he": "רבים בזכר (‎-i)", "en": "Masculine plurals (-i)"}},
+    {"id": "nouns.plural-feminine", "area": "nouns", "title": {"he": "רבים בנקבה (‎-e, -i)", "en": "Feminine plurals (-e, -i)"}},
+    {"id": "nouns.plural-neuter", "area": "nouns", "title": {"he": "רבים בניטרלי (‎-uri, -e)", "en": "Neuter plurals (-uri, -e)"}},
+    {"id": "nouns.plural-irregular", "area": "nouns", "title": {"he": "רבים יוצאי דופן", "en": "Irregular plurals"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "זכר: תמיד ‎-i", "en": "Masculine: always -i"},
+      "body": {
+        "he": "בזכר הרבים מסתיים תמיד ב-‎-i – חשבו על ‎-ים בעברית: prieten – prieteni. ה-i משנה את העיצור שלפניו: t→ț (student–studenți), s→ș (urs–urși), st→șt (turist–turiști), d→z. ‎-e, ‎-u ו-‎-ă בסוף נעלמים, ובחלק מהמילים גם ‎-l: frate–frați, fiu–fii, copil–copii. יוצאי דופן: om–oameni, băiat–băieți.",
+        "en": "Masculine plurals always end in -i – think of Hebrew -im: prieten – prieteni. The i changes the consonant before it: t→ț (student–studenți), s→ș (urs–urși), st→șt (turist–turiști), d→z. A final -e, -u or -ă disappears, and in some words -l too: frate–frați, fiu–fii, copil–copii. Exceptions: om–oameni, băiat–băieți."
+      },
+      "table": [["יחיד / sg.", "רבים / pl.", "כלל / rule"], ["coleg", "colegi", "+ i"], ["student", "studenți", "t → ț"], ["turist", "turiști", "st → șt"], ["frate", "frați", "-e → -i"], ["copil", "copii", "-l → -i"]]
+    },
+    {
+      "title": {"he": "נקבה: ‎-e או ‎-i", "en": "Feminine: -e or -i"},
+      "body": {
+        "he": "בנקבה ‎-ă הופכת ל-‎-e (casă–case) או ל-‎-i (mașină–mașini). אין כלל מושלם, לכן לומדים בזוגות: o … – două …. ‎-e הופכת ל-‎-i (carte–cărți), ‎-ie ל-‎-ii (familie–familii), ‎-ea ל-‎-ele (cafea–cafele). גם כאן העיצורים משתנים, ולפעמים גם התנועה שבתוך המילה: stradă–străzi, floare–flori.",
+        "en": "In the feminine, -ă becomes -e (casă–case) or -i (mașină–mașini). There is no perfect rule, so learn pairs: o … – două …. -e becomes -i (carte–cărți), -ie becomes -ii (familie–familii), -ea becomes -ele (cafea–cafele). Here too consonants change, and sometimes the vowel inside the word: stradă–străzi, floare–flori."
+      },
+      "examples": [
+        {"ro": "o casă – două case", "tr": {"he": "בית – שני בתים", "en": "a house – two houses"}},
+        {"ro": "o mașină – două mașini", "tr": {"he": "מכונית – שתי מכוניות", "en": "a car – two cars"}},
+        {"ro": "o stradă – două străzi", "tr": {"he": "רחוב – שני רחובות", "en": "a street – two streets"}},
+        {"ro": "o carte – două cărți", "tr": {"he": "ספר – שני ספרים", "en": "a book – two books"}}
+      ]
+    },
+    {
+      "title": {"he": "ניטרלי: ‎-uri או ‎-e", "en": "Neuter: -uri or -e"},
+      "body": {
+        "he": "ברבים הניטרלי לוקח două, כמו נקבה, ומסתיים ב-‎-uri או ב-‎-e: tren–trenuri, pix–pixuri, metrou–metrouri; scaun–scaune, oraș–orașe, muzeu–muzee. הרבה מילים שמסתיימות ב-‎-or או ‎-on מקבלות oa: televizor–televizoare, telefon–telefoane. בדיוק כמו שולחן–שולחנות בעברית.",
+        "en": "In the plural, neuter takes două, like feminine, and ends in -uri or -e: tren–trenuri, pix–pixuri, metrou–metrouri; scaun–scaune, oraș–orașe, muzeu–muzee. Many nouns ending in -or or -on get oa: televizor–televizoare, telefon–telefoane. Just like Hebrew shulchan–shulchanot."
+      },
+      "examples": [
+        {"ro": "un tren – două trenuri", "tr": {"he": "רכבת – שתי רכבות", "en": "a train – two trains"}},
+        {"ro": "un scaun – două scaune", "tr": {"he": "כיסא – שני כיסאות", "en": "a chair – two chairs"}},
+        {"ro": "un telefon – două telefoane", "tr": {"he": "טלפון – שני טלפונים", "en": "a phone – two phones"}}
+      ]
+    },
+    {
+      "title": {"he": "יוצאי דופן לשינון", "en": "Exceptions to memorise"},
+      "body": {
+        "he": "כמה מילים נפוצות לא מצייתות לכללים, ופשוט משננים אותן – כמו איש–אנשים בעברית. טיפ נוסף: אחרי מספר צורת הרבים לא משתנה – doi copaci, zece copaci. ואין צורת זוגי כמו \"יומיים\": פשוט două zile.",
+        "en": "Some common words break the rules, so just memorise them – like Hebrew ish–anashim. Another tip: after a number the plural never changes – doi copaci, zece copaci. And there is no dual like Hebrew yomayim: just două zile."
+      },
+      "table": [["יחיד / sg.", "רבים / pl."], ["om", "oameni"], ["soră", "surori"], ["zi", "zile"], ["fată", "fete"], ["masă", "mese"], ["ou", "ouă"], ["măr", "mere"]]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gr-02-l1",
+      "title": {"he": "זכר: ‎-i", "en": "Masculine: -i"},
+      "exercises": [
+        {"id": "gr-02-l1-e01", "type": "match", "skill": "nouns.plural-masculine",
+         "pairs": [
+           {"ro": "doi băieți", "tr": {"he": "שני ילדים", "en": "two boys"}},
+           {"ro": "doi frați", "tr": {"he": "שני אחים", "en": "two brothers"}},
+           {"ro": "doi bărbați", "tr": {"he": "שני גברים", "en": "two men"}},
+           {"ro": "doi câini", "tr": {"he": "שני כלבים", "en": "two dogs"}},
+           {"ro": "patru studenți", "tr": {"he": "ארבעה סטודנטים", "en": "four students"}}
+         ]},
+        {"id": "gr-02-l1-e02", "type": "choice", "skill": "nouns.plural-masculine",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un prieten – doi ___", "options": ["prieteni", "prietene", "prietenuri"], "answer": "prieteni",
+         "explain": {"he": "בזכר מוסיפים ‎-i: prieten → prieteni. prietene הוא הרבים של prietenă (חברות).", "en": "Masculine adds -i: prieten → prieteni. prietene is the plural of prietenă (female friends)."}},
+        {"id": "gr-02-l1-e03", "type": "choice", "skill": "nouns.plural-masculine",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un student – doi ___", "options": ["studenți", "studente", "studenturi"], "answer": "studenți",
+         "explain": {"he": "t + i = ți: student → studenți, וכך גם bărbat → bărbați. studente הן סטודנטיות.", "en": "t + i = ți: student → studenți, and likewise bărbat → bărbați. studente means female students."}},
+        {"id": "gr-02-l1-e04", "type": "cloze", "skill": "nouns.plural-masculine",
+         "ro": "Am doi ___.", "options": ["frați", "frate", "frații"], "answer": "frați",
+         "tr": {"he": "יש לי שני אחים.", "en": "I have two brothers."},
+         "explain": {"he": "frate → frați: ה-‎-e נופלת ו-t + i = ți. frații פירושו \"האחים\" – ואחרי מספר לא שמים יידוע.", "en": "frate → frați: the -e drops and t + i = ți. frații means \"the brothers\" – and after a number there is no definite article."}},
+        {"id": "gr-02-l1-e05", "type": "listen", "skill": "nouns.plural-masculine",
+         "ro": "Am doi câini.",
+         "options": [{"he": "יש לי שני כלבים", "en": "I have two dogs"}, {"he": "יש לי כלב", "en": "I have a dog"}, {"he": "יש לי שני חתולים", "en": "I have two cats"}],
+         "answer": "I have two dogs",
+         "explain": {"he": "câine → câini: ה-‎-e הופכת ל-‎-i. doi (ולא un) מראה שיש יותר מכלב אחד.", "en": "câine → câini: the -e becomes -i. doi (not un) tells you there is more than one dog."}},
+        {"id": "gr-02-l1-e06", "type": "choice", "skill": "nouns.plural-irregular",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un băiat – doi ___", "options": ["băieți", "băiați", "băiaturi"], "answer": "băieți",
+         "explain": {"he": "יוצא דופן: גם t → ț וגם a → e: băiat → băieți. \"băiați\" נשמע הגיוני, אבל הוא שגוי.", "en": "An exception: both t → ț and a → e: băiat → băieți. \"băiați\" sounds logical, but it is wrong."}},
+        {"id": "gr-02-l1-e07", "type": "cloze", "skill": "nouns.plural-masculine",
+         "ro": "În parc sunt zece ___.", "options": ["copaci", "copac", "copacii"], "answer": "copaci",
+         "tr": {"he": "בפארק יש עשרה עצים.", "en": "There are ten trees in the park."},
+         "explain": {"he": "copac → copaci (‎+i). הרבים זהה אחרי כל מספר – doi copaci, zece copaci – ובלי יידוע.", "en": "copac → copaci (+i). The plural is the same after any number – doi copaci, zece copaci – and has no article."}},
+        {"id": "gr-02-l1-e08", "type": "choice", "skill": "nouns.plural-irregular",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un om – doi ___", "options": ["oameni", "omi", "omuri"], "answer": "oameni",
+         "explain": {"he": "om (אדם) → oameni – יוצא דופן גמור, כמו איש–אנשים בעברית.", "en": "om (person) → oameni – a complete exception, like Hebrew ish–anashim."}},
+        {"id": "gr-02-l1-e09", "type": "cloze", "skill": "nouns.plural-masculine",
+         "ro": "Avem trei ___.", "options": ["copii", "copil", "copili"], "answer": "copii",
+         "tr": {"he": "יש לנו שלושה ילדים.", "en": "We have three children."},
+         "explain": {"he": "בחלק מהמילים ה-‎-l בסוף נופלת לפני ה-i: copil → copii, cal → cai. לכן copii נכתב עם שני i.", "en": "In some words the final -l drops before the i: copil → copii, cal → cai. That's why copii has two i's."}},
+        {"id": "gr-02-l1-e10", "type": "build", "skill": "nouns.plural-masculine",
+         "tr": {"he": "בכיתה יש עשרה סטודנטים.", "en": "There are ten students in the class."},
+         "answer": "În clasă sunt zece studenți.", "accept": ["Sunt zece studenți în clasă."], "distractors": ["student", "este", "studenții"],
+         "explain": {"he": "zece + רבים: studenți (t → ț), והפועל ברבים: sunt (לא este). אחרי מספר אין יידוע, לכן לא studenții.", "en": "zece + plural: studenți (t → ț), and the plural verb sunt (not este). No article after a number, so not studenții."}},
+        {"id": "gr-02-l1-e11", "type": "type", "skill": "nouns.plural-masculine",
+         "prompt": {"he": "כתבו את צורת הרבים", "en": "Write the plural"},
+         "ro": "un turist – doi ___", "tr": {"he": "תייר – שני תיירים", "en": "a tourist – two tourists"},
+         "answer": "turiști",
+         "explain": {"he": "st + i = ști: turist → turiști. השינוי הזה קורה בכל מילה שמסתיימת ב-‎-st.", "en": "st + i = ști: turist → turiști. This happens in every noun ending in -st."}},
+        {"id": "gr-02-l1-e12", "type": "type", "skill": "nouns.plural-masculine",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "שני עמיתים לעבודה", "en": "two colleagues"},
+         "answer": "doi colegi", "accept": ["2 colegi"],
+         "explain": {"he": "coleg הוא זכר, ולכן doi + ‎-i: doi colegi. בנקבה זה היה două colege.", "en": "coleg is masculine, so doi + -i: doi colegi. In the feminine it would be două colege."}}
+      ]
+    },
+    {
+      "id": "gr-02-l2",
+      "title": {"he": "נקבה: ‎-e או ‎-i", "en": "Feminine: -e or -i"},
+      "exercises": [
+        {"id": "gr-02-l2-e01", "type": "match", "skill": "nouns.plural-feminine",
+         "pairs": [
+           {"ro": "două fete", "tr": {"he": "שתי ילדות", "en": "two girls"}},
+           {"ro": "două case", "tr": {"he": "שני בתים", "en": "two houses"}},
+           {"ro": "două mașini", "tr": {"he": "שתי מכוניות", "en": "two cars"}},
+           {"ro": "două cărți", "tr": {"he": "שני ספרים", "en": "two books"}},
+           {"ro": "două surori", "tr": {"he": "שתי אחיות", "en": "two sisters"}}
+         ]},
+        {"id": "gr-02-l2-e02", "type": "choice", "skill": "nouns.plural-feminine",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "o casă – două ___", "options": ["case", "casi", "casuri"], "answer": "case",
+         "explain": {"he": "‎-ă → ‎-e: casă → case, colegă → colege. הסיומת ‎-uri שייכת לניטרלי, לא לנקבה.", "en": "-ă → -e: casă → case, colegă → colege. The ending -uri belongs to the neuter, not the feminine."}},
+        {"id": "gr-02-l2-e03", "type": "choice", "skill": "nouns.plural-feminine",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "o mașină – două ___", "options": ["mașini", "mașine", "mașinuri"], "answer": "mașini",
+         "explain": {"he": "כאן ‎-ă → ‎-i: mașină → mașini, ușă → uși. אין כלל מושלם בין ‎-e ל-‎-i, לכן לומדים בזוגות.", "en": "Here -ă → -i: mașină → mașini, ușă → uși. There is no perfect rule for -e vs -i, so learn the pairs."}},
+        {"id": "gr-02-l2-e04", "type": "cloze", "skill": "nouns.plural-feminine",
+         "ro": "În oraș sunt multe ___.", "options": ["străzi", "strade", "stradă"], "answer": "străzi",
+         "tr": {"he": "בעיר יש הרבה רחובות.", "en": "There are many streets in the city."},
+         "explain": {"he": "stradă → străzi: d + i = zi, וה-a שבפנים הופכת ל-ă. אותו שינוי צליל כמו בזכר.", "en": "stradă → străzi: d + i = zi, and the inner a becomes ă. The same sound change as in the masculine."}},
+        {"id": "gr-02-l2-e05", "type": "listen", "skill": "nouns.plural-feminine",
+         "ro": "Am două cărți.", "answer": "Am două cărți.",
+         "tr": {"he": "יש לי שני ספרים.", "en": "I have two books."},
+         "explain": {"he": "carte → cărți: t + i = ți ו-a → ă. \"ספר\" זכר בעברית, אבל carte נקבה – ולכן două.", "en": "carte → cărți: t + i = ți and a → ă. \"Book\" is masculine in Hebrew, but carte is feminine – hence două."}},
+        {"id": "gr-02-l2-e06", "type": "choice", "skill": "nouns.plural-feminine",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "o familie – două ___", "options": ["familii", "familie", "familiuri"], "answer": "familii",
+         "explain": {"he": "‎-ie → ‎-ii: familie → familii, lecție → lecții. שימו לב לשני ה-i בסוף.", "en": "-ie → -ii: familie → familii, lecție → lecții. Note the two i's at the end."}},
+        {"id": "gr-02-l2-e07", "type": "cloze", "skill": "nouns.plural-feminine",
+         "ro": "Două ___, vă rog!", "options": ["cafele", "cafea", "cafeli"], "answer": "cafele",
+         "tr": {"he": "שני קפה, בבקשה!", "en": "Two coffees, please!"},
+         "explain": {"he": "‎-ea → ‎-ele: cafea → cafele. בבית קפה ברומניה סופרים כך: o cafea, două cafele.", "en": "-ea → -ele: cafea → cafele. In a Romanian café you count: o cafea, două cafele."}},
+        {"id": "gr-02-l2-e08", "type": "choice", "skill": "nouns.plural-feminine",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "o floare – două ___", "options": ["flori", "floare", "floari"], "answer": "flori",
+         "explain": {"he": "‎-e → ‎-i, וגם oa → o בתוך המילה: floare → flori, כמו școală → școli.", "en": "-e → -i, and oa → o inside the word: floare → flori, like școală → școli."}},
+        {"id": "gr-02-l2-e09", "type": "cloze", "skill": "nouns.plural-feminine",
+         "ro": "În casă sunt trei ___.", "options": ["camere", "cameri", "cameră"], "answer": "camere",
+         "tr": {"he": "בבית יש שלושה חדרים.", "en": "There are three rooms in the house."},
+         "explain": {"he": "cameră → camere: ‎-ă → ‎-e, כמו casă → case. cameră היא צורת היחיד.", "en": "cameră → camere: -ă → -e, like casă → case. cameră is the singular."}},
+        {"id": "gr-02-l2-e10", "type": "choice", "skill": "nouns.plural-irregular",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "o soră – două ___", "options": ["surori", "sore", "sori"], "answer": "surori",
+         "explain": {"he": "יוצא דופן: soră → surori. משננים יחד: un frate – doi frați, o soră – două surori.", "en": "An exception: soră → surori. Learn them together: un frate – doi frați, o soră – două surori."}},
+        {"id": "gr-02-l2-e11", "type": "build", "skill": "nouns.plural-irregular",
+         "tr": {"he": "יש לי שתי אחיות ואח.", "en": "I have two sisters and a brother."},
+         "answer": "Am două surori și un frate.", "accept": ["Am un frate și două surori."], "distractors": ["soră", "doi", "sunt"],
+         "explain": {"he": "două + surori (רבים יוצא דופן של soră), ו-un frate ביחיד. \"יש לי\" = am, לא sunt.", "en": "două + surori (the irregular plural of soră), and un frate in the singular. \"I have\" = am, not sunt."}},
+        {"id": "gr-02-l2-e12", "type": "type", "skill": "nouns.plural-irregular",
+         "prompt": {"he": "כתבו את צורת הרבים", "en": "Write the plural"},
+         "ro": "o fată – două ___", "tr": {"he": "ילדה – שתי ילדות", "en": "a girl – two girls"},
+         "answer": "fete",
+         "explain": {"he": "fată → fete: גם ‎-ă → ‎-e וגם a → e בתוך המילה. כך גם masă → mese.", "en": "fată → fete: -ă → -e and also a → e inside the word. Likewise masă → mese."}}
+      ]
+    },
+    {
+      "id": "gr-02-l3",
+      "title": {"he": "ניטרלי ויוצאי דופן", "en": "Neuter and exceptions"},
+      "exercises": [
+        {"id": "gr-02-l3-e01", "type": "match", "skill": "nouns.plural-neuter",
+         "pairs": [
+           {"ro": "pixuri", "tr": {"he": "עטים", "en": "pens"}},
+           {"ro": "trenuri", "tr": {"he": "רכבות", "en": "trains"}},
+           {"ro": "scaune", "tr": {"he": "כיסאות", "en": "chairs"}},
+           {"ro": "orașe", "tr": {"he": "ערים", "en": "cities"}},
+           {"ro": "ouă", "tr": {"he": "ביצים", "en": "eggs"}}
+         ]},
+        {"id": "gr-02-l3-e02", "type": "choice", "skill": "nouns.plural-neuter",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un tren – două ___", "options": ["trenuri", "trene", "treni"], "answer": "trenuri",
+         "explain": {"he": "הרבה מילים ניטרליות קצרות מקבלות ‎-uri: tren → trenuri, pix → pixuri, ceas → ceasuri.", "en": "Many short neuter nouns take -uri: tren → trenuri, pix → pixuri, ceas → ceasuri."}},
+        {"id": "gr-02-l3-e03", "type": "choice", "skill": "nouns.plural-neuter",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un scaun – două ___", "options": ["scaune", "scaunuri", "scauni"], "answer": "scaune",
+         "explain": {"he": "scaun מקבל ‎-e: două scaune, כמו oraș → orașe. רבים בניטרלי מסתיימים ב-‎-e או ב-‎-uri, לכן scauni שגוי.", "en": "scaun takes -e: două scaune, like oraș → orașe. Neuter plurals end in -e or -uri, so scauni is wrong."}},
+        {"id": "gr-02-l3-e04", "type": "cloze", "skill": "nouns.plural-neuter",
+         "ro": "Aici sunt două ___.", "options": ["telefoane", "telefonuri", "telefoni"], "answer": "telefoane",
+         "tr": {"he": "כאן יש שני טלפונים.", "en": "Here are two phones."},
+         "explain": {"he": "‎-on → ‎-oane: telefon → telefoane, creion → creioane. ה-o הופכת ל-oa ומוסיפים ‎-e.", "en": "-on → -oane: telefon → telefoane, creion → creioane. The o becomes oa and -e is added."}},
+        {"id": "gr-02-l3-e05", "type": "listen", "skill": "nouns.plural-neuter",
+         "ro": "două autobuze", "options": ["două autobuze", "două autobuzuri", "doi autobuzi"], "answer": "două autobuze",
+         "explain": {"he": "autobuz הוא ניטרלי: un autobuz – două autobuze (‎-e, לא ‎-uri). doi ו-‎-i הם של זכר.", "en": "autobuz is neuter: un autobuz – două autobuze (-e, not -uri). doi and -i are masculine."}},
+        {"id": "gr-02-l3-e06", "type": "choice", "skill": "nouns.plural-irregular",
+         "prompt": {"he": "מה צורת הרבים?", "en": "What is the plural?"},
+         "ro": "un măr – două ___", "options": ["mere", "măruri", "mări"], "answer": "mere",
+         "explain": {"he": "יוצא דופן: măr (תפוח) → mere. mări היא הרבים של mare (ים) – מילה אחרת לגמרי.", "en": "An exception: măr (apple) → mere. mări is the plural of mare (sea) – a different word."}},
+        {"id": "gr-02-l3-e07", "type": "cloze", "skill": "nouns.plural-neuter",
+         "ro": "În apartament sunt două ___.", "options": ["dormitoare", "dormitoruri", "dormitori"], "answer": "dormitoare",
+         "tr": {"he": "בדירה יש שני חדרי שינה.", "en": "There are two bedrooms in the apartment."},
+         "explain": {"he": "הרבה מילים ניטרליות שמסתיימות ב-‎-or מקבלות ברבים ‎-oare: dormitor → dormitoare, televizor → televizoare.", "en": "Many neuter nouns ending in -or take -oare in the plural: dormitor → dormitoare, televizor → televizoare."}},
+        {"id": "gr-02-l3-e08", "type": "cloze", "skill": "nouns.plural-irregular",
+         "ro": "O săptămână are șapte ___.", "options": ["zile", "zi", "ziuri"], "answer": "zile",
+         "tr": {"he": "בשבוע יש שבעה ימים.", "en": "A week has seven days."},
+         "explain": {"he": "zi → zile – יוצא דופן. ובניגוד ל\"יומיים\" בעברית, ברומנית פשוט două zile.", "en": "zi → zile – an exception. And unlike Hebrew yomayim, Romanian just says două zile."}},
+        {"id": "gr-02-l3-e09", "type": "build", "skill": "nouns.plural-neuter",
+         "tr": {"he": "בעיר יש הרבה פארקים ומוזיאונים.", "en": "There are many parks and museums in the city."},
+         "answer": "În oraș sunt multe parcuri și muzee.", "accept": ["În oraș sunt multe muzee și parcuri.", "Sunt multe parcuri și muzee în oraș."], "distractors": ["parce", "muzeuri", "este"],
+         "explain": {"he": "parc → parcuri (‎-uri), muzeu → muzee (‎-u → ‎-e). שניהם ניטרליים, ולכן multe – כמו בנקבה.", "en": "parc → parcuri (-uri), muzeu → muzee (-u → -e). Both are neuter, so multe – as with feminine nouns."}},
+        {"id": "gr-02-l3-e10", "type": "type", "skill": "nouns.plural-irregular",
+         "prompt": {"he": "כתבו את צורת הרבים", "en": "Write the plural"},
+         "ro": "un ou – două ___", "tr": {"he": "ביצה – שתי ביצים", "en": "an egg – two eggs"},
+         "answer": "ouă",
+         "explain": {"he": "ou (ביצה) → ouă – יוצא דופן שכדאי לשנן. בשוק תשמעו: zece ouă.", "en": "ou (egg) → ouă – an exception worth memorising. At the market you'll hear: zece ouă."}},
+        {"id": "gr-02-l3-e11", "type": "type", "skill": "nouns.plural-neuter",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "שתי ערים", "en": "two cities"},
+         "answer": "două orașe", "accept": ["2 orașe"],
+         "explain": {"he": "oraș הוא ניטרלי: două (כמו נקבה) + ‎-e: două orașe.", "en": "oraș is neuter: două (like feminine) + -e: două orașe."}},
+        {"id": "gr-02-l3-e12", "type": "speak", "skill": "nouns.plural",
+         "ro": "Aveți frați sau surori?",
+         "tr": {"he": "יש לך אחים או אחיות? (בפנייה מנומסת)", "en": "Do you have brothers or sisters? (formal)"},
+         "model": "Da, am un frate și două surori.",
+         "modelTr": {"he": "כן, יש לי אח ושתי אחיות.", "en": "Yes, I have a brother and two sisters."},
+         "keywords": [["am", "avem"], ["frat*", "sor*", "suror*"]],
+         "hint": {"he": "התחילו ב-Am… והשתמשו ברבים הנכון: frați, surori", "en": "Start with Am… and use the right plural: frați, surori"},
+         "explain": {"he": "un frate – doi frați, o soră – două surori. אם אין לכם אחים: Nu am frați.", "en": "un frate – doi frați, o soră – două surori. If you have none: Nu am frați."}}
+      ]
+    }
+  ]
+}

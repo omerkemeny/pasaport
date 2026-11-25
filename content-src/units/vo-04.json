@@ -1,0 +1,1198 @@
+{
+  "id": "vo-04",
+  "titleRo": "Timp și rutină",
+  "title": {
+    "he": "זמן ושגרה",
+    "en": "Time & routine"
+  },
+  "subtitle": {
+    "he": "בוקר וערב, תמיד ואף פעם, היום שלי",
+    "en": "Morning and evening, always and never, my day"
+  },
+  "icon": "⌛️",
+  "stamp": "Delta Dunării",
+  "skills": [
+    {
+      "id": "vocab.time",
+      "area": "vocab",
+      "title": {
+        "he": "מילות זמן",
+        "en": "Time words"
+      }
+    },
+    {
+      "id": "vocab.frequency",
+      "area": "vocab",
+      "title": {
+        "he": "תדירות ומתי",
+        "en": "Frequency & timing"
+      }
+    },
+    {
+      "id": "vocab.daily-routine",
+      "area": "vocab",
+      "title": {
+        "he": "שגרת יום",
+        "en": "Daily routine"
+      }
+    },
+    {
+      "id": "verbs.reflexive",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים חוזרים (mă, te, se)",
+        "en": "Reflexive verbs (mă, te, se)"
+      }
+    },
+    {
+      "id": "verbs.group1",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים בקבוצה 1 (‎-a)",
+        "en": "Group 1 verbs (-a)"
+      }
+    },
+    {
+      "id": "verbs.group4",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים בקבוצה 4 (‎-i / -î)",
+        "en": "Group 4 verbs (-i / -î)"
+      }
+    }
+  ],
+  "guide": [
+    {
+      "title": {
+        "he": "בוקר, ערב, לילה",
+        "en": "Morning, evening, night"
+      },
+      "body": {
+        "he": "עם היידוע שבסוף המילה, חלקי היום הופכים ל'מתי': dimineața = בבוקר, seara = בערב, noaptea = בלילה, ziua = ביום. אחרי azi, mâine ו-ieri באה הצורה בלי יידוע: mâine dimineață = מחר בבוקר. ותדירות: pe săptămână = בשבוע, pe lună = בחודש.",
+        "en": "With the definite ending, parts of the day mean 'when': dimineața = in the morning, seara = in the evening, noaptea = at night, ziua = by day. After azi, mâine, ieri use the bare form: mâine dimineață = tomorrow morning. Rates: pe săptămână = per week, pe lună = per month."
+      },
+      "examples": [
+        {
+          "ro": "Dimineața beau o cafea.",
+          "tr": {
+            "he": "בבוקר אני שותה קפה.",
+            "en": "In the morning I drink a coffee."
+          }
+        },
+        {
+          "ro": "Ne vedem mâine dimineață.",
+          "tr": {
+            "he": "נתראה מחר בבוקר.",
+            "en": "See you tomorrow morning."
+          }
+        },
+        {
+          "ro": "Lucrez cinci zile pe săptămână.",
+          "tr": {
+            "he": "אני עובד חמישה ימים בשבוע.",
+            "en": "I work five days a week."
+          }
+        }
+      ],
+      "table": [
+        [
+          "cuvânt",
+          "când?"
+        ],
+        [
+          "zi",
+          "ziua"
+        ],
+        [
+          "dimineață",
+          "dimineața"
+        ],
+        [
+          "seară",
+          "seara"
+        ],
+        [
+          "noapte",
+          "noaptea"
+        ]
+      ]
+    },
+    {
+      "title": {
+        "he": "תמיד, לפעמים, אף פעם",
+        "en": "Always, sometimes, never"
+      },
+      "body": {
+        "he": "מילות תדירות באות בדרך כלל אחרי הפועל: Beau rar cafea. ‏întotdeauna ו-uneori יכולות לבוא גם בתחילת המשפט. niciodată דורשת nu לפני הפועל – בדיוק כמו 'אף פעם לא' בעברית: Nu lucrez niciodată duminica.",
+        "en": "Frequency words usually come after the verb: Beau rar cafea. întotdeauna and uneori may also open the sentence. niciodată needs nu before the verb – just like Hebrew 'af pa'am lo': Nu lucrez niciodată duminica."
+      },
+      "examples": [
+        {
+          "ro": "Mă trezesc întotdeauna devreme.",
+          "tr": {
+            "he": "אני תמיד מתעורר מוקדם.",
+            "en": "I always wake up early."
+          }
+        },
+        {
+          "ro": "Uneori gătesc seara.",
+          "tr": {
+            "he": "לפעמים אני מבשל בערב.",
+            "en": "Sometimes I cook in the evening."
+          }
+        },
+        {
+          "ro": "Nu beau niciodată cafea.",
+          "tr": {
+            "he": "אני אף פעם לא שותה קפה.",
+            "en": "I never drink coffee."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "פעלים חוזרים של הבוקר",
+        "en": "Reflexive morning verbs"
+      },
+      "body": {
+        "he": "כמו בבניין התפעל ('מתעורר', 'מתלבש'), גם ברומנית הפעולה חוזרת אל האדם: mă trezesc (אני מתעורר), mă spăl (אני מתרחץ), mă îmbrac (אני מתלבש), mă întorc (אני חוזר). ה-mă משתנה לפי הגוף. בלי mă: spăl vasele = אני שוטף כלים.",
+        "en": "Like Hebrew hitpa'el verbs, the action turns back on the person: mă trezesc (I wake up), mă spăl (I wash), mă îmbrac (I get dressed), mă întorc (I come back). mă changes with the person. Without mă: spăl vasele = I wash the dishes."
+      },
+      "table": [
+        [
+          "",
+          "a se trezi",
+          "a se întoarce"
+        ],
+        [
+          "eu",
+          "mă trezesc",
+          "mă întorc"
+        ],
+        [
+          "tu",
+          "te trezești",
+          "te întorci"
+        ],
+        [
+          "el / ea",
+          "se trezește",
+          "se întoarce"
+        ],
+        [
+          "noi",
+          "ne trezim",
+          "ne întoarcem"
+        ],
+        [
+          "voi",
+          "vă treziți",
+          "vă întoarceți"
+        ],
+        [
+          "ei / ele",
+          "se trezesc",
+          "se întorc"
+        ]
+      ]
+    },
+    {
+      "title": {
+        "he": "פעלי השגרה בהווה",
+        "en": "Routine verbs in the present"
+      },
+      "body": {
+        "he": "רוב פעלי השגרה רגילים, אבל לשניים יש צורה מיוחדת: a mânca → mănânc, ו-a bea → beau. a găti ו-a lucra מקבלים סיומת: gătesc, lucrez. ‏a dormi: dorm, אבל el doarme.",
+        "en": "Most routine verbs are regular, but two are special: a mânca → mănânc, and a bea → beau. a găti and a lucra take an extra ending: gătesc, lucrez. a dormi: dorm, but el doarme."
+      },
+      "table": [
+        [
+          "infinitiv",
+          "eu",
+          "el / ea",
+          "noi"
+        ],
+        [
+          "a lucra",
+          "lucrez",
+          "lucrează",
+          "lucrăm"
+        ],
+        [
+          "a mânca",
+          "mănânc",
+          "mănâncă",
+          "mâncăm"
+        ],
+        [
+          "a bea",
+          "beau",
+          "bea",
+          "bem"
+        ],
+        [
+          "a găti",
+          "gătesc",
+          "gătește",
+          "gătim"
+        ],
+        [
+          "a dormi",
+          "dorm",
+          "doarme",
+          "dormim"
+        ]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "vo-04-l1",
+      "title": {
+        "he": "יום, לילה, שבוע",
+        "en": "Day, night, week"
+      },
+      "exercises": [
+        {
+          "id": "vo-04-l1-e01",
+          "type": "match",
+          "skill": "vocab.time",
+          "pairs": [
+            {
+              "ro": "zi",
+              "tr": {
+                "he": "יום",
+                "en": "day"
+              }
+            },
+            {
+              "ro": "noapte",
+              "tr": {
+                "he": "לילה",
+                "en": "night"
+              }
+            },
+            {
+              "ro": "dimineață",
+              "tr": {
+                "he": "בוקר",
+                "en": "morning"
+              }
+            },
+            {
+              "ro": "seară",
+              "tr": {
+                "he": "ערב",
+                "en": "evening"
+              }
+            },
+            {
+              "ro": "săptămână",
+              "tr": {
+                "he": "שבוע",
+                "en": "week"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-04-l1-e02",
+          "type": "choice",
+          "skill": "vocab.time",
+          "prompt": {
+            "he": "מה פירוש המילה?",
+            "en": "What does this mean?"
+          },
+          "ro": "mâine",
+          "options": [
+            {
+              "he": "מחר",
+              "en": "tomorrow"
+            },
+            {
+              "he": "אתמול",
+              "en": "yesterday"
+            },
+            {
+              "he": "היום",
+              "en": "today"
+            }
+          ],
+          "answer": "tomorrow",
+          "explain": {
+            "he": "mâine = מחר. אתמול זה ieri, והיום זה azi (או astăzi).",
+            "en": "mâine = tomorrow. Yesterday is ieri, today is azi (or astăzi)."
+          }
+        },
+        {
+          "id": "vo-04-l1-e03",
+          "type": "choice",
+          "skill": "vocab.time",
+          "prompt": {
+            "he": "מה פירוש המילה?",
+            "en": "What does this mean?"
+          },
+          "ro": "lună",
+          "options": [
+            {
+              "he": "חודש",
+              "en": "month"
+            },
+            {
+              "he": "שבוע",
+              "en": "week"
+            },
+            {
+              "he": "שנה",
+              "en": "year"
+            }
+          ],
+          "answer": "month",
+          "explain": {
+            "he": "lună = חודש, וגם ירח – בדיוק כמו 'ירח' ו'ירחון' בעברית. שבוע = săptămână, שנה = an.",
+            "en": "lună = month, and also moon (Hebrew links them too: yare'ach). Week = săptămână, year = an."
+          }
+        },
+        {
+          "id": "vo-04-l1-e04",
+          "type": "listen",
+          "skill": "vocab.time",
+          "ro": "Ne vedem mâine dimineață.",
+          "options": [
+            {
+              "he": "נתראה מחר בבוקר.",
+              "en": "See you tomorrow morning."
+            },
+            {
+              "he": "נתראה מחר בערב.",
+              "en": "See you tomorrow evening."
+            },
+            {
+              "he": "נתראה היום בבוקר.",
+              "en": "See you this morning."
+            }
+          ],
+          "answer": "See you tomorrow morning.",
+          "explain": {
+            "he": "mâine = מחר, dimineață = בוקר. בערב היה נשמע mâine seară.",
+            "en": "mâine = tomorrow, dimineață = morning. Evening would be mâine seară."
+          }
+        },
+        {
+          "id": "vo-04-l1-e05",
+          "type": "choice",
+          "skill": "vocab.time",
+          "prompt": {
+            "he": "איך אומרים 'בלילה'?",
+            "en": "How do you say 'at night'?"
+          },
+          "options": [
+            "noaptea",
+            "noapte",
+            "o noapte"
+          ],
+          "answer": "noaptea",
+          "explain": {
+            "he": "הצורה המיודעת noaptea פירושה 'בלילה'. noapte היא סתם 'לילה', ו-o noapte = לילה אחד.",
+            "en": "The definite form noaptea means 'at night'. noapte is just 'night', o noapte = one night."
+          }
+        },
+        {
+          "id": "vo-04-l1-e06",
+          "type": "cloze",
+          "skill": "vocab.time",
+          "ro": "Lucrez de luni până vineri, cinci zile pe ___.",
+          "options": [
+            "săptămână",
+            "lună",
+            "noapte"
+          ],
+          "answer": "săptămână",
+          "tr": {
+            "he": "אני עובד משני עד שישי, חמישה ימים בשבוע.",
+            "en": "I work Monday to Friday, five days a week."
+          },
+          "explain": {
+            "he": "משני עד שישי זה שבוע: pe săptămână = בשבוע. pe lună = בחודש – וחמישה ימים בחודש זה מעט מדי כאן.",
+            "en": "Monday to Friday is a week: pe săptămână = per week. pe lună = per month, which doesn't fit here."
+          }
+        },
+        {
+          "id": "vo-04-l1-e07",
+          "type": "choice",
+          "skill": "vocab.frequency",
+          "prompt": {
+            "he": "מה פירוש המשפט?",
+            "en": "What does this mean?"
+          },
+          "ro": "Vin imediat!",
+          "options": [
+            {
+              "he": "אני בא מיד!",
+              "en": "I'm coming right away!"
+            },
+            {
+              "he": "אני בא מחר!",
+              "en": "I'm coming tomorrow!"
+            },
+            {
+              "he": "אני בא מאוחר יותר!",
+              "en": "I'm coming later!"
+            }
+          ],
+          "answer": "I'm coming right away!",
+          "explain": {
+            "he": "imediat = מיד, ממש עכשיו. 'מאוחר יותר' זה mai târziu, ו'מחר' זה mâine.",
+            "en": "imediat = right away. 'Later' is mai târziu, 'tomorrow' is mâine."
+          }
+        },
+        {
+          "id": "vo-04-l1-e08",
+          "type": "match",
+          "skill": "vocab.frequency",
+          "pairs": [
+            {
+              "ro": "acum",
+              "tr": {
+                "he": "עכשיו",
+                "en": "now"
+              }
+            },
+            {
+              "ro": "imediat",
+              "tr": {
+                "he": "מיד",
+                "en": "right away"
+              }
+            },
+            {
+              "ro": "mai târziu",
+              "tr": {
+                "he": "מאוחר יותר",
+                "en": "later"
+              }
+            },
+            {
+              "ro": "devreme",
+              "tr": {
+                "he": "מוקדם",
+                "en": "early"
+              }
+            },
+            {
+              "ro": "târziu",
+              "tr": {
+                "he": "מאוחר",
+                "en": "late"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-04-l1-e09",
+          "type": "cloze",
+          "skill": "vocab.frequency",
+          "ro": "Lucrez până la ora zece seara. Mă întorc acasă ___.",
+          "options": [
+            "târziu",
+            "devreme",
+            "ieri"
+          ],
+          "answer": "târziu",
+          "tr": {
+            "he": "אני עובד עד עשר בלילה. אני חוזר הביתה מאוחר.",
+            "en": "I work until ten at night. I come home late."
+          },
+          "explain": {
+            "he": "מי שעובד עד עשר בלילה חוזר מאוחר: târziu. devreme = מוקדם, ו-ieri (אתמול) לא מתאים לפועל בהווה.",
+            "en": "Working until 10 p.m. means coming home late: târziu. devreme = early; ieri (yesterday) clashes with the present tense."
+          }
+        },
+        {
+          "id": "vo-04-l1-e10",
+          "type": "build",
+          "skill": "vocab.time",
+          "tr": {
+            "he": "מחר בבוקר אני עובד.",
+            "en": "Tomorrow morning I work."
+          },
+          "answer": "Mâine dimineață lucrez.",
+          "accept": [
+            "Lucrez mâine dimineață."
+          ],
+          "distractors": [
+            "ieri",
+            "lucrează",
+            "noaptea"
+          ],
+          "explain": {
+            "he": "אחרי mâine באה הצורה בלי יידוע: mâine dimineață. lucrez הוא 'אני עובד'; lucrează = הוא/היא עובד/ת.",
+            "en": "After mâine use the bare form: mâine dimineață. lucrez = I work; lucrează = he/she works."
+          }
+        },
+        {
+          "id": "vo-04-l1-e11",
+          "type": "type",
+          "skill": "vocab.time",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "אתמול, היום ומחר",
+            "en": "yesterday, today and tomorrow"
+          },
+          "answer": "ieri, azi și mâine",
+          "accept": [
+            "ieri, astăzi și mâine"
+          ],
+          "explain": {
+            "he": "ieri = אתמול, azi / astăzi = היום, mâine = מחר. טיפ: ieri ו-azi קצרות, mâine עם â.",
+            "en": "ieri = yesterday, azi / astăzi = today, mâine = tomorrow. Note the â in mâine."
+          }
+        },
+        {
+          "id": "vo-04-l1-e12",
+          "type": "listen",
+          "skill": "vocab.time",
+          "ro": "Azi sunt acasă toată ziua.",
+          "answer": "Azi sunt acasă toată ziua.",
+          "tr": {
+            "he": "היום אני בבית כל היום.",
+            "en": "Today I'm at home all day."
+          },
+          "explain": {
+            "he": "toată ziua = כל היום (ziua עם יידוע). azi בתחילת המשפט = היום.",
+            "en": "toată ziua = all day (ziua with the article). azi at the start = today."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vo-04-l2",
+      "title": {
+        "he": "היום שלי",
+        "en": "My day"
+      },
+      "exercises": [
+        {
+          "id": "vo-04-l2-e01",
+          "type": "match",
+          "skill": "vocab.daily-routine",
+          "pairs": [
+            {
+              "ro": "a dormi",
+              "tr": {
+                "he": "לישון",
+                "en": "to sleep"
+              }
+            },
+            {
+              "ro": "a lucra",
+              "tr": {
+                "he": "לעבוד",
+                "en": "to work"
+              }
+            },
+            {
+              "ro": "a găti",
+              "tr": {
+                "he": "לבשל",
+                "en": "to cook"
+              }
+            },
+            {
+              "ro": "a curăța",
+              "tr": {
+                "he": "לנקות",
+                "en": "to clean"
+              }
+            },
+            {
+              "ro": "a mânca",
+              "tr": {
+                "he": "לאכול",
+                "en": "to eat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-04-l2-e02",
+          "type": "choice",
+          "skill": "vocab.daily-routine",
+          "prompt": {
+            "he": "מה פירוש הפועל?",
+            "en": "What does this verb mean?"
+          },
+          "ro": "a se trezi",
+          "options": [
+            {
+              "he": "להתעורר",
+              "en": "to wake up"
+            },
+            {
+              "he": "לישון",
+              "en": "to sleep"
+            },
+            {
+              "he": "לחזור",
+              "en": "to come back"
+            }
+          ],
+          "answer": "to wake up",
+          "explain": {
+            "he": "a se trezi = להתעורר. ה-se מסמן פעולה שחוזרת לעושה, כמו בניין התפעל. לישון = a dormi.",
+            "en": "a se trezi = to wake up; se marks an action on oneself, like Hebrew hitpa'el. To sleep = a dormi."
+          }
+        },
+        {
+          "id": "vo-04-l2-e03",
+          "type": "choice",
+          "skill": "vocab.daily-routine",
+          "prompt": {
+            "he": "מה פירוש הפועל?",
+            "en": "What does this verb mean?"
+          },
+          "ro": "a se întoarce",
+          "options": [
+            {
+              "he": "לחזור",
+              "en": "to come back"
+            },
+            {
+              "he": "לצאת",
+              "en": "to go out"
+            },
+            {
+              "he": "להתלבש",
+              "en": "to get dressed"
+            }
+          ],
+          "answer": "to come back",
+          "explain": {
+            "he": "a se întoarce = לחזור: Mă întorc acasă = אני חוזר הביתה. להתלבש זה a se îmbrăca.",
+            "en": "a se întoarce = to come back: Mă întorc acasă = I come home. To get dressed is a se îmbrăca."
+          }
+        },
+        {
+          "id": "vo-04-l2-e04",
+          "type": "cloze",
+          "skill": "verbs.group1",
+          "ro": "Eu ___ de acasă lunea și vinerea.",
+          "options": [
+            "lucrez",
+            "lucrează",
+            "lucrăm"
+          ],
+          "answer": "lucrez",
+          "tr": {
+            "he": "אני עובד מהבית בימי שני ושישי.",
+            "en": "I work from home on Mondays and Fridays."
+          },
+          "explain": {
+            "he": "a lucra מקבל ‎-ez: eu lucrez. lucrează שייך ל-el/ea, ו-lucrăm ל-noi.",
+            "en": "a lucra takes -ez: eu lucrez. lucrează is el/ea, lucrăm is noi."
+          }
+        },
+        {
+          "id": "vo-04-l2-e05",
+          "type": "cloze",
+          "skill": "vocab.daily-routine",
+          "ro": "Dimineața ___ o cafea.",
+          "options": [
+            "beau",
+            "mănânc",
+            "dorm"
+          ],
+          "answer": "beau",
+          "tr": {
+            "he": "בבוקר אני שותה קפה.",
+            "en": "In the morning I drink a coffee."
+          },
+          "explain": {
+            "he": "קפה שותים: a bea → eu beau (צורה מיוחדת). mănânc = אני אוכל, dorm = אני ישן.",
+            "en": "You drink coffee: a bea → eu beau (irregular). mănânc = I eat, dorm = I sleep."
+          }
+        },
+        {
+          "id": "vo-04-l2-e06",
+          "type": "choice",
+          "skill": "verbs.reflexive",
+          "prompt": {
+            "he": "איך אומרים 'אני מתעורר'?",
+            "en": "How do you say 'I wake up'?"
+          },
+          "options": [
+            "Mă trezesc",
+            "Se trezesc",
+            "Te trezești",
+            "Trezesc"
+          ],
+          "answer": "Mă trezesc",
+          "explain": {
+            "he": "עם eu הכינוי החוזר הוא mă: mă trezesc. בלי mă, trezesc פירושו 'אני מעיר מישהו אחר'.",
+            "en": "With eu the reflexive pronoun is mă: mă trezesc. Without it, trezesc means 'I wake someone else up'."
+          }
+        },
+        {
+          "id": "vo-04-l2-e07",
+          "type": "cloze",
+          "skill": "verbs.reflexive",
+          "ro": "Copiii ___ trezesc la ora șapte.",
+          "options": [
+            "se",
+            "mă",
+            "ne"
+          ],
+          "answer": "se",
+          "tr": {
+            "he": "הילדים מתעוררים בשבע.",
+            "en": "The children wake up at seven."
+          },
+          "explain": {
+            "he": "ei/ele (וגם el/ea) מקבלים se: copiii se trezesc. ne שייך ל-noi: ne trezim.",
+            "en": "ei/ele (and el/ea) take se: copiii se trezesc. ne goes with noi: ne trezim."
+          }
+        },
+        {
+          "id": "vo-04-l2-e08",
+          "type": "listen",
+          "skill": "verbs.reflexive",
+          "ro": "Mă întorc acasă seara.",
+          "options": [
+            "Mă întorc acasă seara.",
+            "Ne întoarcem acasă seara.",
+            "Se întoarce acasă seara.",
+            "Mă întorc acasă azi."
+          ],
+          "answer": "Mă întorc acasă seara.",
+          "explain": {
+            "he": "שמעתם mă întorc – אני חוזר. ne întoarcem = אנחנו חוזרים, se întoarce = הוא/היא חוזר/ת.",
+            "en": "You heard mă întorc – I come back. ne întoarcem = we, se întoarce = he/she."
+          }
+        },
+        {
+          "id": "vo-04-l2-e09",
+          "type": "cloze",
+          "skill": "verbs.group4",
+          "ro": "Mama ___ în fiecare seară.",
+          "options": [
+            "gătește",
+            "gătesc",
+            "găti"
+          ],
+          "answer": "gătește",
+          "tr": {
+            "he": "אמא מבשלת כל ערב.",
+            "en": "Mom cooks every evening."
+          },
+          "explain": {
+            "he": "a găti הוא פועל ‎-esc: eu gătesc, el/ea gătește. găti הוא שם הפועל.",
+            "en": "a găti is an -esc verb: eu gătesc, el/ea gătește. găti is the infinitive."
+          }
+        },
+        {
+          "id": "vo-04-l2-e10",
+          "type": "build",
+          "skill": "vocab.daily-routine",
+          "tr": {
+            "he": "אני הולך לעבודה באוטובוס.",
+            "en": "I go to work by bus."
+          },
+          "answer": "Merg la muncă cu autobuzul.",
+          "distractors": [
+            "pe",
+            "merge",
+            "în"
+          ],
+          "explain": {
+            "he": "a merge la muncă = ללכת לעבודה. עם כלי תחבורה משתמשים ב-cu + יידוע: cu autobuzul.",
+            "en": "a merge la muncă = to go to work. With transport use cu + article: cu autobuzul."
+          }
+        },
+        {
+          "id": "vo-04-l2-e11",
+          "type": "type",
+          "skill": "verbs.group4",
+          "prompt": {
+            "he": "השלימו את הפועל",
+            "en": "Fill in the verb"
+          },
+          "ro": "Noaptea eu ___ opt ore. (a dormi)",
+          "tr": {
+            "he": "בלילה אני ישן שמונה שעות.",
+            "en": "At night I sleep eight hours."
+          },
+          "answer": "dorm",
+          "explain": {
+            "he": "a dormi: eu dorm, tu dormi, el doarme. שימו לב: ה-o הופך ל-oa רק אצל el/ea.",
+            "en": "a dormi: eu dorm, tu dormi, el doarme. The o becomes oa only for el/ea."
+          }
+        },
+        {
+          "id": "vo-04-l2-e12",
+          "type": "build",
+          "skill": "vocab.daily-routine",
+          "tr": {
+            "he": "בשבת אני מנקה את הבית ומבשל.",
+            "en": "On Saturdays I clean the house and cook."
+          },
+          "answer": "Sâmbăta curăț casa și gătesc.",
+          "accept": [
+            "Sâmbăta gătesc și curăț casa.",
+            "Curăț casa și gătesc sâmbăta.",
+            "Gătesc și curăț casa sâmbăta."
+          ],
+          "distractors": [
+            "curăță",
+            "gătește",
+            "duminică"
+          ],
+          "explain": {
+            "he": "sâmbăta עם יידוע = בכל שבת. a curăța → eu curăț, a găti → eu gătesc; הצורות עם ‎-ă/-ește הן של el/ea.",
+            "en": "sâmbăta with the article = on Saturdays. a curăța → eu curăț, a găti → eu gătesc; -ă/-ește forms are el/ea."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vo-04-l3",
+      "title": {
+        "he": "לפעמים, תמיד, אף פעם",
+        "en": "Sometimes, always, never"
+      },
+      "exercises": [
+        {
+          "id": "vo-04-l3-e01",
+          "type": "match",
+          "skill": "vocab.frequency",
+          "pairs": [
+            {
+              "ro": "întotdeauna",
+              "tr": {
+                "he": "תמיד",
+                "en": "always"
+              }
+            },
+            {
+              "ro": "niciodată",
+              "tr": {
+                "he": "אף פעם",
+                "en": "never"
+              }
+            },
+            {
+              "ro": "uneori",
+              "tr": {
+                "he": "לפעמים",
+                "en": "sometimes"
+              }
+            },
+            {
+              "ro": "des",
+              "tr": {
+                "he": "לעיתים קרובות",
+                "en": "often"
+              }
+            },
+            {
+              "ro": "rar",
+              "tr": {
+                "he": "לעיתים רחוקות",
+                "en": "rarely"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-04-l3-e02",
+          "type": "choice",
+          "skill": "vocab.frequency",
+          "prompt": {
+            "he": "מה פירוש המשפט?",
+            "en": "What does this mean?"
+          },
+          "ro": "Merg rar la restaurant.",
+          "options": [
+            {
+              "he": "אני הולך למסעדה לעיתים רחוקות.",
+              "en": "I rarely go to a restaurant."
+            },
+            {
+              "he": "אני הולך למסעדה לעיתים קרובות.",
+              "en": "I often go to a restaurant."
+            },
+            {
+              "he": "אני תמיד הולך למסעדה.",
+              "en": "I always go to a restaurant."
+            }
+          ],
+          "answer": "I rarely go to a restaurant.",
+          "explain": {
+            "he": "rar = לעיתים רחוקות (ההפך של des = לעיתים קרובות). המילה באה אחרי הפועל: merg rar.",
+            "en": "rar = rarely, the opposite of des = often. It comes after the verb: merg rar."
+          }
+        },
+        {
+          "id": "vo-04-l3-e03",
+          "type": "choice",
+          "skill": "vocab.frequency",
+          "prompt": {
+            "he": "איזה משפט נכון? 'אני אף פעם לא שותה קפה.'",
+            "en": "Which sentence is correct? 'I never drink coffee.'"
+          },
+          "options": [
+            "Nu beau niciodată cafea.",
+            "Beau niciodată cafea.",
+            "Niciodată beau cafea."
+          ],
+          "answer": "Nu beau niciodată cafea.",
+          "explain": {
+            "he": "niciodată תמיד צריכה nu לפני הפועל – כמו 'אף פעם לא' בעברית. בלי nu המשפט שגוי.",
+            "en": "niciodată always needs nu before the verb – like Hebrew 'af pa'am lo'. Without nu it is wrong."
+          }
+        },
+        {
+          "id": "vo-04-l3-e04",
+          "type": "cloze",
+          "skill": "vocab.frequency",
+          "ro": "Îmi place să gătesc. Gătesc ___.",
+          "options": [
+            "des",
+            "rar",
+            "niciodată"
+          ],
+          "answer": "des",
+          "tr": {
+            "he": "אני אוהב לבשל. אני מבשל לעיתים קרובות.",
+            "en": "I like cooking. I cook often."
+          },
+          "explain": {
+            "he": "מי שאוהב לבשל מבשל הרבה: des. rar = לעיתים רחוקות, ו-niciodată היה דורש גם nu.",
+            "en": "If you like cooking you do it often: des. rar = rarely, and niciodată would also need nu."
+          }
+        },
+        {
+          "id": "vo-04-l3-e05",
+          "type": "cloze",
+          "skill": "vocab.frequency",
+          "ro": "Acum nu am timp. Vorbim mai ___.",
+          "options": [
+            "târziu",
+            "devreme",
+            "rar"
+          ],
+          "answer": "târziu",
+          "tr": {
+            "he": "עכשיו אין לי זמן. נדבר מאוחר יותר.",
+            "en": "I don't have time now. We'll talk later."
+          },
+          "explain": {
+            "he": "mai târziu = מאוחר יותר. timp = זמן: nu am timp = אין לי זמן. mai devreme (מוקדם יותר) לא הגיוני כאן.",
+            "en": "mai târziu = later. timp = time: nu am timp = I have no time. mai devreme (earlier) makes no sense here."
+          }
+        },
+        {
+          "id": "vo-04-l3-e06",
+          "type": "cloze",
+          "skill": "verbs.reflexive",
+          "ro": "Dimineața mă trezesc, ___ spăl și mă îmbrac.",
+          "options": [
+            "mă",
+            "se",
+            "te"
+          ],
+          "answer": "mă",
+          "tr": {
+            "he": "בבוקר אני מתעורר, מתרחץ ומתלבש.",
+            "en": "In the morning I wake up, wash and get dressed."
+          },
+          "explain": {
+            "he": "כל הפעלים כאן ב'אני', ולכן mă: mă spăl. se שייך ל-el/ea/ei, ו-te ל-tu.",
+            "en": "Every verb here is 'I', so mă: mă spăl. se is for el/ea/ei, te for tu."
+          }
+        },
+        {
+          "id": "vo-04-l3-e07",
+          "type": "choice",
+          "skill": "vocab.daily-routine",
+          "prompt": {
+            "he": "מה פירוש המשפט?",
+            "en": "What does this mean?"
+          },
+          "ro": "Spăl vasele după cină.",
+          "options": [
+            {
+              "he": "אני שוטף כלים אחרי ארוחת הערב.",
+              "en": "I wash the dishes after dinner."
+            },
+            {
+              "he": "אני מתרחץ אחרי ארוחת הערב.",
+              "en": "I wash myself after dinner."
+            },
+            {
+              "he": "אני מבשל אחרי ארוחת הערב.",
+              "en": "I cook after dinner."
+            }
+          ],
+          "answer": "I wash the dishes after dinner.",
+          "explain": {
+            "he": "בלי mă, הפועל a spăla פועל על משהו אחר: spăl vasele = אני שוטף כלים. 'אני מתרחץ' זה mă spăl.",
+            "en": "Without mă, a spăla acts on something else: spăl vasele = I wash the dishes. 'I wash myself' is mă spăl."
+          }
+        },
+        {
+          "id": "vo-04-l3-e08",
+          "type": "listen",
+          "skill": "vocab.frequency",
+          "ro": "Uneori mă întorc acasă târziu.",
+          "options": [
+            {
+              "he": "לפעמים אני חוזר הביתה מאוחר.",
+              "en": "Sometimes I come home late."
+            },
+            {
+              "he": "תמיד אני חוזר הביתה מוקדם.",
+              "en": "I always come home early."
+            },
+            {
+              "he": "אני אף פעם לא חוזר הביתה מאוחר.",
+              "en": "I never come home late."
+            }
+          ],
+          "answer": "Sometimes I come home late.",
+          "explain": {
+            "he": "uneori = לפעמים, târziu = מאוחר. 'תמיד' היה întotdeauna, ו'אף פעם לא' היה nu … niciodată.",
+            "en": "uneori = sometimes, târziu = late. 'Always' would be întotdeauna; 'never' would be nu … niciodată."
+          }
+        },
+        {
+          "id": "vo-04-l3-e09",
+          "type": "build",
+          "skill": "vocab.frequency",
+          "tr": {
+            "he": "אני אף פעם לא עובד בשבת.",
+            "en": "I never work on Saturdays."
+          },
+          "answer": "Nu lucrez niciodată sâmbăta.",
+          "accept": [
+            "Sâmbăta nu lucrez niciodată.",
+            "Niciodată nu lucrez sâmbăta."
+          ],
+          "distractors": [
+            "lucrează",
+            "lucrăm",
+            "ieri"
+          ],
+          "explain": {
+            "he": "nu לפני הפועל ו-niciodată אחריו: nu lucrez niciodată. sâmbăta עם יידוע = בשבתות.",
+            "en": "nu before the verb, niciodată after it: nu lucrez niciodată. sâmbăta with the article = on Saturdays."
+          }
+        },
+        {
+          "id": "vo-04-l3-e10",
+          "type": "type",
+          "skill": "vocab.frequency",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "תמיד",
+            "en": "always"
+          },
+          "answer": "întotdeauna",
+          "accept": [
+            "mereu",
+            "totdeauna"
+          ],
+          "explain": {
+            "he": "întotdeauna = תמיד (נכתבת כמילה אחת). מילה נרדפת קצרה ונפוצה: mereu.",
+            "en": "întotdeauna = always (one word). A short common synonym: mereu."
+          }
+        },
+        {
+          "id": "vo-04-l3-e11",
+          "type": "type",
+          "skill": "verbs.reflexive",
+          "prompt": {
+            "he": "השלימו את הפועל",
+            "en": "Fill in the verb"
+          },
+          "ro": "Seara noi ___ acasă la ora șase. (a se întoarce)",
+          "tr": {
+            "he": "בערב אנחנו חוזרים הביתה בשש.",
+            "en": "In the evening we come home at six."
+          },
+          "answer": "ne întoarcem",
+          "explain": {
+            "he": "עם noi הכינוי הוא ne והפועל מסתיים ב-‎-em: ne întoarcem. אל תשכחו את ne!",
+            "en": "With noi the pronoun is ne and the verb ends in -em: ne întoarcem. Don't drop ne!"
+          }
+        },
+        {
+          "id": "vo-04-l3-e12",
+          "type": "speak",
+          "skill": "vocab.daily-routine",
+          "ro": "Ce faceți într-o zi obișnuită?",
+          "tr": {
+            "he": "מה אתה עושה ביום רגיל? (בפנייה מנומסת)",
+            "en": "What do you do on a normal day? (formal)"
+          },
+          "model": "Mă trezesc devreme, la ora șapte. Merg la muncă și mă întorc acasă seara. Uneori gătesc.",
+          "modelTr": {
+            "he": "אני מתעורר מוקדם, בשבע. אני הולך לעבודה וחוזר הביתה בערב. לפעמים אני מבשל.",
+            "en": "I wake up early, at seven. I go to work and come home in the evening. Sometimes I cook."
+          },
+          "keywords": [
+            [
+              "trezesc",
+              "lucrez",
+              "merg",
+              "gătesc",
+              "mănânc",
+              "beau",
+              "dorm",
+              "întorc",
+              "spăl",
+              "îmbrac",
+              "duc",
+              "fac",
+              "citesc",
+              "plec",
+              "ajung"
+            ],
+            [
+              "dimineața",
+              "seara",
+              "ora",
+              "devreme",
+              "târziu",
+              "apoi",
+              "uneori",
+              "întotdeauna",
+              "des",
+              "noaptea",
+              "ziua",
+              "la",
+              "după",
+              "mereu",
+              "rar",
+              "niciodată"
+            ]
+          ],
+          "hint": {
+            "he": "התחילו ב-Mă trezesc la ora…",
+            "en": "Start with: Mă trezesc la ora…"
+          },
+          "explain": {
+            "he": "שאלו אתכם בלשון מנומסת (faceți), ועונים בגוף ראשון: mă trezesc, merg, lucrez. הוסיפו שעה או מילת תדירות.",
+            "en": "The question is formal (faceți); answer in the first person: mă trezesc, merg, lucrez. Add a time or a frequency word."
+          }
+        }
+      ]
+    }
+  ]
+}

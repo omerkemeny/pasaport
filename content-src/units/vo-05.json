@@ -1,0 +1,1176 @@
+{
+  "id": "vo-05",
+  "titleRo": "Verbe esențiale",
+  "title": {
+    "he": "פעלים חיוניים",
+    "en": "Essential verbs"
+  },
+  "subtitle": {
+    "he": "ללכת, לבוא, לשאול, לענות, למצוא",
+    "en": "Go, come, ask, answer, find"
+  },
+  "icon": "🏃",
+  "stamp": "Călărași",
+  "skills": [
+    {
+      "id": "vocab.verbs-basic",
+      "area": "vocab",
+      "title": {
+        "he": "פעלי יסוד",
+        "en": "Basic verbs"
+      }
+    },
+    {
+      "id": "vocab.verbs-b1",
+      "area": "vocab",
+      "title": {
+        "he": "פעלים חשובים (B1)",
+        "en": "Key verbs (B1)"
+      }
+    },
+    {
+      "id": "verbs.group1",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים בקבוצה 1 (‎-a)",
+        "en": "Group 1 verbs (-a)"
+      }
+    },
+    {
+      "id": "verbs.group2",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים בקבוצה 2 (‎-ea)",
+        "en": "Group 2 verbs (-ea)"
+      }
+    },
+    {
+      "id": "verbs.group3",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים בקבוצה 3 (‎-e)",
+        "en": "Group 3 verbs (-e)"
+      }
+    },
+    {
+      "id": "verbs.group4",
+      "area": "verbs",
+      "title": {
+        "he": "פעלים בקבוצה 4 (‎-i / -î)",
+        "en": "Group 4 verbs (-i / -î)"
+      }
+    }
+  ],
+  "guide": [
+    {
+      "title": {
+        "he": "ארבע קבוצות, צורת 'אני'",
+        "en": "Four groups, the 'I' form"
+      },
+      "body": {
+        "he": "לפי סוף שם הפועל יודעים איך להטות: ‎-a (a întreba), ‎-ea (a vedea), ‎-e (a merge), ‎-i (a veni). חלק מהפעלים ב-‎-a וב-‎-i מוסיפים ‎-ez או ‎-esc: a lucra → lucrez, a folosi → folosesc. בקבוצה 3 צורת el/ea נשמעת כמו שם הפועל: el merge.",
+        "en": "The infinitive ending tells you how to conjugate: -a (a întreba), -ea (a vedea), -e (a merge), -i (a veni). Some -a and -i verbs add -ez or -esc: a lucra → lucrez, a folosi → folosesc. In group 3 the el/ea form sounds like the infinitive: el merge."
+      },
+      "table": [
+        [
+          "infinitiv",
+          "eu",
+          "tu",
+          "el / ea"
+        ],
+        [
+          "a întreba",
+          "întreb",
+          "întrebi",
+          "întreabă"
+        ],
+        [
+          "a vedea",
+          "văd",
+          "vezi",
+          "vede"
+        ],
+        [
+          "a merge",
+          "merg",
+          "mergi",
+          "merge"
+        ],
+        [
+          "a veni",
+          "vin",
+          "vii",
+          "vine"
+        ],
+        [
+          "a folosi",
+          "folosesc",
+          "folosești",
+          "folosește"
+        ]
+      ]
+    },
+    {
+      "title": {
+        "he": "a vrea ו-a putea",
+        "en": "a vrea and a putea"
+      },
+      "body": {
+        "he": "שני הפעלים השימושיים ביותר אינם סדירים. אחריהם בא să + פועל באותו גוף: Vreau să învăț. Pot să vin. שימו לב: 'הם רוצים' זה ei vor, לא 'vrea'. בראיון: Puteți repeta, vă rog? = אפשר לחזור, בבקשה?",
+        "en": "The two most useful verbs are irregular. After them comes să + a verb in the same person: Vreau să învăț. Pot să vin. Note: 'they want' is ei vor, not 'vrea'. In the interview: Puteți repeta, vă rog? = Could you repeat, please?"
+      },
+      "table": [
+        [
+          "",
+          "a vrea",
+          "a putea"
+        ],
+        [
+          "eu",
+          "vreau",
+          "pot"
+        ],
+        [
+          "tu",
+          "vrei",
+          "poți"
+        ],
+        [
+          "el / ea",
+          "vrea",
+          "poate"
+        ],
+        [
+          "noi",
+          "vrem",
+          "putem"
+        ],
+        [
+          "voi",
+          "vreți",
+          "puteți"
+        ],
+        [
+          "ei / ele",
+          "vor",
+          "pot"
+        ]
+      ]
+    },
+    {
+      "title": {
+        "he": "זוגות של הפכים",
+        "en": "Pairs of opposites"
+      },
+      "body": {
+        "he": "קל יותר לזכור פעלים בזוגות. ובעברית 'ללמוד' ו'ללמד' שונים באות אחת – ברומנית אלה שתי מילים שונות לגמרי: a învăța (ללמוד) ו-a preda (ללמד).",
+        "en": "Verbs stick better in pairs. Hebrew 'lilmod' and 'lelamed' differ by one letter – in Romanian they are two unrelated words: a învăța (to learn) and a preda (to teach)."
+      },
+      "table": [
+        [
+          "acțiune",
+          "opusul"
+        ],
+        [
+          "a începe",
+          "a termina"
+        ],
+        [
+          "a deschide",
+          "a închide"
+        ],
+        [
+          "a întreba",
+          "a răspunde"
+        ],
+        [
+          "a pierde",
+          "a găsi"
+        ],
+        [
+          "a trimite",
+          "a primi"
+        ],
+        [
+          "a merge",
+          "a veni"
+        ]
+      ]
+    },
+    {
+      "title": {
+        "he": "d הופך ל-z, ו-t ל-ț",
+        "en": "d turns into z, t into ț"
+      },
+      "body": {
+        "he": "בצורת tu העיצור האחרון של השורש משתנה: d → z ו-t → ț. כך a vedea: văd, vezi; a pierde: pierd, pierzi; a răspunde: răspund, răspunzi; a trimite: trimit, trimiți. גם a spune: spun, spui.",
+        "en": "In the tu form the last consonant of the stem changes: d → z and t → ț. So a vedea: văd, vezi; a pierde: pierd, pierzi; a răspunde: răspund, răspunzi; a trimite: trimit, trimiți. Also a spune: spun, spui."
+      },
+      "examples": [
+        {
+          "ro": "Mă vezi?",
+          "tr": {
+            "he": "אתה רואה אותי?",
+            "en": "Can you see me?"
+          }
+        },
+        {
+          "ro": "Ce răspunzi?",
+          "tr": {
+            "he": "מה אתה עונה?",
+            "en": "What do you answer?"
+          }
+        },
+        {
+          "ro": "Îmi trimiți un mesaj?",
+          "tr": {
+            "he": "תשלח לי הודעה?",
+            "en": "Will you send me a message?"
+          }
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "vo-05-l1",
+      "title": {
+        "he": "פעלי יסוד",
+        "en": "Basic verbs"
+      },
+      "exercises": [
+        {
+          "id": "vo-05-l1-e01",
+          "type": "match",
+          "skill": "vocab.verbs-basic",
+          "pairs": [
+            {
+              "ro": "a merge",
+              "tr": {
+                "he": "ללכת",
+                "en": "to go"
+              }
+            },
+            {
+              "ro": "a veni",
+              "tr": {
+                "he": "לבוא",
+                "en": "to come"
+              }
+            },
+            {
+              "ro": "a face",
+              "tr": {
+                "he": "לעשות",
+                "en": "to do"
+              }
+            },
+            {
+              "ro": "a spune",
+              "tr": {
+                "he": "להגיד",
+                "en": "to say"
+              }
+            },
+            {
+              "ro": "a vedea",
+              "tr": {
+                "he": "לראות",
+                "en": "to see"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-05-l1-e02",
+          "type": "choice",
+          "skill": "vocab.verbs-basic",
+          "prompt": {
+            "he": "מה פירוש הפועל?",
+            "en": "What does this verb mean?"
+          },
+          "ro": "a auzi",
+          "options": [
+            {
+              "he": "לשמוע",
+              "en": "to hear"
+            },
+            {
+              "he": "לראות",
+              "en": "to see"
+            },
+            {
+              "he": "להגיד",
+              "en": "to say"
+            }
+          ],
+          "answer": "to hear",
+          "explain": {
+            "he": "a auzi = לשמוע: Nu aud bine = אני לא שומע טוב. לראות זה a vedea.",
+            "en": "a auzi = to hear: Nu aud bine = I can't hear well. To see is a vedea."
+          }
+        },
+        {
+          "id": "vo-05-l1-e03",
+          "type": "choice",
+          "skill": "vocab.verbs-basic",
+          "prompt": {
+            "he": "מה פירוש הפועל?",
+            "en": "What does this verb mean?"
+          },
+          "ro": "a putea",
+          "options": [
+            {
+              "he": "יכול",
+              "en": "to be able (can)"
+            },
+            {
+              "he": "לרצות",
+              "en": "to want"
+            },
+            {
+              "he": "לבוא",
+              "en": "to come"
+            }
+          ],
+          "answer": "to be able (can)",
+          "explain": {
+            "he": "a putea = יכול: pot = אני יכול. 'לרצות' זה a vrea (vreau = אני רוצה).",
+            "en": "a putea = can: pot = I can. 'To want' is a vrea (vreau = I want)."
+          }
+        },
+        {
+          "id": "vo-05-l1-e04",
+          "type": "match",
+          "skill": "vocab.verbs-basic",
+          "pairs": [
+            {
+              "ro": "a fi",
+              "tr": {
+                "he": "להיות",
+                "en": "to be"
+              }
+            },
+            {
+              "ro": "a avea",
+              "tr": {
+                "he": "יש / להיות בעל",
+                "en": "to have"
+              }
+            },
+            {
+              "ro": "a vrea",
+              "tr": {
+                "he": "לרצות",
+                "en": "to want"
+              }
+            },
+            {
+              "ro": "a putea",
+              "tr": {
+                "he": "יכול",
+                "en": "can"
+              }
+            },
+            {
+              "ro": "a auzi",
+              "tr": {
+                "he": "לשמוע",
+                "en": "to hear"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-05-l1-e05",
+          "type": "cloze",
+          "skill": "verbs.group3",
+          "ro": "Eu ___ la muncă pe jos.",
+          "options": [
+            "merg",
+            "merge",
+            "mergem"
+          ],
+          "answer": "merg",
+          "tr": {
+            "he": "אני הולך לעבודה ברגל.",
+            "en": "I walk to work."
+          },
+          "explain": {
+            "he": "קבוצה 3: eu merg. merge הוא el/ea (ונשמע כמו שם הפועל), mergem הוא noi.",
+            "en": "Group 3: eu merg. merge is el/ea (same as the infinitive stem), mergem is noi."
+          }
+        },
+        {
+          "id": "vo-05-l1-e06",
+          "type": "cloze",
+          "skill": "verbs.group4",
+          "ro": "De unde ___ tu acum?",
+          "options": [
+            "vii",
+            "vine",
+            "vin"
+          ],
+          "answer": "vii",
+          "tr": {
+            "he": "מאיפה אתה בא עכשיו?",
+            "en": "Where are you coming from now?"
+          },
+          "explain": {
+            "he": "a veni: eu vin, tu vii (שתי i), el vine. vin מתאים ל-eu או ל-ei, לא ל-tu.",
+            "en": "a veni: eu vin, tu vii (double i), el vine. vin fits eu or ei, not tu."
+          }
+        },
+        {
+          "id": "vo-05-l1-e07",
+          "type": "choice",
+          "skill": "verbs.group2",
+          "prompt": {
+            "he": "איך אומרים 'אני רואה'?",
+            "en": "How do you say 'I see'?"
+          },
+          "options": [
+            "văd",
+            "vede",
+            "vezi",
+            "vedem"
+          ],
+          "answer": "văd",
+          "explain": {
+            "he": "a vedea: eu văd (e הופכת ל-ă). vezi = אתה רואה, vede = הוא רואה, vedem = אנחנו רואים.",
+            "en": "a vedea: eu văd (e becomes ă). vezi = you see, vede = he sees, vedem = we see."
+          }
+        },
+        {
+          "id": "vo-05-l1-e08",
+          "type": "cloze",
+          "skill": "verbs.group2",
+          "ro": "Noi ___ să învățăm limba română.",
+          "options": [
+            "vrem",
+            "vor",
+            "vreau"
+          ],
+          "answer": "vrem",
+          "tr": {
+            "he": "אנחנו רוצים ללמוד רומנית.",
+            "en": "We want to learn Romanian."
+          },
+          "explain": {
+            "he": "a vrea עם noi: vrem. vor = הם רוצים, vreau = אני רוצה.",
+            "en": "a vrea with noi: vrem. vor = they want, vreau = I want."
+          }
+        },
+        {
+          "id": "vo-05-l1-e09",
+          "type": "listen",
+          "skill": "vocab.verbs-basic",
+          "ro": "Nu aud bine. Puteți repeta, vă rog?",
+          "options": [
+            {
+              "he": "אני לא שומע טוב. אפשר לחזור, בבקשה?",
+              "en": "I can't hear well. Could you repeat, please?"
+            },
+            {
+              "he": "אני לא רואה טוב. אפשר להראות, בבקשה?",
+              "en": "I can't see well. Could you show me, please?"
+            },
+            {
+              "he": "אני לא יודע. אפשר לשאול, בבקשה?",
+              "en": "I don't know. May I ask, please?"
+            }
+          ],
+          "answer": "I can't hear well. Could you repeat, please?",
+          "explain": {
+            "he": "aud בא מ-a auzi (לשמוע), ו-puteți מ-a putea בפנייה מנומסת. משפט זהב לראיון!",
+            "en": "aud is from a auzi (to hear), puteți is polite a putea. A golden sentence for the interview!"
+          }
+        },
+        {
+          "id": "vo-05-l1-e10",
+          "type": "build",
+          "skill": "verbs.group3",
+          "tr": {
+            "he": "מה אתה עושה מחר בערב?",
+            "en": "What are you doing tomorrow evening?"
+          },
+          "answer": "Ce faci mâine seară?",
+          "distractors": [
+            "face",
+            "fac",
+            "unde"
+          ],
+          "explain": {
+            "he": "a face: eu fac, tu faci, el face. אחרי mâine באה הצורה seară, בלי יידוע.",
+            "en": "a face: eu fac, tu faci, el face. After mâine use seară, without the article."
+          }
+        },
+        {
+          "id": "vo-05-l1-e11",
+          "type": "type",
+          "skill": "verbs.group3",
+          "prompt": {
+            "he": "השלימו את הפועל",
+            "en": "Fill in the verb"
+          },
+          "ro": "Tu ___ adevărul. (a spune)",
+          "tr": {
+            "he": "אתה אומר את האמת.",
+            "en": "You are telling the truth."
+          },
+          "answer": "spui",
+          "explain": {
+            "he": "a spune: eu spun, tu spui, el spune. ה-n נעלם בצורת tu – זו הטעות הנפוצה.",
+            "en": "a spune: eu spun, tu spui, el spune. The n disappears in the tu form – a common slip."
+          }
+        },
+        {
+          "id": "vo-05-l1-e12",
+          "type": "type",
+          "skill": "verbs.group2",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "אני יכול לבוא מחר.",
+            "en": "I can come tomorrow."
+          },
+          "answer": "Pot să vin mâine.",
+          "accept": [
+            "Eu pot să vin mâine.",
+            "Mâine pot să vin.",
+            "Pot veni mâine.",
+            "Mâine pot veni.",
+            "Eu pot veni mâine."
+          ],
+          "explain": {
+            "he": "pot = אני יכול, ואחריו să + פועל באותו גוף: să vin. לא 'pot să veni'.",
+            "en": "pot = I can, then să + the verb in the same person: să vin. Not 'pot să veni'."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vo-05-l2",
+      "title": {
+        "he": "בשיעור: שואלים ועונים",
+        "en": "In class: ask and answer"
+      },
+      "exercises": [
+        {
+          "id": "vo-05-l2-e01",
+          "type": "match",
+          "skill": "vocab.verbs-b1",
+          "pairs": [
+            {
+              "ro": "a întreba",
+              "tr": {
+                "he": "לשאול",
+                "en": "to ask"
+              }
+            },
+            {
+              "ro": "a răspunde",
+              "tr": {
+                "he": "לענות",
+                "en": "to answer"
+              }
+            },
+            {
+              "ro": "a explica",
+              "tr": {
+                "he": "להסביר",
+                "en": "to explain"
+              }
+            },
+            {
+              "ro": "a deschide",
+              "tr": {
+                "he": "לפתוח",
+                "en": "to open"
+              }
+            },
+            {
+              "ro": "a închide",
+              "tr": {
+                "he": "לסגור",
+                "en": "to close"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-05-l2-e02",
+          "type": "choice",
+          "skill": "vocab.verbs-b1",
+          "prompt": {
+            "he": "מה פירוש הפועל?",
+            "en": "What does this verb mean?"
+          },
+          "ro": "a învăța",
+          "options": [
+            {
+              "he": "ללמוד",
+              "en": "to learn"
+            },
+            {
+              "he": "ללמד",
+              "en": "to teach"
+            },
+            {
+              "he": "לשאול",
+              "en": "to ask"
+            }
+          ],
+          "answer": "to learn",
+          "explain": {
+            "he": "a învăța = ללמוד (התלמיד). 'ללמד' (המורה) זה a preda – מילה אחרת לגמרי.",
+            "en": "a învăța = to learn (the student). 'To teach' (the teacher) is a preda – a different word."
+          }
+        },
+        {
+          "id": "vo-05-l2-e03",
+          "type": "choice",
+          "skill": "vocab.verbs-b1",
+          "prompt": {
+            "he": "מה פירוש הפועל?",
+            "en": "What does this verb mean?"
+          },
+          "ro": "a preda",
+          "options": [
+            {
+              "he": "ללמד",
+              "en": "to teach"
+            },
+            {
+              "he": "ללמוד",
+              "en": "to learn"
+            },
+            {
+              "he": "להסביר",
+              "en": "to explain"
+            }
+          ],
+          "answer": "to teach",
+          "explain": {
+            "he": "a preda = ללמד: profesoara predă = המורה מלמדת. ללמוד זה a învăța, להסביר זה a explica.",
+            "en": "a preda = to teach: profesoara predă = the teacher teaches. To learn is a învăța, to explain is a explica."
+          }
+        },
+        {
+          "id": "vo-05-l2-e04",
+          "type": "choice",
+          "skill": "vocab.verbs-b1",
+          "prompt": {
+            "he": "מה ההפך של a începe (להתחיל)?",
+            "en": "What is the opposite of a începe (to start)?"
+          },
+          "options": [
+            "a termina",
+            "a deschide",
+            "a întreba"
+          ],
+          "answer": "a termina",
+          "explain": {
+            "he": "a începe ↔ a termina (להתחיל ↔ לסיים). a deschide הוא 'לפתוח', וההפך שלו a închide.",
+            "en": "a începe ↔ a termina (start ↔ finish). a deschide means 'to open'; its opposite is a închide."
+          }
+        },
+        {
+          "id": "vo-05-l2-e05",
+          "type": "listen",
+          "skill": "vocab.verbs-b1",
+          "ro": "Folosesc telefonul în fiecare zi.",
+          "options": [
+            {
+              "he": "אני משתמש בטלפון כל יום.",
+              "en": "I use the phone every day."
+            },
+            {
+              "he": "אני מאבד את הטלפון כל יום.",
+              "en": "I lose the phone every day."
+            },
+            {
+              "he": "אני סוגר את הטלפון כל יום.",
+              "en": "I switch off the phone every day."
+            }
+          ],
+          "answer": "I use the phone every day.",
+          "explain": {
+            "he": "folosesc בא מ-a folosi = להשתמש. 'מאבד' זה pierd, ו'סוגר' זה închid.",
+            "en": "folosesc is from a folosi = to use. 'Lose' is pierd, 'switch off' is închid."
+          }
+        },
+        {
+          "id": "vo-05-l2-e06",
+          "type": "cloze",
+          "skill": "verbs.group1",
+          "ro": "Profesoara ___ gramatica foarte bine.",
+          "options": [
+            "explică",
+            "explic",
+            "explicăm"
+          ],
+          "answer": "explică",
+          "tr": {
+            "he": "המורה מסבירה את הדקדוק טוב מאוד.",
+            "en": "The teacher explains grammar very well."
+          },
+          "explain": {
+            "he": "קבוצה 1, el/ea מסתיים ב-‎-ă: explică. explic = אני מסביר, explicăm = אנחנו מסבירים.",
+            "en": "Group 1, el/ea ends in -ă: explică. explic = I explain, explicăm = we explain."
+          }
+        },
+        {
+          "id": "vo-05-l2-e07",
+          "type": "cloze",
+          "skill": "verbs.group3",
+          "ro": "Cursul ___ la ora șase.",
+          "options": [
+            "începe",
+            "încep",
+            "începem"
+          ],
+          "answer": "începe",
+          "tr": {
+            "he": "השיעור מתחיל בשש.",
+            "en": "The class starts at six."
+          },
+          "explain": {
+            "he": "cursul = הוא, ולכן începe (כמו שם הפועל, קבוצה 3). încep = אני מתחיל, începem = אנחנו מתחילים.",
+            "en": "cursul = it, so începe (same as the infinitive, group 3). încep = I start, începem = we start."
+          }
+        },
+        {
+          "id": "vo-05-l2-e08",
+          "type": "cloze",
+          "skill": "verbs.group1",
+          "ro": "Eu ___ româna de un an.",
+          "options": [
+            "învăț",
+            "învață",
+            "învățăm"
+          ],
+          "answer": "învăț",
+          "tr": {
+            "he": "אני לומד רומנית כבר שנה.",
+            "en": "I have been learning Romanian for a year."
+          },
+          "explain": {
+            "he": "a învăța: eu învăț (בלי ה-a הסופית), el învață. de un an = כבר שנה, והפועל נשאר בהווה.",
+            "en": "a învăța: eu învăț (no final a), el învață. de un an = for a year, and the verb stays in the present."
+          }
+        },
+        {
+          "id": "vo-05-l2-e09",
+          "type": "cloze",
+          "skill": "vocab.verbs-b1",
+          "ro": "E frig. Vă rog, ___ fereastra!",
+          "options": [
+            "închideți",
+            "deschideți",
+            "începeți"
+          ],
+          "answer": "închideți",
+          "tr": {
+            "he": "קר. בבקשה, תסגרו את החלון!",
+            "en": "It's cold. Please close the window!"
+          },
+          "explain": {
+            "he": "כשקר סוגרים את החלון: a închide → închideți (בקשה מנומסת). deschideți = תפתחו – ההפך.",
+            "en": "When it's cold you close the window: a închide → închideți (polite request). deschideți = open – the opposite."
+          }
+        },
+        {
+          "id": "vo-05-l2-e10",
+          "type": "build",
+          "skill": "vocab.verbs-b1",
+          "tr": {
+            "he": "המורה שואל ואני עונה.",
+            "en": "The teacher asks and I answer."
+          },
+          "answer": "Profesorul întreabă și eu răspund.",
+          "distractors": [
+            "întreb",
+            "răspunde",
+            "răspunzi"
+          ],
+          "explain": {
+            "he": "a întreba = לשאול (el întreabă), a răspunde = לענות (eu răspund). răspunde ו-răspunzi הם של el ושל tu.",
+            "en": "a întreba = to ask (el întreabă), a răspunde = to answer (eu răspund). răspunde and răspunzi are el and tu."
+          }
+        },
+        {
+          "id": "vo-05-l2-e11",
+          "type": "type",
+          "skill": "verbs.group4",
+          "prompt": {
+            "he": "השלימו את הפועל",
+            "en": "Fill in the verb"
+          },
+          "ro": "Noi ___ dicționarul la curs. (a folosi)",
+          "tr": {
+            "he": "אנחנו משתמשים במילון בשיעור.",
+            "en": "We use the dictionary in class."
+          },
+          "answer": "folosim",
+          "explain": {
+            "he": "פעלי ‎-esc מאבדים את ה-esc אצל noi ו-voi: folosim, folosiți. אבל eu folosesc.",
+            "en": "-esc verbs drop the -esc with noi and voi: folosim, folosiți. But eu folosesc."
+          }
+        },
+        {
+          "id": "vo-05-l2-e12",
+          "type": "type",
+          "skill": "verbs.group1",
+          "prompt": {
+            "he": "השלימו את הפועל",
+            "en": "Fill in the verb"
+          },
+          "ro": "La ce oră ___ lucrul? (a termina, tu)",
+          "tr": {
+            "he": "באיזו שעה אתה מסיים את העבודה?",
+            "en": "What time do you finish work?"
+          },
+          "answer": "termini",
+          "explain": {
+            "he": "a termina: eu termin, tu termini, el termină. בצורת tu תמיד יש ‎-i בסוף.",
+            "en": "a termina: eu termin, tu termini, el termină. The tu form always ends in -i."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vo-05-l3",
+      "title": {
+        "he": "מאבדים, מוצאים, שולחים",
+        "en": "Lose, find, send"
+      },
+      "exercises": [
+        {
+          "id": "vo-05-l3-e01",
+          "type": "match",
+          "skill": "vocab.verbs-b1",
+          "pairs": [
+            {
+              "ro": "a pierde",
+              "tr": {
+                "he": "לאבד",
+                "en": "to lose"
+              }
+            },
+            {
+              "ro": "a găsi",
+              "tr": {
+                "he": "למצוא",
+                "en": "to find"
+              }
+            },
+            {
+              "ro": "a trimite",
+              "tr": {
+                "he": "לשלוח",
+                "en": "to send"
+              }
+            },
+            {
+              "ro": "a primi",
+              "tr": {
+                "he": "לקבל",
+                "en": "to receive"
+              }
+            },
+            {
+              "ro": "a arăta",
+              "tr": {
+                "he": "להראות",
+                "en": "to show"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-05-l3-e02",
+          "type": "match",
+          "skill": "vocab.verbs-b1",
+          "pairs": [
+            {
+              "ro": "a continua",
+              "tr": {
+                "he": "להמשיך",
+                "en": "to continue"
+              }
+            },
+            {
+              "ro": "a opri",
+              "tr": {
+                "he": "לעצור",
+                "en": "to stop"
+              }
+            },
+            {
+              "ro": "a schimba",
+              "tr": {
+                "he": "לשנות",
+                "en": "to change"
+              }
+            },
+            {
+              "ro": "a construi",
+              "tr": {
+                "he": "לבנות",
+                "en": "to build"
+              }
+            },
+            {
+              "ro": "a începe",
+              "tr": {
+                "he": "להתחיל",
+                "en": "to start"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-05-l3-e03",
+          "type": "choice",
+          "skill": "vocab.verbs-b1",
+          "prompt": {
+            "he": "מה פירוש המשפט?",
+            "en": "What does this mean?"
+          },
+          "ro": "Unde pot să schimb bani?",
+          "options": [
+            {
+              "he": "איפה אפשר להחליף כסף?",
+              "en": "Where can I change money?"
+            },
+            {
+              "he": "איפה אפשר למצוא כסף?",
+              "en": "Where can I find money?"
+            },
+            {
+              "he": "איפה אפשר לשלוח כסף?",
+              "en": "Where can I send money?"
+            }
+          ],
+          "answer": "Where can I change money?",
+          "explain": {
+            "he": "a schimba = לשנות, וגם להחליף כסף. למצוא זה a găsi, לשלוח זה a trimite.",
+            "en": "a schimba = to change, also to exchange money. To find is a găsi, to send is a trimite."
+          }
+        },
+        {
+          "id": "vo-05-l3-e04",
+          "type": "cloze",
+          "skill": "verbs.group3",
+          "ro": "Eu ___ des cheile.",
+          "options": [
+            "pierd",
+            "pierde",
+            "pierzi"
+          ],
+          "answer": "pierd",
+          "tr": {
+            "he": "אני מאבד את המפתחות לעיתים קרובות.",
+            "en": "I often lose my keys."
+          },
+          "explain": {
+            "he": "a pierde: eu pierd, tu pierzi (d → z), el pierde. עם eu אין סיומת.",
+            "en": "a pierde: eu pierd, tu pierzi (d → z), el pierde. With eu there is no ending."
+          }
+        },
+        {
+          "id": "vo-05-l3-e05",
+          "type": "cloze",
+          "skill": "verbs.group4",
+          "ro": "Eu nu ___ cheile. Unde sunt?",
+          "options": [
+            "găsesc",
+            "găsește",
+            "găsiți"
+          ],
+          "answer": "găsesc",
+          "tr": {
+            "he": "אני לא מוצא את המפתחות. איפה הם?",
+            "en": "I can't find the keys. Where are they?"
+          },
+          "explain": {
+            "he": "a găsi הוא פועל ‎-esc: eu găsesc. găsește = הוא מוצא, găsiți = אתם מוצאים.",
+            "en": "a găsi is an -esc verb: eu găsesc. găsește = he finds, găsiți = you (pl.) find."
+          }
+        },
+        {
+          "id": "vo-05-l3-e06",
+          "type": "cloze",
+          "skill": "verbs.group3",
+          "ro": "Mama îmi ___ un mesaj în fiecare zi.",
+          "options": [
+            "trimite",
+            "trimit",
+            "trimiți"
+          ],
+          "answer": "trimite",
+          "tr": {
+            "he": "אמא שולחת לי הודעה כל יום.",
+            "en": "Mom sends me a message every day."
+          },
+          "explain": {
+            "he": "mama = היא, ולכן trimite (קבוצה 3). trimit = אני שולח, trimiți = אתה שולח (t → ț).",
+            "en": "mama = she, so trimite (group 3). trimit = I send, trimiți = you send (t → ț)."
+          }
+        },
+        {
+          "id": "vo-05-l3-e07",
+          "type": "choice",
+          "skill": "verbs.group4",
+          "prompt": {
+            "he": "איזה משפט נכון? 'הם מקבלים הרבה מיילים.'",
+            "en": "Which is correct? 'They receive many e-mails.'"
+          },
+          "options": [
+            "Ei primesc multe e-mailuri.",
+            "Ei primește multe e-mailuri.",
+            "Ei primim multe e-mailuri."
+          ],
+          "answer": "Ei primesc multe e-mailuri.",
+          "explain": {
+            "he": "בפעלי ‎-esc צורת ei זהה לצורת eu: primesc. primește = הוא, primim = אנחנו.",
+            "en": "In -esc verbs the ei form equals the eu form: primesc. primește = he, primim = we."
+          }
+        },
+        {
+          "id": "vo-05-l3-e08",
+          "type": "listen",
+          "skill": "vocab.verbs-b1",
+          "ro": "Autobuzul nu oprește aici.",
+          "options": [
+            {
+              "he": "האוטובוס לא עוצר כאן.",
+              "en": "The bus doesn't stop here."
+            },
+            {
+              "he": "האוטובוס לא ממשיך מכאן.",
+              "en": "The bus doesn't continue from here."
+            },
+            {
+              "he": "האוטובוס לא מגיע לכאן.",
+              "en": "The bus doesn't come here."
+            }
+          ],
+          "answer": "The bus doesn't stop here.",
+          "explain": {
+            "he": "oprește בא מ-a opri = לעצור. 'ממשיך' היה continuă, ו'מגיע' היה vine.",
+            "en": "oprește is from a opri = to stop. 'Continues' would be continuă, 'comes' would be vine."
+          }
+        },
+        {
+          "id": "vo-05-l3-e09",
+          "type": "cloze",
+          "skill": "vocab.verbs-b1",
+          "ro": "Lucrez mult, dar ___ să învăț româna în fiecare seară.",
+          "options": [
+            "continui",
+            "opresc",
+            "pierd"
+          ],
+          "answer": "continui",
+          "tr": {
+            "he": "אני עובד הרבה, אבל ממשיך ללמוד רומנית כל ערב.",
+            "en": "I work a lot, but I keep studying Romanian every evening."
+          },
+          "explain": {
+            "he": "a continua = להמשיך, ובגוף ראשון continui. opresc (אני עוצר) סותר את 'אבל … כל ערב'.",
+            "en": "a continua = to continue; I-form continui. opresc (I stop) contradicts 'but … every evening'."
+          }
+        },
+        {
+          "id": "vo-05-l3-e10",
+          "type": "build",
+          "skill": "verbs.group4",
+          "tr": {
+            "he": "הם בונים בית חדש.",
+            "en": "They are building a new house."
+          },
+          "answer": "Ei construiesc o casă nouă.",
+          "distractors": [
+            "construiește",
+            "nou",
+            "schimbă"
+          ],
+          "explain": {
+            "he": "a construi הוא פועל ‎-esc, ו-ei = eu: construiesc. casă נקבה, ולכן nouă ולא nou.",
+            "en": "a construi is an -esc verb and ei = eu: construiesc. casă is feminine, so nouă, not nou."
+          }
+        },
+        {
+          "id": "vo-05-l3-e11",
+          "type": "type",
+          "skill": "verbs.group1",
+          "prompt": {
+            "he": "השלימו את הפועל",
+            "en": "Fill in the verb"
+          },
+          "ro": "Vă ___ pașaportul meu. (a arăta, eu)",
+          "tr": {
+            "he": "אני מראה לכם את הדרכון שלי.",
+            "en": "I'll show you my passport."
+          },
+          "answer": "arăt",
+          "explain": {
+            "he": "a arăta: eu arăt, el arată. בגוף ראשון נופלת ה-a הסופית.",
+            "en": "a arăta: eu arăt, el arată. In the I-form the final a drops."
+          }
+        },
+        {
+          "id": "vo-05-l3-e12",
+          "type": "listen",
+          "skill": "vocab.verbs-b1",
+          "ro": "Profesoara predă limba română.",
+          "answer": "Profesoara predă limba română.",
+          "tr": {
+            "he": "המורה מלמדת רומנית.",
+            "en": "The teacher teaches Romanian."
+          },
+          "explain": {
+            "he": "predă בא מ-a preda = ללמד (eu predau, el predă). התלמידים, לעומת זאת, învață.",
+            "en": "predă is from a preda = to teach (eu predau, el predă). The students, by contrast, învață."
+          }
+        },
+        {
+          "id": "vo-05-l3-e13",
+          "type": "speak",
+          "skill": "vocab.verbs-basic",
+          "ro": "De ce vreți să învățați limba română?",
+          "tr": {
+            "he": "למה אתה רוצה ללמוד רומנית? (בפנייה מנומסת)",
+            "en": "Why do you want to learn Romanian? (formal)"
+          },
+          "model": "Vreau să învăț limba română pentru că vreau să vorbesc cu familia mea și să înțeleg cultura română.",
+          "modelTr": {
+            "he": "אני רוצה ללמוד רומנית כי אני רוצה לדבר עם המשפחה שלי ולהבין את התרבות הרומנית.",
+            "en": "I want to learn Romanian because I want to talk with my family and understand Romanian culture."
+          },
+          "keywords": [
+            [
+              "pentru că",
+              "deoarece",
+              "fiindcă",
+              "ca să",
+              "pentru"
+            ]
+          ],
+          "hint": {
+            "he": "התחילו ב-Vreau să învăț… pentru că…",
+            "en": "Start with: Vreau să învăț… pentru că…"
+          },
+          "explain": {
+            "he": "שאלו vreți (מנומס); עונים vreau să + פועל ב'אני': vreau să învăț, vreau să vorbesc. הסבירו עם pentru că.",
+            "en": "You're asked vreți (formal); answer vreau să + an I-form verb: vreau să învăț, vreau să vorbesc. Give a reason with pentru că."
+          }
+        }
+      ]
+    }
+  ]
+}

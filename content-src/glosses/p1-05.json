@@ -1,0 +1,2177 @@
+{
+ "unit": "p1-05",
+ "lessons": {
+  "p1-05-l1": {
+   "words": [
+    {
+     "ro": "luni",
+     "he": "יום שני",
+     "en": "Monday"
+    },
+    {
+     "ro": "marți",
+     "he": "יום שלישי",
+     "en": "Tuesday"
+    },
+    {
+     "ro": "miercuri",
+     "he": "יום רביעי",
+     "en": "Wednesday"
+    },
+    {
+     "ro": "joi",
+     "he": "יום חמישי",
+     "en": "Thursday"
+    },
+    {
+     "ro": "vineri",
+     "he": "יום שישי",
+     "en": "Friday"
+    },
+    {
+     "ro": "duminică",
+     "he": "יום ראשון",
+     "en": "Sunday"
+    },
+    {
+     "ro": "sâmbătă",
+     "he": "שבת",
+     "en": "Saturday"
+    },
+    {
+     "ro": "astăzi",
+     "he": "היום",
+     "en": "today"
+    },
+    {
+     "ro": "mâine",
+     "he": "מחר",
+     "en": "tomorrow"
+    },
+    {
+     "ro": "poimâine",
+     "he": "מחרתיים",
+     "en": "the day after tomorrow"
+    },
+    {
+     "ro": "Ce zi este azi?",
+     "he": "איזה יום היום?",
+     "en": "what day is it today?"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p1-05-l2": {
+   "words": [
+    {
+     "ro": "ianuarie",
+     "he": "ינואר",
+     "en": "January"
+    },
+    {
+     "ro": "februarie",
+     "he": "פברואר",
+     "en": "February"
+    },
+    {
+     "ro": "martie",
+     "he": "מרץ",
+     "en": "March"
+    },
+    {
+     "ro": "mai",
+     "he": "מאי",
+     "en": "May"
+    },
+    {
+     "ro": "iunie",
+     "he": "יוני",
+     "en": "June"
+    },
+    {
+     "ro": "iulie",
+     "he": "יולי",
+     "en": "July"
+    },
+    {
+     "ro": "septembrie",
+     "he": "ספטמבר",
+     "en": "September"
+    },
+    {
+     "ro": "decembrie",
+     "he": "דצמבר",
+     "en": "December"
+    },
+    {
+     "ro": "lună",
+     "he": "חודש",
+     "en": "month"
+    },
+    {
+     "ro": "În ce lună suntem?",
+     "he": "באיזה חודש אנחנו?",
+     "en": "what month is it?"
+    },
+    {
+     "ro": "luni",
+     "he": "חודשים",
+     "en": "months"
+    },
+    {
+     "ro": "Ziua mea de naștere",
+     "he": "יום ההולדת שלי",
+     "en": "my birthday"
+    }
+   ],
+   "guide": [
+    1
+   ]
+  },
+  "p1-05-l3": {
+   "words": [
+    {
+     "ro": "mă întâlnesc",
+     "he": "אני נפגש/ת",
+     "en": "I meet"
+    },
+    {
+     "ro": "te întâlnești",
+     "he": "את/ה נפגש/ת",
+     "en": "you meet"
+    },
+    {
+     "ro": "ne întâlnim",
+     "he": "אנחנו נפגשים",
+     "en": "we meet"
+    },
+    {
+     "ro": "vă întâlniți",
+     "he": "אתם נפגשים",
+     "en": "you meet (pl.)"
+    },
+    {
+     "ro": "se întâlnesc",
+     "he": "הם נפגשים",
+     "en": "they meet"
+    },
+    {
+     "ro": "întâlnire",
+     "he": "פגישה",
+     "en": "meeting"
+    },
+    {
+     "ro": "În ce zi",
+     "he": "באיזה יום",
+     "en": "on which day"
+    },
+    {
+     "ro": "Ne vedem",
+     "he": "נתראה",
+     "en": "see you"
+    },
+    {
+     "ro": "ora",
+     "he": "השעה",
+     "en": "the hour"
+    },
+    {
+     "ro": "cu",
+     "he": "עם",
+     "en": "with"
+    },
+    {
+     "ro": "consulat",
+     "he": "קונסוליה",
+     "en": "consulate"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "duminică",
+   "he": "יום ראשון",
+   "en": "Sunday",
+   "tokens": [
+    {
+     "w": "duminică",
+     "he": "יום ראשון",
+     "en": "Sunday",
+     "base": "duminică",
+     "dict": [
+      "duminică (noun): Sunday",
+      "duminică (name): a surname"
+     ],
+     "teacher": "ראשון"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "marți",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "marți",
+     "he": "יום שלישי",
+     "en": "Tuesday",
+     "base": "marți",
+     "dict": [
+      "marți (noun): Tuesday"
+     ],
+     "teacher": "שלישי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce zi este azi?",
+   "he": "איזה יום היום?",
+   "en": "What day is it today?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Astăzi este luni, mâine este marți.",
+   "he": "היום יום שני, מחר יום שלישי.",
+   "en": "Today is Monday, tomorrow is Tuesday.",
+   "tokens": [
+    {
+     "w": "Astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "luni",
+     "he": "יום שני",
+     "en": "Monday",
+     "base": "luni",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "marți",
+     "he": "יום שלישי",
+     "en": "Tuesday",
+     "base": "marți",
+     "dict": [
+      "marți (noun): Tuesday"
+     ],
+     "teacher": "שלישי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâine este vineri, poimâine este sâmbătă.",
+   "he": "מחר יום שישי, מחרתיים שבת.",
+   "en": "Tomorrow is Friday, the day after is Saturday.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "vineri",
+     "he": "יום שישי",
+     "en": "Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ],
+     "teacher": "שישי"
+    },
+    {
+     "w": "poimâine",
+     "he": "מחרתיים",
+     "en": "the day after tomorrow",
+     "base": "poimâine",
+     "dict": [
+      "poimâine (adv): day after tomorrow"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "sâmbătă",
+     "he": "שבת",
+     "en": "Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ],
+     "teacher": "שבת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Astăzi este miercuri.",
+   "he": "היום יום רביעי.",
+   "en": "Today is Wednesday.",
+   "tokens": [
+    {
+     "w": "Astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "miercuri",
+     "he": "יום רביעי",
+     "en": "Wednesday",
+     "base": "miercuri",
+     "dict": [
+      "miercuri (noun): Wednesday"
+     ],
+     "teacher": "רביעי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "joi",
+   "he": "יום חמישי",
+   "en": "Thursday",
+   "tokens": [
+    {
+     "w": "joi",
+     "he": "יום חמישי",
+     "en": "Thursday",
+     "base": "joi",
+     "dict": [
+      "joi (noun): Thursday"
+     ],
+     "teacher": "חמישי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Astăzi este sâmbătă, mâine este duminică.",
+   "he": "היום שבת, מחר יום ראשון.",
+   "en": "Today is Saturday, tomorrow is Sunday.",
+   "tokens": [
+    {
+     "w": "Astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "sâmbătă",
+     "he": "שבת",
+     "en": "Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ],
+     "teacher": "שבת"
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "duminică",
+     "he": "יום ראשון",
+     "en": "Sunday",
+     "base": "duminică",
+     "dict": [
+      "duminică (noun): Sunday",
+      "duminică (name): a surname"
+     ],
+     "teacher": "ראשון"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "iulie",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "iulie",
+     "he": "יולי",
+     "en": "July",
+     "base": "iulie",
+     "dict": [
+      "iulie (noun): July",
+      "alba iulia (name) [dative genitive indefinite]: Alba Iulia (the capital and largest city of Alba County, Romania). Formerly known as Bălgrad."
+     ],
+     "teacher": "יולי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "decembrie",
+   "he": "דצמבר",
+   "en": "December",
+   "tokens": [
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Crăciunul este în decembrie.",
+   "he": "חג המולד הוא בדצמבר.",
+   "en": "Christmas is in December.",
+   "tokens": [
+    {
+     "w": "Crăciunul",
+     "he": "חג המולד",
+     "en": "Christmas",
+     "base": "Crăciun",
+     "dict": [
+      "crăciun (name) [accusative definite nominative singular]: Christmas; a surname"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În ce lună suntem?",
+   "he": "באיזה חודש אנחנו?",
+   "en": "What month is it?",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "lună",
+     "he": "חודש",
+     "en": "month",
+     "base": "lună",
+     "dict": [
+      "lună (noun): moon; month",
+      "lună (name): a surname"
+     ],
+     "teacher": "חודש"
+    },
+    {
+     "w": "suntem",
+     "he": "אנחנו (להיות)",
+     "en": "we are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative plural present]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "באיזה חודש אנחנו?",
+     "en": "what month is it?"
+    }
+   ]
+  },
+  {
+   "ro": "Anul are douăsprezece luni.",
+   "he": "בשנה יש שנים עשר חודשים.",
+   "en": "A year has twelve months.",
+   "tokens": [
+    {
+     "w": "Anul",
+     "he": "השנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "it has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "douăsprezece",
+     "he": "שנים עשר",
+     "en": "twelve",
+     "base": "doisprezece",
+     "dict": [
+      "doisprezece (num) [feminine]: twelve"
+     ]
+    },
+    {
+     "w": "luni",
+     "he": "חודשים",
+     "en": "months",
+     "base": "lună",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Școala începe în septembrie.",
+   "he": "בית הספר מתחיל בספטמבר.",
+   "en": "School starts in September.",
+   "tokens": [
+    {
+     "w": "Școala",
+     "he": "בית הספר",
+     "en": "the school",
+     "base": "școală",
+     "dict": [
+      "școală (noun) [accusative definite nominative singular]: school",
+      "termina școala (verb) [canonical]: to graduate"
+     ]
+    },
+    {
+     "w": "începe",
+     "he": "הוא מתחיל",
+     "en": "it starts",
+     "base": "a începe",
+     "dict": [
+      "începe (verb): to begin, to commence; to begin"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "septembrie",
+     "he": "ספטמבר",
+     "en": "September",
+     "base": "septembrie",
+     "dict": [
+      "septembrie (noun): September"
+     ],
+     "teacher": "ספטמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "noiembrie",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "noiembrie",
+     "he": "נובמבר",
+     "en": "November",
+     "base": "noiembrie",
+     "dict": [
+      "noiembrie (noun): November"
+     ],
+     "teacher": "נובמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "în septembrie",
+   "he": "בספטמבר",
+   "en": "in September",
+   "tokens": [
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "septembrie",
+     "he": "ספטמבר",
+     "en": "September",
+     "base": "septembrie",
+     "dict": [
+      "septembrie (noun): September"
+     ],
+     "teacher": "ספטמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ziua mea de naștere este în iulie.",
+   "he": "יום ההולדת שלי ביולי.",
+   "en": "My birthday is in July.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "naștere",
+     "he": "לידה",
+     "en": "birth",
+     "base": "naștere",
+     "dict": [
+      "naștere (noun): birth",
+      "zi de naștere (noun) [plural]: birthday",
+      "dată de naștere (noun) [plural]: date of birth"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "iulie",
+     "he": "יולי",
+     "en": "July",
+     "base": "iulie",
+     "dict": [
+      "iulie (noun): July",
+      "alba iulia (name) [dative genitive indefinite]: Alba Iulia (the capital and largest city of Alba County, Romania). Formerly known as Bălgrad."
+     ],
+     "teacher": "יולי"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "יום ההולדת שלי",
+     "en": "my birthday"
+    }
+   ]
+  },
+  {
+   "ro": "Am întâlnire joi.",
+   "he": "יש לי פגישה ביום חמישי.",
+   "en": "I have a meeting on Thursday.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "întâlnire",
+     "he": "פגישה",
+     "en": "meeting",
+     "base": "întâlnire",
+     "dict": [
+      "întâlnire (noun): meeting"
+     ]
+    },
+    {
+     "w": "joi",
+     "he": "(ב)יום חמישי",
+     "en": "(on) Thursday",
+     "base": "joi",
+     "dict": [
+      "joi (noun): Thursday"
+     ],
+     "teacher": "חמישי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi ne întâlnim vineri.",
+   "he": "אנחנו נפגשים ביום שישי.",
+   "en": "We are meeting on Friday.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר, אנחנו)",
+     "en": "(reflexive, us)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "întâlnim",
+     "he": "אנחנו נפגשים",
+     "en": "we meet",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb) [first-person indicative plural present]: to meet; to encounter, to come across"
+     ]
+    },
+    {
+     "w": "vineri",
+     "he": "(ב)יום שישי",
+     "en": "(on) Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ],
+     "teacher": "שישי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ei se întâlnesc sâmbătă.",
+   "he": "הם נפגשים בשבת.",
+   "en": "They are meeting on Saturday.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "întâlnesc",
+     "he": "הם נפגשים",
+     "en": "they meet",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb) [first-person indicative present singular]: to meet; to encounter, to come across"
+     ]
+    },
+    {
+     "w": "sâmbătă",
+     "he": "(ב)שבת",
+     "en": "(on) Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ],
+     "teacher": "שבת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În ce zi ne întâlnim?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in / on",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר, אנחנו)",
+     "en": "(reflexive, us)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "întâlnim",
+     "he": "אנחנו נפגשים",
+     "en": "we meet",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb) [first-person indicative plural present]: to meet; to encounter, to come across"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "באיזה יום",
+     "en": "on which day"
+    }
+   ]
+  },
+  {
+   "ro": "Ne vedem luni, la ora opt.",
+   "he": "נתראה ביום שני בשמונה.",
+   "en": "See you on Monday at eight.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "זה את זה",
+     "en": "each other",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "vedem",
+     "he": "אנחנו רואים",
+     "en": "we see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative plural present]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "luni",
+     "he": "(ב)יום שני",
+     "en": "(on) Monday",
+     "base": "luni",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נתראה",
+     "en": "see you"
+    }
+   ]
+  },
+  {
+   "ro": "Voi vă întâlniți duminică? (a se întâlni)",
+   "he": "אתם נפגשים ביום ראשון?",
+   "en": "Are you (pl.) meeting on Sunday?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "(חוזר, אתם)",
+     "en": "(reflexive, you pl.)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "întâlniți",
+     "he": "אתם נפגשים",
+     "en": "you meet (pl.)",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb) [indicative plural present second-person]: to meet; to encounter, to come across",
+      "întâlnit (adj) [form-of masculine plural]: meeting"
+     ]
+    },
+    {
+     "w": "duminică",
+     "he": "(ב)יום ראשון",
+     "en": "(on) Sunday",
+     "base": "duminică",
+     "dict": [
+      "duminică (noun): Sunday",
+      "duminică (name): a surname"
+     ],
+     "teacher": "ראשון"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "întâlni",
+     "he": "להיפגש",
+     "en": "meet",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb): to meet; to encounter, to come across"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu mă întâlnesc cu fratele meu sâmbătă. (a se întâlni)",
+   "he": "אני נפגש/ת עם אחי בשבת.",
+   "en": "I am meeting my brother on Saturday.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "întâlnesc",
+     "he": "אני נפגש/ת",
+     "en": "I meet",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb) [first-person indicative present singular]: to meet; to encounter, to come across"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "sâmbătă",
+     "he": "(ב)שבת",
+     "en": "(on) Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ],
+     "teacher": "שבת"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "întâlni",
+     "he": "להיפגש",
+     "en": "meet",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb): to meet; to encounter, to come across"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În ce zi vă întâlniți?",
+   "he": "באיזה יום אתם נפגשים?",
+   "en": "Which day are you (pl.) meeting?",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in / on",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "vă",
+     "he": "(חוזר, אתם)",
+     "en": "(reflexive, you pl.)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "întâlniți",
+     "he": "אתם נפגשים",
+     "en": "you meet (pl.)",
+     "base": "a se întâlni",
+     "dict": [
+      "întâlni (verb) [indicative plural present second-person]: to meet; to encounter, to come across",
+      "întâlnit (adj) [form-of masculine plural]: meeting"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "באיזה יום",
+     "en": "on which day"
+    }
+   ]
+  },
+  {
+   "ro": "Poimâine am întâlnire la consulat.",
+   "he": "מחרתיים יש לי פגישה בקונסוליה.",
+   "en": "The day after tomorrow I have a meeting at the consulate.",
+   "tokens": [
+    {
+     "w": "Poimâine",
+     "he": "מחרתיים",
+     "en": "the day after tomorrow",
+     "base": "poimâine",
+     "dict": [
+      "poimâine (adv): day after tomorrow"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "întâlnire",
+     "he": "פגישה",
+     "en": "meeting",
+     "base": "întâlnire",
+     "dict": [
+      "întâlnire (noun): meeting"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "consulat",
+     "he": "קונסוליה",
+     "en": "consulate",
+     "base": "consulat",
+     "dict": [
+      "consulat (noun): consulate"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În ce lună este ziua dumneavoastră de naștere?",
+   "he": "באיזה חודש יום ההולדת שלכם? (פנייה מנומסת)",
+   "en": "In which month is your birthday? (formal)",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "lună",
+     "he": "חודש",
+     "en": "month",
+     "base": "lună",
+     "dict": [
+      "lună (noun): moon; month",
+      "lună (name): a surname"
+     ],
+     "teacher": "חודש"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "dumneavoastră",
+     "he": "שלך (מנומס)",
+     "en": "your (polite)",
+     "base": "dumneavoastră",
+     "dict": [
+      "dumneavoastră (pron): you (singular and plural, polite)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "naștere",
+     "he": "לידה",
+     "en": "birth",
+     "base": "naștere",
+     "dict": [
+      "naștere (noun): birth",
+      "zi de naștere (noun) [plural]: birthday",
+      "dată de naștere (noun) [plural]: date of birth"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 7,
+     "he": "יום ההולדת שלך (מנומס)",
+     "en": "your birthday (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Ziua mea de naștere este în martie.",
+   "he": "יום ההולדת שלי במרץ.",
+   "en": "My birthday is in March.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "naștere",
+     "he": "לידה",
+     "en": "birth",
+     "base": "naștere",
+     "dict": [
+      "naștere (noun): birth",
+      "zi de naștere (noun) [plural]: birthday",
+      "dată de naștere (noun) [plural]: date of birth"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "martie",
+     "he": "מרץ",
+     "en": "March",
+     "base": "martie",
+     "dict": [
+      "martie (noun): March"
+     ],
+     "teacher": "מרץ"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "יום ההולדת שלי",
+     "en": "my birthday"
+    }
+   ]
+  },
+  {
+   "ro": "Ziua mea de naștere este în mai.",
+   "he": "יום ההולדת שלי במאי.",
+   "en": "My birthday is in May.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "naștere",
+     "he": "לידה",
+     "en": "birth",
+     "base": "naștere",
+     "dict": [
+      "naștere (noun): birth",
+      "zi de naștere (noun) [plural]: birthday",
+      "dată de naștere (noun) [plural]: date of birth"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "mai",
+     "he": "מאי",
+     "en": "May",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "יום ההולדת שלי",
+     "en": "my birthday"
+    }
+   ]
+  },
+  {
+   "ro": "Ce zi este azi? Astăzi este luni.",
+   "he": "איזה יום היום? היום יום שני.",
+   "en": "What day is it today? Today is Monday.",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "Astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "luni",
+     "he": "יום שני",
+     "en": "Monday",
+     "base": "luni",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ne vedem vineri, la ora opt.",
+   "he": "נתראה ביום שישי בשמונה.",
+   "en": "See you on Friday at eight.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "זה את זה",
+     "en": "each other",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "vedem",
+     "he": "אנחנו רואים",
+     "en": "we see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative plural present]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "vineri",
+     "he": "(ב)יום שישי",
+     "en": "(on) Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ],
+     "teacher": "שישי"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נתראה",
+     "en": "see you"
+    }
+   ]
+  },
+  {
+   "ro": "Poimâine am întâlnire.",
+   "he": "מחרתיים יש לי פגישה.",
+   "en": "I have a meeting the day after tomorrow.",
+   "tokens": [
+    {
+     "w": "Poimâine",
+     "he": "מחרתיים",
+     "en": "the day after tomorrow",
+     "base": "poimâine",
+     "dict": [
+      "poimâine (adv): day after tomorrow"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "întâlnire",
+     "he": "פגישה",
+     "en": "meeting",
+     "base": "întâlnire",
+     "dict": [
+      "întâlnire (noun): meeting"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

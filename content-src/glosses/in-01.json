@@ -1,0 +1,1524 @@
+{
+ "unit": "in-01",
+ "lessons": {
+  "in-01-l1": {
+   "words": [
+    {
+     "ro": "Cum vă numiți",
+     "he": "איך קוראים לך? (מנומס)",
+     "en": "what is your name? (polite)"
+    },
+    {
+     "ro": "Câți ani aveți",
+     "he": "בן/בת כמה את/ה? (מנומס)",
+     "en": "how old are you? (polite)"
+    },
+    {
+     "ro": "De unde sunteți",
+     "he": "מאיפה את/ה? (מנומס)",
+     "en": "where are you from? (polite)"
+    },
+    {
+     "ro": "Unde locuiți",
+     "he": "איפה את/ה גר/ה? (מנומס)",
+     "en": "where do you live? (polite)"
+    },
+    {
+     "ro": "Ce limbi vorbiți",
+     "he": "אילו שפות את/ה מדבר/ת? (מנומס)",
+     "en": "what languages do you speak? (polite)"
+    },
+    {
+     "ro": "dumneavoastră",
+     "he": "את/ה (מנומס)",
+     "en": "you (polite)"
+    },
+    {
+     "ro": "v-ați născut",
+     "he": "נולדת (מנומס)",
+     "en": "you were born (polite)"
+    },
+    {
+     "ro": "m-am născut",
+     "he": "נולדתי",
+     "en": "I was born"
+    },
+    {
+     "ro": "israeliancă",
+     "he": "ישראלית",
+     "en": "Israeli (woman)"
+    },
+    {
+     "ro": "puțin",
+     "he": "קצת",
+     "en": "a little"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "in-01-l2": {
+   "words": [
+    {
+     "ro": "prenume",
+     "he": "שם פרטי",
+     "en": "first name"
+    },
+    {
+     "ro": "nume de familie",
+     "he": "שם משפחה",
+     "en": "surname"
+    },
+    {
+     "ro": "data nașterii",
+     "he": "תאריך לידה",
+     "en": "date of birth"
+    },
+    {
+     "ro": "locul nașterii",
+     "he": "מקום לידה",
+     "en": "place of birth"
+    },
+    {
+     "ro": "starea civilă",
+     "he": "מצב משפחתי",
+     "en": "marital status"
+    },
+    {
+     "ro": "pe litere",
+     "he": "אות אחר אות",
+     "en": "letter by letter"
+    },
+    {
+     "ro": "divorțat",
+     "he": "גרוש",
+     "en": "divorced (man)"
+    },
+    {
+     "ro": "căsătorită",
+     "he": "נשואה",
+     "en": "married (woman)"
+    },
+    {
+     "ro": "Numele meu este",
+     "he": "שמי",
+     "en": "my name is"
+    },
+    {
+     "ro": "ebraică",
+     "he": "עברית",
+     "en": "Hebrew"
+    },
+    {
+     "ro": "engleză",
+     "he": "אנגלית",
+     "en": "English"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "in-01-l3": {
+   "words": [
+    {
+     "ro": "căsătorit",
+     "he": "נשוי",
+     "en": "married (man)"
+    },
+    {
+     "ro": "sigur",
+     "he": "בטח / בטוח",
+     "en": "sure"
+    },
+    {
+     "ro": "Când",
+     "he": "מתי",
+     "en": "when"
+    },
+    {
+     "ro": "israelian",
+     "he": "ישראלי",
+     "en": "Israeli (man)"
+    },
+    {
+     "ro": "Vorbiți românește",
+     "he": "את/ה מדבר/ת רומנית? (מנומס)",
+     "en": "do you speak Romanian? (polite)"
+    },
+    {
+     "ro": "divorțată",
+     "he": "גרושה",
+     "en": "divorced (woman)"
+    },
+    {
+     "ro": "Care este",
+     "he": "מהו / מהי",
+     "en": "what is"
+    }
+   ],
+   "guide": [
+    0,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Mă numesc Daniel Levi.",
+   "he": "קוראים לי דניאל לוי.",
+   "en": "My name is Daniel Levi.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "numesc",
+     "he": "אני קורא/ת (בשם)",
+     "en": "I name",
+     "base": "a se numi",
+     "dict": [
+      "numi (verb) [first-person indicative present singular]: to name; to be called"
+     ]
+    },
+    {
+     "w": "Daniel",
+     "he": "דניאל",
+     "en": "Daniel",
+     "base": "Daniel"
+    },
+    {
+     "w": "Levi",
+     "he": "לוי",
+     "en": "Levi",
+     "base": "Levi"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קוראים לי",
+     "en": "my name is"
+    }
+   ]
+  },
+  {
+   "ro": "Am patruzeci de ani.",
+   "he": "אני בן ארבעים.",
+   "en": "I am forty years old.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "patruzeci",
+     "he": "ארבעים",
+     "en": "forty",
+     "base": "patruzeci",
+     "dict": [
+      "patruzeci (num): forty",
+      "patruzeci și una (num) [canonical neuter]: forty-one",
+      "patruzeci și una (adj) [canonical feminine]: forty-first",
+      "patruzeci și două (num) [canonical neuter]: forty-two",
+      "patruzeci și unulea (adj) [canonical masculine neuter]: forty-first"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר מספר 20+ לשם)",
+     "en": "(links 20+ to the noun)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "אני בן/בת ארבעים",
+     "en": "I am forty (years old)"
+    }
+   ]
+  },
+  {
+   "ro": "Unde v-ați născut?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "v-ați",
+     "he": "את/ה (מנומס, עבר)",
+     "en": "you (polite, past)",
+     "base": "v-ați",
+     "dict": [
+      "v-ați (contraction): contraction of vă + ați"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נולדת (מנומס)",
+     "en": "you were born (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "M-am născut în Haifa.",
+   "he": "נולדתי בחיפה.",
+   "en": "I was born in Haifa.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "אני (עבר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Haifa",
+     "he": "חיפה",
+     "en": "Haifa",
+     "base": "Haifa"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נולדתי",
+     "en": "I was born"
+    }
+   ]
+  },
+  {
+   "ro": "Maya este din Israel. Ea este israeliancă.",
+   "he": "מאיה מישראל. היא ישראלית.",
+   "en": "Maya is from Israel. She is Israeli.",
+   "tokens": [
+    {
+     "w": "Maya",
+     "he": "מאיה",
+     "en": "Maya",
+     "base": "Maya",
+     "dict": [
+      "maya (noun): maya"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "israeliancă",
+     "he": "ישראלית",
+     "en": "Israeli (f.)",
+     "base": "israelian"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Puteți să-mi spuneți numele pe litere?",
+   "he": "לאיית את השם",
+   "en": "To spell your name",
+   "tokens": [
+    {
+     "w": "Puteți",
+     "he": "תוכל/י (מנומס)",
+     "en": "can you (polite)",
+     "base": "a putea",
+     "dict": [
+      "putea (verb) [indicative plural present second-person]: to be able to; can, could, may; to be possible, to be conceivable, to be a possibility"
+     ]
+    },
+    {
+     "w": "să-mi",
+     "he": "ל־ + לי",
+     "en": "to + me",
+     "base": "să-mi",
+     "dict": [
+      "să-mi (contraction): contraction of să + îmi",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "îmi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "îmi bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)"
+     ]
+    },
+    {
+     "w": "spuneți",
+     "he": "להגיד (את/ה, מנומס)",
+     "en": "tell (you, polite)",
+     "base": "a spune",
+     "dict": [
+      "spune (verb) [indicative plural present second-person]: to say; to tell"
+     ]
+    },
+    {
+     "w": "numele",
+     "he": "השם",
+     "en": "the name",
+     "base": "nume",
+     "dict": [
+      "nume (noun) [accusative definite nominative singular]: name"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ / על",
+     "en": "by / on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "litere",
+     "he": "אותיות",
+     "en": "letters",
+     "base": "literă",
+     "dict": [
+      "literă (noun) [plural]: letter (of the alphabet)",
+      "literă mare (noun) [plural]: capital letter",
+      "literă mică (noun) [plural]: minuscule, lower case letter"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "אות אחר אות",
+     "en": "letter by letter"
+    },
+    {
+     "from": 2,
+     "to": 5,
+     "he": "לאיית את השם",
+     "en": "spell the name"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt divorțat.",
+   "he": "אני גרוש.",
+   "en": "I am divorced (man).",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "divorțat",
+     "he": "גרוש",
+     "en": "divorced (m.)",
+     "base": "divorțat",
+     "dict": [
+      "divorța (verb) [participle past]: to divorce",
+      "divorțat (adj): divorced"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu sunt Maya și sunt căsătorită.",
+   "he": "אני מאיה ואני נשואה.",
+   "en": "I am Maya and I am married.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "Maya",
+     "he": "מאיה",
+     "en": "Maya",
+     "base": "Maya",
+     "dict": [
+      "maya (noun): maya"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "căsătorită",
+     "he": "נשואה",
+     "en": "married (f.)",
+     "base": "căsătorit",
+     "dict": [
+      "căsătorit (adj) [feminine singular]: married"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Numele meu este Daniel Levi.",
+   "he": "שמי דניאל לוי.",
+   "en": "My name is Daniel Levi.",
+   "tokens": [
+    {
+     "w": "Numele",
+     "he": "השם",
+     "en": "the name",
+     "base": "nume",
+     "dict": [
+      "nume (noun) [accusative definite nominative singular]: name"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Daniel",
+     "he": "דניאל",
+     "en": "Daniel",
+     "base": "Daniel"
+    },
+    {
+     "w": "Levi",
+     "he": "לוי",
+     "en": "Levi",
+     "base": "Levi"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Câți ani aveți? — Am 35 de ani.",
+   "he": "מה גילך? — אני בת 35.",
+   "en": "How old are you? — I am 35.",
+   "tokens": [
+    {
+     "w": "Câți",
+     "he": "כמה",
+     "en": "how many",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [masculine plural]: how much",
+      "cât (det) [masculine plural]: how much",
+      "cât (adj) [form-of masculine plural]: how much"
+     ],
+     "teacher": "כמה? (זכר רבים)"
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "35",
+     "he": "35",
+     "en": "35",
+     "base": "35"
+    },
+    {
+     "w": "de",
+     "he": "(מקשר מספר 20+ לשם)",
+     "en": "(links 20+ to the noun)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "בן/בת כמה את/ה? (מנומס)",
+     "en": "how old are you? (polite)"
+    },
+    {
+     "from": 3,
+     "to": 6,
+     "he": "אני בת 35",
+     "en": "I am 35 (years old)"
+    }
+   ]
+  },
+  {
+   "ro": "M-am născut pe 5 mai 1986.",
+   "he": "נולדתי ב-5 במאי 1986.",
+   "en": "I was born on 5 May 1986.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "אני (עבר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ (לפני תאריך)",
+     "en": "on (before a date)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "5",
+     "he": "5",
+     "en": "5",
+     "base": "5"
+    },
+    {
+     "w": "mai",
+     "he": "מאי",
+     "en": "May",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "1986",
+     "he": "1986",
+     "en": "1986",
+     "base": "1986"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נולדתי",
+     "en": "I was born"
+    }
+   ]
+  },
+  {
+   "ro": "M-am născut în Israel.",
+   "he": "נולדתי בישראל.",
+   "en": "I was born in Israel.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "אני (עבר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נולדתי",
+     "en": "I was born"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt din Israel și locuiesc în Tel Aviv.",
+   "he": "אני מישראל ואני גר בתל אביב.",
+   "en": "I am from Israel and I live in Tel Aviv.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Tel",
+     "he": "תל",
+     "en": "Tel",
+     "base": "Tel"
+    },
+    {
+     "w": "Aviv",
+     "he": "אביב",
+     "en": "Aviv",
+     "base": "Aviv"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt israeliancă",
+   "he": "אני ישראלית.",
+   "en": "I am Israeli.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "israeliancă",
+     "he": "ישראלית",
+     "en": "Israeli (f.)",
+     "base": "israelian"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vorbesc ebraică, engleză și puțin română",
+   "he": "אני מדבר עברית, אנגלית וקצת רומנית.",
+   "en": "I speak Hebrew, English and a little Romanian.",
+   "tokens": [
+    {
+     "w": "Vorbesc",
+     "he": "אני מדבר/ת",
+     "en": "I speak",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [first-person indicative present singular]: to speak; to talk"
+     ]
+    },
+    {
+     "w": "ebraică",
+     "he": "עברית",
+     "en": "Hebrew",
+     "base": "ebraică",
+     "dict": [
+      "ebraică (noun): Hebrew (language)",
+      "ebraică (adj): feminine singular nominative-accusative of ebraic",
+      "ebraic (adj) [feminine singular]: Hebrew"
+     ]
+    },
+    {
+     "w": "engleză",
+     "he": "אנגלית",
+     "en": "English",
+     "base": "engleză",
+     "dict": [
+      "engleză (noun): English (language)",
+      "englez (adj) [feminine singular]: English",
+      "englez (noun) [feminine]: an English man; Englishman"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "puțin",
+     "he": "קצת",
+     "en": "a little",
+     "base": "puțin",
+     "dict": [
+      "puțin (det): a little (not much); few (not many)",
+      "puțin (adv): a little, few, a small amount"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "רומנית",
+     "en": "Romanian",
+     "base": "română",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunteți căsătorit?",
+   "he": "אתה נשוי?",
+   "en": "Are you married?",
+   "tokens": [
+    {
+     "w": "Sunteți",
+     "he": "את/ה (להיות, מנומס)",
+     "en": "you are (polite)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [indicative plural present second-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "căsătorit",
+     "he": "נשוי",
+     "en": "married (m.)",
+     "base": "căsătorit",
+     "dict": [
+      "căsători (verb) [participle past]: to marry, wed (become married or wedded to), get married; to get married (to each other); to marry or wed someone to",
+      "căsătorit (adj): married"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când v-ați născut?",
+   "he": "מתי נולדת?",
+   "en": "When were you born?",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "v-ați",
+     "he": "את/ה (מנומס, עבר)",
+     "en": "you (polite, past)",
+     "base": "v-ați",
+     "dict": [
+      "v-ați (contraction): contraction of vă + ați"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נולדת (מנומס)",
+     "en": "you were born (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt din Israel. Sunt israelian.",
+   "he": "אני מישראל. אני ישראלי.",
+   "en": "I am from Israel. I am Israeli.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "israelian",
+     "he": "ישראלי",
+     "en": "Israeli (m.)",
+     "base": "israelian",
+     "dict": [
+      "israelian (adj): Israeli",
+      "israelian (noun): an Israeli"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc în Tel Aviv.",
+   "he": "אני גר בתל אביב.",
+   "en": "I live in Tel Aviv.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Tel",
+     "he": "תל",
+     "en": "Tel",
+     "base": "Tel"
+    },
+    {
+     "w": "Aviv",
+     "he": "אביב",
+     "en": "Aviv",
+     "base": "Aviv"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunteți căsătorită? — Nu, sunt divorțată.",
+   "he": "את נשואה? — לא, אני גרושה.",
+   "en": "Are you married? — No, I am divorced.",
+   "tokens": [
+    {
+     "w": "Sunteți",
+     "he": "את/ה (להיות, מנומס)",
+     "en": "you are (polite)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [indicative plural present second-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "căsătorită",
+     "he": "נשואה",
+     "en": "married (f.)",
+     "base": "căsătorit",
+     "dict": [
+      "căsătorit (adj) [feminine singular]: married"
+     ]
+    },
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "no",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "divorțată",
+     "he": "גרושה",
+     "en": "divorced (f.)",
+     "base": "divorțat",
+     "dict": [
+      "divorțat (adj) [feminine singular]: divorced"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Care este starea dumneavoastră civilă?",
+   "he": "מה מצבך המשפחתי?",
+   "en": "What is your marital status?",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "איזה / מה",
+     "en": "which / what",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "starea",
+     "he": "המצב",
+     "en": "the status",
+     "base": "stare",
+     "dict": [
+      "stare (noun) [accusative definite nominative singular]: status, standing, situation, position, condition; state"
+     ]
+    },
+    {
+     "w": "dumneavoastră",
+     "he": "שלך (מנומס)",
+     "en": "your (polite)",
+     "base": "dumneavoastră",
+     "dict": [
+      "dumneavoastră (pron): you (singular and plural, polite)"
+     ]
+    },
+    {
+     "w": "civilă",
+     "he": "אזרחי",
+     "en": "civil",
+     "base": "civil",
+     "dict": [
+      "civil (adj) [feminine singular]: civil"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "המצב המשפחתי שלך (מנומס)",
+     "en": "your marital status (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt căsătorit.",
+   "he": "אני נשוי.",
+   "en": "I am married.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "căsătorit",
+     "he": "נשוי",
+     "en": "married (m.)",
+     "base": "căsătorit",
+     "dict": [
+      "căsători (verb) [participle past]: to marry, wed (become married or wedded to), get married; to get married (to each other); to marry or wed someone to",
+      "căsătorit (adj): married"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "M-am născut în Israel, la Haifa.",
+   "he": "נולדתי בישראל, בחיפה.",
+   "en": "I was born in Israel, in Haifa.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "אני (עבר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Haifa",
+     "he": "חיפה",
+     "en": "Haifa",
+     "base": "Haifa"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נולדתי",
+     "en": "I was born"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": "gr-01",
+  "titleRo": "Substantivul: genul",
+  "title": {"he": "שם העצם: מין", "en": "Nouns: gender"},
+  "subtitle": {"he": "זכר, נקבה וניטרלי", "en": "Masculine, feminine and neuter"},
+  "icon": "🧱",
+  "stamp": "Suceava",
+  "skills": [
+    {"id": "nouns.gender", "area": "nouns", "title": {"he": "מין שם העצם", "en": "Noun gender"}},
+    {"id": "nouns.neuter", "area": "nouns", "title": {"he": "הניטרלי: un ביחיד, două ברבים", "en": "Neuter: un in singular, două in plural"}},
+    {"id": "nouns.feminine-forms", "area": "nouns", "title": {"he": "צורות נקבה של אנשים ומקצועות", "en": "Feminine forms of people and jobs"}},
+    {"id": "nouns.gender-pairs", "area": "nouns", "title": {"he": "זוגות זכר–נקבה במילים שונות", "en": "Male–female pairs with different words"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "שלושה מינים", "en": "Three genders"},
+      "body": {
+        "he": "בעברית יש שני מינים – זכר ונקבה. ברומנית יש שלושה: זכר (masculin), נקבה (feminin) וניטרלי (neutru). אנשים וחיות הם זכר או נקבה; חפצים ומקומות יכולים להיות מכל אחד מהשלושה. המבחן הכי בטוח: un לפני זכר וניטרלי, o לפני נקבה. לכן תמיד לומדים מילה חדשה יחד עם un או o.",
+        "en": "Hebrew has two genders, masculine and feminine. Romanian has three: masculine, feminine and neuter. People and animals are masculine or feminine; things and places can be any of the three. The safest test: un before masculine and neuter, o before feminine. So always learn a new noun together with un or o."
+      },
+      "examples": [
+        {"ro": "un băiat", "tr": {"he": "ילד", "en": "a boy"}},
+        {"ro": "o fată", "tr": {"he": "ילדה", "en": "a girl"}},
+        {"ro": "un pix", "tr": {"he": "עט", "en": "a pen"}}
+      ],
+      "table": [["", "יחיד / singular", "רבים / plural"], ["m.", "un băiat", "doi băieți"], ["f.", "o fată", "două fete"], ["n.", "un pix", "două pixuri"]]
+    },
+    {
+      "title": {"he": "לזהות לפי הסיומת", "en": "Recognising by the ending"},
+      "body": {
+        "he": "נקבה ביחיד מסתיימת כמעט תמיד בתנועה: ‎-ă (casă), ‎-e (carte), ‎-ie (familie), ‎-ea (cafea). זכר וניטרלי מסתיימים בדרך כלל בעיצור (copac, pix) או ב-‎-u (fiu, metrou). זהירות: גם זכר יכול להסתיים ב-‎-e (frate, câine), ו-tată הוא זכר למרות ה-‎-ă – כי הוא אבא!",
+        "en": "Feminine singular nouns almost always end in a vowel: -ă (casă), -e (carte), -ie (familie), -ea (cafea). Masculine and neuter usually end in a consonant (copac, pix) or in -u (fiu, metrou). Careful: masculine nouns can also end in -e (frate, câine), and tată is masculine despite the -ă – he is a dad!"
+      },
+      "examples": [
+        {"ro": "o casă", "tr": {"he": "בית", "en": "a house"}},
+        {"ro": "o carte", "tr": {"he": "ספר", "en": "a book"}},
+        {"ro": "o familie", "tr": {"he": "משפחה", "en": "a family"}},
+        {"ro": "un frate", "tr": {"he": "אח", "en": "a brother"}},
+        {"ro": "un tată", "tr": {"he": "אבא", "en": "a father"}}
+      ]
+    },
+    {
+      "title": {"he": "ניטרלי: un ביחיד, două ברבים", "en": "Neuter: un in singular, două in plural"},
+      "body": {
+        "he": "הניטרלי הוא \"זכר ביחיד, נקבה ברבים\": un pix – două pixuri. הוא משמש בעיקר לחפצים ולמקומות: tren, telefon, scaun, oraș, parc. גם בעברית יש מילים כאלה: שולחן הוא זכר, אבל ברבים \"שולחנות\" – עם סיומת של נקבה. מבחן קל: un ביחיד ו-două ברבים = ניטרלי.",
+        "en": "Neuter is \"masculine in the singular, feminine in the plural\": un pix – două pixuri. It is used mostly for things and places: tren, telefon, scaun, oraș, parc. Hebrew has words like this too: shulchan (table) is masculine, but its plural shulchanot has a feminine ending. Easy test: un in the singular and două in the plural = neuter."
+      },
+      "examples": [
+        {"ro": "un tren – două trenuri", "tr": {"he": "רכבת – שתי רכבות", "en": "a train – two trains"}},
+        {"ro": "un scaun – două scaune", "tr": {"he": "כיסא – שני כיסאות", "en": "a chair – two chairs"}},
+        {"ro": "un oraș – două orașe", "tr": {"he": "עיר – שתי ערים", "en": "a city – two cities"}}
+      ]
+    },
+    {
+      "title": {"he": "אנשים: הוא והיא", "en": "People: he and she"},
+      "body": {
+        "he": "מקצועות ולאומים מקבלים סיומת נקבה, כמו סטודנט–סטודנטית: ‎-ă (student–studentă, profesor–profesoară), ‎-iță (doctor–doctoriță), ‎-că (român–româncă), ‎-oare (vânzător–vânzătoare). בבני משפחה יש לרוב מילים שונות לגמרי: tată–mamă, frate–soră, fiu–fiică, unchi–mătușă, băiat–fată, bărbat–femeie.",
+        "en": "Jobs and nationalities take a feminine ending, like Hebrew student–studentit: -ă (student–studentă, profesor–profesoară), -iță (doctor–doctoriță), -că (român–româncă), -oare (vânzător–vânzătoare). Family words are often completely different words: tată–mamă, frate–soră, fiu–fiică, unchi–mătușă, băiat–fată, bărbat–femeie."
+      },
+      "table": [["זכר / m.", "נקבה / f."], ["student", "studentă"], ["profesor", "profesoară"], ["doctor", "doctoriță"], ["român", "româncă"], ["vânzător", "vânzătoare"], ["frate", "soră"]]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gr-01-l1",
+      "title": {"he": "un או o?", "en": "un or o?"},
+      "exercises": [
+        {"id": "gr-01-l1-e01", "type": "match", "skill": "nouns.gender",
+         "pairs": [
+           {"ro": "masă", "tr": {"he": "שולחן", "en": "table"}},
+           {"ro": "scaun", "tr": {"he": "כיסא", "en": "chair"}},
+           {"ro": "carte", "tr": {"he": "ספר", "en": "book"}},
+           {"ro": "tren", "tr": {"he": "רכבת", "en": "train"}},
+           {"ro": "câine", "tr": {"he": "כלב", "en": "dog"}}
+         ]},
+        {"id": "gr-01-l1-e02", "type": "cloze", "skill": "nouns.gender",
+         "ro": "Aici este ___ casă.", "options": ["o", "un", "două"], "answer": "o",
+         "tr": {"he": "הנה בית.", "en": "Here is a house."},
+         "explain": {"he": "casă מסתיימת ב-‎-ă, ולכן היא נקבה ומקבלת o. את un שומרים לזכר ולניטרלי.", "en": "casă ends in -ă, so it is feminine and takes o. un is kept for masculine and neuter nouns."}},
+        {"id": "gr-01-l1-e03", "type": "choice", "skill": "nouns.neuter",
+         "prompt": {"he": "מה המין של המילה?", "en": "What gender is this noun?"},
+         "ro": "pix",
+         "options": [{"he": "זכר", "en": "Masculine"}, {"he": "נקבה", "en": "Feminine"}, {"he": "ניטרלי", "en": "Neuter"}],
+         "answer": "Neuter",
+         "explain": {"he": "un pix – două pixuri: un ביחיד ו-două ברבים = ניטרלי. הרבה חפצים ברומנית הם ניטרליים.", "en": "un pix – două pixuri: un in the singular and două in the plural = neuter. Many objects in Romanian are neuter."}},
+        {"id": "gr-01-l1-e04", "type": "cloze", "skill": "nouns.gender",
+         "ro": "Am ___ câine.", "options": ["un", "o", "două"], "answer": "un",
+         "tr": {"he": "יש לי כלב.", "en": "I have a dog."},
+         "explain": {"he": "câine (כלב) הוא זכר, ולכן un câine. אל תתבלבלו מה-‎-e בסוף: גם frate (אח) מסתיים ב-‎-e והוא זכר.", "en": "câine (dog) is masculine, so un câine. Don't be fooled by the final -e: frate (brother) also ends in -e and is masculine."}},
+        {"id": "gr-01-l1-e05", "type": "listen", "skill": "nouns.gender",
+         "ro": "o mașină", "options": ["o mașină", "un mașină", "două mașini"], "answer": "o mașină",
+         "explain": {"he": "שמעתם o, כי mașină מסתיימת ב-‎-ă והיא נקבה. \"un mașină\" היא טעות נפוצה.", "en": "You heard o, because mașină ends in -ă and is feminine. \"un mașină\" is a common mistake."}},
+        {"id": "gr-01-l1-e06", "type": "choice", "skill": "nouns.gender",
+         "prompt": {"he": "איזו מילה היא בלשון נקבה?", "en": "Which noun is feminine?"},
+         "options": ["pix", "masă", "copac", "tren"], "answer": "masă",
+         "explain": {"he": "masă מסתיימת ב-‎-ă – סימן מובהק לנקבה: o masă. בעברית \"שולחן\" הוא זכר – המין ברומנית לא תמיד זהה לעברית!", "en": "masă ends in -ă – a clear feminine sign: o masă. In Hebrew \"table\" is masculine – Romanian gender doesn't always match Hebrew!"}},
+        {"id": "gr-01-l1-e07", "type": "cloze", "skill": "nouns.gender",
+         "ro": "Pe masă este ___ telefon.", "options": ["un", "o", "două"], "answer": "un",
+         "tr": {"he": "על השולחן יש טלפון.", "en": "There is a phone on the table."},
+         "explain": {"he": "telefon מסתיים בעיצור, ולכן הוא לא נקבה: un telefon. (הוא ניטרלי – ברבים două telefoane.)", "en": "telefon ends in a consonant, so it is not feminine: un telefon. (It is neuter – plural două telefoane.)"}},
+        {"id": "gr-01-l1-e08", "type": "choice", "skill": "nouns.gender",
+         "prompt": {"he": "מה המין של המילה?", "en": "What gender is this noun?"},
+         "ro": "tată",
+         "options": [{"he": "זכר", "en": "Masculine"}, {"he": "נקבה", "en": "Feminine"}, {"he": "ניטרלי", "en": "Neuter"}],
+         "answer": "Masculine",
+         "explain": {"he": "tată = אבא. למרות ה-‎-ă בסוף, המשמעות קובעת: אבא הוא גבר, ולכן un tată – זכר.", "en": "tată = father. Despite the final -ă, the meaning decides: a father is a man, so un tată – masculine."}},
+        {"id": "gr-01-l1-e09", "type": "choice", "skill": "nouns.gender",
+         "prompt": {"he": "מה נכון לגבי שמות עצם שמסתיימים ב-‎-ă?", "en": "What is true about nouns ending in -ă?"},
+         "options": [{"he": "בדרך כלל הם בלשון נקבה", "en": "They are usually feminine"}, {"he": "בדרך כלל הם בלשון זכר", "en": "They are usually masculine"}, {"he": "הם תמיד ניטרליים", "en": "They are always neuter"}],
+         "answer": "They are usually feminine",
+         "explain": {"he": "casă, masă, mașină – כולן נקבה. היוצא מן הכלל המפורסם הוא tată (אבא), שהוא זכר.", "en": "casă, masă, mașină are all feminine. The famous exception is tată (father), which is masculine."}},
+        {"id": "gr-01-l1-e10", "type": "cloze", "skill": "nouns.neuter",
+         "ro": "Pe masă sunt ___ pixuri.", "options": ["două", "doi", "un"], "answer": "două",
+         "tr": {"he": "על השולחן יש שני עטים.", "en": "There are two pens on the table."},
+         "explain": {"he": "pix הוא ניטרלי, וברבים הניטרלי מתנהג כמו נקבה: două pixuri. את doi אומרים רק לזכר: doi băieți.", "en": "pix is neuter, and in the plural neuter behaves like feminine: două pixuri. doi is only for masculine: doi băieți."}},
+        {"id": "gr-01-l1-e11", "type": "build", "skill": "nouns.gender",
+         "tr": {"he": "יש לי בית וכלב.", "en": "I have a house and a dog."},
+         "answer": "Am o casă și un câine.", "accept": ["Am un câine și o casă."], "distractors": ["două", "doi", "este"],
+         "explain": {"he": "casă – נקבה → o; câine – זכר → un. בעברית אין מילה ל-\"a\", אבל ברומנית חייבים un או o.", "en": "casă is feminine → o; câine is masculine → un. Hebrew has no word for \"a\", but Romanian needs un or o."}},
+        {"id": "gr-01-l1-e12", "type": "type", "skill": "nouns.gender",
+         "prompt": {"he": "כתבו ברומנית, עם un או o", "en": "Write in Romanian, with un or o"},
+         "tr": {"he": "ספר", "en": "a book"}, "answer": "o carte",
+         "explain": {"he": "carte מסתיימת ב-‎-e, אבל היא נקבה: o carte. מילים כאלה כדאי לשנן תמיד יחד עם o.", "en": "carte ends in -e but is feminine: o carte. Always memorise words like this together with o."}}
+      ]
+    },
+    {
+      "id": "gr-01-l2",
+      "title": {"he": "סיומות והניטרלי", "en": "Endings and the neuter"},
+      "exercises": [
+        {"id": "gr-01-l2-e01", "type": "match", "skill": "nouns.gender",
+         "pairs": [
+           {"ro": "o", "tr": {"he": "אחת (נקבה)", "en": "a / one (feminine)"}},
+           {"ro": "un", "tr": {"he": "אחד (זכר או ניטרלי)", "en": "a / one (masculine or neuter)"}},
+           {"ro": "doi", "tr": {"he": "שניים (זכר)", "en": "two (masculine)"}},
+           {"ro": "două", "tr": {"he": "שתיים (נקבה או ניטרלי)", "en": "two (feminine or neuter)"}}
+         ]},
+        {"id": "gr-01-l2-e02", "type": "choice", "skill": "nouns.gender",
+         "prompt": {"he": "איזו סיומת מסמנת בדרך כלל שם עצם בלשון נקבה?", "en": "Which ending usually marks a feminine noun?"},
+         "options": [{"he": "‎-ă (כמו casă)", "en": "-ă (like casă)"}, {"he": "עיצור (כמו tren)", "en": "a consonant (like tren)"}, {"he": "‎-u (כמו metrou)", "en": "-u (like metrou)"}],
+         "answer": "-ă (like casă)",
+         "explain": {"he": "נקבה ביחיד מסתיימת כמעט תמיד בתנועה, ובעיקר ב-‎-ă: o casă, o mașină. עיצור או ‎-u מאפיינים זכר וניטרלי: un tren, un metrou.", "en": "Feminine singular nouns almost always end in a vowel, mostly -ă: o casă, o mașină. A consonant or -u is typical of masculine and neuter: un tren, un metrou."}},
+        {"id": "gr-01-l2-e03", "type": "cloze", "skill": "nouns.gender",
+         "ro": "Avem ___ mașină.", "options": ["o", "un", "doi"], "answer": "o",
+         "tr": {"he": "יש לנו מכונית.", "en": "We have a car."},
+         "explain": {"he": "mașină מסתיימת ב-‎-ă – נקבה, ולכן o mașină. הפועל (avem) לא משנה את המין של שם העצם.", "en": "mașină ends in -ă – feminine, so o mașină. The verb (avem) doesn't change the noun's gender."}},
+        {"id": "gr-01-l2-e04", "type": "choice", "skill": "nouns.neuter",
+         "prompt": {"he": "איזו מילה היא ניטרלית?", "en": "Which noun is neuter?"},
+         "options": ["scaun", "masă", "câine", "fată"], "answer": "scaun",
+         "explain": {"he": "un scaun – două scaune: un ביחיד ו-două ברבים = ניטרלי. masă ו-fată הן נקבה, ו-câine זכר (doi câini).", "en": "un scaun – două scaune: un in the singular, două in the plural = neuter. masă and fată are feminine; câine is masculine (doi câini)."}},
+        {"id": "gr-01-l2-e05", "type": "choice", "skill": "nouns.neuter",
+         "prompt": {"he": "בעברית: שולחן (זכר) – שולחנות (סיומת של נקבה). איזה מין ברומנית מתנהג כך – כמו זכר ביחיד וכמו נקבה ברבים?", "en": "In Hebrew: shulchan (masculine) – shulchanot (feminine ending). Which Romanian gender behaves like this – masculine in the singular, feminine in the plural?"},
+         "options": [{"he": "זכר", "en": "Masculine"}, {"he": "נקבה", "en": "Feminine"}, {"he": "ניטרלי", "en": "Neuter"}],
+         "answer": "Neuter",
+         "explain": {"he": "הניטרלי: un tren (כמו זכר) – două trenuri (כמו נקבה). זה בדיוק \"שולחן–שולחנות\" של הרומנית.", "en": "Neuter: un tren (like masculine) – două trenuri (like feminine). It is the Romanian version of shulchan–shulchanot."}},
+        {"id": "gr-01-l2-e06", "type": "cloze", "skill": "nouns.neuter",
+         "ro": "Aici sunt ___ scaune.", "options": ["două", "doi", "un"], "answer": "două",
+         "tr": {"he": "כאן יש שני כיסאות.", "en": "Here are two chairs."},
+         "explain": {"he": "scaun הוא ניטרלי, וברבים הוא לוקח două, כמו נקבה: două scaune. doi מתאים רק לזכר.", "en": "scaun is neuter, so in the plural it takes două, like feminine: două scaune. doi is only for masculine."}},
+        {"id": "gr-01-l2-e07", "type": "choice", "skill": "nouns.gender",
+         "prompt": {"he": "מה המין של המילה?", "en": "What gender is this noun?"},
+         "ro": "frate",
+         "options": [{"he": "זכר", "en": "Masculine"}, {"he": "נקבה", "en": "Feminine"}, {"he": "ניטרלי", "en": "Neuter"}],
+         "answer": "Masculine",
+         "explain": {"he": "frate = אח, כלומר גבר, ולכן זכר: un frate. הסיומת ‎-e לא מספיקה כדי לדעת – carte (ספר) היא נקבה.", "en": "frate = brother, a man, so masculine: un frate. The ending -e alone doesn't tell you – carte (book) is feminine."}},
+        {"id": "gr-01-l2-e08", "type": "listen", "skill": "nouns.neuter",
+         "ro": "două trenuri", "options": ["două trenuri", "doi trenuri", "un tren"], "answer": "două trenuri",
+         "explain": {"he": "tren הוא ניטרלי: un tren – două trenuri. \"doi trenuri\" שגוי, כי doi הוא רק לזכר.", "en": "tren is neuter: un tren – două trenuri. \"doi trenuri\" is wrong, because doi is only for masculine."}},
+        {"id": "gr-01-l2-e09", "type": "cloze", "skill": "nouns.neuter",
+         "ro": "Ei au ___ apartament.", "options": ["un", "o", "două"], "answer": "un",
+         "tr": {"he": "יש להם דירה.", "en": "They have an apartment."},
+         "explain": {"he": "apartament מסתיים בעיצור – ניטרלי: un apartament, două apartamente. בעברית \"דירה\" היא נקבה, ברומנית לא!", "en": "apartament ends in a consonant – neuter: un apartament, două apartamente. Hebrew \"dira\" is feminine, but not in Romanian!"}},
+        {"id": "gr-01-l2-e10", "type": "build", "skill": "nouns.gender",
+         "tr": {"he": "יש לנו טלפון ומכונית.", "en": "We have a phone and a car."},
+         "answer": "Avem un telefon și o mașină.", "accept": ["Avem o mașină și un telefon."], "distractors": ["doi", "două", "este"],
+         "explain": {"he": "telefon (עיצור בסוף) → un; mașină (‎-ă בסוף) → o. מספרים כמו doi/două לא מתאימים כאן, כי יש רק אחד מכל דבר.", "en": "telefon (ends in a consonant) → un; mașină (ends in -ă) → o. doi/două don't fit: there is only one of each."}},
+        {"id": "gr-01-l2-e11", "type": "type", "skill": "nouns.neuter",
+         "prompt": {"he": "כתבו ברומנית, עם un או o", "en": "Write in Romanian, with un or o"},
+         "tr": {"he": "כיסא", "en": "a chair"}, "answer": "un scaun",
+         "explain": {"he": "scaun הוא ניטרלי, וביחיד ניטרלי לוקח un – בדיוק כמו זכר: un scaun.", "en": "scaun is neuter, and in the singular neuter takes un – just like masculine: un scaun."}},
+        {"id": "gr-01-l2-e12", "type": "type", "skill": "nouns.neuter",
+         "prompt": {"he": "השלימו את המספר 2 במילים", "en": "Fill in the number 2 as a word"},
+         "ro": "Pe masă sunt ___ pahare.", "tr": {"he": "על השולחן יש שתי כוסות.", "en": "There are two glasses on the table."},
+         "answer": "două",
+         "explain": {"he": "pahar הוא ניטרלי: un pahar – două pahare. ברבים הניטרלי לוקח două, כמו נקבה.", "en": "pahar is neuter: un pahar – două pahare. In the plural neuter takes două, like feminine."}}
+      ]
+    },
+    {
+      "id": "gr-01-l3",
+      "title": {"he": "הוא והיא: אנשים ומקצועות", "en": "He and she: people and jobs"},
+      "exercises": [
+        {"id": "gr-01-l3-e01", "type": "match", "skill": "nouns.gender-pairs",
+         "pairs": [
+           {"ro": "frate", "tr": {"he": "אח", "en": "brother"}},
+           {"ro": "soră", "tr": {"he": "אחות", "en": "sister"}},
+           {"ro": "fiu", "tr": {"he": "בן", "en": "son"}},
+           {"ro": "fiică", "tr": {"he": "בת", "en": "daughter"}},
+           {"ro": "mătușă", "tr": {"he": "דודה", "en": "aunt"}}
+         ]},
+        {"id": "gr-01-l3-e02", "type": "choice", "skill": "nouns.feminine-forms",
+         "prompt": {"he": "מה צורת הנקבה?", "en": "What is the feminine form?"},
+         "ro": "profesor", "options": ["profesoară", "profesoriță", "profesoră"], "answer": "profesoară",
+         "explain": {"he": "profesor → profesoară: מוסיפים ‎-ă, וה-o האחרונה הופכת ל-oa. את הצורה הזאת פשוט כדאי לשנן.", "en": "profesor → profesoară: add -ă, and the last o becomes oa. This one is worth memorising."}},
+        {"id": "gr-01-l3-e03", "type": "choice", "skill": "nouns.feminine-forms",
+         "prompt": {"he": "מה צורת הנקבה?", "en": "What is the feminine form?"},
+         "ro": "coleg", "options": ["colegă", "colegiță", "colegoaică"], "answer": "colegă",
+         "explain": {"he": "הדרך הנפוצה ביותר: מוסיפים ‎-ă. coleg → colegă, student → studentă, prieten → prietenă – כמו בעברית סטודנט → סטודנטית.", "en": "The most common way: add -ă. coleg → colegă, student → studentă, prieten → prietenă – like Hebrew student → studentit."}},
+        {"id": "gr-01-l3-e04", "type": "cloze", "skill": "nouns.feminine-forms",
+         "ro": "Ea este ___ la universitate.", "options": ["studentă", "student", "studente"], "answer": "studentă",
+         "tr": {"he": "היא סטודנטית באוניברסיטה.", "en": "She is a student at the university."},
+         "explain": {"he": "ea (היא) → צורת נקבה ביחיד: studentă. studente היא צורת רבים. שימו לב: אחרי este + מקצוע אין un/o.", "en": "ea (she) → feminine singular: studentă. studente is plural. Note: after este + a job there is no un/o."}},
+        {"id": "gr-01-l3-e05", "type": "cloze", "skill": "nouns.feminine-forms",
+         "ro": "Mama mea este ___.", "options": ["vânzătoare", "vânzător", "vânzătoră"], "answer": "vânzătoare",
+         "tr": {"he": "אמא שלי מוכרת בחנות.", "en": "My mother is a shop assistant."},
+         "explain": {"he": "מקצועות שמסתיימים ב-‎-tor בזכר מקבלים ‎-toare בנקבה: vânzător → vânzătoare, scriitor → scriitoare.", "en": "Jobs ending in -tor in the masculine take -toare in the feminine: vânzător → vânzătoare, scriitor → scriitoare."}},
+        {"id": "gr-01-l3-e06", "type": "choice", "skill": "nouns.feminine-forms",
+         "prompt": {"he": "מה צורת הנקבה?", "en": "What is the feminine form?"},
+         "ro": "român", "options": ["româncă", "românoaică", "româniță"], "answer": "româncă",
+         "explain": {"he": "לאומים שמסתיימים ב-‎-an או ב-‎-ân מוסיפים ‎-că: român → româncă, american → americancă, italian → italiancă.", "en": "Nationalities ending in -an or -ân add -că: român → româncă, american → americancă, italian → italiancă."}},
+        {"id": "gr-01-l3-e07", "type": "choice", "skill": "nouns.gender-pairs",
+         "prompt": {"he": "מה המקבילה הנקבית של המילה?", "en": "What is the female counterpart of this word?"},
+         "ro": "băiat", "options": ["fată", "băiată", "femeie"], "answer": "fată",
+         "explain": {"he": "băiat (ילד, נער) ו-fată (ילדה, נערה) הן מילים שונות לגמרי – אין \"băiată\". femeie (אישה) היא הזוג של bărbat (גבר).", "en": "băiat (boy) and fată (girl) are completely different words – there is no \"băiată\". femeie (woman) pairs with bărbat (man)."}},
+        {"id": "gr-01-l3-e08", "type": "cloze", "skill": "nouns.gender-pairs",
+         "ro": "Am un frate și o ___.", "options": ["soră", "frată", "fratră"], "answer": "soră",
+         "tr": {"he": "יש לי אח ואחות.", "en": "I have a brother and a sister."},
+         "explain": {"he": "אחות היא מילה אחרת לגמרי: frate (אח) – soră (אחות). אי אפשר ליצור אותה מ-frate בעזרת סיומת.", "en": "Sister is a different word altogether: frate (brother) – soră (sister). You can't make it from frate with an ending."}},
+        {"id": "gr-01-l3-e09", "type": "listen", "skill": "nouns.feminine-forms",
+         "ro": "o prietenă",
+         "options": [{"he": "חברה", "en": "a (female) friend"}, {"he": "חבר", "en": "a (male) friend"}, {"he": "שכנה", "en": "a (female) neighbour"}],
+         "answer": "a (female) friend",
+         "explain": {"he": "o + הסיומת ‎-ă = נקבה: prieten (חבר) → prietenă (חברה). שכנה היא vecină.", "en": "o + the ending -ă = feminine: prieten (friend, m.) → prietenă (friend, f.). A female neighbour is vecină."}},
+        {"id": "gr-01-l3-e10", "type": "build", "skill": "nouns.feminine-forms",
+         "tr": {"he": "היא מורה לרומנית.", "en": "She is a Romanian teacher."},
+         "answer": "Ea este profesoară de română.", "distractors": ["profesor", "sunt", "doi"],
+         "explain": {"he": "ea → profesoară (נקבה). אחרי este + מקצוע לא שמים un/o, ו-\"de română\" = לרומנית.", "en": "ea → profesoară (feminine). After este + a job there is no un/o, and \"de română\" = of Romanian."}},
+        {"id": "gr-01-l3-e11", "type": "type", "skill": "nouns.feminine-forms",
+         "prompt": {"he": "כתבו את צורת הנקבה", "en": "Write the feminine form"},
+         "ro": "un vecin → o ___", "tr": {"he": "שכן → שכנה", "en": "a (male) neighbour → a (female) neighbour"},
+         "answer": "vecină",
+         "explain": {"he": "הכלל הבסיסי: מוסיפים ‎-ă לצורת הזכר – vecin → vecină, כמו prieten → prietenă.", "en": "The basic rule: add -ă to the masculine – vecin → vecină, like prieten → prietenă."}},
+        {"id": "gr-01-l3-e12", "type": "speak", "skill": "nouns.feminine-forms",
+         "ro": "Ce profesie aveți?",
+         "tr": {"he": "מה המקצוע שלך? (בפנייה מנומסת)", "en": "What is your profession? (formal)"},
+         "model": "Sunt profesoară. Soțul meu este inginer.",
+         "modelTr": {"he": "אני מורה. בעלי מהנדס.", "en": "I am a teacher. My husband is an engineer."},
+         "keywords": [["sunt", "lucrez"]],
+         "hint": {"he": "התחילו ב-Sunt… והתאימו את המקצוע למין שלכם", "en": "Start with Sunt… and match the job to your gender"},
+         "explain": {"he": "גבר עונה Sunt profesor, אישה – Sunt profesoară. אחרי sunt + מקצוע לא אומרים un/o.", "en": "A man answers Sunt profesor, a woman Sunt profesoară. After sunt + a job, don't say un/o."}}
+      ]
+    }
+  ]
+}

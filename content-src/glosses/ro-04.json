@@ -1,0 +1,2291 @@
+{
+ "unit": "ro-04",
+ "lessons": {
+  "ro-04-l1": {
+   "words": [
+    {
+     "ro": "stat",
+     "he": "מדינה",
+     "en": "state"
+    },
+    {
+     "ro": "lege",
+     "he": "חוק",
+     "en": "law"
+    },
+    {
+     "ro": "cetățean",
+     "he": "אזרח",
+     "en": "citizen"
+    },
+    {
+     "ro": "drept",
+     "he": "זכות",
+     "en": "right"
+    },
+    {
+     "ro": "îndatorire",
+     "he": "חובה",
+     "en": "duty"
+    },
+    {
+     "ro": "președinte",
+     "he": "נשיא",
+     "en": "president"
+    },
+    {
+     "ro": "republică",
+     "he": "רפובליקה",
+     "en": "republic"
+    },
+    {
+     "ro": "Parlamentul",
+     "he": "הפרלמנט",
+     "en": "Parliament"
+    },
+    {
+     "ro": "Guvernul",
+     "he": "הממשלה",
+     "en": "the Government"
+    },
+    {
+     "ro": "ales",
+     "he": "נבחר",
+     "en": "elected"
+    },
+    {
+     "ro": "votează",
+     "he": "מצביעים",
+     "en": "vote"
+    },
+    {
+     "ro": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "ro-04-l2": {
+   "words": [
+    {
+     "ro": "alegeri",
+     "he": "בחירות",
+     "en": "elections"
+    },
+    {
+     "ro": "dreptul la vot",
+     "he": "זכות ההצבעה",
+     "en": "the right to vote"
+    },
+    {
+     "ro": "libertatea de exprimare",
+     "he": "חופש הביטוי",
+     "en": "freedom of expression"
+    },
+    {
+     "ro": "egalitatea în fața legii",
+     "he": "שוויון בפני החוק",
+     "en": "equality before the law"
+    },
+    {
+     "ro": "fidelitatea față de țară",
+     "he": "נאמנות למדינה",
+     "en": "loyalty to the country"
+    },
+    {
+     "ro": "respectarea legilor",
+     "he": "כיבוד החוקים",
+     "en": "respecting the laws"
+    },
+    {
+     "ro": "egali",
+     "he": "שווים",
+     "en": "equal"
+    },
+    {
+     "ro": "condus de",
+     "he": "מובל על ידי",
+     "en": "led by"
+    },
+    {
+     "ro": "trebuie să",
+     "he": "חייב ל־",
+     "en": "must"
+    },
+    {
+     "ro": "fundamentală",
+     "he": "יסודי",
+     "en": "fundamental"
+    }
+   ],
+   "guide": [
+    2,
+    0
+   ]
+  },
+  "ro-04-l3": {
+   "words": [
+    {
+     "ro": "județe",
+     "he": "מחוזות",
+     "en": "counties"
+    },
+    {
+     "ro": "municipiul",
+     "he": "העיר (במעמד של מחוז)",
+     "en": "the municipality"
+    },
+    {
+     "ro": "articolul",
+     "he": "הסעיף",
+     "en": "the article"
+    },
+    {
+     "ro": "suveran",
+     "he": "ריבוני",
+     "en": "sovereign"
+    },
+    {
+     "ro": "independent",
+     "he": "עצמאי",
+     "en": "independent"
+    },
+    {
+     "ro": "unitar",
+     "he": "אחדותי",
+     "en": "unitary"
+    },
+    {
+     "ro": "indivizibil",
+     "he": "בלתי ניתן לחלוקה",
+     "en": "indivisible"
+    },
+    {
+     "ro": "de cel mult două ori",
+     "he": "לכל היותר פעמיים",
+     "en": "at most twice"
+    },
+    {
+     "ro": "Senat",
+     "he": "סנאט",
+     "en": "Senate"
+    },
+    {
+     "ro": "Camera Deputaților",
+     "he": "בית הנבחרים",
+     "en": "the Chamber of Deputies"
+    },
+    {
+     "ro": "stat de drept",
+     "he": "מדינת חוק",
+     "en": "state governed by the rule of law"
+    },
+    {
+     "ro": "vârstă",
+     "he": "גיל",
+     "en": "age"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "președinte",
+   "he": "נשיא",
+   "en": "President",
+   "tokens": [
+    {
+     "w": "președinte",
+     "he": "נשיא",
+     "en": "president",
+     "base": "președinte",
+     "dict": [
+      "președinte (noun): president (head of state of a republic); president (primary leader of a corporation)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "România este monarhie sau republică?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "monarhie",
+     "he": "מונרכיה",
+     "en": "monarchy",
+     "base": "monarhie",
+     "dict": [
+      "monarhie (noun): monarchy"
+     ]
+    },
+    {
+     "w": "sau",
+     "he": "או",
+     "en": "or",
+     "base": "sau",
+     "dict": [
+      "sau (conj): or",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "או"
+    },
+    {
+     "w": "republică",
+     "he": "רפובליקה",
+     "en": "republic",
+     "base": "republică",
+     "dict": [
+      "republică (noun): republic",
+      "republica (verb) [form-of]: to republish",
+      "републикэ (noun) [romanization]: Cyrillic spelling of republică."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Parlamentul are două camere.",
+   "he": "לפרלמנט יש שני בתים.",
+   "en": "Parliament has two chambers.",
+   "tokens": [
+    {
+     "w": "Parlamentul",
+     "he": "הפרלמנט",
+     "en": "Parliament",
+     "base": "parlament",
+     "dict": [
+      "parlament (noun) [accusative definite nominative singular]: parliament (elected political institution)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "camere",
+     "he": "בתים (בפרלמנט)",
+     "en": "chambers",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Din ce este format Parlamentul?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Din",
+     "he": "מ־",
+     "en": "of / from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "format",
+     "he": "מורכב",
+     "en": "made up",
+     "base": "a forma",
+     "dict": [
+      "format (noun): format; template",
+      "forma (verb) [form-of participle past]: to form; to create; to make; to form; to make up"
+     ]
+    },
+    {
+     "w": "Parlamentul",
+     "he": "הפרלמנט",
+     "en": "Parliament",
+     "base": "parlament",
+     "dict": [
+      "parlament (noun) [accusative definite nominative singular]: parliament (elected political institution)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מורכב",
+     "en": "is made up (of)"
+    }
+   ]
+  },
+  {
+   "ro": "Cine conduce Guvernul?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Cine",
+     "he": "מי",
+     "en": "who",
+     "base": "cine",
+     "dict": [
+      "cine (pron): who",
+      "cină (noun) [feminine form-of plural]: dinner, supper (evening meal)",
+      "cine seamănă vânt culege furtună (proverb) [canonical]: sow the wind, reap the whirlwind"
+     ],
+     "teacher": "מי?"
+    },
+    {
+     "w": "conduce",
+     "he": "מוביל / מנהיג",
+     "en": "leads",
+     "base": "a conduce",
+     "dict": [
+      "conduce (verb): to rule, lead (be a leader); to drive a vehicle; to lead (accompany for guidance)"
+     ]
+    },
+    {
+     "w": "Guvernul",
+     "he": "הממשלה",
+     "en": "the Government",
+     "base": "guvern",
+     "dict": [
+      "guvern (noun) [accusative definite nominative singular]: government"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe câți ani este ales președintele?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "ל־ (לתקופה של)",
+     "en": "for (a period)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "câți",
+     "he": "כמה",
+     "en": "how many",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [masculine plural]: how much",
+      "cât (det) [masculine plural]: how much",
+      "cât (adj) [form-of masculine plural]: how much"
+     ],
+     "teacher": "כמה? (זכר רבים)"
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ales",
+     "he": "נבחר",
+     "en": "elected",
+     "base": "a alege",
+     "dict": [
+      "ales (adj): chosen",
+      "alege (verb) [form-of participle past]: to choose, to select; to elect"
+     ]
+    },
+    {
+     "w": "președintele",
+     "he": "הנשיא",
+     "en": "the president",
+     "base": "președinte",
+     "dict": [
+      "președinte (noun) [accusative definite nominative singular]: president (head of state of a republic); president (primary leader of a corporation)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "נבחר",
+     "en": "is elected"
+    }
+   ]
+  },
+  {
+   "ro": "Cetățenii votează de la 18 ani.",
+   "he": "האזרחים מצביעים מגיל 18.",
+   "en": "Citizens vote from age 18.",
+   "tokens": [
+    {
+     "w": "Cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    },
+    {
+     "w": "votează",
+     "he": "מצביעים",
+     "en": "vote",
+     "base": "a vota",
+     "dict": [
+      "vota (verb) [present singular third-person]: to vote"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "(de la = מ־)",
+     "en": "(de la = from)",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "18",
+     "he": "18",
+     "en": "18",
+     "base": "18"
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "מגיל 18",
+     "en": "from age 18"
+    }
+   ]
+  },
+  {
+   "ro": "Când a fost adoptată Constituția României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "הייתה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "adoptată",
+     "he": "אומצה / התקבלה",
+     "en": "adopted",
+     "base": "a adopta",
+     "dict": [
+      "adoptat (adj) [feminine singular]: adopted"
+     ]
+    },
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "התקבלה",
+     "en": "was adopted"
+    }
+   ]
+  },
+  {
+   "ro": "Președintele este ales prin vot direct.",
+   "he": "הנשיא נבחר בהצבעה ישירה.",
+   "en": "The president is elected by direct vote.",
+   "tokens": [
+    {
+     "w": "Președintele",
+     "he": "הנשיא",
+     "en": "the president",
+     "base": "președinte",
+     "dict": [
+      "președinte (noun) [accusative definite nominative singular]: president (head of state of a republic); president (primary leader of a corporation)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ales",
+     "he": "נבחר",
+     "en": "elected",
+     "base": "a alege",
+     "dict": [
+      "ales (adj): chosen",
+      "alege (verb) [form-of participle past]: to choose, to select; to elect"
+     ]
+    },
+    {
+     "w": "prin",
+     "he": "באמצעות / ב־",
+     "en": "by / through",
+     "base": "prin",
+     "dict": [
+      "prin (prep): through; by, by means of",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything.",
+      "îi trece prin cap (verb) [canonical]: to cross someone's mind"
+     ]
+    },
+    {
+     "w": "vot",
+     "he": "הצבעה",
+     "en": "vote",
+     "base": "vot",
+     "dict": [
+      "vot (noun): vote",
+      "buletin de vot (noun) [plural]: ballot paper",
+      "sistem de vot (noun) [plural]: voting system"
+     ]
+    },
+    {
+     "w": "direct",
+     "he": "ישירה",
+     "en": "direct",
+     "base": "direct",
+     "dict": [
+      "direct (adj): direct; head-on",
+      "direct (adv): directly; straight"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נבחר",
+     "en": "is elected"
+    }
+   ]
+  },
+  {
+   "ro": "Cine este președintele României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Cine",
+     "he": "מי",
+     "en": "who",
+     "base": "cine",
+     "dict": [
+      "cine (pron): who",
+      "cină (noun) [feminine form-of plural]: dinner, supper (evening meal)",
+      "cine seamănă vânt culege furtună (proverb) [canonical]: sow the wind, reap the whirlwind"
+     ],
+     "teacher": "מי?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "președintele",
+     "he": "הנשיא",
+     "en": "the president",
+     "base": "președinte",
+     "dict": [
+      "președinte (noun) [accusative definite nominative singular]: president (head of state of a republic); president (primary leader of a corporation)"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "alegeri",
+   "he": "בחירות",
+   "en": "Elections",
+   "tokens": [
+    {
+     "w": "alegeri",
+     "he": "בחירות",
+     "en": "elections",
+     "base": "alegere",
+     "dict": [
+      "alegere (noun) [plural]: choice; choosing, selection (the act of choosing); election (process of choosing a leader by voting)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "România este o republică.",
+   "he": "רומניה היא רפובליקה.",
+   "en": "Romania is a republic.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "republică",
+     "he": "רפובליקה",
+     "en": "republic",
+     "base": "republică",
+     "dict": [
+      "republică (noun): republic",
+      "republica (verb) [form-of]: to republish",
+      "републикэ (noun) [romanization]: Cyrillic spelling of republică."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Președintele este ales pe cinci ani.",
+   "he": "הנשיא נבחר לחמש שנים.",
+   "en": "The president is elected for five years.",
+   "tokens": [
+    {
+     "w": "Președintele",
+     "he": "הנשיא",
+     "en": "the president",
+     "base": "președinte",
+     "dict": [
+      "președinte (noun) [accusative definite nominative singular]: president (head of state of a republic); president (primary leader of a corporation)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ales",
+     "he": "נבחר",
+     "en": "elected",
+     "base": "a alege",
+     "dict": [
+      "ales (adj): chosen",
+      "alege (verb) [form-of participle past]: to choose, to select; to elect"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ל־ (לתקופה של)",
+     "en": "for (a period)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נבחר",
+     "en": "is elected"
+    }
+   ]
+  },
+  {
+   "ro": "Toți cetățenii sunt egali în fața legii.",
+   "he": "כל האזרחים שווים בפני החוק.",
+   "en": "All citizens are equal before the law.",
+   "tokens": [
+    {
+     "w": "Toți",
+     "he": "כל",
+     "en": "all",
+     "base": "tot",
+     "dict": [
+      "tot (det) [masculine plural]: all, the whole; all, every; every",
+      "tot (pron) [accusative masculine nominative plural]: everything; everyone",
+      "tot (noun) [plural]: a totality, whole; everything (the crucial part, the crux); alternative form of tăut (“Slovak”)"
+     ]
+    },
+    {
+     "w": "cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "egali",
+     "he": "שווים",
+     "en": "equal",
+     "base": "egal",
+     "dict": [
+      "egal (adj) [masculine plural]: equal, even",
+      "egal (noun) [plural]: an equal, a match"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fața",
+     "he": "הפנים",
+     "en": "the face",
+     "base": "față",
+     "dict": [
+      "față (noun) [accusative definite nominative singular]: face; visage; aspect",
+      "fața (name): a village in Albac, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "legii",
+     "he": "של החוק",
+     "en": "of the law",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [dative definite genitive singular]: law; religion, belief (in God or a divinity), credence",
+      "legii (name): a village in Geaca, Cluj County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 6,
+     "he": "בפני החוק",
+     "en": "before the law"
+    }
+   ]
+  },
+  {
+   "ro": "Guvernul este condus de prim-ministru.",
+   "he": "את הממשלה מוביל ראש הממשלה.",
+   "en": "The Government is led by the prime minister.",
+   "tokens": [
+    {
+     "w": "Guvernul",
+     "he": "הממשלה",
+     "en": "the Government",
+     "base": "guvern",
+     "dict": [
+      "guvern (noun) [accusative definite nominative singular]: government"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "condus",
+     "he": "מובלת",
+     "en": "led",
+     "base": "a conduce",
+     "dict": [
+      "conduce (verb) [participle past]: to rule, lead (be a leader); to drive a vehicle; to lead (accompany for guidance)",
+      "condus (adj): taken, guided"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "על ידי",
+     "en": "by",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "prim-ministru",
+     "he": "ראש הממשלה",
+     "en": "prime minister",
+     "base": "prim-ministru",
+     "dict": [
+      "prim-ministru (noun): prime minister"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "מובלת",
+     "en": "is led"
+    }
+   ]
+  },
+  {
+   "ro": "Cetățenii au dreptul la vot de la 18 ani.",
+   "he": "לאזרחים יש זכות הצבעה מגיל 18.",
+   "en": "Citizens have the right to vote from age 18.",
+   "tokens": [
+    {
+     "w": "Cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "יש להם",
+     "en": "have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "dreptul",
+     "he": "הזכות",
+     "en": "the right",
+     "base": "drept",
+     "dict": [
+      "drept (adj) [definite error-unrecognized-form masculine neuter singular]: right (referring to the direction or side); right, just, moral; straight",
+      "drept (noun) [accusative definite nominative singular]: right; justice",
+      "dreptul (name): a river in Hunedoara, Romania, tributary to the Văratec"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "vot",
+     "he": "הצבעה",
+     "en": "vote",
+     "base": "vot",
+     "dict": [
+      "vot (noun): vote",
+      "buletin de vot (noun) [plural]: ballot paper",
+      "sistem de vot (noun) [plural]: voting system"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "(de la = מ־)",
+     "en": "(de la = from)",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "18",
+     "he": "18",
+     "en": "18",
+     "base": "18"
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "זכות ההצבעה",
+     "en": "the right to vote"
+    },
+    {
+     "from": 5,
+     "to": 8,
+     "he": "מגיל 18",
+     "en": "from age 18"
+    }
+   ]
+  },
+  {
+   "ro": "Ce este Constituția?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cetățenii trebuie să respecte legile.",
+   "he": "האזרחים חייבים לכבד את החוקים.",
+   "en": "Citizens must respect the laws.",
+   "tokens": [
+    {
+     "w": "Cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    },
+    {
+     "w": "trebuie",
+     "he": "חייבים",
+     "en": "must",
+     "base": "a trebui",
+     "dict": [
+      "trebui (verb) [present singular third-person]: to be necessary, to need to, to have to; to need, to be in need of"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "respecte",
+     "he": "לכבד",
+     "en": "respect",
+     "base": "a respecta",
+     "dict": [
+      "respecta (verb) [subjunctive third-person]: to respect (hold in esteem); to respect (abide by)"
+     ]
+    },
+    {
+     "w": "legile",
+     "he": "החוקים",
+     "en": "the laws",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [accusative definite nominative plural]: law; religion, belief (in God or a divinity), credence"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Constituția este legea fundamentală.",
+   "he": "החוקה היא החוק היסודי.",
+   "en": "The Constitution is the fundamental law.",
+   "tokens": [
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "legea",
+     "he": "החוק",
+     "en": "the law",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [accusative definite nominative singular]: law; religion, belief (in God or a divinity), credence"
+     ]
+    },
+    {
+     "w": "fundamentală",
+     "he": "היסודי",
+     "en": "fundamental",
+     "base": "fundamental",
+     "dict": [
+      "fundamental (adj) [feminine singular]: fundamental"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Câte județe are România?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Câte",
+     "he": "כמה",
+     "en": "how many",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [feminine neuter plural]: how much",
+      "cât (det) [feminine neuter plural]: how much",
+      "cât (adj) [feminine form-of plural]: how much",
+      "câte (adv): in groups of, in series of (used to indicate a collective or distributive numeral, and often used with a number)"
+     ],
+     "teacher": "כמה? (נקבה רבות)"
+    },
+    {
+     "w": "județe",
+     "he": "מחוזות",
+     "en": "counties",
+     "base": "județ",
+     "dict": [
+      "județ (noun) [plural]: county (administrative division in Romania); jurisdiction"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce spune articolul 1 din Constituție?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "spune",
+     "he": "אומר",
+     "en": "says",
+     "base": "a spune",
+     "dict": [
+      "spune (verb): to say; to tell",
+      "spune lucrurilor pe nume (verb) [canonical]: to tell it like it is"
+     ]
+    },
+    {
+     "w": "articolul",
+     "he": "הסעיף",
+     "en": "the article",
+     "base": "articol",
+     "dict": [
+      "articol (noun) [accusative definite nominative singular]: article (story, report, or opinion piece); article"
+     ]
+    },
+    {
+     "w": "1",
+     "he": "1",
+     "en": "1",
+     "base": "1"
+    },
+    {
+     "w": "din",
+     "he": "מ־ / ב־",
+     "en": "of / in",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Constituție",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun): constitution"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De câte ori poate fi ales președintele?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "(de câte ori = כמה פעמים)",
+     "en": "(de câte ori = how many times)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "câte",
+     "he": "כמה",
+     "en": "how many",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [feminine neuter plural]: how much",
+      "cât (det) [feminine neuter plural]: how much",
+      "cât (adj) [feminine form-of plural]: how much",
+      "câte (adv): in groups of, in series of (used to indicate a collective or distributive numeral, and often used with a number)"
+     ],
+     "teacher": "כמה? (נקבה רבות)"
+    },
+    {
+     "w": "ori",
+     "he": "פעמים",
+     "en": "times",
+     "base": "oară",
+     "dict": [
+      "ori (conj): or; either; while, whereas, on the other hand, on the contrary",
+      "oară (noun) [form-of plural]: a time, instance; poultry"
+     ]
+    },
+    {
+     "w": "poate",
+     "he": "יכול",
+     "en": "can",
+     "base": "a putea",
+     "dict": [
+      "putea (verb) [present singular third-person]: to be able to; can, could, may; to be possible, to be conceivable, to be a possibility",
+      "poate (adv): maybe, possibly"
+     ],
+     "teacher": "אולי"
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    },
+    {
+     "w": "ales",
+     "he": "נבחר",
+     "en": "elected",
+     "base": "a alege",
+     "dict": [
+      "ales (adj): chosen",
+      "alege (verb) [form-of participle past]: to choose, to select; to elect"
+     ]
+    },
+    {
+     "w": "președintele",
+     "he": "הנשיא",
+     "en": "the president",
+     "base": "președinte",
+     "dict": [
+      "președinte (noun) [accusative definite nominative singular]: president (head of state of a republic); president (primary leader of a corporation)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "כמה פעמים",
+     "en": "how many times"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "יכול להיבחר",
+     "en": "can be elected"
+    }
+   ]
+  },
+  {
+   "ro": "Parlamentul este format din Senat și Camera Deputaților.",
+   "he": "הפרלמנט מורכב מהסנאט ומבית הנבחרים.",
+   "en": "Parliament is made up of the Senate and the Chamber of Deputies.",
+   "tokens": [
+    {
+     "w": "Parlamentul",
+     "he": "הפרלמנט",
+     "en": "Parliament",
+     "base": "parlament",
+     "dict": [
+      "parlament (noun) [accusative definite nominative singular]: parliament (elected political institution)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "format",
+     "he": "מורכב",
+     "en": "made up",
+     "base": "a forma",
+     "dict": [
+      "format (noun): format; template",
+      "forma (verb) [form-of participle past]: to form; to create; to make; to form; to make up"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "of",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Senat",
+     "he": "הסנאט",
+     "en": "the Senate",
+     "base": "senat",
+     "dict": [
+      "senat (noun): senate; senate-house"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "Camera",
+     "he": "הבית / הלשכה",
+     "en": "the Chamber",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [accusative definite feminine form-of nominative singular]: room; chamber; camera (device for taking still or moving pictures)"
+     ]
+    },
+    {
+     "w": "Deputaților",
+     "he": "של הצירים",
+     "en": "of Deputies",
+     "base": "deputat",
+     "dict": [
+      "deputat (noun) [dative definite genitive plural]: deputy; Member of Parliament; congressman"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "מורכב מ־",
+     "en": "is made up of"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "בית הנבחרים",
+     "en": "the Chamber of Deputies"
+    }
+   ]
+  },
+  {
+   "ro": "Fiecare cetățean trebuie să respecte Constituția.",
+   "he": "כל אזרח חייב לכבד את החוקה.",
+   "en": "Every citizen must respect the Constitution.",
+   "tokens": [
+    {
+     "w": "Fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "cetățean",
+     "he": "אזרח",
+     "en": "citizen",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun): citizen",
+      "cetățeancă (noun) [masculine]: citizen",
+      "cetățeană (noun) [masculine]: citizen"
+     ]
+    },
+    {
+     "w": "trebuie",
+     "he": "חייב",
+     "en": "must",
+     "base": "a trebui",
+     "dict": [
+      "trebui (verb) [present singular third-person]: to be necessary, to need to, to have to; to need, to be in need of"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "respecte",
+     "he": "לכבד",
+     "en": "respect",
+     "base": "a respecta",
+     "dict": [
+      "respecta (verb) [subjunctive third-person]: to respect (hold in esteem); to respect (abide by)"
+     ]
+    },
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "stat de drept",
+   "he": "מדינת חוק",
+   "en": "A state governed by the rule of law",
+   "tokens": [
+    {
+     "w": "stat",
+     "he": "מדינה",
+     "en": "state",
+     "base": "stat",
+     "dict": [
+      "sta (verb) [participle past]: to stay; to stand; to sit",
+      "stat (noun): state, government; state, condition; situation, position",
+      "lovitură de stat (noun) [plural]: coup d’état",
+      "om de stat (noun) [plural]: statesman",
+      "bărbat de stat (noun) [plural]: statesman"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "drept",
+     "he": "משפט / חוק",
+     "en": "law",
+     "base": "drept",
+     "dict": [
+      "drept (adj): right (referring to the direction or side); right, just, moral; straight",
+      "drept (adv): rightly, justly",
+      "drept (noun): right; justice",
+      "stat de drept (noun) [plural]: rule of law state"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מדינת חוק",
+     "en": "state governed by the rule of law"
+    }
+   ]
+  },
+  {
+   "ro": "Am dreptul la vot.",
+   "he": "יש לי זכות הצבעה.",
+   "en": "I have the right to vote.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "dreptul",
+     "he": "הזכות",
+     "en": "the right",
+     "base": "drept",
+     "dict": [
+      "drept (adj) [definite error-unrecognized-form masculine neuter singular]: right (referring to the direction or side); right, just, moral; straight",
+      "drept (noun) [accusative definite nominative singular]: right; justice",
+      "dreptul (name): a river in Hunedoara, Romania, tributary to the Văratec"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "vot",
+     "he": "הצבעה",
+     "en": "vote",
+     "base": "vot",
+     "dict": [
+      "vot (noun): vote",
+      "buletin de vot (noun) [plural]: ballot paper",
+      "sistem de vot (noun) [plural]: voting system"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "זכות ההצבעה",
+     "en": "the right to vote"
+    }
+   ]
+  },
+  {
+   "ro": "De la ce vârstă votează cetățenii?",
+   "he": "מאיזה גיל מצביעים האזרחים?",
+   "en": "From what age do citizens vote?",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "(de la = מ־)",
+     "en": "(de la = from)",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "vârstă",
+     "he": "גיל",
+     "en": "age",
+     "base": "vârstă",
+     "dict": [
+      "vârstă (noun): age",
+      "limită de vârstă (noun) [plural]: age limit"
+     ],
+     "teacher": "גיל"
+    },
+    {
+     "w": "votează",
+     "he": "מצביעים",
+     "en": "vote",
+     "base": "a vota",
+     "dict": [
+      "vota (verb) [present singular third-person]: to vote"
+     ]
+    },
+    {
+     "w": "cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "מאיזה גיל",
+     "en": "from what age"
+    }
+   ]
+  },
+  {
+   "ro": "Ce drepturi au cetățenii români?",
+   "he": "אילו זכויות יש לאזרחים רומנים?",
+   "en": "What rights do Romanian citizens have?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "אילו",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "drepturi",
+     "he": "זכויות",
+     "en": "rights",
+     "base": "drept",
+     "dict": [
+      "drept (noun) [plural]: right; justice"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "יש להם",
+     "en": "have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    },
+    {
+     "w": "români",
+     "he": "רומנים",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [masculine plural]: Romanian",
+      "român (noun) [plural]: Romanian man",
+      "români (verb): to Romanianize",
+      "români (name): a commune of Neamț County, Romania; a village in Români, Neamț County, Romania; a village in Băbeni, Vâlcea County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cetățenii au dreptul la vot și libertatea de exprimare.",
+   "he": "לאזרחים יש זכות הצבעה וחופש ביטוי.",
+   "en": "Citizens have the right to vote and freedom of expression.",
+   "tokens": [
+    {
+     "w": "Cetățenii",
+     "he": "האזרחים",
+     "en": "the citizens",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun) [accusative definite nominative plural]: citizen",
+      "cetățenie (noun) [plural]: citizenship"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "יש להם",
+     "en": "have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "dreptul",
+     "he": "הזכות",
+     "en": "the right",
+     "base": "drept",
+     "dict": [
+      "drept (adj) [definite error-unrecognized-form masculine neuter singular]: right (referring to the direction or side); right, just, moral; straight",
+      "drept (noun) [accusative definite nominative singular]: right; justice",
+      "dreptul (name): a river in Hunedoara, Romania, tributary to the Văratec"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "vot",
+     "he": "הצבעה",
+     "en": "vote",
+     "base": "vot",
+     "dict": [
+      "vot (noun): vote",
+      "buletin de vot (noun) [plural]: ballot paper",
+      "sistem de vot (noun) [plural]: voting system"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "libertatea",
+     "he": "החופש",
+     "en": "the freedom",
+     "base": "libertate",
+     "dict": [
+      "libertate (noun) [accusative definite nominative singular]: liberty, freedom",
+      "libertatea (name): a village in Călărași, Botoșani County, Romania; a village in Dichiseni, Călărași County, Romania"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "exprimare",
+     "he": "ביטוי",
+     "en": "expression",
+     "base": "exprimare",
+     "dict": [
+      "exprimare (noun): expression"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "זכות ההצבעה",
+     "en": "the right to vote"
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "he": "חופש הביטוי",
+     "en": "freedom of expression"
+    }
+   ]
+  },
+  {
+   "ro": "Constituția a fost adoptată în 1991.",
+   "he": "החוקה התקבלה ב-1991.",
+   "en": "The Constitution was adopted in 1991.",
+   "tokens": [
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "הייתה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "adoptată",
+     "he": "אומצה / התקבלה",
+     "en": "adopted",
+     "base": "a adopta",
+     "dict": [
+      "adoptat (adj) [feminine singular]: adopted"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "1991",
+     "he": "1991",
+     "en": "1991",
+     "base": "1991"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "התקבלה",
+     "en": "was adopted"
+    }
+   ]
+  }
+ ]
+}

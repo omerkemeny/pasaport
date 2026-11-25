@@ -1,0 +1,3174 @@
+{
+ "unit": "p2-07",
+ "lessons": {
+  "p2-07-l1": {
+   "words": [
+    {
+     "ro": "muzică",
+     "he": "מוזיקה",
+     "en": "music"
+    },
+    {
+     "ro": "carte",
+     "he": "ספר",
+     "en": "book"
+    },
+    {
+     "ro": "excursie",
+     "he": "טיול",
+     "en": "trip"
+    },
+    {
+     "ro": "desen",
+     "he": "ציור",
+     "en": "drawing"
+    },
+    {
+     "ro": "o plimbare",
+     "he": "הליכה, טיול רגלי",
+     "en": "a walk"
+    },
+    {
+     "ro": "Ascult",
+     "he": "אני שומע/ת, מקשיב/ה",
+     "en": "I listen"
+    },
+    {
+     "ro": "fotografie",
+     "he": "צילום, תמונה",
+     "en": "photo"
+    },
+    {
+     "ro": "gătit",
+     "he": "בישול",
+     "en": "cooking"
+    },
+    {
+     "ro": "joc video",
+     "he": "משחק וידאו",
+     "en": "video game"
+    },
+    {
+     "ro": "Ce faci în timpul liber?",
+     "he": "מה את/ה עושה בזמן הפנוי?",
+     "en": "what do you do in your free time?"
+    },
+    {
+     "ro": "citesc",
+     "he": "אני קורא/ת",
+     "en": "I read"
+    },
+    {
+     "ro": "Îmi plac",
+     "he": "אני אוהב/ת (כמה דברים)",
+     "en": "I like (plural things)"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p2-07-l2": {
+   "words": [
+    {
+     "ro": "a se plimba",
+     "he": "לטייל, להתהלך",
+     "en": "to go for a walk"
+    },
+    {
+     "ro": "a se juca",
+     "he": "לשחק",
+     "en": "to play"
+    },
+    {
+     "ro": "a se distra",
+     "he": "ליהנות, לבלות",
+     "en": "to have fun"
+    },
+    {
+     "ro": "a se uita la",
+     "he": "לצפות ב־",
+     "en": "to watch"
+    },
+    {
+     "ro": "mă plimb",
+     "he": "אני מטייל/ת",
+     "en": "I go for a walk"
+    },
+    {
+     "ro": "se joacă",
+     "he": "משחקים / משחק",
+     "en": "play(s)"
+    },
+    {
+     "ro": "ne distrăm",
+     "he": "אנחנו נהנים",
+     "en": "we have fun"
+    },
+    {
+     "ro": "Te plimbi",
+     "he": "את/ה מטייל/ת",
+     "en": "you go for a walk"
+    },
+    {
+     "ro": "Mă uit la",
+     "he": "אני צופה ב־",
+     "en": "I watch"
+    },
+    {
+     "ro": "Ne-am distrat",
+     "he": "נהנינו",
+     "en": "we had fun"
+    },
+    {
+     "ro": "Sâmbăta",
+     "he": "בשבתות",
+     "en": "on Saturdays"
+    },
+    {
+     "ro": "te joci",
+     "he": "את/ה משחק/ת",
+     "en": "you play"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "p2-07-l3": {
+   "words": [
+    {
+     "ro": "m-am plimbat",
+     "he": "טיילתי",
+     "en": "I went for a walk"
+    },
+    {
+     "ro": "s-au distrat",
+     "he": "נהנו",
+     "en": "they had fun"
+    },
+    {
+     "ro": "o să ne distrăm",
+     "he": "ניהנה",
+     "en": "we will have fun"
+    },
+    {
+     "ro": "O să te joci",
+     "he": "תשחק/י",
+     "en": "you will play"
+    },
+    {
+     "ro": "v-ați plimbat",
+     "he": "טיילתם",
+     "en": "you (pl.) went for a walk"
+    },
+    {
+     "ro": "Weekendul trecut",
+     "he": "בסוף השבוע שעבר",
+     "en": "last weekend"
+    },
+    {
+     "ro": "am făcut",
+     "he": "עשיתי",
+     "en": "I made / did"
+    },
+    {
+     "ro": "la munte",
+     "he": "להרים / בהרים",
+     "en": "to the mountains"
+    },
+    {
+     "ro": "cu plăcere",
+     "he": "בשמחה",
+     "en": "with pleasure"
+    },
+    {
+     "ro": "Vrei să mergem",
+     "he": "רוצה שנלך?",
+     "en": "shall we go?"
+    },
+    {
+     "ro": "Ce ați făcut",
+     "he": "מה עשית? (מנומס)",
+     "en": "what did you do? (polite)"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "o plimbare",
+   "he": "הליכה, טיול רגלי",
+   "en": "a walk",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "plimbare",
+     "he": "הליכה, טיול רגלי",
+     "en": "walk",
+     "base": "plimbare",
+     "dict": [
+      "plimbare (noun): the action of walking; a walk, stroll, amble, drive"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ascult muzică seara.",
+   "he": "אני שומע/ת מוזיקה בערב",
+   "en": "I listen to music in the evening",
+   "tokens": [
+    {
+     "w": "Ascult",
+     "he": "אני שומע/ת",
+     "en": "I listen",
+     "base": "a asculta",
+     "dict": [
+      "asculta (verb) [first-person indicative present singular]: to listen; to listen to someone (do what one says); to hear"
+     ]
+    },
+    {
+     "w": "muzică",
+     "he": "מוזיקה",
+     "en": "music",
+     "base": "muzică",
+     "dict": [
+      "muzică (noun): music"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce faci în timpul liber?",
+   "he": "מה אתה עושה בזמן הפנוי?",
+   "en": "What do you do in your free time?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faci",
+     "he": "את/ה עושה",
+     "en": "you do",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative present second-person singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative present second-person singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative present second-person singular]: to have sex"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "timpul",
+     "he": "הזמן",
+     "en": "the time",
+     "base": "timp",
+     "dict": [
+      "timp (noun) [accusative definite nominative singular]: time; weather",
+      "pierde timpul (verb) [canonical]: to waste time"
+     ]
+    },
+    {
+     "w": "liber",
+     "he": "פנוי",
+     "en": "free",
+     "base": "liber",
+     "dict": [
+      "liber (adj): free, at liberty",
+      "muzeu în aer liber (noun) [plural]: open-air museum"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "בזמן הפנוי",
+     "en": "in your free time"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place să citesc cărți.",
+   "he": "אני אוהב/ת לקרוא ספרים.",
+   "en": "I like reading books.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "citesc",
+     "he": "לקרוא (אני)",
+     "en": "read (I)",
+     "base": "a citi",
+     "dict": [
+      "citi (verb) [first-person indicative present singular]: to read"
+     ]
+    },
+    {
+     "w": "cărți",
+     "he": "ספרים",
+     "en": "books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [plural]: book; card; a letter, missive",
+      "carte de credit (noun) [plural]: credit card (plastic card with a magnetic strip)",
+      "carte de vizită (noun) [plural]: business card",
+      "joc de cărți (noun) [plural]: card game",
+      "carte poștală (noun) [plural]: postcard"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "O să gătesc în weekend pentru familie.",
+   "he": "בישול",
+   "en": "cooking",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "gătesc",
+     "he": "לבשל (אני)",
+     "en": "cook (I)",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [first-person indicative present singular]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "at",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "weekend",
+     "he": "סוף שבוע",
+     "en": "weekend",
+     "base": "weekend",
+     "dict": [
+      "weekend (noun): weekend"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "familie",
+     "he": "משפחה",
+     "en": "family",
+     "base": "familie",
+     "dict": [
+      "familie (noun): family",
+      "nume de familie (noun) [plural]: family name",
+      "reuniune de familie (noun) [plural]: family reunion"
+     ],
+     "teacher": "משפחה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אבשל",
+     "en": "I will cook"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בסוף השבוע",
+     "en": "at the weekend"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac filmele și cărțile.",
+   "he": "אני אוהב/ת סרטים וספרים.",
+   "en": "I like films and books.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "filmele",
+     "he": "הסרטים",
+     "en": "the films",
+     "base": "film",
+     "dict": [
+      "film (noun) [accusative definite nominative plural]: movie, film"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "cărțile",
+     "he": "הספרים",
+     "en": "the books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [accusative definite nominative plural]: book; card; a letter, missive"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place să dansez.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "dansez",
+     "he": "לרקוד (אני)",
+     "en": "dance (I)",
+     "base": "a dansa",
+     "dict": [
+      "dansa (verb) [first-person indicative present singular]: to dance"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Fac fotografii în natură.",
+   "he": "אני מצלם/ת בטבע",
+   "en": "I take photos in nature",
+   "tokens": [
+    {
+     "w": "Fac",
+     "he": "אני עושה",
+     "en": "I make",
+     "base": "a face",
+     "dict": [
+      "face (verb) [first-person indicative present singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [first-person indicative present singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [first-person indicative present singular]: to have sex"
+     ]
+    },
+    {
+     "w": "fotografii",
+     "he": "תמונות",
+     "en": "photos",
+     "base": "fotografie",
+     "dict": [
+      "fotograf (noun) [accusative definite nominative plural]: a photographer",
+      "fotografie (noun) [plural]: photography; photograph"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "natură",
+     "he": "טבע",
+     "en": "nature",
+     "base": "natură",
+     "dict": [
+      "natură (noun): nature"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מצלם/ת",
+     "en": "I take photos"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place să ascult muzică.",
+   "he": "אני אוהב/ת לשמוע מוזיקה.",
+   "en": "I like listening to music.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ascult",
+     "he": "לשמוע (אני)",
+     "en": "listen (I)",
+     "base": "a asculta",
+     "dict": [
+      "asculta (verb) [first-person indicative present singular]: to listen; to listen to someone (do what one says); to hear"
+     ]
+    },
+    {
+     "w": "muzică",
+     "he": "מוזיקה",
+     "en": "music",
+     "base": "muzică",
+     "dict": [
+      "muzică (noun): music"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Eu mă plimb în parc.",
+   "he": "אני מטייל/ת בפארק.",
+   "en": "I go for a walk in the park.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "plimb",
+     "he": "אני מטייל/ת",
+     "en": "I walk",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [first-person indicative present singular]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אני מטייל/ת",
+     "en": "I go for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Copiii se joacă în parc.",
+   "he": "הילדים משחקים בפארק",
+   "en": "The children play in the park",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמם)",
+     "en": "(reflexive: themselves)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "joacă",
+     "he": "הם משחקים",
+     "en": "they play",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [present singular third-person]: to play; to gamble; to dance",
+      "joacă (noun): play",
+      "loc de joacă (noun) [plural]: playground",
+      "tovarăș de joacă (noun) [plural]: playmate",
+      "joacă de copii (noun) [alternative]: child's play"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "משחקים",
+     "en": "play"
+    }
+   ]
+  },
+  {
+   "ro": "Noi ne distrăm la concert.",
+   "he": "אנחנו נהנים בקונצרט.",
+   "en": "We're having fun at the concert.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "distrăm",
+     "he": "אנחנו נהנים",
+     "en": "we have fun",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [first-person indicative plural present]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "concert",
+     "he": "קונצרט",
+     "en": "concert",
+     "base": "concert",
+     "dict": [
+      "concert (noun): concert"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אנחנו נהנים",
+     "en": "we have fun"
+    }
+   ]
+  },
+  {
+   "ro": "Te plimbi în parc?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Te",
+     "he": "(חוזר: את עצמך)",
+     "en": "(reflexive: yourself)",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "plimbi",
+     "he": "את/ה מטייל/ת",
+     "en": "you walk",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [indicative present second-person singular]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "את/ה מטייל/ת",
+     "en": "you go for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Mă uit la un film.",
+   "he": "אני צופה בסרט",
+   "en": "I'm watching a film",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "uit",
+     "he": "אני מסתכל/ת",
+     "en": "I look",
+     "base": "a se uita",
+     "dict": [
+      "uita (verb) [first-person form-of indicative present singular subjunctive]: to forget; to look (at)",
+      "ui (verb) [participle past]: obsolete form of vui"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־ / על",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "film",
+     "he": "סרט",
+     "en": "film",
+     "base": "film",
+     "dict": [
+      "film (noun): movie, film",
+      "regizor de film (noun) [plural]: film director"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני צופה ב־",
+     "en": "I watch"
+    }
+   ]
+  },
+  {
+   "ro": "Ei se joacă pe calculator.",
+   "he": "הם משחקים במחשב.",
+   "en": "They play on the computer.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמם)",
+     "en": "(reflexive: themselves)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "joacă",
+     "he": "הם משחקים",
+     "en": "they play",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [present singular third-person]: to play; to gamble; to dance",
+      "joacă (noun): play",
+      "loc de joacă (noun) [plural]: playground",
+      "tovarăș de joacă (noun) [plural]: playmate",
+      "joacă de copii (noun) [alternative]: child's play"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ / על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "calculator",
+     "he": "מחשב",
+     "en": "computer",
+     "base": "calculator",
+     "dict": [
+      "calculator (noun): calculator (device); computer",
+      "limbaj de calculator (noun) [plural]: computer language",
+      "program de calculator (noun) [plural]: computer program"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "משחקים",
+     "en": "play"
+    }
+   ]
+  },
+  {
+   "ro": "Ne-am distrat foarte bine!",
+   "he": "נהנינו מאוד!",
+   "en": "We had a great time!",
+   "tokens": [
+    {
+     "w": "Ne-am",
+     "he": "אנחנו (עבר, חוזר)",
+     "en": "we (reflexive, past)",
+     "base": "ne-am",
+     "dict": [
+      "ne-am (contraction): contraction of ne + am"
+     ]
+    },
+    {
+     "w": "distrat",
+     "he": "נהנה",
+     "en": "had fun",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [participle past]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)",
+      "distrat (adj): absent-minded"
+     ]
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נהנינו",
+     "en": "we had fun"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place să mă plimb seara.",
+   "he": "אני אוהב/ת לטייל בערב.",
+   "en": "I like going for a walk in the evening.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "plimb",
+     "he": "לטייל (אני)",
+     "en": "walk (I)",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [first-person indicative present singular]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "לטייל (אני)",
+     "en": "go for a walk (I)"
+    }
+   ]
+  },
+  {
+   "ro": "Sâmbăta ne plimbăm în parc.",
+   "he": "בשבתות אנחנו מטיילים בפארק.",
+   "en": "On Saturdays we go for a walk in the park.",
+   "tokens": [
+    {
+     "w": "Sâmbăta",
+     "he": "בשבתות",
+     "en": "on Saturdays",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun) [accusative definite nominative singular]: Saturday",
+      "sâmbăta (name): a commune of Bihor County, Romania; a village in Sâmbăta, Bihor County, Romania"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "plimbăm",
+     "he": "אנחנו מטיילים",
+     "en": "we walk",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [first-person indicative plural present]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אנחנו מטיילים",
+     "en": "we go for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Tu te joci cu copiii? (a se juca)",
+   "he": "אתה משחק עם הילדים?",
+   "en": "Do you play with the children?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה / את",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "te",
+     "he": "(חוזר: את עצמך)",
+     "en": "(reflexive: yourself)",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "joci",
+     "he": "את/ה משחק/ת",
+     "en": "you play",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [indicative present second-person singular]: to play; to gamble; to dance"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "juca",
+     "he": "לשחק",
+     "en": "play",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb): to play; to gamble; to dance"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "את/ה משחק/ת",
+     "en": "you play"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "לשחק",
+     "en": "to play"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri prietenii mei s-au distrat la concert.",
+   "he": "אתמול החברים שלי נהנו בקונצרט.",
+   "en": "Yesterday my friends had fun at the concert.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "prietenii",
+     "he": "החברים",
+     "en": "the friends",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun) [accusative definite nominative plural]: friend; boyfriend",
+      "prietenie (noun) [plural]: friendship"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי (ז׳ ר׳)",
+     "en": "my (m. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "s-au",
+     "he": "הם (עבר, חוזר)",
+     "en": "they (reflexive, past)",
+     "base": "s-au",
+     "dict": [
+      "s-au (contraction): contraction of se and au"
+     ]
+    },
+    {
+     "w": "distrat",
+     "he": "נהנה",
+     "en": "had fun",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [participle past]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)",
+      "distrat (adj): absent-minded"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "concert",
+     "he": "קונצרט",
+     "en": "concert",
+     "base": "concert",
+     "dict": [
+      "concert (noun): concert"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "נהנו",
+     "en": "they had fun"
+    }
+   ]
+  },
+  {
+   "ro": "Sâmbătă o să ne distrăm!",
+   "he": "בשבת ניהנה!",
+   "en": "On Saturday we'll have fun!",
+   "tokens": [
+    {
+     "w": "Sâmbătă",
+     "he": "בשבת",
+     "en": "on Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "distrăm",
+     "he": "ליהנות (אנחנו)",
+     "en": "have fun (we)",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [first-person indicative plural present]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "ניהנה",
+     "en": "we will have fun"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine o să ne plimbăm în parc.",
+   "he": "מחר נטייל בפארק.",
+   "en": "Tomorrow we'll go for a walk in the park.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "plimbăm",
+     "he": "לטייל (אנחנו)",
+     "en": "walk (we)",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [first-person indicative plural present]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "נטייל",
+     "en": "we will go for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri eu m-am plimbat în parc. (a se plimba)",
+   "he": "אתמול טיילתי בפארק.",
+   "en": "Yesterday I went for a walk in the park.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "m-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "plimbat",
+     "he": "טייל",
+     "en": "walked",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [participle past]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk",
+      "plimbat (noun): stroll"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "plimba",
+     "he": "לטייל",
+     "en": "walk",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb): to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "טיילתי",
+     "en": "I went for a walk"
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "he": "לטייל",
+     "en": "to go for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Voi unde v-ați plimbat ieri?",
+   "he": "איפה טיילתם אתמול?",
+   "en": "Where did you (pl.) go for a walk yesterday?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "v-ați",
+     "he": "אתם (עבר, חוזר)",
+     "en": "you pl. (reflexive, past)",
+     "base": "v-ați",
+     "dict": [
+      "v-ați (contraction): contraction of vă + ați"
+     ]
+    },
+    {
+     "w": "plimbat",
+     "he": "טייל",
+     "en": "walked",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [participle past]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk",
+      "plimbat (noun): stroll"
+     ]
+    },
+    {
+     "w": "ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "טיילתם",
+     "en": "you (pl.) went for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine noi o să ne distrăm la mare. (a se distra)",
+   "he": "מחר ניהנה בים.",
+   "en": "Tomorrow we'll have fun at the seaside.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "distrăm",
+     "he": "ליהנות (אנחנו)",
+     "en": "have fun (we)",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [first-person indicative plural present]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "mare",
+     "he": "ים",
+     "en": "sea",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "distra",
+     "he": "ליהנות",
+     "en": "have fun",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb): to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "ניהנה",
+     "en": "we will have fun"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "בים",
+     "en": "at the seaside"
+    },
+    {
+     "from": 8,
+     "to": 10,
+     "he": "ליהנות",
+     "en": "to have fun"
+    }
+   ]
+  },
+  {
+   "ro": "Weekendul trecut am făcut o excursie la munte.",
+   "he": "בסוף השבוע שעבר עשיתי טיול להרים.",
+   "en": "Last weekend I went on a trip to the mountains.",
+   "tokens": [
+    {
+     "w": "Weekendul",
+     "he": "סוף השבוע",
+     "en": "the weekend",
+     "base": "weekend",
+     "dict": [
+      "weekend (noun) [accusative definite nominative singular]: weekend"
+     ]
+    },
+    {
+     "w": "trecut",
+     "he": "שעבר",
+     "en": "last",
+     "base": "trecut",
+     "dict": [
+      "trece (verb) [participle past]: to pass through (enter and then leave a region in space); to pass by; to have passed something (leave behind in one’s path)",
+      "trecut (noun): past",
+      "trecut (adj): past; faded, bygone, old, withered",
+      "trece ca gâsca prin apă (verb) [participle past]: to go through an experience without learning anything.",
+      "trece cu vederea (verb) [participle past]: to overlook, to ignore"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "făcut",
+     "he": "עשה",
+     "en": "did, made",
+     "base": "a face",
+     "dict": [
+      "face (verb) [participle past]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [participle past]: to make love, to have sex",
+      "făcut (adj): done; made",
+      "face labă (verb) [participle past]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [participle past]: to have sex"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "excursie",
+     "he": "טיול",
+     "en": "trip",
+     "base": "excursie",
+     "dict": [
+      "excursie (noun): trip"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בסוף השבוע שעבר",
+     "en": "last weekend"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "עשיתי",
+     "en": "I made / did"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "להרים",
+     "en": "to the mountains"
+    }
+   ]
+  },
+  {
+   "ro": "Vrei să mergem la un film sâmbătă?",
+   "he": "רוצה שנלך לסרט בשבת?",
+   "en": "Do you want to go to a film on Saturday?",
+   "tokens": [
+    {
+     "w": "Vrei",
+     "he": "את/ה רוצה",
+     "en": "you want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [indicative present second-person singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "mergem",
+     "he": "ללכת (אנחנו)",
+     "en": "go (we)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "film",
+     "he": "סרט",
+     "en": "film",
+     "base": "film",
+     "dict": [
+      "film (noun): movie, film",
+      "regizor de film (noun) [plural]: film director"
+     ]
+    },
+    {
+     "w": "sâmbătă",
+     "he": "בשבת",
+     "en": "on Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "רוצה שנלך?",
+     "en": "shall we go?"
+    }
+   ]
+  },
+  {
+   "ro": "Ce ați făcut weekendul trecut?",
+   "he": "מה עשיתם בסוף השבוע שעבר? (פנייה מנומסת)",
+   "en": "What did you do last weekend? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "ați",
+     "he": "אתה/את (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "făcut",
+     "he": "עשה",
+     "en": "did, made",
+     "base": "a face",
+     "dict": [
+      "face (verb) [participle past]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [participle past]: to make love, to have sex",
+      "făcut (adj): done; made",
+      "face labă (verb) [participle past]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [participle past]: to have sex"
+     ]
+    },
+    {
+     "w": "weekendul",
+     "he": "סוף השבוע",
+     "en": "the weekend",
+     "base": "weekend",
+     "dict": [
+      "weekend (noun) [accusative definite nominative singular]: weekend"
+     ]
+    },
+    {
+     "w": "trecut",
+     "he": "שעבר",
+     "en": "last",
+     "base": "trecut",
+     "dict": [
+      "trece (verb) [participle past]: to pass through (enter and then leave a region in space); to pass by; to have passed something (leave behind in one’s path)",
+      "trecut (noun): past",
+      "trecut (adj): past; faded, bygone, old, withered",
+      "trece ca gâsca prin apă (verb) [participle past]: to go through an experience without learning anything.",
+      "trece cu vederea (verb) [participle past]: to overlook, to ignore"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "עשית (מנומס)",
+     "en": "you did (polite)"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בסוף השבוע שעבר",
+     "en": "last weekend"
+    }
+   ]
+  },
+  {
+   "ro": "M-am plimbat în parc și m-am uitat la un film.",
+   "he": "טיילתי בפארק וצפיתי בסרט.",
+   "en": "I went for a walk in the park and watched a film.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "plimbat",
+     "he": "טייל",
+     "en": "walked",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [participle past]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk",
+      "plimbat (noun): stroll"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "m-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "uitat",
+     "he": "הסתכל",
+     "en": "looked",
+     "base": "a se uita",
+     "dict": [
+      "uita (verb) [participle past]: to forget; to look (at)",
+      "uitat (noun): forgetting",
+      "uitat (adj): forgotten",
+      "se uita ca pisica în calendar (verb) [participle past]: to not understand anything"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־ / על",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "film",
+     "he": "סרט",
+     "en": "film",
+     "base": "film",
+     "dict": [
+      "film (noun): movie, film",
+      "regizor de film (noun) [plural]: film director"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "טיילתי",
+     "en": "I went for a walk"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "צפיתי ב־",
+     "en": "I watched"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac filmele.",
+   "he": "אני אוהב/ת סרטים.",
+   "en": "I like films.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "filmele",
+     "he": "הסרטים",
+     "en": "the films",
+     "base": "film",
+     "dict": [
+      "film (noun) [accusative definite nominative plural]: movie, film"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă plimb în parc.",
+   "he": "אני מטייל/ת בפארק.",
+   "en": "I go for a walk in the park.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "plimb",
+     "he": "אני מטייל/ת",
+     "en": "I walk",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [first-person indicative present singular]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מטייל/ת",
+     "en": "I go for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Copiii se joacă afară.",
+   "he": "הילדים משחקים בחוץ.",
+   "en": "The children are playing outside.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמם)",
+     "en": "(reflexive: themselves)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "joacă",
+     "he": "הם משחקים",
+     "en": "they play",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [present singular third-person]: to play; to gamble; to dance",
+      "joacă (noun): play",
+      "loc de joacă (noun) [plural]: playground",
+      "tovarăș de joacă (noun) [plural]: playmate",
+      "joacă de copii (noun) [alternative]: child's play"
+     ]
+    },
+    {
+     "w": "afară",
+     "he": "בחוץ",
+     "en": "outside",
+     "base": "afară",
+     "dict": [
+      "afară (adv): outside"
+     ],
+     "teacher": "בחוץ"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "משחקים",
+     "en": "play"
+    }
+   ]
+  },
+  {
+   "ro": "Ne distrăm la concert.",
+   "he": "אנחנו נהנים בקונצרט.",
+   "en": "We're having fun at the concert.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "distrăm",
+     "he": "אנחנו נהנים",
+     "en": "we have fun",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [first-person indicative plural present]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "concert",
+     "he": "קונצרט",
+     "en": "concert",
+     "base": "concert",
+     "dict": [
+      "concert (noun): concert"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אנחנו נהנים",
+     "en": "we have fun"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri m-am plimbat în parc.",
+   "he": "אתמול טיילתי בפארק.",
+   "en": "Yesterday I went for a walk in the park.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "m-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "plimbat",
+     "he": "טייל",
+     "en": "walked",
+     "base": "a se plimba",
+     "dict": [
+      "plimba (verb) [participle past]: to walk, stroll, wander, mosey; to go for a walk; to walk, to take for a walk",
+      "plimbat (noun): stroll"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "טיילתי",
+     "en": "I went for a walk"
+    }
+   ]
+  },
+  {
+   "ro": "Copiii s-au jucat toată ziua.",
+   "he": "הילדים שיחקו כל היום.",
+   "en": "The children played all day.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "s-au",
+     "he": "הם (עבר, חוזר)",
+     "en": "they (reflexive, past)",
+     "base": "s-au",
+     "dict": [
+      "s-au (contraction): contraction of se and au"
+     ]
+    },
+    {
+     "w": "jucat",
+     "he": "שיחק",
+     "en": "played",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [participle past]: to play; to gamble; to dance",
+      "jucat (noun): playing"
+     ]
+    },
+    {
+     "w": "toată",
+     "he": "כל",
+     "en": "all (f.)",
+     "base": "tot",
+     "dict": [
+      "tot (det) [feminine singular]: all, the whole; all, every; every",
+      "tot (pron) [accusative feminine nominative singular]: everything; everyone",
+      "din răsputeri (prep_phrase) [alternative rare]: with all one's might",
+      "o nimica toată (phrase) [alternative uncommon]: no big deal, a trifle, nothing"
+     ]
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "שיחקו",
+     "en": "they played"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כל היום",
+     "en": "all day"
+    }
+   ]
+  },
+  {
+   "ro": "Sâmbătă o să ne distrăm la concert.",
+   "he": "בשבת ניהנה בקונצרט.",
+   "en": "On Saturday we'll have fun at the concert.",
+   "tokens": [
+    {
+     "w": "Sâmbătă",
+     "he": "בשבת",
+     "en": "on Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "distrăm",
+     "he": "ליהנות (אנחנו)",
+     "en": "have fun (we)",
+     "base": "a se distra",
+     "dict": [
+      "distra (verb) [first-person indicative plural present]: to have fun, enjoy oneself; to entertain, to amuse; synonym of distrage (“to distract”)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "concert",
+     "he": "קונצרט",
+     "en": "concert",
+     "base": "concert",
+     "dict": [
+      "concert (noun): concert"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "ניהנה",
+     "en": "we will have fun"
+    }
+   ]
+  },
+  {
+   "ro": "O să te joci cu copiii?",
+   "he": "תשחק עם הילדים?",
+   "en": "Will you play with the children?",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "te",
+     "he": "(חוזר: את עצמך)",
+     "en": "(reflexive: yourself)",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "joci",
+     "he": "לשחק (את/ה)",
+     "en": "play (you)",
+     "base": "a se juca",
+     "dict": [
+      "juca (verb) [indicative present second-person singular]: to play; to gamble; to dance"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "תשחק/י",
+     "en": "you will play"
+    }
+   ]
+  },
+  {
+   "ro": "Vrei să mergem la un film?",
+   "he": "רוצה שנלך לסרט?",
+   "en": "Do you want to go to a film?",
+   "tokens": [
+    {
+     "w": "Vrei",
+     "he": "את/ה רוצה",
+     "en": "you want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [indicative present second-person singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "mergem",
+     "he": "ללכת (אנחנו)",
+     "en": "go (we)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "film",
+     "he": "סרט",
+     "en": "film",
+     "base": "film",
+     "dict": [
+      "film (noun): movie, film",
+      "regizor de film (noun) [plural]: film director"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "רוצה שנלך?",
+     "en": "shall we go?"
+    }
+   ]
+  }
+ ]
+}

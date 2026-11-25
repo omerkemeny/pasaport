@@ -1,0 +1,2285 @@
+{
+ "unit": "gr-02",
+ "lessons": {
+  "gr-02-l1": {
+   "words": [
+    {
+     "ro": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)"
+    },
+    {
+     "ro": "băieți",
+     "he": "ילדים, בנים",
+     "en": "boys"
+    },
+    {
+     "ro": "frați",
+     "he": "אחים",
+     "en": "brothers"
+    },
+    {
+     "ro": "câini",
+     "he": "כלבים",
+     "en": "dogs"
+    },
+    {
+     "ro": "studenți",
+     "he": "סטודנטים",
+     "en": "students"
+    },
+    {
+     "ro": "prieteni",
+     "he": "חברים",
+     "en": "friends"
+    },
+    {
+     "ro": "copaci",
+     "he": "עצים",
+     "en": "trees"
+    },
+    {
+     "ro": "oameni",
+     "he": "אנשים",
+     "en": "people"
+    },
+    {
+     "ro": "copii",
+     "he": "ילדים",
+     "en": "children"
+    }
+   ],
+   "guide": [
+    0,
+    3
+   ]
+  },
+  "gr-02-l2": {
+   "words": [
+    {
+     "ro": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)"
+    },
+    {
+     "ro": "fete",
+     "he": "ילדות, בנות",
+     "en": "girls"
+    },
+    {
+     "ro": "case",
+     "he": "בתים",
+     "en": "houses"
+    },
+    {
+     "ro": "mașini",
+     "he": "מכוניות",
+     "en": "cars"
+    },
+    {
+     "ro": "cărți",
+     "he": "ספרים",
+     "en": "books"
+    },
+    {
+     "ro": "surori",
+     "he": "אחיות",
+     "en": "sisters"
+    },
+    {
+     "ro": "străzi",
+     "he": "רחובות",
+     "en": "streets"
+    },
+    {
+     "ro": "familii",
+     "he": "משפחות",
+     "en": "families"
+    },
+    {
+     "ro": "cafele",
+     "he": "כוסות קפה",
+     "en": "coffees"
+    },
+    {
+     "ro": "flori",
+     "he": "פרחים",
+     "en": "flowers"
+    }
+   ],
+   "guide": [
+    1,
+    3
+   ]
+  },
+  "gr-02-l3": {
+   "words": [
+    {
+     "ro": "pixuri",
+     "he": "עטים",
+     "en": "pens"
+    },
+    {
+     "ro": "trenuri",
+     "he": "רכבות",
+     "en": "trains"
+    },
+    {
+     "ro": "scaune",
+     "he": "כיסאות",
+     "en": "chairs"
+    },
+    {
+     "ro": "orașe",
+     "he": "ערים",
+     "en": "cities"
+    },
+    {
+     "ro": "ouă",
+     "he": "ביצים",
+     "en": "eggs"
+    },
+    {
+     "ro": "telefoane",
+     "he": "טלפונים",
+     "en": "phones"
+    },
+    {
+     "ro": "autobuze",
+     "he": "אוטובוסים",
+     "en": "buses"
+    },
+    {
+     "ro": "mere",
+     "he": "תפוחים",
+     "en": "apples"
+    },
+    {
+     "ro": "zile",
+     "he": "ימים",
+     "en": "days"
+    },
+    {
+     "ro": "muzee",
+     "he": "מוזיאונים",
+     "en": "museums"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "un prieten – doi ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "prieten",
+     "he": "חבר",
+     "en": "friend (m.)",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun): friend; boyfriend",
+      "prietenă (noun) [masculine]: friend; girlfriend"
+     ],
+     "teacher": "חבר"
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un student – doi ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "student",
+     "he": "סטודנט",
+     "en": "student (m.)",
+     "base": "student",
+     "dict": [
+      "student (noun): college student",
+      "studentă (noun) [masculine]: a (female) college student"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am doi frați.",
+   "he": "יש לי שני אחים.",
+   "en": "I have two brothers.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "frați",
+     "he": "אחים",
+     "en": "brothers",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [plural]: brother; dude",
+      "frate de sânge (noun) [plural]: blood brother",
+      "frate vitreg (noun) [plural]: half brother",
+      "frate de lapte (noun) [plural]: milk brother",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am doi câini.",
+   "he": "יש לי שני כלבים",
+   "en": "I have two dogs",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "câini",
+     "he": "כלבים",
+     "en": "dogs",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [plural]: dog",
+      "câine de apă (noun) [plural]: water dog",
+      "câine ciobănesc (noun) [plural]: sheepdog",
+      "câne (noun) [plural]: alternative form of câine",
+      "câine de vânătoare (noun) [plural]: hunting dog"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un băiat – doi ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "băiat",
+     "he": "ילד, בן",
+     "en": "boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun): boy",
+      "бэят (noun) [romanization]: Post-1930s Cyrillic spelling of băiat.",
+      "băia (verb) [participle past]: To bathe; To care for or feed an infant."
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În parc sunt zece copaci.",
+   "he": "בפארק יש עשרה עצים.",
+   "en": "There are ten trees in the park.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    },
+    {
+     "w": "copaci",
+     "he": "עצים",
+     "en": "trees",
+     "base": "copac",
+     "dict": [
+      "copac (noun) [plural]: tree",
+      "copaci (noun): obsolete form of copac",
+      "copaci (name): a village in Totești, Hunedoara County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un om – doi ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "om",
+     "he": "אדם",
+     "en": "person",
+     "base": "om",
+     "dict": [
+      "om (noun): man (male); human",
+      "om (verb): might",
+      "vrea (verb) [first-person indicative plural present]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Avem trei copii.",
+   "he": "יש לנו שלושה ילדים.",
+   "en": "We have three children.",
+   "tokens": [
+    {
+     "w": "Avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "copii",
+     "he": "ילדים",
+     "en": "children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [plural]: child",
+      "copie (noun) [plural]: copy",
+      "copil din flori (noun) [plural]: love child",
+      "grădină de copii (noun) [plural]: kindergarten",
+      "grădiniță de copii (noun) [plural]: kindergarten"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În clasă sunt zece studenți.",
+   "he": "בכיתה יש עשרה סטודנטים.",
+   "en": "There are ten students in the class.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "clasă",
+     "he": "כיתה",
+     "en": "class",
+     "base": "clasă",
+     "dict": [
+      "clasă (noun): class; grade, year (level or grade in school or college)",
+      "clasa (verb) [indicative perfect singular third-person]: to classify; to file",
+      "sală de clasă (noun) [plural]: classroom"
+     ],
+     "teacher": "כיתה"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    },
+    {
+     "w": "studenți",
+     "he": "סטודנטים",
+     "en": "students",
+     "base": "student",
+     "dict": [
+      "student (noun) [plural]: college student"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un turist – doi turiști",
+   "he": "תייר – שני תיירים",
+   "en": "a tourist – two tourists",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "turist",
+     "he": "תייר",
+     "en": "tourist",
+     "base": "turist",
+     "dict": [
+      "turist (noun): tourist"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "turiști",
+     "he": "תיירים",
+     "en": "tourists",
+     "base": "turist",
+     "dict": [
+      "turist (noun) [plural]: tourist"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "doi colegi",
+   "he": "שני עמיתים לעבודה",
+   "en": "two colleagues",
+   "tokens": [
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "colegi",
+     "he": "עמיתים לעבודה",
+     "en": "colleagues",
+     "base": "coleg",
+     "dict": [
+      "coleg (noun) [plural]: colleague (a fellow participant in work or school)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o casă – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house (f.)",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o mașină – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mașină",
+     "he": "מכונית",
+     "en": "car (f.)",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun): car; machine",
+      "машинэ (noun) [romanization]: Post-1930s Cyrillic spelling of mașină.",
+      "mașina (verb) [indicative perfect singular third-person]: to machinate",
+      "limbaj mașină (noun) [plural]: machine language"
+     ],
+     "teacher": "מכונית"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În oraș sunt multe străzi.",
+   "he": "בעיר יש הרבה רחובות.",
+   "en": "There are many streets in the city.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "multe",
+     "he": "הרבה (נ׳ ר׳)",
+     "en": "many (f. pl.)",
+     "base": "mult",
+     "dict": [
+      "mult (det) [feminine neuter plural]: much; many; the large amount of",
+      "mult (adj) [feminine form-of plural]: much; many; the large amount of"
+     ]
+    },
+    {
+     "w": "străzi",
+     "he": "רחובות",
+     "en": "streets",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun) [plural]: street"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două cărți.",
+   "he": "יש לי שני ספרים.",
+   "en": "I have two books.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "cărți",
+     "he": "ספרים",
+     "en": "books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [plural]: book; card; a letter, missive",
+      "carte de credit (noun) [plural]: credit card (plastic card with a magnetic strip)",
+      "carte de vizită (noun) [plural]: business card",
+      "joc de cărți (noun) [plural]: card game",
+      "carte poștală (noun) [plural]: postcard"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o familie – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "familie",
+     "he": "משפחה",
+     "en": "family (f.)",
+     "base": "familie",
+     "dict": [
+      "familie (noun): family",
+      "nume de familie (noun) [plural]: family name",
+      "reuniune de familie (noun) [plural]: family reunion"
+     ],
+     "teacher": "משפחה"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Două cafele, vă rog!",
+   "he": "שני קפה, בבקשה!",
+   "en": "Two coffees, please!",
+   "tokens": [
+    {
+     "w": "Două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "cafele",
+     "he": "כוסות קפה",
+     "en": "coffees",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun) [plural]: coffee; serving of coffee",
+      "cafea turcească (noun) [plural]: Turkish coffee",
+      "cafă (noun) [accusative definite nominative plural]: alternative form of cafea"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "אתכם",
+     "en": "you (pl./formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "o floare – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "floare",
+     "he": "פרח",
+     "en": "flower (f.)",
+     "base": "floare",
+     "dict": [
+      "flor (adj) [feminine neuter plural]: blond, or with reddish-blond hair",
+      "floare (noun): flower",
+      "floare (name): a surname"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În casă sunt trei camere.",
+   "he": "בבית יש שלושה חדרים.",
+   "en": "There are three rooms in the house.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o soră – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "soră",
+     "he": "אחות",
+     "en": "sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun): sister"
+     ],
+     "teacher": "אחות"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două surori și un frate.",
+   "he": "יש לי שתי אחיות ואח.",
+   "en": "I have two sisters and a brother.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "surori",
+     "he": "אחיות",
+     "en": "sisters",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [plural]: sister",
+      "suroră (noun) [plural]: alternative form of soră",
+      "soră de lapte (noun) [plural]: milk sister"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "frate",
+     "he": "אח",
+     "en": "brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun): brother; dude",
+      "frate (name): a surname"
+     ],
+     "teacher": "אח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o fată – două fete",
+   "he": "ילדה – שתי ילדות",
+   "en": "a girl – two girls",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fată",
+     "he": "ילדה, בת",
+     "en": "girl",
+     "base": "fată",
+     "dict": [
+      "fată (noun): girl; daughter",
+      "făta (verb) [present singular third-person]: to give birth to, foal, litter, yean, calve, whelp, farrow, pup"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "fete",
+     "he": "ילדות, בנות",
+     "en": "girls",
+     "base": "fată",
+     "dict": [
+      "fată (noun) [feminine form-of plural]: girl; daughter",
+      "făta (verb) [subjunctive third-person]: to give birth to, foal, litter, yean, calve, whelp, farrow, pup",
+      "fată bătrână (noun) [plural]: spinster, old maid",
+      "fată mare (noun) [plural]: virgin",
+      "fată în casă (noun) [plural]: maid"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un tren – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "tren",
+     "he": "רכבת",
+     "en": "train (n.)",
+     "base": "tren",
+     "dict": [
+      "tren (noun): train; train (convoy, caravan)"
+     ],
+     "teacher": "לנהוג"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un scaun – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "scaun",
+     "he": "כיסא",
+     "en": "chair (n.)",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun): chair, seat; stool; throne, seat of power, by extension capital"
+     ],
+     "teacher": "כיסא"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aici sunt două telefoane.",
+   "he": "כאן יש שני טלפונים.",
+   "en": "Here are two phones.",
+   "tokens": [
+    {
+     "w": "Aici",
+     "he": "כאן",
+     "en": "here",
+     "base": "aici",
+     "dict": [
+      "aici (adv): here; hither, to here"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "telefoane",
+     "he": "טלפונים",
+     "en": "phones",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [plural]: telephone",
+      "telefon mobil (noun) [plural]: mobile phone",
+      "telefon celular (noun) [plural]: cellphone"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două autobuze",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "autobuze",
+     "he": "אוטובוסים",
+     "en": "buses",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [plural]: bus"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un măr – două ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "măr",
+     "he": "תפוח",
+     "en": "apple (n.)",
+     "base": "măr",
+     "dict": [
+      "măr (noun): apple; apple tree"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În apartament sunt două dormitoare.",
+   "he": "בדירה יש שני חדרי שינה.",
+   "en": "There are two bedrooms in the apartment.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "dormitoare",
+     "he": "חדרי שינה",
+     "en": "bedrooms",
+     "base": "dormitor",
+     "dict": [
+      "dormitor (noun) [plural]: bedroom (room in a house where a bed is kept for sleeping)",
+      "dormitoare (noun): obsolete form of dormitor"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "O săptămână are șapte zile.",
+   "he": "בשבוע יש שבעה ימים.",
+   "en": "A week has seven days.",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "săptămână",
+     "he": "שבוע",
+     "en": "week",
+     "base": "săptămână",
+     "dict": [
+      "săptămână (noun): week"
+     ],
+     "teacher": "שבוע"
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "it has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "zile",
+     "he": "ימים",
+     "en": "days",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [plural]: day",
+      "ziua de anul nou (noun) [plural]: New Year's Day",
+      "ziuă (noun) [plural]: alternative form of zi",
+      "zi onomastică (noun) [plural]: name day",
+      "zi siderală (noun) [plural]: sidereal day"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În oraș sunt multe parcuri și muzee.",
+   "he": "בעיר יש הרבה פארקים ומוזיאונים.",
+   "en": "There are many parks and museums in the city.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "multe",
+     "he": "הרבה (נ׳/ניטרלי ר׳)",
+     "en": "many (f./n. pl.)",
+     "base": "mult",
+     "dict": [
+      "mult (det) [feminine neuter plural]: much; many; the large amount of",
+      "mult (adj) [feminine form-of plural]: much; many; the large amount of"
+     ]
+    },
+    {
+     "w": "parcuri",
+     "he": "פארקים",
+     "en": "parks",
+     "base": "parc",
+     "dict": [
+      "parc (noun) [plural]: park; garden; terrace",
+      "parcura (verb) [indicative present second-person singular]: alternative form of parcurge",
+      "parc național (noun) [plural]: national park",
+      "parc zoologic (noun) [plural]: zoo",
+      "parc eolian (noun) [plural]: wind farm"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "muzee",
+     "he": "מוזיאונים",
+     "en": "museums",
+     "base": "muzeu",
+     "dict": [
+      "muzeu (noun) [plural]: museum (building or institution)",
+      "muzeu în aer liber (noun) [plural]: open-air museum"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un ou – două ouă",
+   "he": "ביצה – שתי ביצים",
+   "en": "an egg – two eggs",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "ou",
+     "he": "ביצה",
+     "en": "egg (n.)",
+     "base": "ou",
+     "dict": [
+      "ou (noun): egg; ball (testicle)",
+      "ou (name): a surname",
+      "face cu ou și cu oțet (verb) [canonical]: to scold"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "ouă",
+     "he": "ביצים",
+     "en": "eggs",
+     "base": "ou",
+     "dict": [
+      "ou (noun) [plural]: egg; ball (testicle)",
+      "oua (verb) [present singular third-person]: to lay eggs",
+      "ou de paști (noun) [plural]: Easter egg",
+      "ou fiert (noun) [plural]: boiled egg",
+      "gâscă cu ouă de aur (noun) [plural]: golden goose"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două orașe",
+   "he": "שתי ערים",
+   "en": "two cities",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "orașe",
+     "he": "ערים",
+     "en": "cities",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun) [plural]: city, town",
+      "oraș universitar (noun) [plural]: college town",
+      "oraș deschis (noun) [plural]: open city"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Da, am un frate și două surori.",
+   "he": "כן, יש לי אח ושתי אחיות.",
+   "en": "Yes, I have a brother and two sisters.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "frate",
+     "he": "אח",
+     "en": "brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun): brother; dude",
+      "frate (name): a surname"
+     ],
+     "teacher": "אח"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "surori",
+     "he": "אחיות",
+     "en": "sisters",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [plural]: sister",
+      "suroră (noun) [plural]: alternative form of soră",
+      "soră de lapte (noun) [plural]: milk sister"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o casă – două case",
+   "he": "בית – שני בתים",
+   "en": "a house – two houses",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house (f.)",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "case",
+     "he": "בתים",
+     "en": "houses",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [form-of plural]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casă de modă (noun) [plural]: fashion house",
+      "casă de prostituție (noun) [plural]: brothel",
+      "casă de nebuni (noun) [plural]: insane asylum, mental hospital",
+      "casă de economii (noun) [plural]: savings bank"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o mașină – două mașini",
+   "he": "מכונית – שתי מכוניות",
+   "en": "a car – two cars",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mașină",
+     "he": "מכונית",
+     "en": "car (f.)",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun): car; machine",
+      "машинэ (noun) [romanization]: Post-1930s Cyrillic spelling of mașină.",
+      "mașina (verb) [indicative perfect singular third-person]: to machinate",
+      "limbaj mașină (noun) [plural]: machine language"
+     ],
+     "teacher": "מכונית"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mașini",
+     "he": "מכוניות",
+     "en": "cars",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [plural]: car; machine",
+      "mașină de spălat (noun) [plural]: washing machine",
+      "mașină de cusut (noun) [plural]: sewing machine",
+      "mașină de frezat (noun) [plural]: milling machine",
+      "mașină de muls (noun) [plural]: milking machine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o stradă – două străzi",
+   "he": "רחוב – שני רחובות",
+   "en": "a street – two streets",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "stradă",
+     "he": "רחוב",
+     "en": "street (f.)",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun): street",
+      "artist de stradă (noun) [plural]: street artist"
+     ],
+     "teacher": "רחוב"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "străzi",
+     "he": "רחובות",
+     "en": "streets",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun) [plural]: street"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o carte – două cărți",
+   "he": "ספר – שני ספרים",
+   "en": "a book – two books",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "carte",
+     "he": "ספר",
+     "en": "book (f.)",
+     "base": "carte",
+     "dict": [
+      "carte (noun): book; card; a letter, missive",
+      "cartă (noun) [feminine form-of plural]: charter",
+      "neștiutor de carte (noun) [plural]: illiterate person",
+      "semn de carte (noun) [plural]: bookmark"
+     ],
+     "teacher": "ספר"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "cărți",
+     "he": "ספרים",
+     "en": "books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [plural]: book; card; a letter, missive",
+      "carte de credit (noun) [plural]: credit card (plastic card with a magnetic strip)",
+      "carte de vizită (noun) [plural]: business card",
+      "joc de cărți (noun) [plural]: card game",
+      "carte poștală (noun) [plural]: postcard"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un telefon – două telefoane",
+   "he": "טלפון – שני טלפונים",
+   "en": "a phone – two phones",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "telefon",
+     "he": "טלפון",
+     "en": "phone (n.)",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun): telephone",
+      "număr de telefon (noun) [plural]: telephone number",
+      "linie de telefon (noun) [plural]: telephone line",
+      "carte de telefon (noun) [plural]: telephone directory"
+     ],
+     "teacher": "טלפון"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "telefoane",
+     "he": "טלפונים",
+     "en": "phones",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [plural]: telephone",
+      "telefon mobil (noun) [plural]: mobile phone",
+      "telefon celular (noun) [plural]: cellphone"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

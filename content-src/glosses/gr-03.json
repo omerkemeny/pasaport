@@ -1,0 +1,1335 @@
+{
+ "unit": "gr-03",
+ "lessons": {
+  "gr-03-l1": {
+   "words": [
+    {
+     "ro": "băiatul",
+     "he": "הילד",
+     "en": "the boy"
+    },
+    {
+     "ro": "fata",
+     "he": "הילדה",
+     "en": "the girl"
+    },
+    {
+     "ro": "pixul",
+     "he": "העט",
+     "en": "the pen"
+    },
+    {
+     "ro": "casa",
+     "he": "הבית",
+     "en": "the house"
+    },
+    {
+     "ro": "fratele",
+     "he": "האח",
+     "en": "the brother"
+    },
+    {
+     "ro": "niște",
+     "he": "כמה, קצת",
+     "en": "some"
+    },
+    {
+     "ro": "acasă",
+     "he": "בבית",
+     "en": "at home"
+    },
+    {
+     "ro": "cartea",
+     "he": "הספר",
+     "en": "the book"
+    },
+    {
+     "ro": "cafeaua",
+     "he": "הקפה",
+     "en": "the coffee"
+    },
+    {
+     "ro": "masa",
+     "he": "השולחן",
+     "en": "the table"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "gr-03-l2": {
+   "words": [
+    {
+     "ro": "copiii",
+     "he": "הילדים",
+     "en": "the children"
+    },
+    {
+     "ro": "fetele",
+     "he": "הילדות",
+     "en": "the girls"
+    },
+    {
+     "ro": "frații",
+     "he": "האחים",
+     "en": "the brothers"
+    },
+    {
+     "ro": "cărțile",
+     "he": "הספרים",
+     "en": "the books"
+    },
+    {
+     "ro": "băieții",
+     "he": "הבנים",
+     "en": "the boys"
+    },
+    {
+     "ro": "casele",
+     "he": "הבתים",
+     "en": "the houses"
+    },
+    {
+     "ro": "florile",
+     "he": "הפרחים",
+     "en": "the flowers"
+    },
+    {
+     "ro": "trenurile",
+     "he": "הרכבות",
+     "en": "the trains"
+    },
+    {
+     "ro": "părinții",
+     "he": "ההורים",
+     "en": "the parents"
+    },
+    {
+     "ro": "surorile",
+     "he": "האחיות",
+     "en": "the sisters"
+    }
+   ],
+   "guide": [
+    2,
+    1
+   ]
+  },
+  "gr-03-l3": {
+   "words": [
+    {
+     "ro": "în parc",
+     "he": "בפארק",
+     "en": "in the park"
+    },
+    {
+     "ro": "pe masă",
+     "he": "על השולחן",
+     "en": "on the table"
+    },
+    {
+     "ro": "la școală",
+     "he": "לבית הספר",
+     "en": "to / at school"
+    },
+    {
+     "ro": "la magazin",
+     "he": "לחנות",
+     "en": "to the shop"
+    },
+    {
+     "ro": "cu mașina",
+     "he": "במכונית",
+     "en": "by car"
+    },
+    {
+     "ro": "cu trenul",
+     "he": "ברכבת",
+     "en": "by train"
+    },
+    {
+     "ro": "la muncă",
+     "he": "לעבודה",
+     "en": "to work"
+    },
+    {
+     "ro": "cu autobuzul",
+     "he": "באוטובוס",
+     "en": "by bus"
+    }
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Mâncăm niște mere.",
+   "he": "אנחנו אוכלים כמה תפוחים.",
+   "en": "We are eating some apples.",
+   "tokens": [
+    {
+     "w": "Mâncăm",
+     "he": "אנחנו אוכלים",
+     "en": "we eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative plural present]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "niște",
+     "he": "כמה",
+     "en": "some",
+     "base": "niște",
+     "dict": [
+      "un (article) [plural]: a, an (indefinite article)",
+      "niște (article): some; any",
+      "ниште (article) [romanization]: Cyrillic spelling of niște.",
+      "blând ca un miel (adj) [masculine plural]: very gentle"
+     ]
+    },
+    {
+     "w": "mere",
+     "he": "תפוחים",
+     "en": "apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [form-of indefinite neuter plural]: apple; apple tree",
+      "mere (verb): alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [alternative]: to walk; to move; to go (take oneself to somewhere)",
+      "ștrudel cu mere (noun) [plural]: apple strudel",
+      "măr pădureț (noun) [plural]: wilding (wild apple); wilding (wild apple tree)"
+     ],
+     "teacher": "תפוחים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "casa",
+   "he": "הבית",
+   "en": "the house",
+   "tokens": [
+    {
+     "w": "casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vreau o cafea, vă rog.",
+   "he": "אני רוצה קפה, בבקשה.",
+   "en": "I'd like a coffee, please.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    },
+    {
+     "w": "vă",
+     "he": "אתכם",
+     "en": "you (pl./formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "Mama este acasă.",
+   "he": "אמא בבית",
+   "en": "Mum is at home",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא (האם)",
+     "en": "mum (the mother)",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "היא (נמצאת)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cartea este interesantă.",
+   "he": "הספר מעניין.",
+   "en": "The book is interesting.",
+   "tokens": [
+    {
+     "w": "Cartea",
+     "he": "הספר",
+     "en": "the book",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [accusative definite nominative singular]: book; card; a letter, missive"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "interesantă",
+     "he": "מעניין (צורת נ׳)",
+     "en": "interesting (f.)",
+     "base": "interesant",
+     "dict": [
+      "interesant (adj) [feminine singular]: interesting"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Băiatul are un câine.",
+   "he": "לילד יש כלב.",
+   "en": "The boy has a dog.",
+   "tokens": [
+    {
+     "w": "Băiatul",
+     "he": "הילד",
+     "en": "the boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun) [accusative definite nominative singular]: boy"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "câine",
+     "he": "כלב",
+     "en": "dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun): dog",
+      "cățea (noun) [masculine]: female dog; bitch; bitch",
+      "câine de apă (noun) [accusative indefinite nominative singular]: water dog"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "masa",
+   "he": "השולחן",
+   "en": "the table",
+   "tokens": [
+    {
+     "w": "masa",
+     "he": "השולחן",
+     "en": "the table",
+     "base": "masă",
+     "dict": [
+      "masa (verb): to massage",
+      "masă (noun) [accusative definite feminine form-of nominative singular]: table; meal; mass"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cărțile sunt pe masă.",
+   "he": "הספרים על השולחן.",
+   "en": "The books are on the table.",
+   "tokens": [
+    {
+     "w": "Cărțile",
+     "he": "הספרים",
+     "en": "the books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [accusative definite nominative plural]: book; card; a letter, missive"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם (נמצאים)",
+     "en": "are (they)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "masă",
+     "he": "שולחן (בלי יידוע)",
+     "en": "table (no article)",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii sunt acasă.",
+   "he": "הילדים בבית.",
+   "en": "The children are at home.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם (נמצאים)",
+     "en": "are (they)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place cafeaua.",
+   "he": "אני אוהב/ת קפה.",
+   "en": "I like coffee.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "cafeaua",
+     "he": "הקפה",
+     "en": "(the) coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun) [accusative definite nominative singular]: coffee; serving of coffee"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt acasă toată ziua.",
+   "he": "אני בבית כל היום.",
+   "en": "I'm at home all day.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (נמצא/ת)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "toată",
+     "he": "כל (נ׳)",
+     "en": "all, the whole (f.)",
+     "base": "tot",
+     "dict": [
+      "tot (det) [feminine singular]: all, the whole; all, every; every",
+      "tot (pron) [accusative feminine nominative singular]: everything; everyone",
+      "din răsputeri (prep_phrase) [alternative rare]: with all one's might",
+      "o nimica toată (phrase) [alternative uncommon]: no big deal, a trifle, nothing"
+     ]
+    },
+    {
+     "w": "ziua",
+     "he": "היום (מיודע)",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "כל היום",
+     "en": "all day"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac florile.",
+   "he": "אני אוהב/ת פרחים.",
+   "en": "I like flowers.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "florile",
+     "he": "הפרחים",
+     "en": "(the) flowers",
+     "base": "floare",
+     "dict": [
+      "floare (noun) [accusative definite nominative plural]: flower",
+      "floarea soarelui (noun) [plural]: sunflower (flower)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Părinții și frații sunt în Israel.",
+   "he": "ההורים והאחים בישראל.",
+   "en": "The parents and the brothers are in Israel.",
+   "tokens": [
+    {
+     "w": "Părinții",
+     "he": "ההורים",
+     "en": "the parents",
+     "base": "părinte",
+     "dict": [
+      "părinte (noun) [accusative definite nominative plural]: parent; term of respect for a priest or other religious individual, such as a cleric or monk; spiritual leader",
+      "părinție (noun) [dative genitive indefinite]: parenthood"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "frații",
+     "he": "האחים",
+     "en": "the brothers",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative plural]: brother; dude"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם (נמצאים)",
+     "en": "are (they)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "surorile",
+   "he": "האחיות",
+   "en": "the sisters",
+   "tokens": [
+    {
+     "w": "surorile",
+     "he": "האחיות",
+     "en": "the sisters",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite nominative plural]: sister",
+      "suroră (noun) [accusative definite nominative plural]: alternative form of soră"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii sunt în parc.",
+   "he": "הילדים בפארק.",
+   "en": "The children are in the park.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם (נמצאים)",
+     "en": "are (they)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק (בלי יידוע)",
+     "en": "park (no article)",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am trei frați.",
+   "he": "יש לי שלושה אחים.",
+   "en": "I have three brothers.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלושה",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "frați",
+     "he": "אחים (בלי יידוע)",
+     "en": "brothers (no article)",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [plural]: brother; dude",
+      "frate de sânge (noun) [plural]: blood brother",
+      "frate vitreg (noun) [plural]: half brother",
+      "frate de lapte (noun) [plural]: milk brother",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merg la școală.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר (בלי יידוע)",
+     "en": "school (no article)",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mergem la muncă cu autobuzul.",
+   "he": "אנחנו נוסעים לעבודה באוטובוס.",
+   "en": "We go to work by bus.",
+   "tokens": [
+    {
+     "w": "Mergem",
+     "he": "אנחנו הולכים / נוסעים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "muncă",
+     "he": "עבודה",
+     "en": "work",
+     "base": "muncă",
+     "dict": [
+      "muncă (noun): work, labour",
+      "forță de muncă (noun) [plural]: labour force",
+      "piață de muncă (noun) [plural]: labor market",
+      "loc de muncă (noun) [plural]: workplace",
+      "zi de muncă (noun) [plural]: working day"
+     ],
+     "teacher": "עבודה"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama merge la magazin cu mașina.",
+   "he": "אמא נוסעת לחנות במכונית.",
+   "en": "Mum goes to the shop by car.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא (האם)",
+     "en": "mum (the mother)",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "היא הולכת / נוסעת",
+     "en": "she goes",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "magazin",
+     "he": "חנות (בלי יידוע)",
+     "en": "shop (no article)",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "mașina",
+     "he": "המכונית",
+     "en": "the car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [accusative definite nominative singular]: car; machine",
+      "mașina (verb): to machinate"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "în oraș",
+   "he": "בעיר",
+   "en": "in the city",
+   "tokens": [
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר (בלי יידוע)",
+     "en": "city (no article)",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place orașul.",
+   "he": "אני אוהב/ת את העיר.",
+   "en": "I like the city.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצאת חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "orașul",
+     "he": "העיר",
+     "en": "the city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun) [accusative definite nominative singular]: city, town"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "un câine",
+   "he": "כלב",
+   "en": "a dog",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "câine",
+     "he": "כלב",
+     "en": "dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun): dog",
+      "cățea (noun) [masculine]: female dog; bitch; bitch",
+      "câine de apă (noun) [accusative indefinite nominative singular]: water dog"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "niște mere",
+   "he": "כמה תפוחים",
+   "en": "some apples",
+   "tokens": [
+    {
+     "w": "niște",
+     "he": "כמה",
+     "en": "some",
+     "base": "niște",
+     "dict": [
+      "un (article) [plural]: a, an (indefinite article)",
+      "niște (article): some; any",
+      "ниште (article) [romanization]: Cyrillic spelling of niște.",
+      "blând ca un miel (adj) [masculine plural]: very gentle"
+     ]
+    },
+    {
+     "w": "mere",
+     "he": "תפוחים",
+     "en": "apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [form-of indefinite neuter plural]: apple; apple tree",
+      "mere (verb): alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [alternative]: to walk; to move; to go (take oneself to somewhere)",
+      "ștrudel cu mere (noun) [plural]: apple strudel",
+      "măr pădureț (noun) [plural]: wilding (wild apple); wilding (wild apple tree)"
+     ],
+     "teacher": "תפוחים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merg la școală cu autobuzul.",
+   "he": "אני נוסע/ת לבית הספר באוטובוס.",
+   "en": "I go to school by bus.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת / נוסע/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר (בלי יידוע)",
+     "en": "school (no article)",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Telefonul este pe scaunul alb.",
+   "he": "הטלפון על הכיסא הלבן.",
+   "en": "The phone is on the white chair.",
+   "tokens": [
+    {
+     "w": "Telefonul",
+     "he": "הטלפון",
+     "en": "the phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [accusative definite nominative singular]: telephone"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא (נמצא)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "scaunul",
+     "he": "הכיסא",
+     "en": "the chair",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun) [accusative definite nominative singular]: chair, seat; stool; throne, seat of power, by extension capital"
+     ]
+    },
+    {
+     "w": "alb",
+     "he": "לבן",
+     "en": "white",
+     "base": "alb",
+     "dict": [
+      "alb (adj): white; white (Caucasian)",
+      "alb (noun): the color white; white person",
+      "alb (name): a surname",
+      "chirighiță cu obraz alb (noun) [plural]: whiskered tern (Chlidonias hybrida)",
+      "cufundar cu cioc alb (noun) [plural]: yellow-billed loon (Gavia adamsii)"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

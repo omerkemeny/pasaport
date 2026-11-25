@@ -1,0 +1,2982 @@
+{
+ "unit": "p2-09",
+ "lessons": {
+  "p2-09-l1": {
+   "words": [
+    {
+     "ro": "păr",
+     "he": "שיער",
+     "en": "hair"
+    },
+    {
+     "ro": "ochi",
+     "he": "עיניים / עין",
+     "en": "eyes / eye"
+    },
+    {
+     "ro": "barbă",
+     "he": "זקן",
+     "en": "beard"
+    },
+    {
+     "ro": "oglindă",
+     "he": "מראה",
+     "en": "mirror"
+    },
+    {
+     "ro": "pieptăn",
+     "he": "מסרק",
+     "en": "comb"
+    },
+    {
+     "ro": "lung",
+     "he": "ארוך",
+     "en": "long"
+    },
+    {
+     "ro": "coafură",
+     "he": "תסרוקת",
+     "en": "hairstyle"
+    },
+    {
+     "ro": "scund",
+     "he": "נמוך",
+     "en": "short (person)"
+    },
+    {
+     "ro": "slab",
+     "he": "רזה",
+     "en": "slim, thin"
+    },
+    {
+     "ro": "tânăr",
+     "he": "צעיר",
+     "en": "young"
+    },
+    {
+     "ro": "înalt",
+     "he": "גבוה",
+     "en": "tall"
+    },
+    {
+     "ro": "bătrân",
+     "he": "זקן / מבוגר",
+     "en": "old"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p2-09-l2": {
+   "words": [
+    {
+     "ro": "a se pieptăna",
+     "he": "להסתרק",
+     "en": "to comb your hair"
+    },
+    {
+     "ro": "a se spăla",
+     "he": "להתרחץ / לשטוף",
+     "en": "to wash (yourself)"
+    },
+    {
+     "ro": "a se îmbrăca",
+     "he": "להתלבש",
+     "en": "to get dressed"
+    },
+    {
+     "ro": "a se uita",
+     "he": "להסתכל",
+     "en": "to look"
+    },
+    {
+     "ro": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "beautiful (f.)"
+    },
+    {
+     "ro": "albaștri",
+     "he": "כחולים (ז׳ ר׳)",
+     "en": "blue (m. pl.)"
+    },
+    {
+     "ro": "mă spăl pe față",
+     "he": "אני שוטף/ת פנים",
+     "en": "I wash my face"
+    },
+    {
+     "ro": "veseli",
+     "he": "עליזים (ז׳ ר׳)",
+     "en": "cheerful (m. pl.)"
+    },
+    {
+     "ro": "verzi",
+     "he": "ירוקים / ירוקות (ר׳)",
+     "en": "green (pl.)"
+    },
+    {
+     "ro": "te speli pe mâini",
+     "he": "את/ה שוטף/ת ידיים",
+     "en": "you wash your hands"
+    },
+    {
+     "ro": "înainte de masă",
+     "he": "לפני האוכל",
+     "en": "before eating"
+    },
+    {
+     "ro": "înalte",
+     "he": "גבוהות (נ׳ ר׳)",
+     "en": "tall (f. pl.)"
+    }
+   ],
+   "guide": [
+    2,
+    1
+   ]
+  },
+  "p2-09-l3": {
+   "words": [
+    {
+     "ro": "eram",
+     "he": "הייתי / היינו",
+     "en": "I was / we were"
+    },
+    {
+     "ro": "mă pieptănam",
+     "he": "הייתי מסתרק/ת",
+     "en": "I used to comb my hair"
+    },
+    {
+     "ro": "singur",
+     "he": "לבד",
+     "en": "by myself, alone"
+    },
+    {
+     "ro": "aveam",
+     "he": "היה לי",
+     "en": "I had"
+    },
+    {
+     "ro": "mă spălam",
+     "he": "הייתי מתרחץ/ת",
+     "en": "I used to wash"
+    },
+    {
+     "ro": "mă îmbrăcam",
+     "he": "הייתי מתלבש/ת",
+     "en": "I used to get dressed"
+    },
+    {
+     "ro": "avea",
+     "he": "היה לו / לה",
+     "en": "he / she had"
+    },
+    {
+     "ro": "Azi-dimineață",
+     "he": "הבוקר",
+     "en": "this morning"
+    },
+    {
+     "ro": "m-am pieptănat",
+     "he": "הסתרקתי",
+     "en": "I combed my hair"
+    },
+    {
+     "ro": "ne îmbrăcam",
+     "he": "היינו מתלבשים",
+     "en": "we used to get dressed"
+    },
+    {
+     "ro": "te uitai",
+     "he": "היית מסתכל/ת",
+     "en": "you used to look"
+    },
+    {
+     "ro": "erau",
+     "he": "היו",
+     "en": "they were"
+    }
+   ],
+   "guide": [
+    3,
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "pieptăn",
+   "he": "מסרק",
+   "en": "a comb",
+   "tokens": [
+    {
+     "w": "pieptăn",
+     "he": "מסרק",
+     "en": "comb",
+     "base": "pieptăn",
+     "dict": [
+      "pieptene (noun) [alternative]: comb",
+      "pieptăna (verb) [first-person indicative present singular]: to comb",
+      "pieptăn (noun): obsolete form of pieptene"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea are părul lung.",
+   "he": "יש לה שיער ארוך.",
+   "en": "She has long hair.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "părul",
+     "he": "השיער",
+     "en": "the hair",
+     "base": "păr",
+     "dict": [
+      "păr (noun) [accusative definite nominative singular]: hair; pear tree"
+     ]
+    },
+    {
+     "w": "lung",
+     "he": "ארוך",
+     "en": "long",
+     "base": "lung",
+     "dict": [
+      "lung (adj): long",
+      "lunga (verb) [first-person indicative present singular]: obsolete form of alunga (“to drive away”)",
+      "lung (name): a surname",
+      "lung metraj (noun) [plural]: feature film",
+      "film de lung metraj (noun) [plural]: feature film"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "coafură",
+   "he": "תסרוקת",
+   "en": "a hairstyle",
+   "tokens": [
+    {
+     "w": "coafură",
+     "he": "תסרוקת",
+     "en": "hairstyle",
+     "base": "coafură",
+     "dict": [
+      "coafură (noun): hairstyle (especially for women), coiffure"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă uit în oglindă în fiecare dimineață.",
+   "he": "אני מסתכל/ת במראה כל בוקר.",
+   "en": "I look in the mirror every morning.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "uit",
+     "he": "אני מסתכל/ת",
+     "en": "I look",
+     "base": "a se uita",
+     "dict": [
+      "uita (verb) [first-person form-of indicative present singular subjunctive]: to forget; to look (at)",
+      "ui (verb) [participle past]: obsolete form of vui"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oglindă",
+     "he": "מראה",
+     "en": "mirror",
+     "base": "oglindă",
+     "dict": [
+      "oglindă (noun): mirror",
+      "oglindă (name): a surname",
+      "oglinda (verb) [indicative perfect singular third-person]: alternative form of oglindi"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "dimineață",
+     "he": "בוקר",
+     "en": "morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun): morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מסתכל/ת",
+     "en": "I look"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "he": "כל בוקר",
+     "en": "every morning"
+    }
+   ]
+  },
+  {
+   "ro": "Nu folosesc machiaj în fiecare zi.",
+   "he": "אני לא מתאפרת כל יום.",
+   "en": "I don't wear make-up every day.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "folosesc",
+     "he": "אני משתמש/ת",
+     "en": "I use",
+     "base": "a folosi",
+     "dict": [
+      "folosi (verb) [first-person indicative present singular]: to use, employ; to serve; to be of use"
+     ]
+    },
+    {
+     "w": "machiaj",
+     "he": "איפור",
+     "en": "make-up",
+     "base": "machiaj",
+     "dict": [
+      "machiaj (noun): makeup"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "מתאפר/ת",
+     "en": "wear make-up"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "כל יום",
+     "en": "every day"
+    }
+   ]
+  },
+  {
+   "ro": "El este înalt și slab.",
+   "he": "הוא גבוה ורזה.",
+   "en": "He is tall and slim.",
+   "tokens": [
+    {
+     "w": "El",
+     "he": "הוא",
+     "en": "he",
+     "base": "el",
+     "dict": [
+      "el (pron): he; him",
+      "ea (pron) [masculine]: she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה",
+     "en": "tall",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "slab",
+     "he": "רזה",
+     "en": "slim",
+     "base": "slab",
+     "dict": [
+      "slab (adj): weak; thin, skinny"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sora mea este scundă și foarte elegantă.",
+   "he": "אחותי נמוכה ומאוד אלגנטית.",
+   "en": "My sister is short and very elegant.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "scundă",
+     "he": "נמוכה (נ׳)",
+     "en": "short (f.)",
+     "base": "scund",
+     "dict": [
+      "scund (adj) [feminine singular]: short"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "elegantă",
+     "he": "אלגנטית (נ׳)",
+     "en": "elegant (f.)",
+     "base": "elegant",
+     "dict": [
+      "elegant (adj) [feminine singular]: tasteful"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fratele meu are barbă scurtă.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "barbă",
+     "he": "זקן",
+     "en": "beard",
+     "base": "barbă",
+     "dict": [
+      "barbă (noun): beard; chin",
+      "barbă (name): a surname",
+      "râde în barbă (verb) [canonical]: laugh in one's sleeve"
+     ]
+    },
+    {
+     "w": "scurtă",
+     "he": "קצר (נ׳)",
+     "en": "short (f.)",
+     "base": "scurt",
+     "dict": [
+      "scurt (adj) [feminine singular]: short; short, brief",
+      "scurta (verb) [indicative perfect singular third-person]: to shorten, abridge, abbreviate"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunica mea are ochi albaștri.",
+   "he": "לסבתא שלי יש עיניים כחולות.",
+   "en": "My grandmother has blue eyes.",
+   "tokens": [
+    {
+     "w": "Bunica",
+     "he": "הסבתא",
+     "en": "the grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "ochi",
+     "he": "עיניים",
+     "en": "eyes",
+     "base": "ochi",
+     "dict": [
+      "ochi (noun): eye; loop; ring in a hob",
+      "ochi (verb): to aim, take aim; to set eyes on, set sights on; to look intently at, stare at",
+      "ochi maro (noun) [plural]: brown eye (anus)",
+      "ochi vânăt (noun) [plural]: black eye",
+      "ou ochi (noun) [plural]: sunny side up, fried egg"
+     ],
+     "teacher": "עין"
+    },
+    {
+     "w": "albaștri",
+     "he": "כחולות (ז׳ ר׳)",
+     "en": "blue (m. pl.)",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj) [masculine plural]: blue; blue, sad",
+      "pescăruș albastru (noun) [plural]: kingfisher",
+      "rechin albastru (noun) [plural]: blue shark (Prionace glauca)",
+      "măcăleandru albastru (noun) [plural]: red-flanked bluetail (Tarsiger cyanurus)",
+      "pițigoi albastru (noun) [plural]: blue tit (Cyanistes caeruleus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Dimineața mă spăl pe față și mă îmbrac.",
+   "he": "בבוקר אני שוטף/ת פנים ומתלבש/ת.",
+   "en": "In the morning I wash my face and get dressed.",
+   "tokens": [
+    {
+     "w": "Dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בבוקר"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "spăl",
+     "he": "אני שוטף/ת",
+     "en": "I wash",
+     "base": "a se spăla",
+     "dict": [
+      "spăla (verb) [first-person indicative present singular]: to wash; to bathe, wash oneself"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "את",
+     "en": "(marks the body part)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "față",
+     "he": "פנים",
+     "en": "face",
+     "base": "față",
+     "dict": [
+      "față (noun): face; visage; aspect",
+      "fața abrudului (name) [canonical feminine]: a locality in Câmpeni, Alba County, Romania",
+      "fața lăpușului (name) [canonical feminine]: a village in Arieșeni, Alba County, Romania",
+      "face față (verb) [canonical]: to cope with something, to withstand, deal with",
+      "își da arama pe față (verb) [canonical]: to show one’s true colours"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "îmbrac",
+     "he": "אני מתלבש/ת",
+     "en": "I get dressed",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [first-person indicative present singular]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "אני שוטף/ת פנים",
+     "en": "I wash my face"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "אני מתלבש/ת",
+     "en": "I get dressed"
+    }
+   ]
+  },
+  {
+   "ro": "Ea se îmbracă elegant.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמה)",
+     "en": "(reflexive: herself)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "îmbracă",
+     "he": "מתלבשת",
+     "en": "she dresses",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [present singular third-person]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    },
+    {
+     "w": "elegant",
+     "he": "באלגנטיות",
+     "en": "elegantly",
+     "base": "elegant",
+     "dict": [
+      "elegant (adj): tasteful"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "מתלבשת",
+     "en": "she dresses"
+    }
+   ]
+  },
+  {
+   "ro": "Fiica mea are ochii verzi și părul lung.",
+   "he": "לבת שלי יש עיניים ירוקות ושיער ארוך.",
+   "en": "My daughter has green eyes and long hair.",
+   "tokens": [
+    {
+     "w": "Fiica",
+     "he": "הבת",
+     "en": "the daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun) [accusative definite nominative singular]: daughter"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "ochii",
+     "he": "העיניים",
+     "en": "the eyes",
+     "base": "ochi",
+     "dict": [
+      "ochi (noun) [accusative definite nominative plural]: eye; loop; ring in a hob",
+      "ochi (verb) [first-person indicative perfect singular]: to aim, take aim; to set eyes on, set sights on; to look intently at, stare at",
+      "ochi maro (noun) [accusative definite nominative plural]: brown eye (anus)",
+      "își vedea moartea cu ochii (verb) [canonical]: to cheat death",
+      "scoate ochii (verb) [canonical]: to maliciously remind or criticise someone for his faults or errors; to try to impress; to fight bitterly"
+     ]
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקות (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "părul",
+     "he": "השיער",
+     "en": "the hair",
+     "base": "păr",
+     "dict": [
+      "păr (noun) [accusative definite nominative singular]: hair; pear tree"
+     ]
+    },
+    {
+     "w": "lung",
+     "he": "ארוך",
+     "en": "long",
+     "base": "lung",
+     "dict": [
+      "lung (adj): long",
+      "lunga (verb) [first-person indicative present singular]: obsolete form of alunga (“to drive away”)",
+      "lung (name): a surname",
+      "lung metraj (noun) [plural]: feature film",
+      "film de lung metraj (noun) [plural]: feature film"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tu te speli pe mâini înainte de masă?",
+   "he": "אתה שוטף ידיים לפני האוכל?",
+   "en": "Do you wash your hands before eating?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה/את",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "te",
+     "he": "(חוזר: את עצמך)",
+     "en": "(reflexive: yourself)",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "speli",
+     "he": "את/ה שוטף/ת",
+     "en": "you wash",
+     "base": "a se spăla",
+     "dict": [
+      "spăla (verb) [indicative present second-person singular]: to wash; to bathe, wash oneself"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "את",
+     "en": "(marks the body part)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "mâini",
+     "he": "ידיים",
+     "en": "hands",
+     "base": "mână",
+     "dict": [
+      "mână (noun) [plural]: hand",
+      "mână curentă (noun) [plural]: handrail",
+      "mână de fier (noun) [plural]: iron fist"
+     ]
+    },
+    {
+     "w": "înainte",
+     "he": "לפני",
+     "en": "before",
+     "base": "înainte",
+     "dict": [
+      "înainte (adv): before; in front, forward, onward"
+     ],
+     "teacher": "לפני"
+    },
+    {
+     "w": "de",
+     "he": "(חלק מ״לפני״)",
+     "en": "(part of 'before')",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "masă",
+     "he": "ארוחה",
+     "en": "meal",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "את/ה שוטף/ת ידיים",
+     "en": "you wash your hands"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "לפני האוכל",
+     "en": "before eating"
+    }
+   ]
+  },
+  {
+   "ro": "Surorile mele sunt înalte. (înalt)",
+   "he": "האחיות שלי גבוהות.",
+   "en": "My sisters are tall.",
+   "tokens": [
+    {
+     "w": "Surorile",
+     "he": "האחיות",
+     "en": "the sisters",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite nominative plural]: sister",
+      "suroră (noun) [accusative definite nominative plural]: alternative form of soră"
+     ]
+    },
+    {
+     "w": "mele",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [neuter plural possessive]: I",
+      "meu (det) [feminine neuter plural]: my",
+      "meu (pron) [feminine form-of neuter plural]: mine"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "înalte",
+     "he": "גבוהות (נ׳ ר׳)",
+     "en": "tall (f. pl.)",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj) [feminine neuter plural]: tall; high",
+      "înaltă trădare (noun) [plural]: high treason",
+      "maree înaltă (noun) [plural]: high tide"
+     ]
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה",
+     "en": "tall",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă pieptăn și mă îmbrac repede.",
+   "he": "אני מסתרק/ת ומתלבש/ת מהר.",
+   "en": "I comb my hair and get dressed quickly.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "pieptăn",
+     "he": "אני מסתרק/ת",
+     "en": "I comb my hair",
+     "base": "a se pieptăna",
+     "dict": [
+      "pieptene (noun) [alternative]: comb",
+      "pieptăna (verb) [first-person indicative present singular]: to comb",
+      "pieptăn (noun): obsolete form of pieptene"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "îmbrac",
+     "he": "אני מתלבש/ת",
+     "en": "I get dressed",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [first-person indicative present singular]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    },
+    {
+     "w": "repede",
+     "he": "מהר",
+     "en": "quickly",
+     "base": "repede",
+     "dict": [
+      "repede (adj): fast, quick, rapid",
+      "repede (adv): fast, quickly, rapidly",
+      "repede (name): a surname"
+     ],
+     "teacher": "מהר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מסתרק/ת",
+     "en": "I comb my hair"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "אני מתלבש/ת",
+     "en": "I get dressed"
+    }
+   ]
+  },
+  {
+   "ro": "Mă uit în oglindă.",
+   "he": "אני מסתכל/ת במראה.",
+   "en": "I look in the mirror.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "uit",
+     "he": "אני מסתכל/ת",
+     "en": "I look",
+     "base": "a se uita",
+     "dict": [
+      "uita (verb) [first-person form-of indicative present singular subjunctive]: to forget; to look (at)",
+      "ui (verb) [participle past]: obsolete form of vui"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oglindă",
+     "he": "מראה",
+     "en": "mirror",
+     "base": "oglindă",
+     "dict": [
+      "oglindă (noun): mirror",
+      "oglindă (name): a surname",
+      "oglinda (verb) [indicative perfect singular third-person]: alternative form of oglindi"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מסתכל/ת",
+     "en": "I look"
+    }
+   ]
+  },
+  {
+   "ro": "Când eram copil, mă pieptănam singur.",
+   "he": "כשהייתי ילד, הייתי מסתרק לבד.",
+   "en": "When I was a child, I used to comb my hair by myself.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "eram",
+     "he": "הייתי",
+     "en": "I was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person imperfect indicative singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "pieptănam",
+     "he": "הייתי מסתרק",
+     "en": "I used to comb my hair",
+     "base": "a se pieptăna",
+     "dict": [
+      "pieptăna (verb) [first-person imperfect indicative singular]: to comb"
+     ]
+    },
+    {
+     "w": "singur",
+     "he": "לבד",
+     "en": "by myself",
+     "base": "singur",
+     "dict": [
+      "singur (adj): single, only, sole; alone, solitary; single (not in a relationship)",
+      "vorbi singur (verb) [canonical]: to talk to oneself; to be ignored, talk to a brick wall",
+      "își fura singur căciula (verb) [canonical]: to cut off one's nose to spite one's face"
+     ],
+     "teacher": "בודד"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "הייתי מסתרק",
+     "en": "I used to comb my hair"
+    }
+   ]
+  },
+  {
+   "ro": "Bunica avea părul lung și alb.",
+   "he": "לסבתא היה שיער ארוך ולבן.",
+   "en": "Grandma had long white hair.",
+   "tokens": [
+    {
+     "w": "Bunica",
+     "he": "סבתא",
+     "en": "grandma",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "avea",
+     "he": "היה לה",
+     "en": "she had",
+     "base": "a avea",
+     "dict": [
+      "avea (verb): to have; to stand; Used to form other tenses.",
+      "avea grijă (verb) [canonical]: to take care of, look after; to be careful; to watch out, be wary, exercise caution",
+      "avea dreptate (verb) [canonical]: to be correct, be right",
+      "avea nevoie de (verb) [canonical]: to need",
+      "avea de gând (verb) [canonical]: to intend"
+     ]
+    },
+    {
+     "w": "părul",
+     "he": "השיער",
+     "en": "the hair",
+     "base": "păr",
+     "dict": [
+      "păr (noun) [accusative definite nominative singular]: hair; pear tree"
+     ]
+    },
+    {
+     "w": "lung",
+     "he": "ארוך",
+     "en": "long",
+     "base": "lung",
+     "dict": [
+      "lung (adj): long",
+      "lunga (verb) [first-person indicative present singular]: obsolete form of alunga (“to drive away”)",
+      "lung (name): a surname",
+      "lung metraj (noun) [plural]: feature film",
+      "film de lung metraj (noun) [plural]: feature film"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "alb",
+     "he": "לבן",
+     "en": "white",
+     "base": "alb",
+     "dict": [
+      "alb (adj): white; white (Caucasian)",
+      "alb (noun): the color white; white person",
+      "alb (name): a surname",
+      "chirighiță cu obraz alb (noun) [plural]: whiskered tern (Chlidonias hybrida)",
+      "cufundar cu cioc alb (noun) [plural]: yellow-billed loon (Gavia adamsii)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când eram copii, ne îmbrăcam singuri.",
+   "he": "כשהיינו ילדים, היינו מתלבשים לבד.",
+   "en": "When we were children, we used to get dressed by ourselves.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "eram",
+     "he": "היינו",
+     "en": "we were",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person imperfect indicative singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copii",
+     "he": "ילדים",
+     "en": "children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [plural]: child",
+      "copie (noun) [plural]: copy",
+      "copil din flori (noun) [plural]: love child",
+      "grădină de copii (noun) [plural]: kindergarten",
+      "grădiniță de copii (noun) [plural]: kindergarten"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "(חוזר: את עצמנו)",
+     "en": "(reflexive: ourselves)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "îmbrăcam",
+     "he": "היינו מתלבשים",
+     "en": "we used to get dressed",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [first-person imperfect indicative singular]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    },
+    {
+     "w": "singuri",
+     "he": "לבד (ר׳)",
+     "en": "by ourselves (pl.)",
+     "base": "singur",
+     "dict": [
+      "singur (adj) [masculine plural]: single, only, sole; alone, solitary; single (not in a relationship)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "היינו מתלבשים",
+     "en": "we used to get dressed"
+    }
+   ]
+  },
+  {
+   "ro": "Te uitai în oglindă în fiecare dimineață?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Te",
+     "he": "(חוזר: את עצמך)",
+     "en": "(reflexive: yourself)",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "uitai",
+     "he": "היית מסתכל/ת",
+     "en": "you used to look",
+     "base": "a se uita",
+     "dict": [
+      "uita (verb) [imperfect indicative second-person singular]: to forget; to look (at)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oglindă",
+     "he": "מראה",
+     "en": "mirror",
+     "base": "oglindă",
+     "dict": [
+      "oglindă (noun): mirror",
+      "oglindă (name): a surname",
+      "oglinda (verb) [indicative perfect singular third-person]: alternative form of oglindi"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "dimineață",
+     "he": "בוקר",
+     "en": "morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun): morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "היית מסתכל/ת",
+     "en": "you used to look"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "he": "כל בוקר",
+     "en": "every morning"
+    }
+   ]
+  },
+  {
+   "ro": "Când eram copil, aveam părul lung. (a fi)",
+   "he": "כשהייתי ילד/ה, היה לי שיער ארוך.",
+   "en": "When I was a child, I had long hair.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "eram",
+     "he": "הייתי",
+     "en": "I was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person imperfect indicative singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד/ה",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    },
+    {
+     "w": "aveam",
+     "he": "היה לי",
+     "en": "I had",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person imperfect indicative singular]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person imperfect indicative singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "părul",
+     "he": "השיער",
+     "en": "the hair",
+     "base": "păr",
+     "dict": [
+      "păr (noun) [accusative definite nominative singular]: hair; pear tree"
+     ]
+    },
+    {
+     "w": "lung",
+     "he": "ארוך",
+     "en": "long",
+     "base": "lung",
+     "dict": [
+      "lung (adj): long",
+      "lunga (verb) [first-person indicative present singular]: obsolete form of alunga (“to drive away”)",
+      "lung (name): a surname",
+      "lung metraj (noun) [plural]: feature film",
+      "film de lung metraj (noun) [plural]: feature film"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunicul meu se îmbrăca elegant în fiecare zi.",
+   "he": "סבא שלי היה מתלבש באלגנטיות כל יום.",
+   "en": "My grandfather used to dress elegantly every day.",
+   "tokens": [
+    {
+     "w": "Bunicul",
+     "he": "סבא",
+     "en": "grandfather",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative singular]: grandfather; grandparents"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמו)",
+     "en": "(reflexive: himself)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "îmbrăca",
+     "he": "היה מתלבש",
+     "en": "he used to dress",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb): to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    },
+    {
+     "w": "elegant",
+     "he": "באלגנטיות",
+     "en": "elegantly",
+     "base": "elegant",
+     "dict": [
+      "elegant (adj): tasteful"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "היה מתלבש",
+     "en": "he used to dress"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "כל יום",
+     "en": "every day"
+    }
+   ]
+  },
+  {
+   "ro": "Mama și sora mea erau tinere atunci.",
+   "he": "אמא שלי ואחותי היו צעירות אז.",
+   "en": "My mother and my sister were young then.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא",
+     "en": "mum",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "erau",
+     "he": "הן היו",
+     "en": "they were",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [imperfect indicative plural third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "tinere",
+     "he": "צעירות (נ׳ ר׳)",
+     "en": "young (f. pl.)",
+     "base": "tânăr",
+     "dict": [
+      "tânăr (adj) [feminine neuter plural]: young",
+      "tânăr (noun) [singular vocative]: a youth, young person",
+      "tiner (adj) [feminine neuter plural]: obsolete form of tânăr"
+     ]
+    },
+    {
+     "w": "atunci",
+     "he": "אז",
+     "en": "then",
+     "base": "atunci",
+     "dict": [
+      "atunci (adv): then (at that time), next"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunicile mele erau bătrâne, dar foarte vesele. (vesel)",
+   "he": "הסבתות שלי היו מבוגרות, אבל מאוד עליזות.",
+   "en": "My grandmothers were old, but very cheerful.",
+   "tokens": [
+    {
+     "w": "Bunicile",
+     "he": "הסבתות",
+     "en": "the grandmothers",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative plural]: grandmother"
+     ]
+    },
+    {
+     "w": "mele",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [neuter plural possessive]: I",
+      "meu (det) [feminine neuter plural]: my",
+      "meu (pron) [feminine form-of neuter plural]: mine"
+     ]
+    },
+    {
+     "w": "erau",
+     "he": "הן היו",
+     "en": "they were",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [imperfect indicative plural third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "bătrâne",
+     "he": "מבוגרות (נ׳ ר׳)",
+     "en": "old (f. pl.)",
+     "base": "bătrân",
+     "dict": [
+      "bătrân (adj) [feminine neuter plural]: old",
+      "bătrân (noun) [singular vocative]: old man",
+      "fată bătrână (noun) [plural]: spinster, old maid"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "vesele",
+     "he": "עליזות (נ׳ ר׳)",
+     "en": "cheerful (f. pl.)",
+     "base": "vesel",
+     "dict": [
+      "vesel (adj) [feminine neuter plural]: glad, cheerful, joyful, happy",
+      "veselă (noun) [dative genitive indefinite]: crockery, dishes, dishware"
+     ]
+    },
+    {
+     "w": "vesel",
+     "he": "עליז",
+     "en": "cheerful",
+     "base": "vesel",
+     "dict": [
+      "vesel (adj): glad, cheerful, joyful, happy",
+      "vesel (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce făceați dimineața când erați copil?",
+   "he": "מה הייתם עושים בבוקר כשהייתם ילדים? (פנייה מנומסת)",
+   "en": "What did you use to do in the morning as a child? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "făceați",
+     "he": "היית עושה (מנומס)",
+     "en": "you used to do (polite)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [imperfect indicative plural second-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בבוקר"
+    },
+    {
+     "w": "când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "erați",
+     "he": "היית (מנומס)",
+     "en": "you were (polite)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [imperfect indicative plural second-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד/ה",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când eram copil, mă spălam pe față, mă pieptănam și mă îmbrăcam singur.",
+   "he": "כשהייתי ילד, הייתי שוטף פנים, מסתרק ומתלבש לבד.",
+   "en": "When I was a child, I used to wash my face, comb my hair and get dressed by myself.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "eram",
+     "he": "הייתי",
+     "en": "I was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person imperfect indicative singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "spălam",
+     "he": "הייתי שוטף",
+     "en": "I used to wash",
+     "base": "a se spăla",
+     "dict": [
+      "spăla (verb) [first-person imperfect indicative singular]: to wash; to bathe, wash oneself"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "את",
+     "en": "(marks the body part)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "față",
+     "he": "פנים",
+     "en": "face",
+     "base": "față",
+     "dict": [
+      "față (noun): face; visage; aspect",
+      "fața abrudului (name) [canonical feminine]: a locality in Câmpeni, Alba County, Romania",
+      "fața lăpușului (name) [canonical feminine]: a village in Arieșeni, Alba County, Romania",
+      "face față (verb) [canonical]: to cope with something, to withstand, deal with",
+      "își da arama pe față (verb) [canonical]: to show one’s true colours"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "pieptănam",
+     "he": "הייתי מסתרק",
+     "en": "I used to comb my hair",
+     "base": "a se pieptăna",
+     "dict": [
+      "pieptăna (verb) [first-person imperfect indicative singular]: to comb"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "îmbrăcam",
+     "he": "הייתי מתלבש",
+     "en": "I used to get dressed",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [first-person imperfect indicative singular]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    },
+    {
+     "w": "singur",
+     "he": "לבד",
+     "en": "by myself",
+     "base": "singur",
+     "dict": [
+      "singur (adj): single, only, sole; alone, solitary; single (not in a relationship)",
+      "vorbi singur (verb) [canonical]: to talk to oneself; to be ignored, talk to a brick wall",
+      "își fura singur căciula (verb) [canonical]: to cut off one's nose to spite one's face"
+     ],
+     "teacher": "בודד"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 6,
+     "he": "הייתי שוטף פנים",
+     "en": "I used to wash my face"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "הייתי מסתרק",
+     "en": "I used to comb my hair"
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "he": "הייתי מתלבש",
+     "en": "I used to get dressed"
+    }
+   ]
+  },
+  {
+   "ro": "Are ochii verzi și părul scurt.",
+   "he": "יש לו עיניים ירוקות ושיער קצר.",
+   "en": "He has green eyes and short hair.",
+   "tokens": [
+    {
+     "w": "Are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "ochii",
+     "he": "העיניים",
+     "en": "the eyes",
+     "base": "ochi",
+     "dict": [
+      "ochi (noun) [accusative definite nominative plural]: eye; loop; ring in a hob",
+      "ochi (verb) [first-person indicative perfect singular]: to aim, take aim; to set eyes on, set sights on; to look intently at, stare at",
+      "ochi maro (noun) [accusative definite nominative plural]: brown eye (anus)",
+      "își vedea moartea cu ochii (verb) [canonical]: to cheat death",
+      "scoate ochii (verb) [canonical]: to maliciously remind or criticise someone for his faults or errors; to try to impress; to fight bitterly"
+     ]
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקות (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "părul",
+     "he": "השיער",
+     "en": "the hair",
+     "base": "păr",
+     "dict": [
+      "păr (noun) [accusative definite nominative singular]: hair; pear tree"
+     ]
+    },
+    {
+     "w": "scurt",
+     "he": "קצר",
+     "en": "short",
+     "base": "scurt",
+     "dict": [
+      "scurt (adj): short; short, brief",
+      "scurt (name): a surname",
+      "scurt metraj (noun) [plural]: short film",
+      "gâscă cu cioc scurt (noun) [plural]: pink-footed goose (Anser brachyrhynchus)",
+      "film de scurt metraj (noun) [plural]: short film"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum arată sora ta? — Este înaltă și elegantă.",
+   "he": "איך אחותך נראית? — היא גבוהה ואלגנטית.",
+   "en": "What does your sister look like? — She is tall and elegant.",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "arată",
+     "he": "נראית",
+     "en": "looks",
+     "base": "a arăta",
+     "dict": [
+      "arăta (verb) [present singular third-person]: to show; to point out (single out); to look (appear)"
+     ]
+    },
+    {
+     "w": "sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "ta",
+     "he": "שלך",
+     "en": "your",
+     "base": "tău",
+     "dict": [
+      "tău (det) [feminine form-of singular]: your (singular)",
+      "ta (pron): yours (singular)",
+      "tu (pron) [feminine possessive singular]: you (singular), thou"
+     ]
+    },
+    {
+     "w": "Este",
+     "he": "היא (להיות)",
+     "en": "she is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "înaltă",
+     "he": "גבוהה (נ׳)",
+     "en": "tall (f.)",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj) [feminine singular]: tall; high"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "elegantă",
+     "he": "אלגנטית (נ׳)",
+     "en": "elegant (f.)",
+     "base": "elegant",
+     "dict": [
+      "elegant (adj) [feminine singular]: tasteful"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "איך נראית?",
+     "en": "what does … look like?"
+    }
+   ]
+  },
+  {
+   "ro": "un băiat frumos, o fată frumoasă",
+   "he": "ילד יפה, ילדה יפה",
+   "en": "a handsome boy, a pretty girl",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "băiat",
+     "he": "ילד",
+     "en": "boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun): boy",
+      "бэят (noun) [romanization]: Post-1930s Cyrillic spelling of băiat.",
+      "băia (verb) [participle past]: To bathe; To care for or feed an infant."
+     ]
+    },
+    {
+     "w": "frumos",
+     "he": "יפה (ז׳)",
+     "en": "handsome (m.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj): beautiful; handsome",
+      "frumos (adv): beautifully, nicely",
+      "frumos (name): a surname"
+     ],
+     "teacher": "יפה"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fată",
+     "he": "ילדה",
+     "en": "girl",
+     "base": "fată",
+     "dict": [
+      "fată (noun): girl; daughter",
+      "făta (verb) [present singular third-person]: to give birth to, foal, litter, yean, calve, whelp, farrow, pup"
+     ]
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "pretty (f.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii sunt veseli.",
+   "he": "הילדים עליזים.",
+   "en": "The children are cheerful.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "veseli",
+     "he": "עליזים (ז׳ ר׳)",
+     "en": "cheerful (m. pl.)",
+     "base": "vesel",
+     "dict": [
+      "vesel (adj) [masculine plural]: glad, cheerful, joyful, happy",
+      "veseli (verb): to cheer"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fetele sunt tinere și elegante.",
+   "he": "הבנות צעירות ואלגנטיות.",
+   "en": "The girls are young and elegant.",
+   "tokens": [
+    {
+     "w": "Fetele",
+     "he": "הבנות",
+     "en": "the girls",
+     "base": "fată",
+     "dict": [
+      "fată (noun) [accusative definite nominative plural]: girl; daughter"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "tinere",
+     "he": "צעירות (נ׳ ר׳)",
+     "en": "young (f. pl.)",
+     "base": "tânăr",
+     "dict": [
+      "tânăr (adj) [feminine neuter plural]: young",
+      "tânăr (noun) [singular vocative]: a youth, young person",
+      "tiner (adj) [feminine neuter plural]: obsolete form of tânăr"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "elegante",
+     "he": "אלגנטיות (נ׳ ר׳)",
+     "en": "elegant (f. pl.)",
+     "base": "elegant",
+     "dict": [
+      "elegant (adj) [feminine neuter plural]: tasteful"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "El se uită în oglindă.",
+   "he": "הוא מסתכל במראה.",
+   "en": "He looks in the mirror.",
+   "tokens": [
+    {
+     "w": "El",
+     "he": "הוא",
+     "en": "he",
+     "base": "el",
+     "dict": [
+      "el (pron): he; him",
+      "ea (pron) [masculine]: she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר: את עצמו)",
+     "en": "(reflexive: himself)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "uită",
+     "he": "מסתכל",
+     "en": "he looks",
+     "base": "a se uita",
+     "dict": [
+      "uita (verb) [present singular third-person]: to forget; to look (at)",
+      "uită (verb): third-person singular simple perfect indicative of uita",
+      "se uita ca pisica în calendar (verb) [present singular third-person]: to not understand anything"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oglindă",
+     "he": "מראה",
+     "en": "mirror",
+     "base": "oglindă",
+     "dict": [
+      "oglindă (noun): mirror",
+      "oglindă (name): a surname",
+      "oglinda (verb) [indicative perfect singular third-person]: alternative form of oglindi"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "מסתכל",
+     "en": "looks"
+    }
+   ]
+  },
+  {
+   "ro": "Când eram copil, mă spălam și mă îmbrăcam singur.",
+   "he": "כשהייתי ילד, הייתי מתרחץ ומתלבש לבד.",
+   "en": "When I was a child, I used to wash and get dressed by myself.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "כש־",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "eram",
+     "he": "הייתי",
+     "en": "I was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person imperfect indicative singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "spălam",
+     "he": "הייתי מתרחץ",
+     "en": "I used to wash",
+     "base": "a se spăla",
+     "dict": [
+      "spăla (verb) [first-person imperfect indicative singular]: to wash; to bathe, wash oneself"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "îmbrăcam",
+     "he": "הייתי מתלבש",
+     "en": "I used to get dressed",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [first-person imperfect indicative singular]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    },
+    {
+     "w": "singur",
+     "he": "לבד",
+     "en": "by myself",
+     "base": "singur",
+     "dict": [
+      "singur (adj): single, only, sole; alone, solitary; single (not in a relationship)",
+      "vorbi singur (verb) [canonical]: to talk to oneself; to be ignored, talk to a brick wall",
+      "își fura singur căciula (verb) [canonical]: to cut off one's nose to spite one's face"
+     ],
+     "teacher": "בודד"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "הייתי מתרחץ",
+     "en": "I used to wash"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "הייתי מתלבש",
+     "en": "I used to get dressed"
+    }
+   ]
+  },
+  {
+   "ro": "Bunicul avea barbă.",
+   "he": "לסבא היה זקן.",
+   "en": "Grandpa had a beard.",
+   "tokens": [
+    {
+     "w": "Bunicul",
+     "he": "סבא",
+     "en": "grandpa",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative singular]: grandfather; grandparents"
+     ]
+    },
+    {
+     "w": "avea",
+     "he": "היה לו",
+     "en": "he had",
+     "base": "a avea",
+     "dict": [
+      "avea (verb): to have; to stand; Used to form other tenses.",
+      "avea grijă (verb) [canonical]: to take care of, look after; to be careful; to watch out, be wary, exercise caution",
+      "avea dreptate (verb) [canonical]: to be correct, be right",
+      "avea nevoie de (verb) [canonical]: to need",
+      "avea de gând (verb) [canonical]: to intend"
+     ]
+    },
+    {
+     "w": "barbă",
+     "he": "זקן",
+     "en": "beard",
+     "base": "barbă",
+     "dict": [
+      "barbă (noun): beard; chin",
+      "barbă (name): a surname",
+      "râde în barbă (verb) [canonical]: laugh in one's sleeve"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Azi-dimineață m-am pieptănat repede.",
+   "he": "הבוקר הסתרקתי מהר.",
+   "en": "This morning I combed my hair quickly.",
+   "tokens": [
+    {
+     "w": "Azi-dimineață",
+     "he": "הבוקר",
+     "en": "this morning",
+     "base": "azi-dimineață",
+     "dict": [
+      "azi-dimineață (adv): this morning"
+     ]
+    },
+    {
+     "w": "m-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "pieptănat",
+     "he": "הסתרק",
+     "en": "combed (hair)",
+     "base": "a se pieptăna",
+     "dict": [
+      "pieptăna (verb) [participle past]: to comb",
+      "pieptănat (adj): combed"
+     ]
+    },
+    {
+     "w": "repede",
+     "he": "מהר",
+     "en": "quickly",
+     "base": "repede",
+     "dict": [
+      "repede (adj): fast, quick, rapid",
+      "repede (adv): fast, quickly, rapidly",
+      "repede (name): a surname"
+     ],
+     "teacher": "מהר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הסתרקתי",
+     "en": "I combed my hair"
+    }
+   ]
+  }
+ ]
+}

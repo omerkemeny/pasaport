@@ -1,0 +1,2689 @@
+{
+ "unit": "p2-10",
+ "lessons": {
+  "p2-10-l1": {
+   "words": [
+    {
+     "ro": "bucurie",
+     "he": "שמחה",
+     "en": "joy"
+    },
+    {
+     "ro": "frică",
+     "he": "פחד",
+     "en": "fear"
+    },
+    {
+     "ro": "speranță",
+     "he": "תקווה",
+     "en": "hope"
+    },
+    {
+     "ro": "gând",
+     "he": "מחשבה",
+     "en": "thought"
+    },
+    {
+     "ro": "îngrijorare",
+     "he": "דאגה",
+     "en": "worry"
+    },
+    {
+     "ro": "fericit",
+     "he": "שמח",
+     "en": "happy"
+    },
+    {
+     "ro": "trist",
+     "he": "עצוב",
+     "en": "sad"
+    },
+    {
+     "ro": "îngrijorată",
+     "he": "מודאגת (נ׳)",
+     "en": "worried (f.)"
+    },
+    {
+     "ro": "Mă simt",
+     "he": "אני מרגיש/ה",
+     "en": "I feel"
+    },
+    {
+     "ro": "Cred că",
+     "he": "אני חושב/ת ש־",
+     "en": "I think that"
+    },
+    {
+     "ro": "a spera",
+     "he": "לקוות",
+     "en": "to hope"
+    },
+    {
+     "ro": "Mă gândesc la",
+     "he": "אני חושב/ת על",
+     "en": "I think about"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p2-10-l2": {
+   "words": [
+    {
+     "ro": "des",
+     "he": "לעיתים קרובות",
+     "en": "often"
+    },
+    {
+     "ro": "rar",
+     "he": "לעיתים רחוקות",
+     "en": "rarely"
+    },
+    {
+     "ro": "uneori",
+     "he": "לפעמים",
+     "en": "sometimes"
+    },
+    {
+     "ro": "întotdeauna",
+     "he": "תמיד",
+     "en": "always"
+    },
+    {
+     "ro": "Îmi doresc",
+     "he": "אני רוצה / מאחל/ת לעצמי",
+     "en": "I wish"
+    },
+    {
+     "ro": "să fiu",
+     "he": "להיות (אני)",
+     "en": "to be (I)"
+    },
+    {
+     "ro": "te simți",
+     "he": "את/ה מרגיש/ה",
+     "en": "you feel"
+    },
+    {
+     "ro": "Ce gândești?",
+     "he": "מה אתה חושב?",
+     "en": "what are you thinking?"
+    },
+    {
+     "ro": "Știu că",
+     "he": "אני יודע/ת ש־",
+     "en": "I know that"
+    },
+    {
+     "ro": "ai emoții",
+     "he": "את/ה מתרגש/ת",
+     "en": "you get nervous"
+    },
+    {
+     "ro": "Sper să",
+     "he": "אני מקווה ל־ / ש־",
+     "en": "I hope to"
+    },
+    {
+     "ro": "calm",
+     "he": "רגוע",
+     "en": "calm"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  },
+  "p2-10-l3": {
+   "words": [
+    {
+     "ro": "M-am gândit",
+     "he": "חשבתי (על)",
+     "en": "I thought (about)"
+    },
+    {
+     "ro": "am simțit",
+     "he": "הרגשתי",
+     "en": "I felt"
+    },
+    {
+     "ro": "voi simți",
+     "he": "ארגיש",
+     "en": "I will feel"
+    },
+    {
+     "ro": "am crezut",
+     "he": "חשבתי (ש־)",
+     "en": "I thought (that)"
+    },
+    {
+     "ro": "am știut",
+     "he": "ידעתי",
+     "en": "I knew"
+    },
+    {
+     "ro": "Săptămâna trecută",
+     "he": "בשבוע שעבר",
+     "en": "last week"
+    },
+    {
+     "ro": "voi ști",
+     "he": "אדע",
+     "en": "I will know"
+    },
+    {
+     "ro": "am sperat",
+     "he": "קיוויתי",
+     "en": "I hoped"
+    },
+    {
+     "ro": "mă voi gândi",
+     "he": "אחשוב (על)",
+     "en": "I will think (about)"
+    },
+    {
+     "ro": "Mă îngrijorez",
+     "he": "אני דואג/ת",
+     "en": "I worry"
+    },
+    {
+     "ro": "Am emoții",
+     "he": "אני מתרגש/ת",
+     "en": "I'm nervous"
+    },
+    {
+     "ro": "m-am simțit",
+     "he": "הרגשתי",
+     "en": "I felt"
+    }
+   ],
+   "guide": [
+    1,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "îngrijorare",
+   "he": "דאגה",
+   "en": "worry",
+   "tokens": [
+    {
+     "w": "îngrijorare",
+     "he": "דאגה",
+     "en": "worry",
+     "base": "îngrijorare",
+     "dict": [
+      "îngrijorare (noun): concern"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt foarte fericit astăzi.",
+   "he": "אני מאוד שמח היום.",
+   "en": "I'm very happy today.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "fericit",
+     "he": "שמח",
+     "en": "happy",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj): happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [participle past]: to make happy; to congratulate",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "fericita (verb) [first-person indicative present singular]: alternative form of felicita"
+     ],
+     "teacher": "שמח"
+    },
+    {
+     "w": "astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama este îngrijorată pentru că fratele meu e bolnav.",
+   "he": "אמא מודאגת, כי אחי חולה.",
+   "en": "Mom is worried because my brother is ill.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא",
+     "en": "mum",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "îngrijorată",
+     "he": "מודאגת (נ׳)",
+     "en": "worried (f.)",
+     "base": "îngrijorat",
+     "dict": [
+      "îngrijorat (adj) [feminine singular]: worried"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "e",
+     "he": "הוא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "e (character): The seventh letter of the Romanian alphabet, called e and written in the Latin script.",
+      "e (noun): The name of the Latin script letter E/e.",
+      "e (intj): expression of annoyance, irritation; expression of boredom, indifference; expression of surprise, satisfaction, admiration",
+      "fi (verb) [form-of indicative informal present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "e (conj): and; but"
+     ]
+    },
+    {
+     "w": "bolnav",
+     "he": "חולה",
+     "en": "ill",
+     "base": "bolnav",
+     "dict": [
+      "bolnav (adj): sick, ill"
+     ],
+     "teacher": "חולה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "Mă simt bine.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "simt",
+     "he": "אני מרגיש/ה",
+     "en": "I feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [first-person indicative present singular]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מרגיש/ה",
+     "en": "I feel"
+    }
+   ]
+  },
+  {
+   "ro": "Cred că totul va fi bine.",
+   "he": "אני חושב שהכול יהיה בסדר.",
+   "en": "I think everything will be fine.",
+   "tokens": [
+    {
+     "w": "Cred",
+     "he": "אני חושב/ת",
+     "en": "I think",
+     "base": "a crede",
+     "dict": [
+      "crede (verb) [first-person form-of indicative present singular]: to believe; to guess, to believe, to think"
+     ],
+     "teacher": "אני חושב"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "totul",
+     "he": "הכול",
+     "en": "everything",
+     "base": "tot",
+     "dict": [
+      "tot (noun) [accusative definite nominative]: a totality, whole; everything (the crucial part, the crux); alternative form of tăut (“Slovak”)",
+      "cu tot (adv) [alternative archaic]: together with, not omitting, and all"
+     ]
+    },
+    {
+     "w": "va",
+     "he": "(עתיד, הוא)",
+     "en": "will (it)",
+     "base": "va",
+     "dict": [
+      "voi (verb) [indicative present singular third-person]: will; to want; to want to, intend, be inclined to",
+      "va (verb): will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vrea (verb) [indicative present singular third-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "בסדר / טוב",
+     "en": "fine / well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "יהיה",
+     "en": "will be"
+    }
+   ]
+  },
+  {
+   "ro": "Mă gândesc la familia mea.",
+   "he": "אני חושב/ת על המשפחה שלי.",
+   "en": "I think about my family.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "gândesc",
+     "he": "אני חושב/ת",
+     "en": "I think",
+     "base": "a se gândi",
+     "dict": [
+      "gândi (verb) [first-person indicative present singular]: to think (use one’s faculty of thought); to think (be in thought); to think about, think of"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "about",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני חושב/ת על",
+     "en": "I think about"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi doresc să fiu fericit.",
+   "he": "אני רוצה (מאחל לעצמי) להיות מאושר.",
+   "en": "I wish to be happy.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לעצמי",
+     "en": "(to) myself",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "doresc",
+     "he": "אני מאחל/ת",
+     "en": "I wish",
+     "base": "a dori",
+     "dict": [
+      "dori (verb) [first-person indicative present singular]: to want, to wish (to feel a need for); to wish (to bestow a thought or gesture); to desire (to feel sexual attraction)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "להיות (אני)",
+     "en": "be (I)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "fericit",
+     "he": "מאושר",
+     "en": "happy",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj): happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [participle past]: to make happy; to congratulate",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "fericita (verb) [first-person indicative present singular]: alternative form of felicita"
+     ],
+     "teacher": "שמח"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני רוצה / מאחל/ת לעצמי",
+     "en": "I wish"
+    }
+   ]
+  },
+  {
+   "ro": "Mă gândesc des la familia mea.",
+   "he": "אני חושב/ת לעיתים קרובות על המשפחה שלי.",
+   "en": "I often think about my family.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "gândesc",
+     "he": "אני חושב/ת",
+     "en": "I think",
+     "base": "a se gândi",
+     "dict": [
+      "gândi (verb) [first-person indicative present singular]: to think (use one’s faculty of thought); to think (be in thought); to think about, think of"
+     ]
+    },
+    {
+     "w": "des",
+     "he": "לעיתים קרובות",
+     "en": "often",
+     "base": "des",
+     "dict": [
+      "des (adj): frequent, often; abundant, copious; dense, thick"
+     ],
+     "teacher": "לעיתים קרובות"
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "about",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני חושב/ת",
+     "en": "I think"
+    }
+   ]
+  },
+  {
+   "ro": "Tu te simți bine azi?",
+   "he": "אתה מרגיש טוב היום?",
+   "en": "Do you feel well today?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה/את",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "te",
+     "he": "(חוזר: את עצמך)",
+     "en": "(reflexive: yourself)",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "simți",
+     "he": "את/ה מרגיש/ה",
+     "en": "you feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb): to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "את/ה מרגיש/ה",
+     "en": "you feel"
+    }
+   ]
+  },
+  {
+   "ro": "Ce gândești?",
+   "he": "מה אתה חושב?",
+   "en": "What are you thinking?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "gândești",
+     "he": "את/ה חושב/ת",
+     "en": "you think",
+     "base": "a gândi",
+     "dict": [
+      "gândi (verb) [indicative present second-person singular]: to think (use one’s faculty of thought); to think (be in thought); to think about, think of"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Știu că uneori ai emoții.",
+   "he": "אני יודע/ת שלפעמים אתה מתרגש.",
+   "en": "I know that you sometimes get nervous.",
+   "tokens": [
+    {
+     "w": "Știu",
+     "he": "אני יודע/ת",
+     "en": "I know",
+     "base": "a ști",
+     "dict": [
+      "ști (verb) [first-person indicative present singular]: to know"
+     ]
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "uneori",
+     "he": "לפעמים",
+     "en": "sometimes",
+     "base": "uneori",
+     "dict": [
+      "uneori (adv): sometimes, occasionally"
+     ],
+     "teacher": "לפעמים"
+    },
+    {
+     "w": "ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "emoții",
+     "he": "התרגשות",
+     "en": "nerves, excitement",
+     "base": "emoție",
+     "dict": [
+      "emoție (noun) [plural]: emotion"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "את/ה מתרגש/ת",
+     "en": "you get nervous"
+    }
+   ]
+  },
+  {
+   "ro": "Eu cred că interviul nu este greu. (a crede)",
+   "he": "אני חושב/ת שהראיון לא קשה.",
+   "en": "I think the interview isn't hard.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "cred",
+     "he": "אני חושב/ת",
+     "en": "I think",
+     "base": "a crede",
+     "dict": [
+      "crede (verb) [first-person form-of indicative present singular]: to believe; to guess, to believe, to think"
+     ],
+     "teacher": "אני חושב"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "interviul",
+     "he": "הראיון",
+     "en": "the interview",
+     "base": "interviu",
+     "dict": [
+      "interviu (noun) [accusative definite nominative singular]: interview"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "greu",
+     "he": "קשה",
+     "en": "hard",
+     "base": "greu",
+     "dict": [
+      "greu (adj): heavy; hard, difficult; pregnant",
+      "greu (noun): difficulty or hardship"
+     ],
+     "teacher": "קשה"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "crede",
+     "he": "לחשוב / להאמין",
+     "en": "think / believe",
+     "base": "a crede",
+     "dict": [
+      "crede (verb): to believe; to guess, to believe, to think",
+      "credă (noun) [plural]: obsolete form of cretă",
+      "crzt (verb) [participle past]: abbreviation of crezut (“thought, believed”)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sper să fiu calm la interviu.",
+   "he": "אני מקווה להיות רגוע בראיון.",
+   "en": "I hope to be calm at the interview.",
+   "tokens": [
+    {
+     "w": "Sper",
+     "he": "אני מקווה",
+     "en": "I hope",
+     "base": "a spera",
+     "dict": [
+      "spera (verb) [first-person indicative present singular]: to hope"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "להיות (אני)",
+     "en": "be (I)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "calm",
+     "he": "רגוע",
+     "en": "calm",
+     "base": "calm",
+     "dict": [
+      "calm (noun): composure (calmness of mind or matter, self-possession)"
+     ],
+     "teacher": "רגוע"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "interviu",
+     "he": "ראיון",
+     "en": "interview",
+     "base": "interviu",
+     "dict": [
+      "interviu (noun): interview"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Uneori sunt trist.",
+   "he": "לפעמים אני עצוב/ה.",
+   "en": "Sometimes I'm sad.",
+   "tokens": [
+    {
+     "w": "Uneori",
+     "he": "לפעמים",
+     "en": "sometimes",
+     "base": "uneori",
+     "dict": [
+      "uneori (adv): sometimes, occasionally"
+     ],
+     "teacher": "לפעמים"
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "trist",
+     "he": "עצוב",
+     "en": "sad",
+     "base": "trist",
+     "dict": [
+      "trist (adj): sad"
+     ],
+     "teacher": "עצוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "M-am gândit mult la familia mea.",
+   "he": "חשבתי הרבה על המשפחה שלי.",
+   "en": "I thought a lot about my family.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "gândit",
+     "he": "חשב",
+     "en": "thought",
+     "base": "a se gândi",
+     "dict": [
+      "gândi (verb) [participle past]: to think (use one’s faculty of thought); to think (be in thought); to think about, think of",
+      "gândit (noun): thinking",
+      "se gândi la nemurirea sufletului (verb) [participle past]: to daydream; to contemplate; to become lost in thought, to ponder"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "a lot",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "about",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "חשבתי",
+     "en": "I thought"
+    }
+   ]
+  },
+  {
+   "ro": "La examen am știut toate răspunsurile.",
+   "he": "במבחן ידעתי את כל התשובות.",
+   "en": "At the exam I knew all the answers.",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "examen",
+     "he": "מבחן",
+     "en": "exam",
+     "base": "examen",
+     "dict": [
+      "examen (noun): exam, examination, test"
+     ],
+     "teacher": "מבחן"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "știut",
+     "he": "ידע",
+     "en": "knew",
+     "base": "a ști",
+     "dict": [
+      "ști (verb) [participle past]: to know",
+      "știut (adj): known"
+     ]
+    },
+    {
+     "w": "toate",
+     "he": "כל",
+     "en": "all",
+     "base": "tot",
+     "dict": [
+      "tot (det) [feminine neuter plural]: all, the whole; all, every; every",
+      "tot (pron) [accusative feminine neuter nominative plural]: everything; everyone",
+      "пролетарь дин тоате цэриле, уници-вэ (phrase) [romanization]: Post-1930s Cyrillic spelling of proletari din toate țările, uniți-vă.",
+      "din răsputeri (prep_phrase) [alternative uncommon]: with all one's might"
+     ]
+    },
+    {
+     "w": "răspunsurile",
+     "he": "התשובות",
+     "en": "the answers",
+     "base": "răspuns",
+     "dict": [
+      "răspuns (noun) [accusative definite nominative plural]: response, answer"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "ידעתי",
+     "en": "I knew"
+    }
+   ]
+  },
+  {
+   "ro": "Săptămâna trecută m-am gândit mult la tine.",
+   "he": "בשבוע שעבר חשבתי עליך הרבה.",
+   "en": "Last week I thought about you a lot.",
+   "tokens": [
+    {
+     "w": "Săptămâna",
+     "he": "ה־שבוע",
+     "en": "the week",
+     "base": "săptămână",
+     "dict": [
+      "săptămână (noun) [accusative definite nominative singular]: week"
+     ]
+    },
+    {
+     "w": "trecută",
+     "he": "שעבר",
+     "en": "last",
+     "base": "trecut",
+     "dict": [
+      "trecut (adj) [feminine singular]: past; faded, bygone, old, withered"
+     ]
+    },
+    {
+     "w": "m-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "gândit",
+     "he": "חשב",
+     "en": "thought",
+     "base": "a se gândi",
+     "dict": [
+      "gândi (verb) [participle past]: to think (use one’s faculty of thought); to think (be in thought); to think about, think of",
+      "gândit (noun): thinking",
+      "se gândi la nemurirea sufletului (verb) [participle past]: to daydream; to contemplate; to become lost in thought, to ponder"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "a lot",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "about",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "tine",
+     "he": "אתה/את",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron) [accusative stressed]: you (singular), thou",
+      "tine (pron): you",
+      "tină (noun) [dative genitive indefinite]: mud, earth"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבוע שעבר",
+     "en": "last week"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "חשבתי",
+     "en": "I thought"
+    }
+   ]
+  },
+  {
+   "ro": "O să mă gândesc la asta.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "gândesc",
+     "he": "לחשוב (אני)",
+     "en": "think (I)",
+     "base": "a se gândi",
+     "dict": [
+      "gândi (verb) [first-person indicative present singular]: to think (use one’s faculty of thought); to think (be in thought); to think about, think of"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "about",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "asta",
+     "he": "זה",
+     "en": "this / it",
+     "base": "ăsta",
+     "dict": [
+      "ăsta (det) [accusative feminine form-of nominative singular]: this",
+      "ăsta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "אחשוב",
+     "en": "I will think"
+    }
+   ]
+  },
+  {
+   "ro": "Am sperat să te văd la petrecere. (a spera)",
+   "he": "קיוויתי לראות אותך במסיבה.",
+   "en": "I hoped to see you at the party.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "sperat",
+     "he": "קיווה",
+     "en": "hoped",
+     "base": "a spera",
+     "dict": [
+      "spera (verb) [participle past]: to hope",
+      "sperat (adj): wished"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "te",
+     "he": "אותך",
+     "en": "you",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "văd",
+     "he": "לראות (אני)",
+     "en": "see (I)",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative present singular]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "petrecere",
+     "he": "מסיבה",
+     "en": "party",
+     "base": "petrecere",
+     "dict": [
+      "petrecere (noun): party; feast; celebration; amusement; merry-making"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "spera",
+     "he": "לקוות",
+     "en": "hope",
+     "base": "a spera",
+     "dict": [
+      "spera (verb): to hope",
+      "speră (noun) [accusative definite nominative]: hope"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קיוויתי",
+     "en": "I hoped"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine mă voi gândi la asta.",
+   "he": "מחר אחשוב על זה.",
+   "en": "Tomorrow I'll think about it.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "gândi",
+     "he": "לחשוב",
+     "en": "think",
+     "base": "a se gândi",
+     "dict": [
+      "gândi (verb): to think (use one’s faculty of thought); to think (be in thought); to think about, think of",
+      "se gândi la nemurirea sufletului (verb) [canonical]: to daydream; to contemplate; to become lost in thought, to ponder"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "about",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "asta",
+     "he": "זה",
+     "en": "this / it",
+     "base": "ăsta",
+     "dict": [
+      "ăsta (det) [accusative feminine form-of nominative singular]: this",
+      "ăsta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "אחשוב",
+     "en": "I will think"
+    }
+   ]
+  },
+  {
+   "ro": "Mă îngrijorez întotdeauna înainte de un examen.",
+   "he": "אני תמיד דואג/ת לפני מבחן.",
+   "en": "I always worry before an exam.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר: את עצמי)",
+     "en": "(reflexive: myself)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "îngrijorez",
+     "he": "אני דואג/ת",
+     "en": "I worry",
+     "base": "a se îngrijora",
+     "dict": [
+      "îngrijora (verb) [first-person indicative present singular]: to worry about, to be anxious"
+     ]
+    },
+    {
+     "w": "întotdeauna",
+     "he": "תמיד",
+     "en": "always",
+     "base": "întotdeauna",
+     "dict": [
+      "întotdeauna (adv): always"
+     ],
+     "teacher": "תמיד"
+    },
+    {
+     "w": "înainte",
+     "he": "לפני",
+     "en": "before",
+     "base": "înainte",
+     "dict": [
+      "înainte (adv): before; in front, forward, onward"
+     ],
+     "teacher": "לפני"
+    },
+    {
+     "w": "de",
+     "he": "(חלק מ״לפני״)",
+     "en": "(part of 'before')",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "examen",
+     "he": "מבחן",
+     "en": "exam",
+     "base": "examen",
+     "dict": [
+      "examen (noun): exam, examination, test"
+     ],
+     "teacher": "מבחן"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני דואג/ת",
+     "en": "I worry"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "לפני",
+     "en": "before"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri, la examen, m-am simțit calm. (a se simți)",
+   "he": "אתמול, במבחן, הרגשתי רגוע.",
+   "en": "Yesterday, at the exam, I felt calm.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "examen",
+     "he": "מבחן",
+     "en": "exam",
+     "base": "examen",
+     "dict": [
+      "examen (noun): exam, examination, test"
+     ],
+     "teacher": "מבחן"
+    },
+    {
+     "w": "m-am",
+     "he": "אני (עבר, חוזר)",
+     "en": "I (reflexive, past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "simțit",
+     "he": "הרגיש",
+     "en": "felt",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [participle past]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)",
+      "simțit (adj): sensible; judicious; considerate, well-bred"
+     ]
+    },
+    {
+     "w": "calm",
+     "he": "רגוע",
+     "en": "calm",
+     "base": "calm",
+     "dict": [
+      "calm (noun): composure (calmness of mind or matter, self-possession)"
+     ],
+     "teacher": "רגוע"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "simți",
+     "he": "להרגיש",
+     "en": "feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb): to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "הרגשתי",
+     "en": "I felt"
+    },
+    {
+     "from": 6,
+     "to": 8,
+     "he": "להרגיש",
+     "en": "to feel"
+    }
+   ]
+  },
+  {
+   "ro": "Cum vă simțiți înainte de interviu? Ce sperați?",
+   "he": "איך אתם מרגישים לפני הראיון? למה אתם מקווים? (פנייה מנומסת)",
+   "en": "How do you feel before the interview? What do you hope for? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "vă",
+     "he": "(חוזר: את עצמך, מנומס)",
+     "en": "(reflexive: yourself, polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "simțiți",
+     "he": "את/ה מרגיש/ה (מנומס)",
+     "en": "you feel (polite)",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [indicative plural present second-person]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)",
+      "simțit (adj) [masculine plural]: sensible; judicious; considerate, well-bred"
+     ]
+    },
+    {
+     "w": "înainte",
+     "he": "לפני",
+     "en": "before",
+     "base": "înainte",
+     "dict": [
+      "înainte (adv): before; in front, forward, onward"
+     ],
+     "teacher": "לפני"
+    },
+    {
+     "w": "de",
+     "he": "(חלק מ״לפני״)",
+     "en": "(part of 'before')",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "interviu",
+     "he": "ראיון",
+     "en": "interview",
+     "base": "interviu",
+     "dict": [
+      "interviu (noun): interview"
+     ]
+    },
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "sperați",
+     "he": "את/ה מקווה (מנומס)",
+     "en": "you hope (polite)",
+     "base": "a spera",
+     "dict": [
+      "spera (verb) [indicative plural present second-person]: to hope",
+      "sperat (adj) [masculine plural]: wished"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "את/ה מרגיש/ה (מנומס)",
+     "en": "you feel (polite)"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "לפני",
+     "en": "before"
+    }
+   ]
+  },
+  {
+   "ro": "Am puține emoții, dar cred că va fi bine. Sper să primesc cetățenia română.",
+   "he": "אני קצת מתרגש/ת, אבל אני חושב/ת שיהיה בסדר. אני מקווה לקבל את האזרחות הרומנית.",
+   "en": "I'm a little nervous, but I think it will be fine. I hope to get Romanian citizenship.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "puține",
+     "he": "מעט",
+     "en": "a few, a little",
+     "base": "puțin",
+     "dict": [
+      "puțin (det) [feminine neuter plural]: a little (not much); few (not many)"
+     ]
+    },
+    {
+     "w": "emoții",
+     "he": "התרגשות",
+     "en": "nerves, excitement",
+     "base": "emoție",
+     "dict": [
+      "emoție (noun) [plural]: emotion"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "cred",
+     "he": "אני חושב/ת",
+     "en": "I think",
+     "base": "a crede",
+     "dict": [
+      "crede (verb) [first-person form-of indicative present singular]: to believe; to guess, to believe, to think"
+     ],
+     "teacher": "אני חושב"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "va",
+     "he": "(עתיד, זה)",
+     "en": "will (it)",
+     "base": "va",
+     "dict": [
+      "voi (verb) [indicative present singular third-person]: will; to want; to want to, intend, be inclined to",
+      "va (verb): will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vrea (verb) [indicative present singular third-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "בסדר / טוב",
+     "en": "fine / well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "Sper",
+     "he": "אני מקווה",
+     "en": "I hope",
+     "base": "a spera",
+     "dict": [
+      "spera (verb) [first-person indicative present singular]: to hope"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "primesc",
+     "he": "לקבל (אני)",
+     "en": "get (I)",
+     "base": "a primi",
+     "dict": [
+      "primi (verb) [first-person indicative present singular]: to receive, to get; to accept, acquiesce; to welcome, receive someone"
+     ]
+    },
+    {
+     "w": "cetățenia",
+     "he": "האזרחות",
+     "en": "the citizenship",
+     "base": "cetățenie",
+     "dict": [
+      "cetățenie (noun) [accusative definite nominative singular]: citizenship"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian (f.)",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "עברית"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני קצת מתרגש/ת",
+     "en": "I'm a little nervous"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "יהיה",
+     "en": "it will be"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt fericit. / Sunt fericită.",
+   "he": "אני שמח. / אני שמחה.",
+   "en": "I'm happy. (man / woman)",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "fericit",
+     "he": "שמח (ז׳)",
+     "en": "happy (m.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj): happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [participle past]: to make happy; to congratulate",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "fericita (verb) [first-person indicative present singular]: alternative form of felicita"
+     ],
+     "teacher": "שמח"
+    },
+    {
+     "w": "/",
+     "he": "או",
+     "en": "or",
+     "base": "/"
+    },
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "fericită",
+     "he": "שמחה (נ׳)",
+     "en": "happy (f.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [feminine singular]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "fericit (noun) [feminine form-of]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "fericita (verb) [present singular third-person]: alternative form of felicita"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama este îngrijorată.",
+   "he": "אמא מודאגת.",
+   "en": "Mom is worried.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא",
+     "en": "mum",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "îngrijorată",
+     "he": "מודאגת (נ׳)",
+     "en": "worried (f.)",
+     "base": "îngrijorat",
+     "dict": [
+      "îngrijorat (adj) [feminine singular]: worried"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am emoții înainte de interviu.",
+   "he": "אני מתרגש/ת לפני הראיון.",
+   "en": "I'm nervous before the interview.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "emoții",
+     "he": "התרגשות",
+     "en": "nerves, excitement",
+     "base": "emoție",
+     "dict": [
+      "emoție (noun) [plural]: emotion"
+     ]
+    },
+    {
+     "w": "înainte",
+     "he": "לפני",
+     "en": "before",
+     "base": "înainte",
+     "dict": [
+      "înainte (adv): before; in front, forward, onward"
+     ],
+     "teacher": "לפני"
+    },
+    {
+     "w": "de",
+     "he": "(חלק מ״לפני״)",
+     "en": "(part of 'before')",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "interviu",
+     "he": "ראיון",
+     "en": "interview",
+     "base": "interviu",
+     "dict": [
+      "interviu (noun): interview"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מתרגש/ת",
+     "en": "I'm nervous"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "לפני",
+     "en": "before"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri am crezut că plouă.",
+   "he": "אתמול חשבתי שיורד גשם.",
+   "en": "Yesterday I thought it was raining.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "crezut",
+     "he": "חשב",
+     "en": "thought",
+     "base": "a crede",
+     "dict": [
+      "crede (verb) [participle past]: to believe; to guess, to believe, to think"
+     ]
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "plouă",
+     "he": "יורד גשם",
+     "en": "it's raining",
+     "base": "a ploua",
+     "dict": [
+      "ploua cu găleata (verb) [present singular third-person]: to rain buckets",
+      "ploua (verb) [present singular third-person]: to rain (of rain: to fall from the sky)",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "חשבתי",
+     "en": "I thought"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine voi ști mai mult.",
+   "he": "מחר אדע יותר.",
+   "en": "Tomorrow I'll know more.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "ști",
+     "he": "לדעת",
+     "en": "know",
+     "base": "a ști",
+     "dict": [
+      "ști (verb): to know"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "much",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אדע",
+     "en": "I will know"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "יותר",
+     "en": "more"
+    }
+   ]
+  },
+  {
+   "ro": "Cred că va fi bine.",
+   "he": "אני חושב/ת שיהיה בסדר.",
+   "en": "I think it will be fine.",
+   "tokens": [
+    {
+     "w": "Cred",
+     "he": "אני חושב/ת",
+     "en": "I think",
+     "base": "a crede",
+     "dict": [
+      "crede (verb) [first-person form-of indicative present singular]: to believe; to guess, to believe, to think"
+     ],
+     "teacher": "אני חושב"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "va",
+     "he": "(עתיד, זה)",
+     "en": "will (it)",
+     "base": "va",
+     "dict": [
+      "voi (verb) [indicative present singular third-person]: will; to want; to want to, intend, be inclined to",
+      "va (verb): will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vrea (verb) [indicative present singular third-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "בסדר / טוב",
+     "en": "fine / well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "יהיה",
+     "en": "it will be"
+    }
+   ]
+  },
+  {
+   "ro": "Sper să fiu calm.",
+   "he": "אני מקווה להיות רגוע.",
+   "en": "I hope to be calm.",
+   "tokens": [
+    {
+     "w": "Sper",
+     "he": "אני מקווה",
+     "en": "I hope",
+     "base": "a spera",
+     "dict": [
+      "spera (verb) [first-person indicative present singular]: to hope"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "להיות (אני)",
+     "en": "be (I)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "calm",
+     "he": "רגוע",
+     "en": "calm",
+     "base": "calm",
+     "dict": [
+      "calm (noun): composure (calmness of mind or matter, self-possession)"
+     ],
+     "teacher": "רגוע"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu sunt niciodată nervos.",
+   "he": "אני אף פעם לא עצבני.",
+   "en": "I'm never irritable.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "niciodată",
+     "he": "אף פעם",
+     "en": "never",
+     "base": "niciodată",
+     "dict": [
+      "niciodată (adv): never"
+     ],
+     "teacher": "אף פעם"
+    },
+    {
+     "w": "nervos",
+     "he": "עצבני",
+     "en": "irritable",
+     "base": "nervos",
+     "dict": [
+      "nervos (adj): angry"
+     ],
+     "teacher": "עצבני"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני אף פעם לא",
+     "en": "I am never"
+    }
+   ]
+  }
+ ]
+}

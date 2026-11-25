@@ -1,0 +1,1113 @@
+{
+ "id": "p1-06",
+ "titleRo": "Timpul și ora",
+ "title": {
+  "he": "זמן ושעה",
+  "en": "Time and the clock"
+ },
+ "subtitle": {
+  "he": "מה השעה? בוקר, ערב, מוקדם ומאוחר",
+  "en": "What time is it? Morning, evening, early and late"
+ },
+ "icon": "⏰",
+ "stamp": "Alba Iulia",
+ "skills": [
+  {
+   "id": "vocab.time-words",
+   "area": "vocab",
+   "title": {
+    "he": "מילות זמן",
+    "en": "Time words"
+   }
+  },
+  {
+   "id": "numerals.time",
+   "area": "numerals",
+   "title": {
+    "he": "שעון ושעות",
+    "en": "Telling the time"
+   }
+  },
+  {
+   "id": "verbs.group3",
+   "area": "verbs",
+   "title": {
+    "he": "פעלים בקבוצה 3 (‎-e)",
+    "en": "Group 3 verbs (-e)"
+   }
+  },
+  {
+   "id": "interview.daily-routine",
+   "area": "interview",
+   "title": {
+    "he": "סדר היום",
+    "en": "Daily routine"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "מה השעה?",
+    "en": "What time is it?"
+   },
+   "body": {
+    "he": "שואלים Cât este ora? ועונים Este ora + מספר. ora (השעה) היא נקבה, ולכן ora două (לא doi) ו-ora douăsprezece. 'באיזו שעה?' = La ce oră? ועונים La ora opt. שימו לב: אחרי ce באה oră בלי יידוע, ואחרי la – ora עם יידוע.",
+    "en": "Ask Cât este ora? and answer Este ora + number. ora (the hour) is feminine, so ora două (not doi) and ora douăsprezece. 'At what time?' = La ce oră? and the answer is La ora opt. Note: after ce it's oră without the article; after la it's ora with it."
+   },
+   "examples": [
+    {
+     "ro": "Cât este ora? Este ora două.",
+     "tr": {
+      "he": "מה השעה? השעה שתיים.",
+      "en": "What time is it? It's two o'clock."
+     }
+    },
+    {
+     "ro": "La ce oră ajungi? La ora opt.",
+     "tr": {
+      "he": "באיזו שעה את/ה מגיע/ה? בשמונה.",
+      "en": "What time do you arrive? At eight."
+     }
+    },
+    {
+     "ro": "Este ora opt dimineața.",
+     "tr": {
+      "he": "השעה שמונה בבוקר.",
+      "en": "It's eight in the morning."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "וחצי, ורבע, ו'פחות'",
+    "en": "Half past, quarter past, and 'to'"
+   },
+   "body": {
+    "he": "אחרי השעה מוסיפים și (ו): și jumătate = וחצי, și un sfert = ורבע, și zece = ועשרה. לפני השעה הבאה משתמשים ב-fără ('בלי'): ora trei fără un sfert = רבע לשלוש (2:45), ora opt fără zece = עשרה לשמונה (7:50). בדיוק כמו בעברית!",
+    "en": "After the hour add și (and): și jumătate = half past, și un sfert = quarter past, și zece = ten past. Before the next hour use fără ('without'): ora trei fără un sfert = quarter to three (2:45), ora opt fără zece = ten to eight (7:50)."
+   },
+   "table": [
+    [
+     "",
+     "română",
+     "עברית"
+    ],
+    [
+     "2:30",
+     "două și jumătate",
+     "שתיים וחצי"
+    ],
+    [
+     "3:15",
+     "trei și un sfert",
+     "שלוש ורבע"
+    ],
+    [
+     "2:45",
+     "trei fără un sfert",
+     "רבע לשלוש"
+    ],
+    [
+     "7:50",
+     "opt fără zece",
+     "עשרה לשמונה"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "מילות זמן",
+    "en": "Time words"
+   },
+   "body": {
+    "he": "ieri, astăzi, mâine = אתמול, היום, מחר; acum = עכשיו. עם ‎-a בסוף המילה מקבלים 'מתי': dimineața = בבוקר, seara = בערב, noaptea = בלילה. בלי ה-a זה שם העצם: Acum este dimineață. devreme (מוקדם) ו-târziu (מאוחר) באים אחרי הפועל: Mă trezesc devreme. Mă culc târziu.",
+    "en": "ieri, astăzi, mâine = yesterday, today, tomorrow; acum = now. With -a at the end you get 'when': dimineața = in the morning, seara = in the evening, noaptea = at night. Without the -a it's the plain noun: Acum este dimineață. devreme (early) and târziu (late) come after the verb: Mă trezesc devreme. Mă culc târziu."
+   },
+   "examples": [
+    {
+     "ro": "Ne vedem seara.",
+     "tr": {
+      "he": "נתראה בערב.",
+      "en": "See you in the evening."
+     }
+    },
+    {
+     "ro": "Mă trezesc devreme.",
+     "tr": {
+      "he": "אני מתעורר/ת מוקדם.",
+      "en": "I wake up early."
+     }
+    },
+    {
+     "ro": "Mă culc târziu.",
+     "tr": {
+      "he": "אני הולך/ת לישון מאוחר.",
+      "en": "I go to bed late."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "הפועל a merge (ללכת) – קבוצה 3",
+    "en": "The verb a merge (to go) – group 3"
+   },
+   "body": {
+    "he": "פעלים שמסתיימים ב-‎-e שייכים לקבוצה 3. מורידים את ה-e ומוסיפים: –, -i, -e, -em, -eți, –. eu ו-ei זהים: merg. ב-mergi, merge ה-g רכה ('ג׳'). להיכן? acasă (הביתה, בלי la), la serviciu, la magazin, la școală.",
+    "en": "Verbs ending in -e are group 3. Drop the e and add: –, -i, -e, -em, -eți, –. eu and ei are the same: merg. In mergi, merge the g is soft ('j'). Where to? acasă (home, no la), la serviciu, la magazin, la școală."
+   },
+   "table": [
+    [
+     "",
+     "a merge",
+     "עברית / English"
+    ],
+    [
+     "eu",
+     "merg",
+     "אני הולך/ת · I go"
+    ],
+    [
+     "tu",
+     "mergi",
+     "את/ה הולך/ת · you go"
+    ],
+    [
+     "el / ea",
+     "merge",
+     "הוא/היא הולך/ת · he/she goes"
+    ],
+    [
+     "noi",
+     "mergem",
+     "אנחנו הולכים · we go"
+    ],
+    [
+     "voi",
+     "mergeți",
+     "אתם הולכים · you go"
+    ],
+    [
+     "ei / ele",
+     "merg",
+     "הם/הן הולכים · they go"
+    ]
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-06-l1",
+   "title": {
+    "he": "מילות זמן",
+    "en": "Time words"
+   },
+   "exercises": [
+    {
+     "id": "p1-06-l1-e01",
+     "type": "match",
+     "skill": "vocab.time-words",
+     "pairs": [
+      {
+       "ro": "dimineața",
+       "tr": {
+        "he": "בבוקר",
+        "en": "in the morning"
+       }
+      },
+      {
+       "ro": "seara",
+       "tr": {
+        "he": "בערב",
+        "en": "in the evening"
+       }
+      },
+      {
+       "ro": "noaptea",
+       "tr": {
+        "he": "בלילה",
+        "en": "at night"
+       }
+      },
+      {
+       "ro": "acum",
+       "tr": {
+        "he": "עכשיו",
+        "en": "now"
+       }
+      },
+      {
+       "ro": "ieri",
+       "tr": {
+        "he": "אתמול",
+        "en": "yesterday"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-06-l1-e02",
+     "type": "choice",
+     "skill": "vocab.time-words",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "devreme",
+     "options": [
+      {
+       "he": "מוקדם",
+       "en": "early"
+      },
+      {
+       "he": "מאוחר",
+       "en": "late"
+      },
+      {
+       "he": "עכשיו",
+       "en": "now"
+      }
+     ],
+     "answer": "early",
+     "explain": {
+      "he": "devreme = מוקדם. ההפך שלו: târziu = מאוחר. עכשיו = acum.",
+      "en": "devreme = early. Its opposite: târziu = late. Now = acum."
+     }
+    },
+    {
+     "id": "p1-06-l1-e03",
+     "type": "choice",
+     "skill": "vocab.time-words",
+     "prompt": {
+      "he": "איך אומרים 'מאוחר'?",
+      "en": "How do you say 'late'?"
+     },
+     "options": [
+      "târziu",
+      "devreme",
+      "mâine"
+     ],
+     "answer": "târziu",
+     "explain": {
+      "he": "târziu = מאוחר (נשמע 'טרזיו'). devreme הוא ההפך – מוקדם, ו-mâine = מחר.",
+      "en": "târziu = late. devreme is the opposite – early, and mâine = tomorrow."
+     }
+    },
+    {
+     "id": "p1-06-l1-e04",
+     "type": "listen",
+     "skill": "vocab.time-words",
+     "ro": "ceas",
+     "options": [
+      {
+       "he": "שעון",
+       "en": "clock / watch"
+      },
+      {
+       "he": "דקה",
+       "en": "minute"
+      },
+      {
+       "he": "ערב",
+       "en": "evening"
+      }
+     ],
+     "answer": "clock / watch",
+     "explain": {
+      "he": "ceas (נשמע 'צ׳אס') = שעון, החפץ. השעה עצמה היא ora; דקה = minut.",
+      "en": "ceas (sounds 'chass') = clock or watch, the object. The hour itself is ora; minute = minut."
+     }
+    },
+    {
+     "id": "p1-06-l1-e05",
+     "type": "match",
+     "skill": "numerals.time",
+     "pairs": [
+      {
+       "ro": "oră",
+       "tr": {
+        "he": "שעה",
+        "en": "hour"
+       }
+      },
+      {
+       "ro": "minut",
+       "tr": {
+        "he": "דקה",
+        "en": "minute"
+       }
+      },
+      {
+       "ro": "secundă",
+       "tr": {
+        "he": "שנייה",
+        "en": "second"
+       }
+      },
+      {
+       "ro": "jumătate",
+       "tr": {
+        "he": "חצי",
+        "en": "half"
+       }
+      },
+      {
+       "ro": "sfert",
+       "tr": {
+        "he": "רבע",
+        "en": "quarter"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-06-l1-e06",
+     "type": "cloze",
+     "skill": "vocab.time-words",
+     "ro": "Ieri, astăzi, ___.",
+     "options": [
+      "mâine",
+      "acum",
+      "seara"
+     ],
+     "answer": "mâine",
+     "tr": {
+      "he": "אתמול, היום, מחר.",
+      "en": "Yesterday, today, tomorrow."
+     },
+     "explain": {
+      "he": "הרצף הוא ieri (אתמול) → astăzi (היום) → mâine (מחר). acum = עכשיו, לא יום.",
+      "en": "The sequence is ieri → astăzi → mâine. acum = now, not a day."
+     }
+    },
+    {
+     "id": "p1-06-l1-e07",
+     "type": "choice",
+     "skill": "vocab.time-words",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does the sentence mean?"
+     },
+     "ro": "Acum este dimineață.",
+     "options": [
+      {
+       "he": "עכשיו בוקר.",
+       "en": "It's morning now."
+      },
+      {
+       "he": "עכשיו ערב.",
+       "en": "It's evening now."
+      },
+      {
+       "he": "מחר בבוקר.",
+       "en": "Tomorrow morning."
+      }
+     ],
+     "answer": "It's morning now.",
+     "explain": {
+      "he": "acum = עכשיו, dimineață = בוקר (שם העצם, בלי ‎-a). ערב היה seară.",
+      "en": "acum = now, dimineață = morning (the noun, no -a). Evening would be seară."
+     }
+    },
+    {
+     "id": "p1-06-l1-e08",
+     "type": "cloze",
+     "skill": "vocab.time-words",
+     "ro": "Mă trezesc ___, la ora șase.",
+     "options": [
+      "devreme",
+      "târziu",
+      "ieri"
+     ],
+     "answer": "devreme",
+     "tr": {
+      "he": "אני מתעורר/ת מוקדם, בשש.",
+      "en": "I wake up early, at six."
+     },
+     "explain": {
+      "he": "שש בבוקר זה מוקדם – devreme. מילת הזמן באה אחרי הפועל: Mă trezesc devreme.",
+      "en": "Six o'clock is early – devreme. The time word comes after the verb: Mă trezesc devreme."
+     }
+    },
+    {
+     "id": "p1-06-l1-e09",
+     "type": "listen",
+     "skill": "vocab.time-words",
+     "ro": "Ne vedem seara.",
+     "answer": "Ne vedem seara.",
+     "tr": {
+      "he": "נתראה בערב.",
+      "en": "See you in the evening."
+     },
+     "explain": {
+      "he": "seara עם ‎-a = בערב. Ne vedem = נתראה, כמו ב-Ne vedem luni.",
+      "en": "seara with -a = in the evening. Ne vedem = see you, as in Ne vedem luni."
+     }
+    },
+    {
+     "id": "p1-06-l1-e10",
+     "type": "choice",
+     "skill": "vocab.time-words",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does the sentence mean?"
+     },
+     "ro": "Mă culc târziu.",
+     "options": [
+      {
+       "he": "אני הולך/ת לישון מאוחר.",
+       "en": "I go to bed late."
+      },
+      {
+       "he": "אני הולך/ת לישון מוקדם.",
+       "en": "I go to bed early."
+      },
+      {
+       "he": "אני מתעורר/ת מאוחר.",
+       "en": "I wake up late."
+      }
+     ],
+     "answer": "I go to bed late.",
+     "explain": {
+      "he": "Mă culc = אני הולך/ת לישון (פועל חוזר עם mă, כמו mă întâlnesc). להתעורר = mă trezesc.",
+      "en": "Mă culc = I go to bed (reflexive with mă, like mă întâlnesc). To wake up = mă trezesc."
+     }
+    },
+    {
+     "id": "p1-06-l1-e11",
+     "type": "type",
+     "skill": "vocab.time-words",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "עכשיו",
+      "en": "now"
+     },
+     "answer": "acum",
+     "explain": {
+      "he": "acum = עכשיו, מילה קצרה ושימושית: Acum este seară.",
+      "en": "acum = now, short and handy: Acum este seară."
+     }
+    },
+    {
+     "id": "p1-06-l1-e12",
+     "type": "build",
+     "skill": "vocab.time-words",
+     "tr": {
+      "he": "היום אני הולך/ת לישון מוקדם.",
+      "en": "Today I am going to bed early."
+     },
+     "answer": "Astăzi mă culc devreme.",
+     "accept": [
+      "Mă culc devreme astăzi."
+     ],
+     "distractors": [
+      "târziu",
+      "se",
+      "ieri"
+     ],
+     "explain": {
+      "he": "עם eu הכינוי הוא mă (se שייך ל-el/ea). מוקדם = devreme, ולא târziu (מאוחר).",
+      "en": "With eu the pronoun is mă (se is for el/ea). Early = devreme, not târziu (late)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-06-l2",
+   "title": {
+    "he": "מה השעה?",
+    "en": "What time is it?"
+   },
+   "exercises": [
+    {
+     "id": "p1-06-l2-e01",
+     "type": "match",
+     "skill": "numerals.time",
+     "pairs": [
+      {
+       "ro": "ora unu",
+       "tr": {
+        "he": "השעה אחת (1:00)",
+        "en": "one o'clock"
+       }
+      },
+      {
+       "ro": "ora două",
+       "tr": {
+        "he": "השעה שתיים (2:00)",
+        "en": "two o'clock"
+       }
+      },
+      {
+       "ro": "ora trei",
+       "tr": {
+        "he": "השעה שלוש (3:00)",
+        "en": "three o'clock"
+       }
+      },
+      {
+       "ro": "ora opt",
+       "tr": {
+        "he": "השעה שמונה (8:00)",
+        "en": "eight o'clock"
+       }
+      },
+      {
+       "ro": "ora zece",
+       "tr": {
+        "he": "השעה עשר (10:00)",
+        "en": "ten o'clock"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-06-l2-e02",
+     "type": "choice",
+     "skill": "numerals.time",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does the question mean?"
+     },
+     "ro": "Cât este ora?",
+     "options": [
+      {
+       "he": "מה השעה?",
+       "en": "What time is it?"
+      },
+      {
+       "he": "כמה זה עולה?",
+       "en": "How much is it?"
+      },
+      {
+       "he": "איזה יום היום?",
+       "en": "What day is it today?"
+      }
+     ],
+     "answer": "What time is it?",
+     "explain": {
+      "he": "מילולית 'כמה היא השעה?' – ora = השעה. 'כמה זה עולה' הוא Cât costă?, ויום = zi.",
+      "en": "Literally 'how much is the hour?' – ora = the hour. 'How much is it' is Cât costă?, and day = zi."
+     }
+    },
+    {
+     "id": "p1-06-l2-e03",
+     "type": "cloze",
+     "skill": "numerals.time",
+     "ro": "Este ora ___.",
+     "options": [
+      "două",
+      "doi",
+      "unu"
+     ],
+     "answer": "două",
+     "tr": {
+      "he": "השעה שתיים.",
+      "en": "It's two o'clock."
+     },
+     "explain": {
+      "he": "ora היא נקבה, ולכן două – כמו două surori. doi בא רק עם זכר.",
+      "en": "ora is feminine, so două – like două surori. doi only goes with masculine."
+     }
+    },
+    {
+     "id": "p1-06-l2-e04",
+     "type": "listen",
+     "skill": "numerals.time",
+     "ro": "Este ora trei și jumătate.",
+     "options": [
+      {
+       "he": "שלוש וחצי (3:30)",
+       "en": "half past three (3:30)"
+      },
+      {
+       "he": "שלוש ורבע (3:15)",
+       "en": "quarter past three (3:15)"
+      },
+      {
+       "he": "שתיים וחצי (2:30)",
+       "en": "half past two (2:30)"
+      }
+     ],
+     "answer": "half past three (3:30)",
+     "explain": {
+      "he": "trei = שלוש, și jumătate = וחצי. ורבע היה și un sfert.",
+      "en": "trei = three, și jumătate = and a half. Quarter past would be și un sfert."
+     }
+    },
+    {
+     "id": "p1-06-l2-e05",
+     "type": "choice",
+     "skill": "numerals.time",
+     "prompt": {
+      "he": "איך אומרים 'שלוש ורבע'?",
+      "en": "How do you say 'quarter past three'?"
+     },
+     "options": [
+      "ora trei și un sfert",
+      "ora trei fără un sfert",
+      "ora trei și jumătate"
+     ],
+     "answer": "ora trei și un sfert",
+     "explain": {
+      "he": "și = ו, un sfert = רבע: trei și un sfert. fără = 'בלי', כלומר רבע לשלוש.",
+      "en": "și = and, un sfert = a quarter: trei și un sfert. fără = 'without', i.e. quarter to three."
+     }
+    },
+    {
+     "id": "p1-06-l2-e06",
+     "type": "choice",
+     "skill": "numerals.time",
+     "prompt": {
+      "he": "מה השעה?",
+      "en": "What time is it?"
+     },
+     "ro": "Este ora cinci fără un sfert.",
+     "options": [
+      {
+       "he": "רבע לחמש (4:45)",
+       "en": "quarter to five (4:45)"
+      },
+      {
+       "he": "חמש ורבע (5:15)",
+       "en": "quarter past five (5:15)"
+      },
+      {
+       "he": "חמש וחצי (5:30)",
+       "en": "half past five (5:30)"
+      }
+     ],
+     "answer": "quarter to five (4:45)",
+     "explain": {
+      "he": "fără = 'בלי': חמש בלי רבע = רבע לחמש, 4:45 – בדיוק כמו בעברית.",
+      "en": "fără = 'without': five without a quarter = quarter to five, 4:45."
+     }
+    },
+    {
+     "id": "p1-06-l2-e07",
+     "type": "cloze",
+     "skill": "numerals.time",
+     "ro": "Este ora opt ___ zece.",
+     "options": [
+      "fără",
+      "și",
+      "la"
+     ],
+     "answer": "fără",
+     "tr": {
+      "he": "השעה עשרה לשמונה (7:50).",
+      "en": "It's ten to eight (7:50)."
+     },
+     "explain": {
+      "he": "7:50 = עשר דקות לפני שמונה, ולכן fără. opt și zece היה 8:10.",
+      "en": "7:50 is ten minutes before eight, so fără. opt și zece would be 8:10."
+     }
+    },
+    {
+     "id": "p1-06-l2-e08",
+     "type": "cloze",
+     "skill": "numerals.time",
+     "ro": "Ne vedem ___ ora șase.",
+     "options": [
+      "la",
+      "în",
+      "și"
+     ],
+     "answer": "la",
+     "tr": {
+      "he": "נתראה בשש.",
+      "en": "See you at six."
+     },
+     "explain": {
+      "he": "בשעה = la ora. זכרו: ימים בלי מילת יחס (luni), חודשים עם în (în mai), שעות עם la.",
+      "en": "At a time = la ora. Remember: days take no preposition (luni), months take în (în mai), clock times take la."
+     }
+    },
+    {
+     "id": "p1-06-l2-e09",
+     "type": "choice",
+     "skill": "numerals.time",
+     "prompt": {
+      "he": "בחרו את התשובה המתאימה",
+      "en": "Choose the right reply"
+     },
+     "ro": "La ce oră ajungi?",
+     "options": [
+      "La ora opt.",
+      "Este ora opt.",
+      "Astăzi este luni."
+     ],
+     "answer": "La ora opt.",
+     "explain": {
+      "he": "La ce oră? (באיזו שעה?) → La ora opt. את Este ora… עונים ל-Cât este ora? (מה השעה?).",
+      "en": "La ce oră? (at what time?) → La ora opt. Este ora… answers Cât este ora? (what time is it?)."
+     }
+    },
+    {
+     "id": "p1-06-l2-e10",
+     "type": "listen",
+     "skill": "numerals.time",
+     "ro": "Este ora unsprezece.",
+     "answer": "Este ora unsprezece.",
+     "tr": {
+      "he": "השעה אחת עשרה.",
+      "en": "It's eleven o'clock."
+     },
+     "explain": {
+      "he": "unsprezece = 11 (un + spre + zece). אין לו צורת נקבה נפרדת, ולכן אחרי ora הוא לא משתנה – בניגוד ל-două ו-douăsprezece.",
+      "en": "unsprezece = 11 (un + spre + zece). It has no separate feminine form, so it does not change after ora – unlike două and douăsprezece."
+     }
+    },
+    {
+     "id": "p1-06-l2-e11",
+     "type": "type",
+     "skill": "numerals.time",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "השעה תשע וחצי.",
+      "en": "It's half past nine."
+     },
+     "answer": "Este ora nouă și jumătate.",
+     "accept": [
+      "E ora nouă și jumătate.",
+      "Ora nouă și jumătate.",
+      "Este nouă și jumătate.",
+      "E nouă și jumătate."
+     ],
+     "explain": {
+      "he": "Este ora + nouă (9) + și jumătate (וחצי). nouă היא גם 9 וגם 'חדשה' – כאן זה המספר.",
+      "en": "Este ora + nouă (9) + și jumătate (half past). nouă means both 9 and 'new' – here it's the number."
+     }
+    },
+    {
+     "id": "p1-06-l2-e12",
+     "type": "build",
+     "skill": "numerals.time",
+     "tr": {
+      "he": "אני מתעורר/ת בשבע בבוקר.",
+      "en": "I wake up at seven in the morning."
+     },
+     "answer": "Mă trezesc la ora șapte dimineața.",
+     "accept": [
+      "Dimineața mă trezesc la ora șapte."
+     ],
+     "distractors": [
+      "seara",
+      "în",
+      "se"
+     ],
+     "explain": {
+      "he": "בשעה = la ora (לא în). בבוקר = dimineața; seara = בערב. עם eu – mă, לא se.",
+      "en": "At a time = la ora (not în). In the morning = dimineața; seara = in the evening. With eu – mă, not se."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-06-l3",
+   "title": {
+    "he": "a merge, מוקדם ומאוחר",
+    "en": "a merge, early and late"
+   },
+   "exercises": [
+    {
+     "id": "p1-06-l3-e01",
+     "type": "match",
+     "skill": "verbs.group3",
+     "pairs": [
+      {
+       "ro": "eu merg",
+       "tr": {
+        "he": "אני הולך/ת",
+        "en": "I go"
+       }
+      },
+      {
+       "ro": "tu mergi",
+       "tr": {
+        "he": "את/ה הולך/ת",
+        "en": "you (sg.) go"
+       }
+      },
+      {
+       "ro": "ea merge",
+       "tr": {
+        "he": "היא הולכת",
+        "en": "she goes"
+       }
+      },
+      {
+       "ro": "noi mergem",
+       "tr": {
+        "he": "אנחנו הולכים",
+        "en": "we go"
+       }
+      },
+      {
+       "ro": "voi mergeți",
+       "tr": {
+        "he": "אתם הולכים",
+        "en": "you (pl.) go"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-06-l3-e02",
+     "type": "cloze",
+     "skill": "verbs.group3",
+     "ro": "Eu ___ la serviciu dimineața.",
+     "options": [
+      "merg",
+      "merge",
+      "mergi"
+     ],
+     "answer": "merg",
+     "tr": {
+      "he": "אני הולך/ת לעבודה בבוקר.",
+      "en": "I go to work in the morning."
+     },
+     "explain": {
+      "he": "eu – בלי סיומת: merg. merge שייך ל-el/ea, ו-mergi ל-tu.",
+      "en": "eu takes no ending: merg. merge is for el/ea, mergi for tu."
+     }
+    },
+    {
+     "id": "p1-06-l3-e03",
+     "type": "cloze",
+     "skill": "verbs.group3",
+     "ro": "Noi ___ acasă seara.",
+     "options": [
+      "mergem",
+      "mergeți",
+      "merg"
+     ],
+     "answer": "mergem",
+     "tr": {
+      "he": "אנחנו הולכים הביתה בערב.",
+      "en": "We go home in the evening."
+     },
+     "explain": {
+      "he": "noi → ‎-em: mergem. mergeți שייך ל-voi. ושימו לב: acasă = הביתה, בלי la.",
+      "en": "noi → -em: mergem. mergeți is for voi. Note: acasă = home, with no la."
+     }
+    },
+    {
+     "id": "p1-06-l3-e04",
+     "type": "choice",
+     "skill": "verbs.group3",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does the question mean?"
+     },
+     "ro": "Mergeți la școală?",
+     "options": [
+      {
+       "he": "אתם הולכים לבית הספר?",
+       "en": "Are you (pl.) going to school?"
+      },
+      {
+       "he": "אנחנו הולכים לבית הספר?",
+       "en": "Are we going to school?"
+      },
+      {
+       "he": "הוא הולך לבית הספר?",
+       "en": "Is he going to school?"
+      }
+     ],
+     "answer": "Are you (pl.) going to school?",
+     "explain": {
+      "he": "הסיומת ‎-eți מסמנת voi (אתם). אנחנו = mergem, הוא = merge.",
+      "en": "The ending -eți marks voi (you pl.). We = mergem, he = merge."
+     }
+    },
+    {
+     "id": "p1-06-l3-e05",
+     "type": "type",
+     "skill": "verbs.group3",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Ei ___ la magazin. (a merge)",
+     "tr": {
+      "he": "הם הולכים לחנות.",
+      "en": "They are going to the shop."
+     },
+     "answer": "merg",
+     "explain": {
+      "he": "בקבוצה 3 הצורות של eu ו-ei זהות: merg. (לא merge – זה el/ea.)",
+      "en": "In group 3, eu and ei share the form: merg. (Not merge – that's el/ea.)"
+     }
+    },
+    {
+     "id": "p1-06-l3-e06",
+     "type": "type",
+     "skill": "verbs.group3",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Tu ___ acasă devreme? (a merge)",
+     "tr": {
+      "he": "את/ה הולך/ת הביתה מוקדם?",
+      "en": "Are you going home early?"
+     },
+     "answer": "mergi",
+     "explain": {
+      "he": "tu → ‎-i: mergi. ה-i כמעט לא נשמעת, אבל היא מרככת את ה-g ל'ג׳'.",
+      "en": "tu → -i: mergi. The i is barely heard, but it softens the g to 'j'."
+     }
+    },
+    {
+     "id": "p1-06-l3-e07",
+     "type": "choice",
+     "skill": "verbs.group3",
+     "prompt": {
+      "he": "בחרו את התשובה המתאימה",
+      "en": "Choose the right reply"
+     },
+     "ro": "La ce oră mergi la serviciu?",
+     "options": [
+      "Merg la ora opt.",
+      "Mergem la ora opt.",
+      "Este ora opt."
+     ],
+     "answer": "Merg la ora opt.",
+     "explain": {
+      "he": "שואלים אותך (mergi), אז עונים ב'אני': merg. Este ora opt עונה על 'מה השעה?'.",
+      "en": "You are asked (mergi), so answer with 'I': merg. Este ora opt answers 'what time is it?'."
+     }
+    },
+    {
+     "id": "p1-06-l3-e08",
+     "type": "listen",
+     "skill": "vocab.time-words",
+     "ro": "Mâine vin devreme.",
+     "options": [
+      {
+       "he": "מחר אני בא/ה מוקדם.",
+       "en": "Tomorrow I'm coming early."
+      },
+      {
+       "he": "מחר אני בא/ה מאוחר.",
+       "en": "Tomorrow I'm coming late."
+      },
+      {
+       "he": "היום אני בא/ה מוקדם.",
+       "en": "Today I'm coming early."
+      }
+     ],
+     "answer": "Tomorrow I'm coming early.",
+     "explain": {
+      "he": "mâine = מחר (astăzi = היום), devreme = מוקדם (târziu = מאוחר). vin = אני בא/ה.",
+      "en": "mâine = tomorrow (astăzi = today), devreme = early (târziu = late). vin = I come."
+     }
+    },
+    {
+     "id": "p1-06-l3-e09",
+     "type": "cloze",
+     "skill": "vocab.time-words",
+     "ro": "Vineri mă culc ___, la ora unu noaptea.",
+     "options": [
+      "târziu",
+      "devreme",
+      "acum"
+     ],
+     "answer": "târziu",
+     "tr": {
+      "he": "ביום שישי אני הולך/ת לישון מאוחר, באחת בלילה.",
+      "en": "On Friday I go to bed late, at one in the morning."
+     },
+     "explain": {
+      "he": "אחת בלילה זה מאוחר – târziu. noaptea = בלילה, ו-ora unu (לא una) גם עם ora.",
+      "en": "One at night is late – târziu. noaptea = at night, and it's ora unu (not una) even with ora."
+     }
+    },
+    {
+     "id": "p1-06-l3-e10",
+     "type": "build",
+     "skill": "verbs.group3",
+     "tr": {
+      "he": "אני הולך/ת לעבודה בשעה תשע.",
+      "en": "I go to work at nine o'clock."
+     },
+     "answer": "Eu merg la serviciu la ora nouă.",
+     "accept": [
+      "Merg la serviciu la ora nouă.",
+      "Eu merg la ora nouă la serviciu.",
+      "Merg la ora nouă la serviciu."
+     ],
+     "distractors": [
+      "mergi",
+      "în",
+      "doi"
+     ],
+     "explain": {
+      "he": "eu → merg (mergi שייך ל-tu). לעבודה = la serviciu, ובשעה = la ora – פעמיים la.",
+      "en": "eu → merg (mergi is for tu). To work = la serviciu, at a time = la ora – la twice."
+     }
+    },
+    {
+     "id": "p1-06-l3-e11",
+     "type": "type",
+     "skill": "numerals.time",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "באיזו שעה?",
+      "en": "At what time?"
+     },
+     "answer": "La ce oră?",
+     "explain": {
+      "he": "la = ב- (לשעות), ce = איזו, oră בלי יידוע אחרי ce. בתשובה כן יש יידוע: La ora opt.",
+      "en": "la = at (for times), ce = what, oră without the article after ce. The answer has it: La ora opt."
+     }
+    },
+    {
+     "id": "p1-06-l3-e12",
+     "type": "speak",
+     "skill": "interview.daily-routine",
+     "ro": "La ce oră mergeți la serviciu?",
+     "tr": {
+      "he": "באיזו שעה אתם הולכים לעבודה? (פנייה מנומסת)",
+      "en": "What time do you go to work? (formal)"
+     },
+     "model": "Merg la serviciu la ora opt dimineața.",
+     "modelTr": {
+      "he": "אני הולך/ת לעבודה בשמונה בבוקר.",
+      "en": "I go to work at eight in the morning."
+     },
+     "keywords": [
+      [
+       "merg",
+       "mergem"
+      ],
+      [
+       "la",
+       "ora"
+      ]
+     ],
+     "hint": {
+      "he": "התחילו ב-Merg la serviciu la ora…",
+      "en": "Start with: Merg la serviciu la ora…"
+     },
+     "explain": {
+      "he": "השאלה מנומסת (mergeți), והתשובה בגוף ראשון: merg. את השעה אומרים עם la ora.",
+      "en": "The question is polite (mergeți); the answer is first person: merg. Give the time with la ora."
+     }
+    }
+   ]
+  }
+ ]
+}

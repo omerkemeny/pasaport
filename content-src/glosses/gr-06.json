@@ -1,0 +1,3292 @@
+{
+ "unit": "gr-06",
+ "lessons": {
+  "gr-06-l1": {
+   "words": [
+    {
+     "ro": "patruzeci",
+     "he": "ארבעים",
+     "en": "forty"
+    },
+    {
+     "ro": "cincizeci",
+     "he": "חמישים",
+     "en": "fifty"
+    },
+    {
+     "ro": "șaizeci",
+     "he": "שישים",
+     "en": "sixty"
+    },
+    {
+     "ro": "optzeci",
+     "he": "שמונים",
+     "en": "eighty"
+    },
+    {
+     "ro": "nouăzeci",
+     "he": "תשעים",
+     "en": "ninety"
+    },
+    {
+     "ro": "o sută",
+     "he": "מאה",
+     "en": "one hundred"
+    },
+    {
+     "ro": "două sute",
+     "he": "מאתיים",
+     "en": "two hundred"
+    },
+    {
+     "ro": "o mie",
+     "he": "אלף",
+     "en": "one thousand"
+    },
+    {
+     "ro": "un milion",
+     "he": "מיליון",
+     "en": "one million"
+    },
+    {
+     "ro": "milioane",
+     "he": "מיליונים",
+     "en": "millions"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "gr-06-l2": {
+   "words": [
+    {
+     "ro": "ore",
+     "he": "שעות",
+     "en": "hours"
+    },
+    {
+     "ro": "douăzeci de",
+     "he": "עשרים (+ de)",
+     "en": "twenty (+ de)"
+    },
+    {
+     "ro": "minute",
+     "he": "דקות",
+     "en": "minutes"
+    },
+    {
+     "ro": "douăsprezece",
+     "he": "שתים־עשרה (נ׳)",
+     "en": "twelve (f.)"
+    },
+    {
+     "ro": "doisprezece",
+     "he": "שנים־עשר (ז׳)",
+     "en": "twelve (m.)"
+    },
+    {
+     "ro": "nouăsprezece",
+     "he": "תשע־עשרה",
+     "en": "nineteen"
+    },
+    {
+     "ro": "cinșpe",
+     "he": "חמש־עשרה (דיבורי)",
+     "en": "fifteen (spoken)"
+    },
+    {
+     "ro": "costă",
+     "he": "עולה (מחיר)",
+     "en": "costs"
+    },
+    {
+     "ro": "lei",
+     "he": "לאי (המטבע)",
+     "en": "lei"
+    },
+    {
+     "ro": "ora două",
+     "he": "השעה שתיים",
+     "en": "two o'clock"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "gr-06-l3": {
+   "words": [
+    {
+     "ro": "s-a născut",
+     "he": "נולד/ה",
+     "en": "was born"
+    },
+    {
+     "ro": "în anul",
+     "he": "בשנת",
+     "en": "in the year"
+    },
+    {
+     "ro": "și un sfert",
+     "he": "ורבע",
+     "en": "quarter past"
+    },
+    {
+     "ro": "și jumătate",
+     "he": "וחצי",
+     "en": "half past"
+    },
+    {
+     "ro": "fără un sfert",
+     "he": "פחות רבע",
+     "en": "quarter to"
+    },
+    {
+     "ro": "fix",
+     "he": "בדיוק",
+     "en": "sharp"
+    },
+    {
+     "ro": "zero",
+     "he": "אפס",
+     "en": "zero"
+    },
+    {
+     "ro": "pleacă",
+     "he": "יוצא/ת",
+     "en": "leaves"
+    },
+    {
+     "ro": "La ce oră",
+     "he": "באיזו שעה",
+     "en": "at what time"
+    },
+    {
+     "ro": "M-am născut",
+     "he": "נולדתי",
+     "en": "I was born"
+    }
+   ],
+   "guide": [
+    3,
+    0
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "șaizeci",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "șaizeci",
+     "he": "שישים",
+     "en": "sixty",
+     "base": "șaizeci",
+     "dict": [
+      "șaizeci (num): sixty",
+      "șaizeci și una (num) [canonical neuter]: sixty-one",
+      "șaizeci și una (adj) [canonical feminine]: sixty-first",
+      "șaizeci și două (num) [canonical neuter]: sixty-two",
+      "șaizeci și unulea (adj) [canonical masculine neuter]: sixty-first"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "șaptezeci și trei",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "șaptezeci",
+     "he": "שבעים",
+     "en": "seventy",
+     "base": "șaptezeci",
+     "dict": [
+      "șaptezeci (num): seventy",
+      "șaptezeci și una (adj) [canonical feminine]: seventy-first",
+      "șaptezeci și două (num) [canonical neuter]: seventy-two",
+      "șaptezeci și unulea (adj) [canonical masculine neuter]: seventy-first",
+      "șaptezeci și doilea (adj) [canonical masculine neuter]: seventy-second"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În satul bunicilor locuiesc două sute de oameni.",
+   "he": "בכפר של סבא וסבתא גרים מאתיים איש.",
+   "en": "Two hundred people live in my grandparents' village.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "satul",
+     "he": "הכפר",
+     "en": "the village",
+     "base": "sat",
+     "dict": [
+      "sat (noun) [accusative definite nominative singular]: village; dwelling; field"
+     ]
+    },
+    {
+     "w": "bunicilor",
+     "he": "של סבא וסבתא",
+     "en": "of the grandparents",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [dative definite genitive plural]: grandfather; grandparents",
+      "bunică (noun) [dative definite genitive plural]: grandmother"
+     ]
+    },
+    {
+     "w": "locuiesc",
+     "he": "גרים (הם)",
+     "en": "live (they)",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳)",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "oameni",
+     "he": "אנשים",
+     "en": "people",
+     "base": "om",
+     "dict": [
+      "om (noun) [plural]: man (male); human",
+      "om de afaceri (noun) [plural]: businessman",
+      "om de zăpadă (noun) [plural]: snowman",
+      "om de stat (noun) [plural]: statesman",
+      "om de știință (noun) [plural]: scientist"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cincizeci și cinci",
+   "he": "חמישים וחמש (55)",
+   "en": "fifty-five (55)",
+   "tokens": [
+    {
+     "w": "Cincizeci",
+     "he": "חמישים",
+     "en": "fifty",
+     "base": "cincizeci",
+     "dict": [
+      "cinzeci (num) [alternative]: fifty",
+      "cincizeci (num): fifty",
+      "cincizeci și una (num) [canonical neuter]: fifty-one",
+      "cincizeci și una (adj) [canonical feminine]: fifty-first",
+      "cincizeci și două (num) [canonical neuter]: fifty-two"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "patru mii șapte sute cincizeci și doi",
+   "he": "כתבו במילים: 4,752",
+   "en": "Write in words: 4,752",
+   "tokens": [
+    {
+     "w": "patru",
+     "he": "ארבע",
+     "en": "four",
+     "base": "patru",
+     "dict": [
+      "patru (num): four",
+      "despica firul în patru (verb) [canonical]: to split hairs",
+      "патру (num) [romanization]: Post-1930s Cyrillic spelling of patru. (four)"
+     ],
+     "teacher": "שש"
+    },
+    {
+     "w": "mii",
+     "he": "אלפים",
+     "en": "thousands",
+     "base": "mie",
+     "dict": [
+      "mi (noun) [accusative definite nominative plural]: mi, the note 'E'.",
+      "mie (num) [plural]: thousand",
+      "mie (noun) [feminine form-of plural]: thousand"
+     ]
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "cincizeci",
+     "he": "חמישים",
+     "en": "fifty",
+     "base": "cincizeci",
+     "dict": [
+      "cinzeci (num) [alternative]: fifty",
+      "cincizeci (num): fifty",
+      "cincizeci și una (num) [canonical neuter]: fifty-one",
+      "cincizeci și una (adj) [canonical feminine]: fifty-first",
+      "cincizeci și două (num) [canonical neuter]: fifty-two"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שתיים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "nouăzeci",
+   "he": "כתבו במילים: 90",
+   "en": "Write in words: 90",
+   "tokens": [
+    {
+     "w": "nouăzeci",
+     "he": "תשעים",
+     "en": "ninety",
+     "base": "nouăzeci",
+     "dict": [
+      "nouăzeci (num): ninety",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "nouăzeci și două (num) [canonical neuter]: ninety-two",
+      "nouăzeci și optulea (adj) [canonical masculine neuter]: ninety-eighth",
+      "nouăzeci și doilea (adj) [canonical masculine neuter]: ninety-second"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bucureștiul are aproape două milioane de locuitori.",
+   "he": "בבוקרשט יש כמעט שני מיליון תושבים.",
+   "en": "Bucharest has almost two million inhabitants.",
+   "tokens": [
+    {
+     "w": "Bucureștiul",
+     "he": "בוקרשט (עם יידוע)",
+     "en": "Bucharest (+ article)",
+     "base": "București",
+     "dict": [
+      "bucurești (name) [accusative definite nominative]: Bucharest (the capital city of Romania)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "it has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "aproape",
+     "he": "כמעט",
+     "en": "almost",
+     "base": "aproape",
+     "dict": [
+      "aproape (adv): near, close, nearby; almost (very close to), nearly"
+     ],
+     "teacher": "קרוב / כמעט"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "milioane",
+     "he": "מיליונים",
+     "en": "millions",
+     "base": "milion",
+     "dict": [
+      "milion (noun) [plural]: million"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "locuitori",
+     "he": "תושבים",
+     "en": "inhabitants",
+     "base": "locuitor",
+     "dict": [
+      "locuitor (noun) [plural]: resident, inhabitant"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "șase sute",
+   "he": "כתבו במילים: 600",
+   "en": "Write in words: 600",
+   "tokens": [
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am doi copii: un băiat și o fată.",
+   "he": "יש לי שני ילדים: בן ובת.",
+   "en": "I have two children: a boy and a girl.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "copii",
+     "he": "ילדים",
+     "en": "children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [plural]: child",
+      "copie (noun) [plural]: copy",
+      "copil din flori (noun) [plural]: love child",
+      "grădină de copii (noun) [plural]: kindergarten",
+      "grădiniță de copii (noun) [plural]: kindergarten"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "băiat",
+     "he": "בן, ילד",
+     "en": "boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun): boy",
+      "бэят (noun) [romanization]: Post-1930s Cyrillic spelling of băiat.",
+      "băia (verb) [participle past]: To bathe; To care for or feed an infant."
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fată",
+     "he": "בת, ילדה",
+     "en": "girl",
+     "base": "fată",
+     "dict": [
+      "fată (noun): girl; daughter",
+      "făta (verb) [present singular third-person]: to give birth to, foal, litter, yean, calve, whelp, farrow, pup"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În grupul nostru de română sunt douăsprezece femei.",
+   "he": "בקבוצת הרומנית שלנו יש 12 נשים.",
+   "en": "There are 12 women in our Romanian group.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "grupul",
+     "he": "הקבוצה",
+     "en": "the group",
+     "base": "grup",
+     "dict": [
+      "grup (noun) [accusative definite nominative singular]: a group"
+     ]
+    },
+    {
+     "w": "nostru",
+     "he": "שלנו (ז׳)",
+     "en": "our (m.)",
+     "base": "nostru",
+     "dict": [
+      "noi (pron) [masculine possessive singular]: we; us",
+      "nostru (det): our",
+      "nostru (pron): ours"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "רומנית",
+     "en": "Romanian",
+     "base": "română",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    },
+    {
+     "w": "sunt",
+     "he": "יש (ר׳)",
+     "en": "there are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "douăsprezece",
+     "he": "שתים־עשרה (נ׳)",
+     "en": "twelve (f.)",
+     "base": "douăsprezece",
+     "dict": [
+      "doisprezece (num) [feminine]: twelve"
+     ]
+    },
+    {
+     "w": "femei",
+     "he": "נשים",
+     "en": "women",
+     "base": "femeie",
+     "dict": [
+      "femeie (noun) [plural]: woman; wife; family",
+      "femeie transsexuală (noun) [plural]: trans woman",
+      "femeie de serviciu (noun) [plural]: janitress",
+      "femeie publică (noun) [plural]: public woman"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Roșiile costă cinșpe lei kilogramul.",
+   "he": "‏15 לאי לקילו",
+   "en": "15 lei a kilo",
+   "tokens": [
+    {
+     "w": "Roșiile",
+     "he": "העגבניות",
+     "en": "the tomatoes",
+     "base": "roșie",
+     "dict": [
+      "roșu (adj) [definite error-unrecognized-form feminine neuter plural]: red",
+      "roșie (noun) [accusative definite nominative plural]: tomato",
+      "roșiile (name): a commune of Vâlcea County, Romania; a village in Roșiile, Vâlcea County, Romania",
+      "roșiu (adj) [definite error-unrecognized-form feminine neuter plural]: obsolete form of roșu"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולות",
+     "en": "cost",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "cinșpe",
+     "he": "חמש־עשרה (דיבורי)",
+     "en": "fifteen (spoken)",
+     "base": "cinșpe",
+     "dict": [
+      "cincisprezece (num) [alternative informal]: fifteen",
+      "cinșpe (num): clipping of cincisprezece (“fifteen”)"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי (המטבע)",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    },
+    {
+     "w": "kilogramul",
+     "he": "הקילו (= לקילו)",
+     "en": "per kilo (lit. the kilo)",
+     "base": "kilogram"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Laptopul costă trei mii de lei.",
+   "he": "המחשב הנייד עולה 3,000 לאי.",
+   "en": "The laptop costs 3,000 lei.",
+   "tokens": [
+    {
+     "w": "Laptopul",
+     "he": "המחשב הנייד",
+     "en": "the laptop",
+     "base": "laptop",
+     "dict": [
+      "laptop (noun) [accusative definite nominative singular]: laptop"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "mii",
+     "he": "אלפים",
+     "en": "thousands",
+     "base": "mie",
+     "dict": [
+      "mi (noun) [accusative definite nominative plural]: mi, the note 'E'.",
+      "mie (num) [plural]: thousand",
+      "mie (noun) [feminine form-of plural]: thousand"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי (המטבע)",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lecția începe la ora două.",
+   "he": "השיעור מתחיל בשעה שתיים.",
+   "en": "The lesson starts at two o'clock.",
+   "tokens": [
+    {
+     "w": "Lecția",
+     "he": "השיעור",
+     "en": "the lesson",
+     "base": "lecție",
+     "dict": [
+      "lecție (noun) [accusative definite nominative singular]: lesson"
+     ]
+    },
+    {
+     "w": "începe",
+     "he": "מתחיל",
+     "en": "starts",
+     "base": "a începe",
+     "dict": [
+      "începe (verb): to begin, to commence; to begin"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳)",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două mașini",
+   "he": "שתי מכוניות",
+   "en": "two cars",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mașini",
+     "he": "מכוניות",
+     "en": "cars",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [plural]: car; machine",
+      "mașină de spălat (noun) [plural]: washing machine",
+      "mașină de cusut (noun) [plural]: sewing machine",
+      "mașină de frezat (noun) [plural]: milling machine",
+      "mașină de muls (noun) [plural]: milking machine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunica mea are optzeci de ani. (80)",
+   "he": "סבתא שלי בת 80.",
+   "en": "My grandmother is 80 years old.",
+   "tokens": [
+    {
+     "w": "Bunica",
+     "he": "הסבתא",
+     "en": "the grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "optzeci",
+     "he": "שמונים",
+     "en": "eighty",
+     "base": "optzeci",
+     "dict": [
+      "optzeci (num): eighty",
+      "optzeci și una (num) [canonical neuter]: eighty-one",
+      "optzeci și una (adj) [canonical feminine]: eighty-first",
+      "optzeci și două (num) [canonical neuter]: eighty-two",
+      "optzeci și optulea (adj) [canonical masculine neuter]: eighty-eighth"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "80",
+     "he": "80",
+     "en": "80",
+     "base": "80"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "היא בת שמונים",
+     "en": "she is eighty years old"
+    }
+   ]
+  },
+  {
+   "ro": "Am patruzeci și cinci de ani.",
+   "he": "אני בן 45.",
+   "en": "I am forty-five years old.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "patruzeci",
+     "he": "ארבעים",
+     "en": "forty",
+     "base": "patruzeci",
+     "dict": [
+      "patruzeci (num): forty",
+      "patruzeci și una (num) [canonical neuter]: forty-one",
+      "patruzeci și una (adj) [canonical feminine]: forty-first",
+      "patruzeci și două (num) [canonical neuter]: forty-two",
+      "patruzeci și unulea (adj) [canonical masculine neuter]: forty-first"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 5,
+     "he": "אני בן/בת ארבעים וחמש",
+     "en": "I am forty-five years old"
+    }
+   ]
+  },
+  {
+   "ro": "Bicicleta costă o mie de lei.",
+   "he": "האופניים עולים אלף לאי.",
+   "en": "The bicycle costs a thousand lei.",
+   "tokens": [
+    {
+     "w": "Bicicleta",
+     "he": "האופניים",
+     "en": "the bicycle",
+     "base": "bicicletă",
+     "dict": [
+      "bicicletă (noun) [accusative definite feminine form-of nominative singular]: bicycle"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולים",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "אחת (נ׳)",
+     "en": "one (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mie",
+     "he": "אלף",
+     "en": "thousand",
+     "base": "mie",
+     "dict": [
+      "eu (pron) [dative stressed]: I",
+      "mie (num): thousand",
+      "mie (pron): (to) me",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי (המטבע)",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunicul meu s-a născut în anul o mie nouă sute treizeci.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Bunicul",
+     "he": "הסבא",
+     "en": "the grandfather",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative singular]: grandfather; grandparents"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "s-a",
+     "he": "(הוא, עבר חוזר)",
+     "en": "(he, reflexive past)",
+     "base": "s-a",
+     "dict": [
+      "s-a (contraction): contraction of se and a",
+      "se face că plouă (verb) [participle past]: to turn a blind eye, to look the other way",
+      "se gândi la nemurirea sufletului (verb) [participle past]: to daydream; to contemplate; to become lost in thought, to ponder",
+      "se da mare (verb) [participle past]: to boast",
+      "se teme ca de dracul (verb) [participle past]: to be very afraid"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד",
+     "en": "born",
+     "base": "a naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "anul",
+     "he": "השנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "אחת (נ׳)",
+     "en": "one (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mie",
+     "he": "אלף",
+     "en": "thousand",
+     "base": "mie",
+     "dict": [
+      "eu (pron) [dative stressed]: I",
+      "mie (num): thousand",
+      "mie (pron): (to) me",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "treizeci",
+     "he": "שלושים",
+     "en": "thirty",
+     "base": "treizeci",
+     "dict": [
+      "treizeci (num): thirty",
+      "treizeci și una (num) [canonical neuter]: thirty-one",
+      "treizeci și una (adj) [canonical feminine]: thirty-first",
+      "treizeci și două (num) [canonical neuter]: thirty-two",
+      "treizeci și unulea (adj) [canonical masculine neuter]: thirty-first"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "נולד",
+     "en": "was born"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "בשנת",
+     "en": "in the year"
+    }
+   ]
+  },
+  {
+   "ro": "Este ora nouă fără un sfert.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "fără",
+     "he": "פחות",
+     "en": "to (minus)",
+     "base": "fără",
+     "dict": [
+      "fără (prep): without; free",
+      "ministru fără portofoliu (noun) [plural]: minister without portfolio",
+      "fără cusur (adj) [feminine singular]: flawless, perfect",
+      "sat fără câini (noun) [plural]: a lawless place"
+     ],
+     "teacher": "בלי"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "sfert",
+     "he": "רבע",
+     "en": "quarter",
+     "base": "sfert",
+     "dict": [
+      "sfert (noun): quarter, fourth"
+     ],
+     "teacher": "רבע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "פחות רבע",
+     "en": "quarter to"
+    }
+   ]
+  },
+  {
+   "ro": "zero cinci doi, opt patru trei",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "zero",
+     "he": "אפס",
+     "en": "zero",
+     "base": "zero",
+     "dict": [
+      "zero (num): zero"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שתיים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "patru",
+     "he": "ארבע",
+     "en": "four",
+     "base": "patru",
+     "dict": [
+      "patru (num): four",
+      "despica firul în patru (verb) [canonical]: to split hairs",
+      "патру (num) [romanization]: Post-1930s Cyrillic spelling of patru. (four)"
+     ],
+     "teacher": "שש"
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Trenul spre Cluj pleacă la ora optsprezece și treizeci.",
+   "he": "הרכבת לקלוז' יוצאת ב-18:30.",
+   "en": "The train to Cluj leaves at 18:30.",
+   "tokens": [
+    {
+     "w": "Trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    },
+    {
+     "w": "spre",
+     "he": "ל־ (לכיוון)",
+     "en": "to (towards)",
+     "base": "spre",
+     "dict": [
+      "spre (prep): to, towards (spatially); towards, around (temporally); for, in order to"
+     ]
+    },
+    {
+     "w": "Cluj",
+     "he": "קלוז׳",
+     "en": "Cluj",
+     "base": "Cluj",
+     "dict": [
+      "cluj (name): a county of Transylvania, Romania; Cluj-Napoca, a capital city of Cluj County, Romania"
+     ]
+    },
+    {
+     "w": "pleacă",
+     "he": "יוצאת",
+     "en": "leaves",
+     "base": "a pleca",
+     "dict": [
+      "pleca (verb) [present singular third-person]: to leave, depart; to bow"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "optsprezece",
+     "he": "שמונה־עשרה",
+     "en": "eighteen",
+     "base": "optsprezece",
+     "dict": [
+      "optsprezece (num): eighteen"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "treizeci",
+     "he": "שלושים",
+     "en": "thirty",
+     "base": "treizeci",
+     "dict": [
+      "treizeci (num): thirty",
+      "treizeci și una (num) [canonical neuter]: thirty-one",
+      "treizeci și una (adj) [canonical feminine]: thirty-first",
+      "treizeci și două (num) [canonical neuter]: thirty-two",
+      "treizeci și unulea (adj) [canonical masculine neuter]: thirty-first"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fiul meu s-a născut în anul două mii doi.",
+   "he": "הבן שלי נולד בשנת 2002.",
+   "en": "My son was born in 2002.",
+   "tokens": [
+    {
+     "w": "Fiul",
+     "he": "הבן",
+     "en": "the son",
+     "base": "fiu",
+     "dict": [
+      "fiu (noun) [accusative definite nominative singular]: son"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "s-a",
+     "he": "(הוא, עבר חוזר)",
+     "en": "(he, reflexive past)",
+     "base": "s-a",
+     "dict": [
+      "s-a (contraction): contraction of se and a",
+      "se face că plouă (verb) [participle past]: to turn a blind eye, to look the other way",
+      "se gândi la nemurirea sufletului (verb) [participle past]: to daydream; to contemplate; to become lost in thought, to ponder",
+      "se da mare (verb) [participle past]: to boast",
+      "se teme ca de dracul (verb) [participle past]: to be very afraid"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד",
+     "en": "born",
+     "base": "a naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "anul",
+     "he": "השנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳)",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mii",
+     "he": "אלפים",
+     "en": "thousands",
+     "base": "mie",
+     "dict": [
+      "mi (noun) [accusative definite nominative plural]: mi, the note 'E'.",
+      "mie (num) [plural]: thousand",
+      "mie (noun) [feminine form-of plural]: thousand"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שתיים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "נולד",
+     "en": "was born"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "בשנת",
+     "en": "in the year"
+    }
+   ]
+  },
+  {
+   "ro": "Este ora opt și un sfert.",
+   "he": "השעה שמונה ורבע.",
+   "en": "It's a quarter past eight.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and (past)",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "sfert",
+     "he": "רבע",
+     "en": "quarter",
+     "base": "sfert",
+     "dict": [
+      "sfert (noun): quarter, fourth"
+     ],
+     "teacher": "רבע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "ורבע",
+     "en": "quarter past"
+    }
+   ]
+  },
+  {
+   "ro": "o mie nouă sute optzeci și cinci",
+   "he": "כתבו במילים: 1985",
+   "en": "Write in words: 1985",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "אחת (נ׳)",
+     "en": "one (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mie",
+     "he": "אלף",
+     "en": "thousand",
+     "base": "mie",
+     "dict": [
+      "eu (pron) [dative stressed]: I",
+      "mie (num): thousand",
+      "mie (pron): (to) me",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "optzeci",
+     "he": "שמונים",
+     "en": "eighty",
+     "base": "optzeci",
+     "dict": [
+      "optzeci (num): eighty",
+      "optzeci și una (num) [canonical neuter]: eighty-one",
+      "optzeci și una (adj) [canonical feminine]: eighty-first",
+      "optzeci și două (num) [canonical neuter]: eighty-two",
+      "optzeci și optulea (adj) [canonical masculine neuter]: eighty-eighth"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o mie nouă sute treizeci",
+   "he": "כתבו במילים: 1930",
+   "en": "Write in words: 1930",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "אחת (נ׳)",
+     "en": "one (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mie",
+     "he": "אלף",
+     "en": "thousand",
+     "base": "mie",
+     "dict": [
+      "eu (pron) [dative stressed]: I",
+      "mie (num): thousand",
+      "mie (pron): (to) me",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "treizeci",
+     "he": "שלושים",
+     "en": "thirty",
+     "base": "treizeci",
+     "dict": [
+      "treizeci (num): thirty",
+      "treizeci și una (num) [canonical neuter]: thirty-one",
+      "treizeci și una (adj) [canonical feminine]: thirty-first",
+      "treizeci și două (num) [canonical neuter]: thirty-two",
+      "treizeci și unulea (adj) [canonical masculine neuter]: thirty-first"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La ce oră este programarea la consulat? – La ora nouă și jumătate. (9:30)",
+   "he": "באיזו שעה התור בקונסוליה? – בתשע וחצי.",
+   "en": "What time is the consulate appointment? – At half past nine.",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזו, מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "oră",
+     "he": "שעה",
+     "en": "hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun): hour; class"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "programarea",
+     "he": "התור",
+     "en": "the appointment",
+     "base": "programare",
+     "dict": [
+      "programare (noun) [accusative definite nominative singular]: appointment; programming"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "consulat",
+     "he": "קונסוליה (בלי יידוע)",
+     "en": "consulate (no article)",
+     "base": "consulat",
+     "dict": [
+      "consulat (noun): consulate"
+     ]
+    },
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and (past)",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "jumătate",
+     "he": "חצי",
+     "en": "half",
+     "base": "jumătate",
+     "dict": [
+      "jumătate (noun): half",
+      "jumătate (name): a surname",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ],
+     "teacher": "חצי"
+    },
+    {
+     "w": "9:30",
+     "he": "9:30",
+     "en": "9:30",
+     "base": "9:30"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "באיזו שעה",
+     "en": "at what time"
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "he": "וחצי",
+     "en": "half past"
+    }
+   ]
+  },
+  {
+   "ro": "În ce an v-ați născut?",
+   "he": "באיזו שנה נולדת? (בפנייה מנומסת)",
+   "en": "What year were you born? (formal)",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "ce",
+     "he": "איזו, מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "an",
+     "he": "שנה",
+     "en": "year",
+     "base": "an",
+     "dict": [
+      "an (noun): year",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "an tropic (noun) [plural]: tropical year"
+     ]
+    },
+    {
+     "w": "v-ați",
+     "he": "(אתה/את מנומס, עבר חוזר)",
+     "en": "(you formal, reflexive past)",
+     "base": "v-ați",
+     "dict": [
+      "v-ați (contraction): contraction of vă + ați"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "באיזו שנה",
+     "en": "in what year"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "נולדת (מנומס)",
+     "en": "you were born (formal)"
+    }
+   ]
+  },
+  {
+   "ro": "M-am născut în anul o mie nouă sute optzeci și cinci.",
+   "he": "נולדתי בשנת 1985.",
+   "en": "I was born in 1985.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "(אני, עבר חוזר)",
+     "en": "(I, reflexive past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "anul",
+     "he": "השנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "אחת (נ׳)",
+     "en": "one (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mie",
+     "he": "אלף",
+     "en": "thousand",
+     "base": "mie",
+     "dict": [
+      "eu (pron) [dative stressed]: I",
+      "mie (num): thousand",
+      "mie (pron): (to) me",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "optzeci",
+     "he": "שמונים",
+     "en": "eighty",
+     "base": "optzeci",
+     "dict": [
+      "optzeci (num): eighty",
+      "optzeci și una (num) [canonical neuter]: eighty-one",
+      "optzeci și una (adj) [canonical feminine]: eighty-first",
+      "optzeci și două (num) [canonical neuter]: eighty-two",
+      "optzeci și optulea (adj) [canonical masculine neuter]: eighty-eighth"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נולדתי",
+     "en": "I was born"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "בשנת",
+     "en": "in the year"
+    }
+   ]
+  },
+  {
+   "ro": "patruzeci și cinci",
+   "he": "ארבעים וחמש (45)",
+   "en": "forty-five (45)",
+   "tokens": [
+    {
+     "w": "patruzeci",
+     "he": "ארבעים",
+     "en": "forty",
+     "base": "patruzeci",
+     "dict": [
+      "patruzeci (num): forty",
+      "patruzeci și una (num) [canonical neuter]: forty-one",
+      "patruzeci și una (adj) [canonical feminine]: forty-first",
+      "patruzeci și două (num) [canonical neuter]: forty-two",
+      "patruzeci și unulea (adj) [canonical masculine neuter]: forty-first"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "șase sute șaizeci",
+   "he": "שש מאות ושישים (660)",
+   "en": "six hundred sixty (660)",
+   "tokens": [
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    },
+    {
+     "w": "sute",
+     "he": "מאות",
+     "en": "hundreds",
+     "base": "sută",
+     "dict": [
+      "sută (num) [plural]: hundred",
+      "sută (noun) [plural]: a hundred",
+      "o mie nouă sute toamna (num) [alternative]: An unspecified date in the past."
+     ]
+    },
+    {
+     "w": "șaizeci",
+     "he": "שישים",
+     "en": "sixty",
+     "base": "șaizeci",
+     "dict": [
+      "șaizeci (num): sixty",
+      "șaizeci și una (num) [canonical neuter]: sixty-one",
+      "șaizeci și una (adj) [canonical feminine]: sixty-first",
+      "șaizeci și două (num) [canonical neuter]: sixty-two",
+      "șaizeci și unulea (adj) [canonical masculine neuter]: sixty-first"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două mii douăzeci și patru",
+   "he": "אלפיים עשרים וארבע (2024)",
+   "en": "two thousand twenty-four (2024)",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳)",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mii",
+     "he": "אלפים",
+     "en": "thousands",
+     "base": "mie",
+     "dict": [
+      "mi (noun) [accusative definite nominative plural]: mi, the note 'E'.",
+      "mie (num) [plural]: thousand",
+      "mie (noun) [feminine form-of plural]: thousand"
+     ]
+    },
+    {
+     "w": "douăzeci",
+     "he": "עשרים",
+     "en": "twenty",
+     "base": "douăzeci",
+     "dict": [
+      "douăzeci (num): twenty",
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "douăzeci și unulea (adj) [canonical masculine neuter]: twenty-first"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "patru",
+     "he": "ארבע",
+     "en": "four",
+     "base": "patru",
+     "dict": [
+      "patru (num): four",
+      "despica firul în patru (verb) [canonical]: to split hairs",
+      "патру (num) [romanization]: Post-1930s Cyrillic spelling of patru. (four)"
+     ],
+     "teacher": "שש"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am doi copii.",
+   "he": "יש לי שני ילדים.",
+   "en": "I have two children.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "copii",
+     "he": "ילדים",
+     "en": "children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [plural]: child",
+      "copie (noun) [plural]: copy",
+      "copil din flori (noun) [plural]: love child",
+      "grădină de copii (noun) [plural]: kindergarten",
+      "grădiniță de copii (noun) [plural]: kindergarten"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lucrez două zile pe săptămână.",
+   "he": "אני עובד יומיים בשבוע.",
+   "en": "I work two days a week.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "zile",
+     "he": "ימים",
+     "en": "days",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [plural]: day",
+      "ziua de anul nou (noun) [plural]: New Year's Day",
+      "ziuă (noun) [plural]: alternative form of zi",
+      "zi onomastică (noun) [plural]: name day",
+      "zi siderală (noun) [plural]: sidereal day"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־, לכל",
+     "en": "a, per",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "săptămână",
+     "he": "שבוע",
+     "en": "week",
+     "base": "săptămână",
+     "dict": [
+      "săptămână (noun): week"
+     ],
+     "teacher": "שבוע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בשבוע",
+     "en": "a week"
+    }
+   ]
+  },
+  {
+   "ro": "Este ora douăsprezece.",
+   "he": "השעה שתים-עשרה.",
+   "en": "It's twelve o'clock.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "douăsprezece",
+     "he": "שתים־עשרה (נ׳)",
+     "en": "twelve (f.)",
+     "base": "douăsprezece",
+     "dict": [
+      "doisprezece (num) [feminine]: twelve"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fiul meu are nouăsprezece ani.",
+   "he": "הבן שלי בן 19.",
+   "en": "My son is 19.",
+   "tokens": [
+    {
+     "w": "Fiul",
+     "he": "הבן",
+     "en": "the son",
+     "base": "fiu",
+     "dict": [
+      "fiu (noun) [accusative definite nominative singular]: son"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "nouăsprezece",
+     "he": "תשע־עשרה",
+     "en": "nineteen",
+     "base": "nouăsprezece",
+     "dict": [
+      "nouăsprezece (num): nineteen"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים (בלי de)",
+     "en": "years (no de)",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "הוא בן תשע־עשרה",
+     "en": "he is nineteen years old"
+    }
+   ]
+  },
+  {
+   "ro": "Fiica mea are douăzeci de ani.",
+   "he": "הבת שלי בת 20.",
+   "en": "My daughter is 20.",
+   "tokens": [
+    {
+     "w": "Fiica",
+     "he": "הבת",
+     "en": "the daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun) [accusative definite nominative singular]: daughter"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "douăzeci",
+     "he": "עשרים",
+     "en": "twenty",
+     "base": "douăzeci",
+     "dict": [
+      "douăzeci (num): twenty",
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "douăzeci și unulea (adj) [canonical masculine neuter]: twenty-first"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "היא בת עשרים",
+     "en": "she is twenty years old"
+    }
+   ]
+  },
+  {
+   "ro": "Pâinea costă cinci lei.",
+   "he": "הלחם עולה חמישה לאי.",
+   "en": "The bread costs five lei.",
+   "tokens": [
+    {
+     "w": "Pâinea",
+     "he": "הלחם",
+     "en": "the bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun) [accusative definite nominative singular]: bread; loaf of bread",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes",
+      "lua pâinea de la gură (verb) [canonical]: to deprive someone of their livelihood"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי (המטבע)",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Telefonul costă trei mii de lei.",
+   "he": "הטלפון עולה 3,000 לאי.",
+   "en": "The phone costs 3,000 lei.",
+   "tokens": [
+    {
+     "w": "Telefonul",
+     "he": "הטלפון",
+     "en": "the phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [accusative definite nominative singular]: telephone"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "mii",
+     "he": "אלפים",
+     "en": "thousands",
+     "base": "mie",
+     "dict": [
+      "mi (noun) [accusative definite nominative plural]: mi, the note 'E'.",
+      "mie (num) [plural]: thousand",
+      "mie (noun) [feminine form-of plural]: thousand"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי 20 ומעלה)",
+     "en": "(link after 20 and up)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי (המטבע)",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora zece fix.",
+   "he": "השעה עשר בדיוק (10:00).",
+   "en": "It's ten sharp (10:00).",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    },
+    {
+     "w": "fix",
+     "he": "בדיוק",
+     "en": "sharp",
+     "base": "fix",
+     "dict": [
+      "fix (adj): fixed",
+      "fix (adv): exactly; o'clock",
+      "sărit de pe fix (adj) [feminine singular]: lunatic; stark raving mad"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora unsprezece fără cinci.",
+   "he": "השעה אחת-עשרה פחות חמישה (10:55).",
+   "en": "It's five to eleven (10:55).",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "unsprezece",
+     "he": "אחת־עשרה",
+     "en": "eleven",
+     "base": "unsprezece",
+     "dict": [
+      "unsprezece (num): eleven"
+     ],
+     "teacher": "שתיים"
+    },
+    {
+     "w": "fără",
+     "he": "פחות",
+     "en": "to (minus)",
+     "base": "fără",
+     "dict": [
+      "fără (prep): without; free",
+      "ministru fără portofoliu (noun) [plural]: minister without portfolio",
+      "fără cusur (adj) [feminine singular]: flawless, perfect",
+      "sat fără câini (noun) [plural]: a lawless place"
+     ],
+     "teacher": "בלי"
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "פחות חמישה",
+     "en": "five to"
+    }
+   ]
+  },
+  {
+   "ro": "La ora nouă și jumătate.",
+   "he": "בתשע וחצי (9:30).",
+   "en": "At half past nine (9:30).",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and (past)",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "jumătate",
+     "he": "חצי",
+     "en": "half",
+     "base": "jumătate",
+     "dict": [
+      "jumătate (noun): half",
+      "jumătate (name): a surname",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ],
+     "teacher": "חצי"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "וחצי",
+     "en": "half past"
+    }
+   ]
+  }
+ ]
+}

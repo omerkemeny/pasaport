@@ -1,0 +1,1073 @@
+{
+ "unit": "in-06",
+ "lessons": {
+  "in-06-l1": {
+   "words": [
+    {
+     "ro": "a jura",
+     "he": "להישבע",
+     "en": "to swear"
+    },
+    {
+     "ro": "patrie",
+     "he": "מולדת",
+     "en": "homeland"
+    },
+    {
+     "ro": "popor",
+     "he": "עם",
+     "en": "people (nation)"
+    },
+    {
+     "ro": "lege",
+     "he": "חוק",
+     "en": "law"
+    },
+    {
+     "ro": "drept",
+     "he": "זכות",
+     "en": "right"
+    },
+    {
+     "ro": "devotat",
+     "he": "מסור",
+     "en": "devoted"
+    },
+    {
+     "ro": "a apăra",
+     "he": "להגן",
+     "en": "to defend"
+    },
+    {
+     "ro": "a respecta",
+     "he": "לכבד",
+     "en": "to respect"
+    },
+    {
+     "ro": "jurământ",
+     "he": "שבועה",
+     "en": "oath"
+    },
+    {
+     "ro": "ceremonie",
+     "he": "טקס",
+     "en": "ceremony"
+    }
+   ],
+   "guide": [
+    0,
+    3
+   ]
+  },
+  "in-06-l2": {
+   "words": [
+    {
+     "ro": "să fiu",
+     "he": "(ש)אהיה",
+     "en": "(that) I be"
+    },
+    {
+     "ro": "patriei",
+     "he": "למולדת",
+     "en": "to the homeland"
+    },
+    {
+     "ro": "poporului",
+     "he": "לעם",
+     "en": "to the people"
+    },
+    {
+     "ro": "să apăr",
+     "he": "(ש)אגן",
+     "en": "(that) I defend"
+    },
+    {
+     "ro": "drepturile",
+     "he": "הזכויות",
+     "en": "the rights"
+    },
+    {
+     "ro": "interesele",
+     "he": "האינטרסים",
+     "en": "the interests"
+    },
+    {
+     "ro": "naționale",
+     "he": "לאומיים",
+     "en": "national"
+    },
+    {
+     "ro": "să respect",
+     "he": "(ש)אכבד",
+     "en": "(that) I respect"
+    },
+    {
+     "ro": "legile",
+     "he": "החוקים",
+     "en": "the laws"
+    },
+    {
+     "ro": "României",
+     "he": "של רומניה",
+     "en": "of Romania"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "in-06-l3": {
+   "words": [
+    {
+     "ro": "Jur",
+     "he": "אני נשבע/ת",
+     "en": "I swear"
+    },
+    {
+     "ro": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution"
+    },
+    {
+     "ro": "Depun jurământul",
+     "he": "אני נשבע/ת (רשמית)",
+     "en": "I take the oath"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "devotat",
+   "he": "מסור",
+   "en": "devoted",
+   "tokens": [
+    {
+     "w": "devotat",
+     "he": "מסור",
+     "en": "devoted",
+     "base": "devotat",
+     "dict": [
+      "devota (verb) [participle past]: to devote oneself (to an idea, an activity)",
+      "devotat (adj): devoted"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "a apăra",
+   "he": "להגן",
+   "en": "to defend",
+   "tokens": [
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "apăra",
+     "he": "להגן",
+     "en": "defend",
+     "base": "a apăra",
+     "dict": [
+      "apăra (verb): to protect, defend, guard; to defend oneself"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "poporul român",
+   "he": "העם הרומני",
+   "en": "the Romanian people",
+   "tokens": [
+    {
+     "w": "poporul",
+     "he": "העם",
+     "en": "the people",
+     "base": "popor",
+     "dict": [
+      "popor (noun) [accusative definite nominative singular]: a people; nation; a multitude; a crowd, mob"
+     ]
+    },
+    {
+     "w": "român",
+     "he": "הרומני",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj): Romanian",
+      "român (noun): Romanian man",
+      "româncă (noun) [masculine]: Romanian woman"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o lege, două legi",
+   "he": "חוק אחד, שני חוקים",
+   "en": "one law, two laws",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "אחד",
+     "en": "a / one (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "lege",
+     "he": "חוק",
+     "en": "law",
+     "base": "lege",
+     "dict": [
+      "lege (noun): law; religion, belief (in God or a divinity), credence",
+      "lega (verb) [form-of plural present singular subjunctive third-person]: to tie, bind, connect",
+      "proiect de lege (noun) [plural]: bill"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "legi",
+     "he": "חוקים",
+     "en": "laws",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [plural]: law; religion, belief (in God or a divinity), credence",
+      "lega (verb) [form-of indicative present second-person singular]: to tie, bind, connect",
+      "lege nescrisă (noun) [plural]: unwritten rule"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "drepturile omului",
+   "he": "הזכויות",
+   "en": "the rights",
+   "tokens": [
+    {
+     "w": "drepturile",
+     "he": "הזכויות",
+     "en": "the rights",
+     "base": "drept",
+     "dict": [
+      "drept (noun) [accusative definite nominative plural]: right; justice"
+     ]
+    },
+    {
+     "w": "omului",
+     "he": "של האדם",
+     "en": "of man",
+     "base": "om",
+     "dict": [
+      "om (noun) [dative definite genitive singular]: man (male); human"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "זכויות האדם",
+     "en": "human rights"
+    }
+   ]
+  },
+  {
+   "ro": "să apăr",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "apăr",
+     "he": "להגן (אני)",
+     "en": "defend (I)",
+     "base": "a apăra",
+     "dict": [
+      "apăra (verb) [first-person indicative present singular]: to protect, defend, guard; to defend oneself"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "lege",
+   "he": "חוק",
+   "en": "law",
+   "tokens": [
+    {
+     "w": "lege",
+     "he": "חוק",
+     "en": "law",
+     "base": "lege",
+     "dict": [
+      "lege (noun): law; religion, belief (in God or a divinity), credence",
+      "lega (verb) [form-of plural present singular subjunctive third-person]: to tie, bind, connect",
+      "proiect de lege (noun) [plural]: bill"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "patrie",
+   "he": "מולדת",
+   "en": "homeland",
+   "tokens": [
+    {
+     "w": "patrie",
+     "he": "מולדת",
+     "en": "homeland",
+     "base": "patrie",
+     "dict": [
+      "patrie (noun): fatherland, motherland, homeland, birthplace, native country"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Jurământul se depune în limba română.",
+   "he": "השבועה נאמרת ברומנית.",
+   "en": "The oath is taken in Romanian.",
+   "tokens": [
+    {
+     "w": "Jurământul",
+     "he": "השבועה",
+     "en": "the oath",
+     "base": "jurământ",
+     "dict": [
+      "jurământ (noun) [accusative definite nominative singular]: oath, vow"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל)",
+     "en": "(passive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "depune",
+     "he": "נאמרת",
+     "en": "is taken",
+     "base": "a depune",
+     "dict": [
+      "depune (verb): to deposit; to lodge; to lay or set something down"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "השבועה נאמרת",
+     "en": "the oath is taken"
+    }
+   ]
+  },
+  {
+   "ro": "Jur să fiu devotat patriei și poporului român,",
+   "he": "אני נשבע להיות מסור למולדת ולעם הרומני.",
+   "en": "I swear to be devoted to the homeland and to the Romanian people.",
+   "tokens": [
+    {
+     "w": "Jur",
+     "he": "אני נשבע/ת",
+     "en": "I swear",
+     "base": "a jura",
+     "dict": [
+      "jura (verb) [first-person indicative present singular]: to swear; to vow; to swear up and down",
+      "jur (noun): surroundings, vicinity; oath"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "להיות (אני)",
+     "en": "be (I)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "devotat",
+     "he": "מסור",
+     "en": "devoted",
+     "base": "devotat",
+     "dict": [
+      "devota (verb) [participle past]: to devote oneself (to an idea, an activity)",
+      "devotat (adj): devoted"
+     ]
+    },
+    {
+     "w": "patriei",
+     "he": "למולדת",
+     "en": "to the homeland",
+     "base": "patrie",
+     "dict": [
+      "patrie (noun) [dative definite genitive singular]: fatherland, motherland, homeland, birthplace, native country"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "poporului",
+     "he": "לעם",
+     "en": "to the people",
+     "base": "popor",
+     "dict": [
+      "popor (noun) [dative definite genitive singular]: a people; nation; a multitude; a crowd, mob"
+     ]
+    },
+    {
+     "w": "român",
+     "he": "הרומני",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj): Romanian",
+      "român (noun): Romanian man",
+      "româncă (noun) [masculine]: Romanian woman"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "să apăr drepturile și interesele naționale",
+   "he": "להגן על הזכויות והאינטרסים הלאומיים",
+   "en": "to defend the national rights and interests",
+   "tokens": [
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "apăr",
+     "he": "להגן (אני)",
+     "en": "defend (I)",
+     "base": "a apăra",
+     "dict": [
+      "apăra (verb) [first-person indicative present singular]: to protect, defend, guard; to defend oneself"
+     ]
+    },
+    {
+     "w": "drepturile",
+     "he": "הזכויות",
+     "en": "the rights",
+     "base": "drept",
+     "dict": [
+      "drept (noun) [accusative definite nominative plural]: right; justice"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "interesele",
+     "he": "האינטרסים",
+     "en": "the interests",
+     "base": "interes",
+     "dict": [
+      "interes (noun) [accusative definite nominative plural]: interest"
+     ]
+    },
+    {
+     "w": "naționale",
+     "he": "הלאומיים",
+     "en": "national",
+     "base": "național",
+     "dict": [
+      "național (adj) [feminine neuter plural]: national",
+      "parc național (noun) [plural]: national park",
+      "adunare națională (noun) [plural]: national assembly",
+      "imn național (noun) [plural]: national anthem",
+      "stat național (noun) [plural]: nation-state"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "să respect Constituția și legile României",
+   "he": "לכבד את החוקה ואת חוקי רומניה",
+   "en": "to respect the Constitution and the laws of Romania",
+   "tokens": [
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "respect",
+     "he": "לכבד (אני)",
+     "en": "respect (I)",
+     "base": "a respecta",
+     "dict": [
+      "respect (noun): respect, consideration, deference, esteem, regard",
+      "respecta (verb) [first-person indicative present singular]: to respect (hold in esteem); to respect (abide by)"
+     ]
+    },
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "legile",
+     "he": "החוקים",
+     "en": "the laws",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [accusative definite nominative plural]: law; religion, belief (in God or a divinity), credence"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Depun jurământul.",
+   "he": "אני נשבע את השבועה.",
+   "en": "I take the oath.",
+   "tokens": [
+    {
+     "w": "Depun",
+     "he": "אני נשבע/ת",
+     "en": "I take (an oath)",
+     "base": "a depune",
+     "dict": [
+      "depune (verb) [first-person indicative present singular]: to deposit; to lodge; to lay or set something down"
+     ]
+    },
+    {
+     "w": "jurământul",
+     "he": "השבועה",
+     "en": "the oath",
+     "base": "jurământ",
+     "dict": [
+      "jurământ (noun) [accusative definite nominative singular]: oath, vow"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני נשבע/ת",
+     "en": "I take the oath"
+    }
+   ]
+  },
+  {
+   "ro": "Jur să fiu devotat patriei și poporului român, să apăr drepturile și interesele naționale, să respect Constituția și legile României.",
+   "he": "אני נשבע להיות מסור למולדת ולעם הרומני, להגן על הזכויות והאינטרסים הלאומיים, לכבד את החוקה ואת חוקי רומניה.",
+   "en": "I swear to be devoted to the homeland and to the Romanian people, to defend the national rights and interests, to respect the Constitution and the laws of Romania.",
+   "tokens": [
+    {
+     "w": "Jur",
+     "he": "אני נשבע/ת",
+     "en": "I swear",
+     "base": "a jura",
+     "dict": [
+      "jura (verb) [first-person indicative present singular]: to swear; to vow; to swear up and down",
+      "jur (noun): surroundings, vicinity; oath"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "להיות (אני)",
+     "en": "be (I)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "devotat",
+     "he": "מסור",
+     "en": "devoted",
+     "base": "devotat",
+     "dict": [
+      "devota (verb) [participle past]: to devote oneself (to an idea, an activity)",
+      "devotat (adj): devoted"
+     ]
+    },
+    {
+     "w": "patriei",
+     "he": "למולדת",
+     "en": "to the homeland",
+     "base": "patrie",
+     "dict": [
+      "patrie (noun) [dative definite genitive singular]: fatherland, motherland, homeland, birthplace, native country"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "poporului",
+     "he": "לעם",
+     "en": "to the people",
+     "base": "popor",
+     "dict": [
+      "popor (noun) [dative definite genitive singular]: a people; nation; a multitude; a crowd, mob"
+     ]
+    },
+    {
+     "w": "român",
+     "he": "הרומני",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj): Romanian",
+      "român (noun): Romanian man",
+      "româncă (noun) [masculine]: Romanian woman"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "apăr",
+     "he": "להגן (אני)",
+     "en": "defend (I)",
+     "base": "a apăra",
+     "dict": [
+      "apăra (verb) [first-person indicative present singular]: to protect, defend, guard; to defend oneself"
+     ]
+    },
+    {
+     "w": "drepturile",
+     "he": "הזכויות",
+     "en": "the rights",
+     "base": "drept",
+     "dict": [
+      "drept (noun) [accusative definite nominative plural]: right; justice"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "interesele",
+     "he": "האינטרסים",
+     "en": "the interests",
+     "base": "interes",
+     "dict": [
+      "interes (noun) [accusative definite nominative plural]: interest"
+     ]
+    },
+    {
+     "w": "naționale",
+     "he": "הלאומיים",
+     "en": "national",
+     "base": "național",
+     "dict": [
+      "național (adj) [feminine neuter plural]: national",
+      "parc național (noun) [plural]: national park",
+      "adunare națională (noun) [plural]: national assembly",
+      "imn național (noun) [plural]: national anthem",
+      "stat național (noun) [plural]: nation-state"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "respect",
+     "he": "לכבד (אני)",
+     "en": "respect (I)",
+     "base": "a respecta",
+     "dict": [
+      "respect (noun): respect, consideration, deference, esteem, regard",
+      "respecta (verb) [first-person indicative present singular]: to respect (hold in esteem); to respect (abide by)"
+     ]
+    },
+    {
+     "w": "Constituția",
+     "he": "החוקה",
+     "en": "the Constitution",
+     "base": "constituție",
+     "dict": [
+      "constituție (noun) [accusative definite nominative singular]: constitution"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "legile",
+     "he": "החוקים",
+     "en": "the laws",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [accusative definite nominative plural]: law; religion, belief (in God or a divinity), credence"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "devotat patriei",
+   "he": "מסור למולדת",
+   "en": "devoted to the homeland",
+   "tokens": [
+    {
+     "w": "devotat",
+     "he": "מסור",
+     "en": "devoted",
+     "base": "devotat",
+     "dict": [
+      "devota (verb) [participle past]: to devote oneself (to an idea, an activity)",
+      "devotat (adj): devoted"
+     ]
+    },
+    {
+     "w": "patriei",
+     "he": "למולדת",
+     "en": "to the homeland",
+     "base": "patrie",
+     "dict": [
+      "patrie (noun) [dative definite genitive singular]: fatherland, motherland, homeland, birthplace, native country"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "legile României",
+   "he": "חוקי רומניה",
+   "en": "the laws of Romania",
+   "tokens": [
+    {
+     "w": "legile",
+     "he": "החוקים",
+     "en": "the laws",
+     "base": "lege",
+     "dict": [
+      "lege (noun) [accusative definite nominative plural]: law; religion, belief (in God or a divinity), credence"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un drept – drepturile",
+   "he": "זכות – הזכויות",
+   "en": "a right – the rights",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "drept",
+     "he": "זכות",
+     "en": "right",
+     "base": "drept",
+     "dict": [
+      "drept (adj): right (referring to the direction or side); right, just, moral; straight",
+      "drept (adv): rightly, justly",
+      "drept (noun): right; justice",
+      "stat de drept (noun) [plural]: rule of law state"
+     ]
+    },
+    {
+     "w": "drepturile",
+     "he": "הזכויות",
+     "en": "the rights",
+     "base": "drept",
+     "dict": [
+      "drept (noun) [accusative definite nominative plural]: right; justice"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Jur.",
+   "he": "אני נשבע.",
+   "en": "I swear.",
+   "tokens": [
+    {
+     "w": "Jur",
+     "he": "אני נשבע/ת",
+     "en": "I swear",
+     "base": "a jura",
+     "dict": [
+      "jura (verb) [first-person indicative present singular]: to swear; to vow; to swear up and down",
+      "jur (noun): surroundings, vicinity; oath"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

@@ -1,0 +1,1915 @@
+{
+ "unit": "p1-10",
+ "lessons": {
+  "p1-10-l1": {
+   "words": [
+    {
+     "ro": "pâine",
+     "he": "לחם",
+     "en": "bread"
+    },
+    {
+     "ro": "suc",
+     "he": "מיץ",
+     "en": "juice"
+    },
+    {
+     "ro": "pește",
+     "he": "דג",
+     "en": "fish"
+    },
+    {
+     "ro": "măr",
+     "he": "תפוח",
+     "en": "apple"
+    },
+    {
+     "ro": "ceai",
+     "he": "תה",
+     "en": "tea"
+    },
+    {
+     "ro": "ciorbă",
+     "he": "מרק",
+     "en": "soup"
+    },
+    {
+     "ro": "o cafea",
+     "he": "קפה",
+     "en": "a coffee"
+    },
+    {
+     "ro": "un pahar",
+     "he": "כוס",
+     "en": "a glass"
+    },
+    {
+     "ro": "apă",
+     "he": "מים",
+     "en": "water"
+    },
+    {
+     "ro": "mere",
+     "he": "תפוחים",
+     "en": "apples"
+    },
+    {
+     "ro": "beau",
+     "he": "אני שותה",
+     "en": "I drink"
+    },
+    {
+     "ro": "mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p1-10-l2": {
+   "words": [
+    {
+     "ro": "mic",
+     "he": "קטן",
+     "en": "small"
+    },
+    {
+     "ro": "cald",
+     "he": "חם",
+     "en": "hot"
+    },
+    {
+     "ro": "rece",
+     "he": "קר",
+     "en": "cold"
+    },
+    {
+     "ro": "dulce",
+     "he": "מתוק",
+     "en": "sweet"
+    },
+    {
+     "ro": "ieftin",
+     "he": "זול",
+     "en": "cheap"
+    },
+    {
+     "ro": "plin",
+     "he": "מלא",
+     "en": "full"
+    },
+    {
+     "ro": "gol",
+     "he": "ריק",
+     "en": "empty"
+    },
+    {
+     "ro": "vechi",
+     "he": "ישן",
+     "en": "old"
+    },
+    {
+     "ro": "amar",
+     "he": "מר",
+     "en": "bitter"
+    },
+    {
+     "ro": "proaspătă",
+     "he": "טרייה",
+     "en": "fresh (f.)"
+    },
+    {
+     "ro": "portocale",
+     "he": "תפוזים",
+     "en": "oranges"
+    },
+    {
+     "ro": "scumpă",
+     "he": "יקרה",
+     "en": "expensive (f.)"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "p1-10-l3": {
+   "words": [
+    {
+     "ro": "mâncăm",
+     "he": "אנחנו אוכלים",
+     "en": "we eat"
+    },
+    {
+     "ro": "bea",
+     "he": "הוא/היא שותה",
+     "en": "he/she drinks"
+    },
+    {
+     "ro": "tu bei",
+     "he": "אתה/את שותה",
+     "en": "you drink (sg.)"
+    },
+    {
+     "ro": "noi bem",
+     "he": "אנחנו שותים",
+     "en": "we drink"
+    },
+    {
+     "ro": "voi beți",
+     "he": "אתם שותים",
+     "en": "you drink (pl.)"
+    },
+    {
+     "ro": "meniu",
+     "he": "תפריט",
+     "en": "menu"
+    },
+    {
+     "ro": "pot",
+     "he": "אני יכול/ה",
+     "en": "I can"
+    },
+    {
+     "ro": "să primesc",
+     "he": "לקבל",
+     "en": "to get"
+    },
+    {
+     "ro": "mănânci",
+     "he": "אתה/את אוכל/ת",
+     "en": "you eat (sg.)"
+    },
+    {
+     "ro": "pahare",
+     "he": "כוסות",
+     "en": "glasses"
+    },
+    {
+     "ro": "mâncați",
+     "he": "אתם אוכלים",
+     "en": "you eat (pl.)"
+    }
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "ciorbă",
+   "he": "מרק",
+   "en": "Soup",
+   "tokens": [
+    {
+     "w": "ciorbă",
+     "he": "מרק",
+     "en": "soup",
+     "base": "ciorbă",
+     "dict": [
+      "ciorbă (noun): a kind of soup (usually sour), with vegetables and meat, commonly found in Romanian cuisine",
+      "ciorbă (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o cafea",
+   "he": "קפה",
+   "en": "Coffee",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vreau un pahar de apă, te rog.",
+   "he": "אני רוצה כוס מים, בבקשה.",
+   "en": "I'd like a glass of water, please.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "pahar",
+     "he": "כוס",
+     "en": "glass",
+     "base": "pahar",
+     "dict": [
+      "pahar (noun): glass (drinking vessel)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "apă",
+     "he": "מים",
+     "en": "water",
+     "base": "apă",
+     "dict": [
+      "apă (noun): water",
+      "câine de apă (noun) [plural]: water dog",
+      "picătură de apă (noun) [plural]: water drop",
+      "moară de apă (noun) [plural]: watermill",
+      "apă (name): a surname"
+     ],
+     "teacher": "מים"
+    },
+    {
+     "w": "te",
+     "he": "אותך",
+     "en": "you",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 6,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "Eu beau ceai.",
+   "he": "אני שותה תה.",
+   "en": "I drink tea.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "beau",
+     "he": "אני שותה",
+     "en": "I drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "ceai",
+     "he": "תה",
+     "en": "tea",
+     "base": "ceai",
+     "dict": [
+      "ceai (noun): tea bush; tea; tea time"
+     ],
+     "teacher": "תה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mănânc un măr.",
+   "he": "אני אוכל תפוח.",
+   "en": "I am eating an apple.",
+   "tokens": [
+    {
+     "w": "Mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative present singular]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "măr",
+     "he": "תפוח",
+     "en": "apple",
+     "base": "măr",
+     "dict": [
+      "măr (noun): apple; apple tree"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vreau o cafea.",
+   "he": "אני רוצה קפה.",
+   "en": "I'd like a coffee.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu beau un suc.",
+   "he": "אני שותה מיץ.",
+   "en": "I drink a juice.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "beau",
+     "he": "אני שותה",
+     "en": "I drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "suc",
+     "he": "מיץ",
+     "en": "juice",
+     "base": "suc",
+     "dict": [
+      "suc (noun): juice; soda (sweet bottled drink)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "pâine",
+   "he": "לחם",
+   "en": "bread",
+   "tokens": [
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Paharul este gol.",
+   "he": "הכוס ריקה.",
+   "en": "The glass is empty.",
+   "tokens": [
+    {
+     "w": "Paharul",
+     "he": "הכוס",
+     "en": "the glass",
+     "base": "pahar",
+     "dict": [
+      "pahar (noun) [accusative definite nominative singular]: glass (drinking vessel)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "gol",
+     "he": "ריק (צורת ז׳)",
+     "en": "empty",
+     "base": "gol",
+     "dict": [
+      "gol (adj): empty; naked; hollow",
+      "gol (noun): cavity; goal",
+      "da de gol (verb) [canonical]: to blow someone's cover, to expose; to blow one's own cover, to get exposed"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ai pâine proaspătă?",
+   "he": "יש לך לחם טרי?",
+   "en": "Do you have fresh bread?",
+   "tokens": [
+    {
+     "w": "Ai",
+     "he": "יש לך",
+     "en": "you have (sg.)",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "proaspătă",
+     "he": "טרי (צורת נ׳)",
+     "en": "fresh (f.)",
+     "base": "proaspăt",
+     "dict": [
+      "proaspăt (adj) [feminine singular]: fresh; sweet; pure, clean - when referring to air"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ceaiul este cald.",
+   "he": "התה חם.",
+   "en": "The tea is hot.",
+   "tokens": [
+    {
+     "w": "Ceaiul",
+     "he": "התה",
+     "en": "the tea",
+     "base": "ceai",
+     "dict": [
+      "ceai (noun) [accusative definite nominative]: tea bush; tea; tea time"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "cald",
+     "he": "חם",
+     "en": "hot",
+     "base": "cald",
+     "dict": [
+      "cald (adj): warm; scorching, hot- in the same context as words such as fierbinte; fresh, in the same context as words such as proaspăt",
+      "someșu cald (name) [canonical masculine]: a village in Gilău, Cluj County, Romania",
+      "balon cu aer cald (noun) [plural]: hot-air balloon"
+     ],
+     "teacher": "חם"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mănânc două mere verzi.",
+   "he": "אני אוכל שני תפוחים ירוקים.",
+   "en": "I am eating two green apples.",
+   "tokens": [
+    {
+     "w": "Mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative present singular]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mere",
+     "he": "תפוחים",
+     "en": "apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [form-of indefinite neuter plural]: apple; apple tree",
+      "mere (verb): alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [alternative]: to walk; to move; to go (take oneself to somewhere)",
+      "ștrudel cu mere (noun) [plural]: apple strudel",
+      "măr pădureț (noun) [plural]: wilding (wild apple); wilding (wild apple tree)"
+     ],
+     "teacher": "תפוחים"
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקים (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sucul de portocale este rece.",
+   "he": "מיץ התפוזים קר.",
+   "en": "The orange juice is cold.",
+   "tokens": [
+    {
+     "w": "Sucul",
+     "he": "המיץ",
+     "en": "the juice",
+     "base": "suc",
+     "dict": [
+      "suc (noun) [accusative definite nominative singular]: juice; soda (sweet bottled drink)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "portocale",
+     "he": "תפוזים",
+     "en": "oranges",
+     "base": "portocală",
+     "dict": [
+      "portocală (noun) [plural]: orange (fruit)",
+      "portocală roșie (noun) [plural]: blood orange"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "rece",
+     "he": "קר",
+     "en": "cold",
+     "base": "rece",
+     "dict": [
+      "rece (adj): cold",
+      "rece (name): a river in Caraș-Severin, Romania, tributary to the Timiș"
+     ],
+     "teacher": "קר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cafeaua nu este scumpă, este ieftină.",
+   "he": "הקפה לא יקר, הוא זול.",
+   "en": "The coffee isn't expensive, it's cheap.",
+   "tokens": [
+    {
+     "w": "Cafeaua",
+     "he": "הקפה",
+     "en": "the coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun) [accusative definite nominative singular]: coffee; serving of coffee"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "scumpă",
+     "he": "יקר (צורת נ׳)",
+     "en": "expensive (f.)",
+     "base": "scump",
+     "dict": [
+      "scump (adj) [feminine singular]: expensive"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ieftină",
+     "he": "זול (צורת נ׳)",
+     "en": "cheap (f.)",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj) [feminine singular]: cheap"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Desertul este dulce.",
+   "he": "הקינוח מתוק.",
+   "en": "The dessert is sweet.",
+   "tokens": [
+    {
+     "w": "Desertul",
+     "he": "הקינוח",
+     "en": "the dessert",
+     "base": "desert",
+     "dict": [
+      "desert (noun) [accusative definite nominative singular]: dessert"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "dulce",
+     "he": "מתוק",
+     "en": "sweet",
+     "base": "dulce",
+     "dict": [
+      "dulce (adj): sweet",
+      "lemn-dulce (noun) [alternative]: liquorice (plant)",
+      "dulce (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi mâncăm pește duminică.",
+   "he": "אנחנו אוכלים דג ביום ראשון.",
+   "en": "We eat fish on Sunday.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "mâncăm",
+     "he": "אנחנו אוכלים",
+     "en": "we eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative plural present]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "pește",
+     "he": "דג",
+     "en": "fish",
+     "base": "pește",
+     "dict": [
+      "pește (noun): fish; pimp",
+      "pește (name): a surname",
+      "termina în coadă de pește (verb) [canonical]: to have an unconvincing ending",
+      "izvorul cu pești (name) [canonical masculine]: a river in Maramureș, Romania, tributary to the Cosău"
+     ]
+    },
+    {
+     "w": "duminică",
+     "he": "ביום ראשון",
+     "en": "on Sunday",
+     "base": "duminică",
+     "dict": [
+      "duminică (noun): Sunday",
+      "duminică (name): a surname"
+     ],
+     "teacher": "ראשון"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea bea un suc rece.",
+   "he": "היא שותה מיץ קר.",
+   "en": "She is drinking a cold juice.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "bea",
+     "he": "היא שותה",
+     "en": "she drinks",
+     "base": "a bea",
+     "dict": [
+      "bea (verb): to drink",
+      "bea tutun (verb) [canonical]: to smoke tobacco"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "suc",
+     "he": "מיץ",
+     "en": "juice",
+     "base": "suc",
+     "dict": [
+      "suc (noun): juice; soda (sweet bottled drink)"
+     ]
+    },
+    {
+     "w": "rece",
+     "he": "קר",
+     "en": "cold",
+     "base": "rece",
+     "dict": [
+      "rece (adj): cold",
+      "rece (name): a river in Caraș-Severin, Romania, tributary to the Timiș"
+     ],
+     "teacher": "קר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pot să primesc un suc de portocale?",
+   "he": "אפשר לקבל מיץ תפוזים?",
+   "en": "Can I have an orange juice?",
+   "tokens": [
+    {
+     "w": "Pot",
+     "he": "אני יכול/ה",
+     "en": "I can",
+     "base": "a putea",
+     "dict": [
+      "pot (noun): pot",
+      "putea (verb) [first-person form-of indicative present singular]: to be able to; can, could, may; to be possible, to be conceivable, to be a possibility"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "primesc",
+     "he": "לקבל (אני)",
+     "en": "get (I)",
+     "base": "a primi",
+     "dict": [
+      "primi (verb) [first-person indicative present singular]: to receive, to get; to accept, acquiesce; to welcome, receive someone"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "suc",
+     "he": "מיץ",
+     "en": "juice",
+     "base": "suc",
+     "dict": [
+      "suc (noun): juice; soda (sweet bottled drink)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "portocale",
+     "he": "תפוזים",
+     "en": "oranges",
+     "base": "portocală",
+     "dict": [
+      "portocală (noun) [plural]: orange (fruit)",
+      "portocală roșie (noun) [plural]: blood orange"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אפשר לקבל",
+     "en": "can I have"
+    }
+   ]
+  },
+  {
+   "ro": "Tu mănânci pâine dimineața?",
+   "he": "אתה אוכל לחם בבוקר?",
+   "en": "Do you eat bread in the morning?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה/את",
+     "en": "you (sg.)",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "mănânci",
+     "he": "אתה/את אוכל/ת",
+     "en": "you eat (sg.)",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [indicative present second-person singular]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vreau două pahare de apă, te rog.",
+   "he": "אני רוצה שתי כוסות מים, בבקשה.",
+   "en": "I'd like two glasses of water, please.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "pahare",
+     "he": "כוסות",
+     "en": "glasses",
+     "base": "pahar",
+     "dict": [
+      "pahar (noun) [plural]: glass (drinking vessel)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "apă",
+     "he": "מים",
+     "en": "water",
+     "base": "apă",
+     "dict": [
+      "apă (noun): water",
+      "câine de apă (noun) [plural]: water dog",
+      "picătură de apă (noun) [plural]: water drop",
+      "moară de apă (noun) [plural]: watermill",
+      "apă (name): a surname"
+     ],
+     "teacher": "מים"
+    },
+    {
+     "w": "te",
+     "he": "אותך",
+     "en": "you",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 6,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "Voi beți cafea dimineața? (a bea)",
+   "he": "אתם שותים קפה בבוקר?",
+   "en": "Do you (pl.) drink coffee in the morning?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "beți",
+     "he": "אתם שותים",
+     "en": "you drink (pl.)",
+     "base": "a bea",
+     "dict": [
+      "beat (adj) [masculine plural]: drunk, drunken, intoxicated; tipsy",
+      "bet (adj) [masculine plural]: obsolete form of biet",
+      "bea (verb) [indicative plural present second-person]: to drink"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "bea",
+     "he": "לשתות",
+     "en": "drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb): to drink",
+      "bea tutun (verb) [canonical]: to smoke tobacco"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place să beau cafea dimineața.",
+   "he": "אני אוהב לשתות קפה בבוקר.",
+   "en": "I like to drink coffee in the morning.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "beau",
+     "he": "לשתות (אני)",
+     "en": "drink (I)",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "לשתות",
+     "en": "to drink"
+    }
+   ]
+  },
+  {
+   "ro": "Noi mâncăm desertul.",
+   "he": "אנחנו אוכלים את הקינוח.",
+   "en": "We are eating the dessert.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "mâncăm",
+     "he": "אנחנו אוכלים",
+     "en": "we eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative plural present]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "desertul",
+     "he": "הקינוח",
+     "en": "the dessert",
+     "base": "desert",
+     "dict": [
+      "desert (noun) [accusative definite nominative singular]: dessert"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce mâncați dimineața?",
+   "he": "מה אתם אוכלים בבוקר? (פנייה מנומסת)",
+   "en": "What do you eat in the morning? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "mâncați",
+     "he": "אתם אוכלים (גם מנומס)",
+     "en": "you eat (pl./formal)",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [indicative plural present second-person]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Dimineața mănânc pâine și beau cafea.",
+   "he": "בבוקר אני אוכל לחם ושותה קפה.",
+   "en": "In the morning I eat bread and drink coffee.",
+   "tokens": [
+    {
+     "w": "Dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    },
+    {
+     "w": "mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative present singular]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "beau",
+     "he": "אני שותה",
+     "en": "I drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o pâine – două pâini",
+   "he": "לחם – שני לחמים",
+   "en": "a loaf of bread – two loaves",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם (כיכר)",
+     "en": "loaf of bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "pâini",
+     "he": "לחמים (כיכרות)",
+     "en": "loaves of bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun) [plural]: bread; loaf of bread",
+      "pâine graham (noun) [plural]: Graham bread",
+      "pâine integrală (noun) [plural]: wholemeal bread",
+      "pâine zilnică (noun) [plural]: daily bread",
+      "pâine albă (noun) [plural]: white bread"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un măr – două mere",
+   "he": "תפוח – שני תפוחים",
+   "en": "an apple – two apples",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "măr",
+     "he": "תפוח",
+     "en": "apple",
+     "base": "măr",
+     "dict": [
+      "măr (noun): apple; apple tree"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mere",
+     "he": "תפוחים",
+     "en": "apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [form-of indefinite neuter plural]: apple; apple tree",
+      "mere (verb): alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [alternative]: to walk; to move; to go (take oneself to somewhere)",
+      "ștrudel cu mere (noun) [plural]: apple strudel",
+      "măr pădureț (noun) [plural]: wilding (wild apple); wilding (wild apple tree)"
+     ],
+     "teacher": "תפוחים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un pahar de apă",
+   "he": "כוס מים",
+   "en": "a glass of water",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "pahar",
+     "he": "כוס",
+     "en": "glass",
+     "base": "pahar",
+     "dict": [
+      "pahar (noun): glass (drinking vessel)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "apă",
+     "he": "מים",
+     "en": "water",
+     "base": "apă",
+     "dict": [
+      "apă (noun): water",
+      "câine de apă (noun) [plural]: water dog",
+      "picătură de apă (noun) [plural]: water drop",
+      "moară de apă (noun) [plural]: watermill",
+      "apă (name): a surname"
+     ],
+     "teacher": "מים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce aveți în meniu?",
+   "he": "מה יש לכם בתפריט?",
+   "en": "What do you have on the menu?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "aveți",
+     "he": "יש לכם",
+     "en": "you have (pl.)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in / on",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "meniu",
+     "he": "תפריט (= התפריט)",
+     "en": "menu (= the menu)",
+     "base": "meniu",
+     "dict": [
+      "meniu (noun): menu"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o ciorbă caldă",
+   "he": "מרק חם",
+   "en": "a hot soup",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "ciorbă",
+     "he": "מרק",
+     "en": "soup",
+     "base": "ciorbă",
+     "dict": [
+      "ciorbă (noun): a kind of soup (usually sour), with vegetables and meat, commonly found in Romanian cuisine",
+      "ciorbă (name): a surname"
+     ]
+    },
+    {
+     "w": "caldă",
+     "he": "חם (צורת נ׳)",
+     "en": "hot (f.)",
+     "base": "cald",
+     "dict": [
+      "cald (adj) [feminine singular]: warm; scorching, hot- in the same context as words such as fierbinte; fresh, in the same context as words such as proaspăt",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două sucuri reci",
+   "he": "שני מיצים קרים",
+   "en": "two cold juices",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "sucuri",
+     "he": "מיצים",
+     "en": "juices",
+     "base": "suc",
+     "dict": [
+      "suc (noun) [plural]: juice; soda (sweet bottled drink)"
+     ]
+    },
+    {
+     "w": "reci",
+     "he": "קרים (ר׳)",
+     "en": "cold (pl.)",
+     "base": "rece",
+     "dict": [
+      "rece (adj) [plural]: cold"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "mere verzi",
+   "he": "תפוחים ירוקים",
+   "en": "green apples",
+   "tokens": [
+    {
+     "w": "mere",
+     "he": "תפוחים",
+     "en": "apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [form-of indefinite neuter plural]: apple; apple tree",
+      "mere (verb): alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [alternative]: to walk; to move; to go (take oneself to somewhere)",
+      "ștrudel cu mere (noun) [plural]: apple strudel",
+      "măr pădureț (noun) [plural]: wilding (wild apple); wilding (wild apple tree)"
+     ],
+     "teacher": "תפוחים"
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקים (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

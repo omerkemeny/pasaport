@@ -1,0 +1,3094 @@
+{
+ "unit": "in-04",
+ "lessons": {
+  "in-04-l1": {
+   "words": [
+    {
+     "ro": "De ce",
+     "he": "למה",
+     "en": "why"
+    },
+    {
+     "ro": "doriți",
+     "he": "את/ה רוצה (מנומס)",
+     "en": "you wish (polite)"
+    },
+    {
+     "ro": "cetățenia",
+     "he": "האזרחות",
+     "en": "the citizenship"
+    },
+    {
+     "ro": "pentru că",
+     "he": "כי",
+     "en": "because"
+    },
+    {
+     "ro": "rădăcini",
+     "he": "שורשים",
+     "en": "roots"
+    },
+    {
+     "ro": "legătură",
+     "he": "קשר",
+     "en": "connection"
+    },
+    {
+     "ro": "cultură",
+     "he": "תרבות",
+     "en": "culture"
+    },
+    {
+     "ro": "rude",
+     "he": "קרובי משפחה",
+     "en": "relatives"
+    },
+    {
+     "ro": "păstrez",
+     "he": "אני שומר/ת",
+     "en": "I keep"
+    },
+    {
+     "ro": "Ce știți despre",
+     "he": "מה את/ה יודע/ת על… (מנומס)",
+     "en": "what do you know about… (polite)"
+    },
+    {
+     "ro": "capitala",
+     "he": "הבירה",
+     "en": "the capital"
+    },
+    {
+     "ro": "Ați vizitat",
+     "he": "ביקרת? (מנומס)",
+     "en": "have you visited? (polite)"
+    }
+   ],
+   "guide": [
+    0,
+    2
+   ]
+  },
+  "in-04-l2": {
+   "words": [
+    {
+     "ro": "să vizitez",
+     "he": "לבקר",
+     "en": "to visit"
+    },
+    {
+     "ro": "să devin",
+     "he": "להיות / להפוך ל־",
+     "en": "to become"
+    },
+    {
+     "ro": "Doresc",
+     "he": "אני מעוניין/ת",
+     "en": "I wish"
+    },
+    {
+     "ro": "Iubesc",
+     "he": "אני אוהב/ת",
+     "en": "I love"
+    },
+    {
+     "ro": "țară",
+     "he": "ארץ / מדינה",
+     "en": "country"
+    },
+    {
+     "ro": "frumoasă",
+     "he": "יפה",
+     "en": "beautiful (f.)"
+    },
+    {
+     "ro": "Europa",
+     "he": "אירופה",
+     "en": "Europe"
+    },
+    {
+     "ro": "oamenii",
+     "he": "האנשים",
+     "en": "the people"
+    },
+    {
+     "ro": "Uniunea Europeană",
+     "he": "האיחוד האירופי",
+     "en": "the European Union"
+    }
+   ],
+   "guide": [
+    1,
+    3
+   ]
+  },
+  "in-04-l3": {
+   "words": [
+    {
+     "ro": "vreți",
+     "he": "את/ה רוצה (מנומס)",
+     "en": "you want (polite)"
+    },
+    {
+     "ro": "să fiți",
+     "he": "להיות (מנומס)",
+     "en": "to be (polite)"
+    },
+    {
+     "ro": "Ce orașe cunoașteți",
+     "he": "אילו ערים את/ה מכיר/ה? (מנומס)",
+     "en": "which cities do you know? (polite)"
+    },
+    {
+     "ro": "Nu încă",
+     "he": "עוד לא",
+     "en": "not yet"
+    },
+    {
+     "ro": "anul viitor",
+     "he": "בשנה הבאה",
+     "en": "next year"
+    },
+    {
+     "ro": "verișoară",
+     "he": "בת דודה",
+     "en": "cousin (f.)"
+    },
+    {
+     "ro": "planuri",
+     "he": "תוכניות",
+     "en": "plans"
+    },
+    {
+     "ro": "pentru viitor",
+     "he": "לעתיד",
+     "en": "for the future"
+    },
+    {
+     "ro": "mai bine",
+     "he": "טוב יותר",
+     "en": "better"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "De ce doriți cetățenia română?",
+   "he": "למה אתם רוצים אזרחות רומנית?",
+   "en": "Why do you want Romanian citizenship?",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "doriți",
+     "he": "את/ה רוצה (מנומס)",
+     "en": "you wish (polite)",
+     "base": "a dori",
+     "dict": [
+      "dori (verb) [indicative plural present second-person]: to want, to wish (to feel a need for); to wish (to bestow a thought or gesture); to desire (to feel sexual attraction)",
+      "dorit (adj) [masculine plural]: desired"
+     ]
+    },
+    {
+     "w": "cetățenia",
+     "he": "האזרחות",
+     "en": "the citizenship",
+     "base": "cetățenie",
+     "dict": [
+      "cetățenie (noun) [accusative definite nominative singular]: citizenship"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian (f.)",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "למה",
+     "en": "why"
+    }
+   ]
+  },
+  {
+   "ro": "pentru că",
+   "he": "כי",
+   "en": "because",
+   "tokens": [
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "Vreau să păstrez legătura cu rădăcinile mele.",
+   "he": "אני רוצה לשמור על הקשר עם השורשים שלי.",
+   "en": "I want to keep the connection with my roots.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "păstrez",
+     "he": "לשמור (אני)",
+     "en": "keep (I)",
+     "base": "a păstra",
+     "dict": [
+      "păstra (verb) [first-person indicative present singular]: to keep, preserve, hold, maintain"
+     ]
+    },
+    {
+     "w": "legătura",
+     "he": "הקשר",
+     "en": "the connection",
+     "base": "legătură",
+     "dict": [
+      "legătură (noun) [accusative definite nominative singular]: connection, link, correlation, relationship of cause and effect; connection of similarity, something to do with; human relationship, relation, connection, bond"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "rădăcinile",
+     "he": "השורשים",
+     "en": "the roots",
+     "base": "rădăcină",
+     "dict": [
+      "rădăcină (noun) [accusative definite nominative plural]: root (of a plant)"
+     ]
+    },
+    {
+     "w": "mele",
+     "he": "שלי",
+     "en": "my (f. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [neuter plural possessive]: I",
+      "meu (det) [feminine neuter plural]: my",
+      "meu (pron) [feminine form-of neuter plural]: mine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce știți despre România?",
+   "he": "מה אתם יודעים על רומניה?",
+   "en": "What do you know about Romania?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "știți",
+     "he": "את/ה יודע/ת (מנומס)",
+     "en": "you know (polite)",
+     "base": "a ști",
+     "dict": [
+      "ști (verb) [indicative plural present second-person]: to know"
+     ]
+    },
+    {
+     "w": "despre",
+     "he": "על",
+     "en": "about",
+     "base": "despre",
+     "dict": [
+      "despre (prep): about",
+      "concepție despre lume (noun) [plural]: worldview"
+     ],
+     "teacher": "על / אודות"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi plac munții din România.",
+   "he": "אני אוהב/ת את ההרים של רומניה.",
+   "en": "I like the mountains of Romania.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "munții",
+     "he": "ההרים",
+     "en": "the mountains",
+     "base": "munte",
+     "dict": [
+      "munte (noun) [accusative definite nominative plural]: mountain"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "של / מ־",
+     "en": "of / from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Ați vizitat România?",
+   "he": "ביקרתם ברומניה?",
+   "en": "Have you visited Romania?",
+   "tokens": [
+    {
+     "w": "Ați",
+     "he": "את/ה (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "ביקרת (מנומס)",
+     "en": "have you visited (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Aveți rude în România?",
+   "he": "יש לכם קרובי משפחה ברומניה?",
+   "en": "Do you have relatives in Romania?",
+   "tokens": [
+    {
+     "w": "Aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "rude",
+     "he": "קרובי משפחה",
+     "en": "relatives",
+     "base": "rudă",
+     "dict": [
+      "rudă (noun) [feminine form-of plural]: relation, relative; family, sort, kin, nation, people"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place mâncarea românească.",
+   "he": "אני אוהב/ת את האוכל הרומני.",
+   "en": "I like Romanian food.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "mâncarea",
+     "he": "האוכל",
+     "en": "the food",
+     "base": "mâncare",
+     "dict": [
+      "mâncare (noun) [accusative definite nominative singular]: food; the act of eating"
+     ]
+    },
+    {
+     "w": "românească",
+     "he": "הרומני",
+     "en": "Romanian",
+     "base": "românesc",
+     "dict": [
+      "românesc (adj) [feminine singular]: Romanian",
+      "români (verb) [present singular subjunctive third-person]: to Romanianize",
+      "țara românească (name) [accusative definite nominative]: Wallachia (a historical region and former principality in Eastern Europe, now part of southern Romania)",
+      "face o românească (verb) [canonical]: to take the easy way out by skirting regulations, especially in traffic"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Familia mea este din România.",
+   "he": "המשפחה שלי מרומניה.",
+   "en": "My family is from Romania.",
+   "tokens": [
+    {
+     "w": "Familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Doresc să devin cetățean român.",
+   "he": "אני מעוניין להיות אזרח רומני.",
+   "en": "I wish to become a Romanian citizen (m.).",
+   "tokens": [
+    {
+     "w": "Doresc",
+     "he": "אני מעוניין/ת",
+     "en": "I wish",
+     "base": "a dori",
+     "dict": [
+      "dori (verb) [first-person indicative present singular]: to want, to wish (to feel a need for); to wish (to bestow a thought or gesture); to desire (to feel sexual attraction)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "devin",
+     "he": "להיות (אני)",
+     "en": "become (I)",
+     "base": "a deveni",
+     "dict": [
+      "deveni (verb) [first-person indicative present singular]: to become; to reach a place"
+     ]
+    },
+    {
+     "w": "cetățean",
+     "he": "אזרח",
+     "en": "citizen",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun): citizen",
+      "cetățeancă (noun) [masculine]: citizen",
+      "cetățeană (noun) [masculine]: citizen"
+     ]
+    },
+    {
+     "w": "român",
+     "he": "רומני",
+     "en": "Romanian (m.)",
+     "base": "român",
+     "dict": [
+      "român (adj): Romanian",
+      "român (noun): Romanian man",
+      "româncă (noun) [masculine]: Romanian woman"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pentru că bunicii mei s-au născut în România.",
+   "he": "כי סבא וסבתא שלי נולדו ברומניה.",
+   "en": "Because my grandparents were born in Romania.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "bunicii",
+     "he": "הסבים (סבא וסבתא)",
+     "en": "the grandparents",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative plural]: grandfather; grandparents",
+      "bunică (noun) [dative definite genitive singular]: grandmother"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my (m. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "s-au",
+     "he": "הם (עבר, חוזר)",
+     "en": "they (reflexive, past)",
+     "base": "s-au",
+     "dict": [
+      "s-au (contraction): contraction of se and au"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולדו",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כי",
+     "en": "because"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "נולדו",
+     "en": "were born"
+    }
+   ]
+  },
+  {
+   "ro": "Vreau să călătoresc în România",
+   "he": "אני רוצה לטייל ברומניה.",
+   "en": "I want to travel in Romania.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "călătoresc",
+     "he": "לטייל (אני)",
+     "en": "travel (I)",
+     "base": "a călători",
+     "dict": [
+      "călători (verb) [first-person indicative present singular]: to travel, to journey",
+      "călătoresc (adj): traveller's"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Iubesc cultura română.",
+   "he": "אני אוהב/ת את התרבות הרומנית.",
+   "en": "I love Romanian culture.",
+   "tokens": [
+    {
+     "w": "Iubesc",
+     "he": "אני אוהב/ת",
+     "en": "I love",
+     "base": "a iubi",
+     "dict": [
+      "iubi (verb) [first-person indicative present singular]: to love"
+     ]
+    },
+    {
+     "w": "cultura",
+     "he": "התרבות",
+     "en": "the culture",
+     "base": "cultură",
+     "dict": [
+      "cultură (noun) [accusative definite feminine form-of nominative singular]: culture (all senses)"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place muzica românească. (a plăcea)",
+   "he": "אני אוהב/ת את המוזיקה הרומנית.",
+   "en": "I like Romanian music.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "muzica",
+     "he": "המוזיקה",
+     "en": "the music",
+     "base": "muzică",
+     "dict": [
+      "muzică (noun) [accusative definite nominative singular]: music"
+     ]
+    },
+    {
+     "w": "românească",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "românesc",
+     "dict": [
+      "românesc (adj) [feminine singular]: Romanian",
+      "români (verb) [present singular subjunctive third-person]: to Romanianize",
+      "țara românească (name) [accusative definite nominative]: Wallachia (a historical region and former principality in Eastern Europe, now part of southern Romania)",
+      "face o românească (verb) [canonical]: to take the easy way out by skirting regulations, especially in traffic"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "plăcea",
+     "he": "למצוא חן",
+     "en": "please",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb): to please; to be pleasant, pleasing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "România este o țară frumoasă din Europa.",
+   "he": "רומניה היא ארץ יפה באירופה.",
+   "en": "Romania is a beautiful country in Europe.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "țară",
+     "he": "ארץ / מדינה",
+     "en": "country",
+     "base": "țară",
+     "dict": [
+      "țară (noun): country; land"
+     ],
+     "teacher": "מדינה"
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה",
+     "en": "beautiful",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "ב־ / מ־",
+     "en": "in / from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Europa",
+     "he": "אירופה",
+     "en": "Europe",
+     "base": "Europa",
+     "dict": [
+      "europa (name): Europe (a continent located west of Asia and north of Africa); Europa (several characters, most notably a Phoenician princess abducted to Crete by Zeus); Europa (a moon in Jupiter)",
+      "europa centrală (name) [accusative definite nominative]: Central Europe (a geographic region in the center of Europe, usually including Austria, Switzerland, the Czech Republic, Hungary, Poland, Slovakia, Slovenia, Croatia and Germany)",
+      "europa de nord (name) [accusative definite nominative]: Northern Europe (a sociopolitical region of Europe including such countries as Denmark, Finland, Iceland, Norway, Sweden, Estonia, Latvia and Lithuania)",
+      "europa de sud (name) [accusative definite nominative]: Southern Europe (a sociopolitical region of Europe including such countries as Spain, Portugal, Italy, and Greece)",
+      "europa de est (name) [accusative definite nominative]: Eastern Europe (a socio-political geographical area of eastern Europe usually including the European countries to the east of Germany, Austria and Italy, and to the west of the Urals)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am vizitat România de două ori.",
+   "he": "ביקרתי ברומניה פעמיים.",
+   "en": "I have visited Romania twice.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I have (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(חלק מ'פעמיים')",
+     "en": "(part of 'twice')",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתי",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "ori",
+     "he": "פעמים",
+     "en": "times",
+     "base": "oară",
+     "dict": [
+      "ori (conj): or; either; while, whereas, on the other hand, on the contrary",
+      "oară (noun) [form-of plural]: a time, instance; poultry"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "ביקרתי",
+     "en": "I visited"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "פעמיים",
+     "en": "twice"
+    }
+   ]
+  },
+  {
+   "ro": "Da, am rude în România",
+   "he": "כן, יש לי קרובי משפחה ברומניה.",
+   "en": "Yes, I have relatives in Romania.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "rude",
+     "he": "קרובי משפחה",
+     "en": "relatives",
+     "base": "rudă",
+     "dict": [
+      "rudă (noun) [feminine form-of plural]: relation, relative; family, sort, kin, nation, people"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi plac munții și oamenii.",
+   "he": "אני אוהב/ת את ההרים ואת האנשים.",
+   "en": "I like the mountains and the people.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "munții",
+     "he": "ההרים",
+     "en": "the mountains",
+     "base": "munte",
+     "dict": [
+      "munte (noun) [accusative definite nominative plural]: mountain"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "oamenii",
+     "he": "האנשים",
+     "en": "the people",
+     "base": "om",
+     "dict": [
+      "om (noun) [accusative definite nominative plural]: man (male); human"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Doresc să lucrez în Uniunea Europeană",
+   "he": "אני מעוניין/ת לעבוד באיחוד האירופי.",
+   "en": "I wish to work in the European Union.",
+   "tokens": [
+    {
+     "w": "Doresc",
+     "he": "אני מעוניין/ת",
+     "en": "I wish",
+     "base": "a dori",
+     "dict": [
+      "dori (verb) [first-person indicative present singular]: to want, to wish (to feel a need for); to wish (to bestow a thought or gesture); to desire (to feel sexual attraction)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "lucrez",
+     "he": "לעבוד (אני)",
+     "en": "work (I)",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Uniunea",
+     "he": "האיחוד",
+     "en": "the union",
+     "base": "uniune",
+     "dict": [
+      "uniune (noun) [accusative definite nominative singular]: union, connection, association, alliance",
+      "униуня совиетикэ (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Sovietică.",
+      "униуня републичилор советиче сочиалисте (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Republicilor Sovietice Socialiste."
+     ]
+    },
+    {
+     "w": "Europeană",
+     "he": "האירופי",
+     "en": "European",
+     "base": "european",
+     "dict": [
+      "european (adj) [feminine singular]: European",
+      "european (noun) [feminine]: European"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "האיחוד האירופי",
+     "en": "the European Union"
+    }
+   ]
+  },
+  {
+   "ro": "De ce vreți să fiți cetățean român?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "vreți",
+     "he": "את/ה רוצה (מנומס)",
+     "en": "you want (polite)",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [indicative plural present second-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fiți",
+     "he": "להיות (את/ה, מנומס)",
+     "en": "be (you, polite)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [plural present second-person subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "cetățean",
+     "he": "אזרח",
+     "en": "citizen",
+     "base": "cetățean",
+     "dict": [
+      "cetățean (noun): citizen",
+      "cetățeancă (noun) [masculine]: citizen",
+      "cetățeană (noun) [masculine]: citizen"
+     ]
+    },
+    {
+     "w": "român",
+     "he": "רומני",
+     "en": "Romanian (m.)",
+     "base": "român",
+     "dict": [
+      "român (adj): Romanian",
+      "român (noun): Romanian man",
+      "româncă (noun) [masculine]: Romanian woman"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "למה",
+     "en": "why"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru că bunicii mei s-au născut în România și vreau să păstrez legătura cu rădăcinile mele.",
+   "he": "כי סבא וסבתא שלי נולדו ברומניה, ואני רוצה לשמור על הקשר עם השורשים שלי.",
+   "en": "Because my grandparents were born in Romania, and I want to keep the connection with my roots.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "bunicii",
+     "he": "הסבים (סבא וסבתא)",
+     "en": "the grandparents",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative plural]: grandfather; grandparents",
+      "bunică (noun) [dative definite genitive singular]: grandmother"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my (m. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "s-au",
+     "he": "הם (עבר, חוזר)",
+     "en": "they (reflexive, past)",
+     "base": "s-au",
+     "dict": [
+      "s-au (contraction): contraction of se and au"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולדו",
+     "en": "born",
+     "base": "a se naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "păstrez",
+     "he": "לשמור (אני)",
+     "en": "keep (I)",
+     "base": "a păstra",
+     "dict": [
+      "păstra (verb) [first-person indicative present singular]: to keep, preserve, hold, maintain"
+     ]
+    },
+    {
+     "w": "legătura",
+     "he": "הקשר",
+     "en": "the connection",
+     "base": "legătură",
+     "dict": [
+      "legătură (noun) [accusative definite nominative singular]: connection, link, correlation, relationship of cause and effect; connection of similarity, something to do with; human relationship, relation, connection, bond"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "rădăcinile",
+     "he": "השורשים",
+     "en": "the roots",
+     "base": "rădăcină",
+     "dict": [
+      "rădăcină (noun) [accusative definite nominative plural]: root (of a plant)"
+     ]
+    },
+    {
+     "w": "mele",
+     "he": "שלי",
+     "en": "my (f. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [neuter plural possessive]: I",
+      "meu (det) [feminine neuter plural]: my",
+      "meu (pron) [feminine form-of neuter plural]: mine"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כי",
+     "en": "because"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "נולדו",
+     "en": "were born"
+    }
+   ]
+  },
+  {
+   "ro": "România este o țară frumoasă din Europa. Capitala este București.",
+   "he": "רומניה היא ארץ יפה באירופה. הבירה היא בוקרשט.",
+   "en": "Romania is a beautiful country in Europe. The capital is Bucharest.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "țară",
+     "he": "ארץ / מדינה",
+     "en": "country",
+     "base": "țară",
+     "dict": [
+      "țară (noun): country; land"
+     ],
+     "teacher": "מדינה"
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה",
+     "en": "beautiful",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "ב־ / מ־",
+     "en": "in / from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Europa",
+     "he": "אירופה",
+     "en": "Europe",
+     "base": "Europa",
+     "dict": [
+      "europa (name): Europe (a continent located west of Asia and north of Africa); Europa (several characters, most notably a Phoenician princess abducted to Crete by Zeus); Europa (a moon in Jupiter)",
+      "europa centrală (name) [accusative definite nominative]: Central Europe (a geographic region in the center of Europe, usually including Austria, Switzerland, the Czech Republic, Hungary, Poland, Slovakia, Slovenia, Croatia and Germany)",
+      "europa de nord (name) [accusative definite nominative]: Northern Europe (a sociopolitical region of Europe including such countries as Denmark, Finland, Iceland, Norway, Sweden, Estonia, Latvia and Lithuania)",
+      "europa de sud (name) [accusative definite nominative]: Southern Europe (a sociopolitical region of Europe including such countries as Spain, Portugal, Italy, and Greece)",
+      "europa de est (name) [accusative definite nominative]: Eastern Europe (a socio-political geographical area of eastern Europe usually including the European countries to the east of Germany, Austria and Italy, and to the west of the Urals)"
+     ]
+    },
+    {
+     "w": "Capitala",
+     "he": "הבירה",
+     "en": "the capital",
+     "base": "capitală",
+     "dict": [
+      "capital (adj) [definite error-unrecognized-form feminine singular]: capital, important",
+      "capitală (noun) [accusative definite nominative singular]: capital city; capital of a region"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce orașe cunoașteți?",
+   "he": "אילו ערים אתם מכירים?",
+   "en": "Which cities do you know?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "אילו",
+     "en": "which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "orașe",
+     "he": "ערים",
+     "en": "cities",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun) [plural]: city, town",
+      "oraș universitar (noun) [plural]: college town",
+      "oraș deschis (noun) [plural]: open city"
+     ]
+    },
+    {
+     "w": "cunoașteți",
+     "he": "את/ה מכיר/ה (מנומס)",
+     "en": "you know (polite)",
+     "base": "a cunoaște",
+     "dict": [
+      "cunoaște (verb) [indicative plural present second-person]: to know (a person); to be acquainted"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Da, am vizitat România de două ori. Am fost la București și la Brașov.",
+   "he": "כן, ביקרתי ברומניה פעמיים. הייתי בבוקרשט ובברשוב.",
+   "en": "Yes, I have visited Romania twice. I have been to Bucharest and Brașov.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I have (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(חלק מ'פעמיים')",
+     "en": "(part of 'twice')",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתי",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "ori",
+     "he": "פעמים",
+     "en": "times",
+     "base": "oară",
+     "dict": [
+      "ori (conj): or; either; while, whereas, on the other hand, on the contrary",
+      "oară (noun) [form-of plural]: a time, instance; poultry"
+     ]
+    },
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I have (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "להיות (עבר)",
+     "en": "been",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in / to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in / to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Brașov",
+     "he": "ברשוב",
+     "en": "Brașov",
+     "base": "Brașov",
+     "dict": [
+      "brașov (name): Brașov (the capital city of Brașov County in Transylvania, in central Romania); Brașov (a county in Transylvania, in central Romania)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ביקרתי",
+     "en": "I visited"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "he": "פעמיים",
+     "en": "twice"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "הייתי",
+     "en": "I have been"
+    }
+   ]
+  },
+  {
+   "ro": "Nu încă, dar vreau să vizitez România anul viitor.",
+   "he": "עוד לא, אבל אני רוצה לבקר ברומניה בשנה הבאה.",
+   "en": "Not yet, but I want to visit Romania next year.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "încă",
+     "he": "עדיין",
+     "en": "yet",
+     "base": "încă",
+     "dict": [
+      "încă (adv): still, yet; one more"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "vizitez",
+     "he": "לבקר (אני)",
+     "en": "visit (I)",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [first-person indicative present singular]: to visit"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "anul",
+     "he": "השנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "viitor",
+     "he": "הבאה",
+     "en": "next",
+     "base": "viitor",
+     "dict": [
+      "viitor (adj): future; next; prospective",
+      "viitor (noun): future"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "עוד לא",
+     "en": "not yet"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "בשנה הבאה",
+     "en": "next year"
+    }
+   ]
+  },
+  {
+   "ro": "Ce vă place în România?",
+   "he": "מה אתם אוהבים ברומניה?",
+   "en": "What do you like in Romania?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "vă",
+     "he": "לך (מנומס)",
+     "en": "to you (polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "את/ה אוהב/ת (מנומס)",
+     "en": "you like (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place mâncarea. Îmi plac munții și oamenii.",
+   "he": "אני אוהב את האוכל. אני אוהב את ההרים ואת האנשים.",
+   "en": "I like the food. I like the mountains and the people.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "mâncarea",
+     "he": "האוכל",
+     "en": "the food",
+     "base": "mâncare",
+     "dict": [
+      "mâncare (noun) [accusative definite nominative singular]: food; the act of eating"
+     ]
+    },
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "munții",
+     "he": "ההרים",
+     "en": "the mountains",
+     "base": "munte",
+     "dict": [
+      "munte (noun) [accusative definite nominative plural]: mountain"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "oamenii",
+     "he": "האנשים",
+     "en": "the people",
+     "base": "om",
+     "dict": [
+      "om (noun) [accusative definite nominative plural]: man (male); human"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Da, am o verișoară în Timișoara.",
+   "he": "כן, יש לי בת דודה בטימישוארה.",
+   "en": "Yes, I have a cousin (f.) in Timișoara.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "verișoară",
+     "he": "בת דודה",
+     "en": "cousin (f.)",
+     "base": "verișoară",
+     "dict": [
+      "verișoară (noun): female cousin"
+     ],
+     "teacher": "בת דודה"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Timișoara",
+     "he": "טימישוארה",
+     "en": "Timișoara",
+     "base": "Timișoara",
+     "dict": [
+      "timișoara (name): Timișoara (the capital and largest city of Timiș County, Romania)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce planuri aveți pentru viitor?",
+   "he": "אילו תוכניות יש לכם לעתיד?",
+   "en": "What plans do you have for the future?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "אילו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "planuri",
+     "he": "תוכניות",
+     "en": "plans",
+     "base": "plan",
+     "dict": [
+      "plan (noun) [plural]: plan; plane",
+      "prim plan (noun) [plural]: foreground",
+      "plan cartezian (noun) [plural]: Cartesian plane"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "ל־ / בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "viitor",
+     "he": "עתיד",
+     "en": "future",
+     "base": "viitor",
+     "dict": [
+      "viitor (adj): future; next; prospective",
+      "viitor (noun): future"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "לעתיד",
+     "en": "for the future"
+    }
+   ]
+  },
+  {
+   "ro": "Vreau să vizitez România cu familia și să învăț mai bine limba română.",
+   "he": "אני רוצה לבקר ברומניה עם המשפחה וללמוד רומנית טוב יותר.",
+   "en": "I want to visit Romania with my family and learn Romanian better.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "vizitez",
+     "he": "לבקר (אני)",
+     "en": "visit (I)",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [first-person indicative present singular]: to visit"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "învăț",
+     "he": "ללמוד (אני)",
+     "en": "learn (I)",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [first-person indicative present singular]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învăț (noun): vice; advice"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 9,
+     "to": 10,
+     "he": "טוב יותר",
+     "en": "better"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru că familia mea este din România.",
+   "he": "כי המשפחה שלי מרומניה.",
+   "en": "Because my family is from Romania.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "Vreau să călătoresc și să lucrez în Uniunea Europeană.",
+   "he": "אני רוצה לטייל ולעבוד באיחוד האירופי.",
+   "en": "I want to travel and work in the European Union.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "călătoresc",
+     "he": "לטייל (אני)",
+     "en": "travel (I)",
+     "base": "a călători",
+     "dict": [
+      "călători (verb) [first-person indicative present singular]: to travel, to journey",
+      "călătoresc (adj): traveller's"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "lucrez",
+     "he": "לעבוד (אני)",
+     "en": "work (I)",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Uniunea",
+     "he": "האיחוד",
+     "en": "the union",
+     "base": "uniune",
+     "dict": [
+      "uniune (noun) [accusative definite nominative singular]: union, connection, association, alliance",
+      "униуня совиетикэ (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Sovietică.",
+      "униуня републичилор советиче сочиалисте (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Republicilor Sovietice Socialiste."
+     ]
+    },
+    {
+     "w": "Europeană",
+     "he": "האירופי",
+     "en": "European",
+     "base": "european",
+     "dict": [
+      "european (adj) [feminine singular]: European",
+      "european (noun) [feminine]: European"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 7,
+     "to": 8,
+     "he": "האיחוד האירופי",
+     "en": "the European Union"
+    }
+   ]
+  },
+  {
+   "ro": "Capitala este București.",
+   "he": "הבירה היא בוקרשט.",
+   "en": "The capital is Bucharest.",
+   "tokens": [
+    {
+     "w": "Capitala",
+     "he": "הבירה",
+     "en": "the capital",
+     "base": "capitală",
+     "dict": [
+      "capital (adj) [definite error-unrecognized-form feminine singular]: capital, important",
+      "capitală (noun) [accusative definite nominative singular]: capital city; capital of a region"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu încă, dar vreau să vizitez Brașovul.",
+   "he": "עוד לא, אבל אני רוצה לבקר בברשוב.",
+   "en": "Not yet, but I want to visit Brașov.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "încă",
+     "he": "עדיין",
+     "en": "yet",
+     "base": "încă",
+     "dict": [
+      "încă (adv): still, yet; one more"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ל־",
+     "en": "to",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "vizitez",
+     "he": "לבקר (אני)",
+     "en": "visit (I)",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [first-person indicative present singular]: to visit"
+     ]
+    },
+    {
+     "w": "Brașovul",
+     "he": "ברשוב",
+     "en": "Brașov",
+     "base": "Brașov",
+     "dict": [
+      "brașov (name) [accusative definite nominative]: Brașov (the capital city of Brașov County in Transylvania, in central Romania); Brașov (a county in Transylvania, in central Romania)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "עוד לא",
+     "en": "not yet"
+    }
+   ]
+  }
+ ]
+}

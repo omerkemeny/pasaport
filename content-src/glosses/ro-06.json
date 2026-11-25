@@ -1,0 +1,2211 @@
+{
+ "unit": "ro-06",
+ "lessons": {
+  "ro-06-l1": {
+   "words": [
+    {
+     "ro": "sărbătoare",
+     "he": "חג",
+     "en": "holiday"
+    },
+    {
+     "ro": "tradiție",
+     "he": "מסורת",
+     "en": "tradition"
+    },
+    {
+     "ro": "obicei",
+     "he": "מנהג",
+     "en": "custom"
+    },
+    {
+     "ro": "cadou",
+     "he": "מתנה",
+     "en": "gift"
+    },
+    {
+     "ro": "primăvară",
+     "he": "אביב",
+     "en": "spring"
+    },
+    {
+     "ro": "a sărbători",
+     "he": "לחגוג",
+     "en": "to celebrate"
+    },
+    {
+     "ro": "Ziua Națională",
+     "he": "היום הלאומי",
+     "en": "National Day"
+    },
+    {
+     "ro": "Crăciunul",
+     "he": "חג המולד",
+     "en": "Christmas"
+    },
+    {
+     "ro": "mărțișor",
+     "he": "מרצישור (חוט אדום-לבן)",
+     "en": "mărțișor (red-and-white string)"
+    },
+    {
+     "ro": "Paște",
+     "he": "פסחא",
+     "en": "Easter"
+    },
+    {
+     "ro": "îmi plac",
+     "he": "אני אוהב/ת (רבים)",
+     "en": "I like (plural)"
+    },
+    {
+     "ro": "Ziua Muncii",
+     "he": "יום העבודה",
+     "en": "Labour Day"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "ro-06-l2": {
+   "words": [
+    {
+     "ro": "colinde",
+     "he": "שירי חג המולד",
+     "en": "carols"
+    },
+    {
+     "ro": "făină",
+     "he": "קמח",
+     "en": "flour"
+    },
+    {
+     "ro": "porumb",
+     "he": "תירס",
+     "en": "corn"
+    },
+    {
+     "ro": "se vopsesc",
+     "he": "צובעים",
+     "en": "are dyed"
+    },
+    {
+     "ro": "bunica",
+     "he": "סבתא",
+     "en": "grandma"
+    },
+    {
+     "ro": "făcea",
+     "he": "הייתה מכינה",
+     "en": "used to make"
+    },
+    {
+     "ro": "cozonac",
+     "he": "קוזונק (עוגה מתוקה)",
+     "en": "cozonac (sweet bread)"
+    },
+    {
+     "ro": "oferim",
+     "he": "אנחנו נותנים",
+     "en": "we give"
+    },
+    {
+     "ro": "Anul Nou",
+     "he": "השנה החדשה",
+     "en": "New Year"
+    },
+    {
+     "ro": "îmi place",
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "ro": "majoritatea",
+     "he": "הרוב",
+     "en": "the majority"
+    },
+    {
+     "ro": "ortodocși",
+     "he": "אורתודוקסים",
+     "en": "Orthodox"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "ro-06-l3": {
+   "words": [
+    {
+     "ro": "Ziua Unirii Principatelor",
+     "he": "יום איחוד הנסיכויות",
+     "en": "Union of the Principalities Day"
+    },
+    {
+     "ro": "se oferă",
+     "he": "נותנים",
+     "en": "is given"
+    },
+    {
+     "ro": "simbol",
+     "he": "סמל",
+     "en": "symbol"
+    },
+    {
+     "ro": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate"
+    },
+    {
+     "ro": "familie",
+     "he": "משפחה",
+     "en": "family"
+    },
+    {
+     "ro": "desert",
+     "he": "קינוח",
+     "en": "dessert"
+    },
+    {
+     "ro": "smântână",
+     "he": "שמנת חמוצה",
+     "en": "sour cream"
+    },
+    {
+     "ro": "dulceață",
+     "he": "ריבה",
+     "en": "jam"
+    },
+    {
+     "ro": "legume",
+     "he": "ירקות",
+     "en": "vegetables"
+    },
+    {
+     "ro": "Moș Crăciun",
+     "he": "סנטה קלאוס",
+     "en": "Santa Claus"
+    }
+   ],
+   "guide": [
+    3,
+    1
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "a sărbători",
+   "he": "לחגוג",
+   "en": "to celebrate",
+   "tokens": [
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "sărbători",
+     "he": "לחגוג",
+     "en": "celebrate",
+     "base": "a sărbători",
+     "dict": [
+      "sărbătoare (noun) [plural]: holiday, feast, festival, celebration, vacation",
+      "sărbători (verb): to celebrate",
+      "sărbătoare legală (noun) [plural]: legal holiday",
+      "sărbătoare națională (noun) [plural]: national holiday",
+      "sărbătoriu (noun) [plural]: celebrator, celebrant"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Crăciunul este pe 25 decembrie.",
+   "he": "חג המולד חל ב-25 בדצמבר.",
+   "en": "Christmas is on 25 December.",
+   "tokens": [
+    {
+     "w": "Crăciunul",
+     "he": "חג המולד",
+     "en": "Christmas",
+     "base": "crăciun",
+     "dict": [
+      "crăciun (name) [accusative definite nominative singular]: Christmas; a surname"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "חל",
+     "en": "is (falls)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "ב־ (תאריך)",
+     "en": "on (a date)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "25",
+     "he": "25",
+     "en": "25",
+     "base": "25"
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "mărțișor",
+   "he": "חוט אדום-לבן שנותנים ב-1 במרץ",
+   "en": "a red-and-white string given on 1 March",
+   "tokens": [
+    {
+     "w": "mărțișor",
+     "he": "מרצישור (חוט אדום-לבן)",
+     "en": "mărțișor (red-and-white string)",
+     "base": "mărțișor",
+     "dict": [
+      "mărțișor (noun): March (third month of the Gregorian calendar); trinket worn in honor of March 1 (folk celebration)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De Paște se vopsesc ouă roșii.",
+   "he": "בפסחא צובעים ביצים אדומות.",
+   "en": "At Easter, eggs are dyed red.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "ב־ (חג)",
+     "en": "at (a holiday)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "Paște",
+     "he": "פסחא",
+     "en": "Easter",
+     "base": "Paște",
+     "dict": [
+      "paște (verb): to graze, feed, browse; to pasture",
+      "paști (name) [alternative]: Easter",
+      "paște (name): Easter (Christian holiday)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "vopsesc",
+     "he": "צובעים",
+     "en": "dye (they)",
+     "base": "a vopsi",
+     "dict": [
+      "vopsi (verb) [first-person indicative present singular]: to paint, dye, color"
+     ]
+    },
+    {
+     "w": "ouă",
+     "he": "ביצים",
+     "en": "eggs",
+     "base": "ou",
+     "dict": [
+      "ou (noun) [plural]: egg; ball (testicle)",
+      "oua (verb) [present singular third-person]: to lay eggs",
+      "ou de paști (noun) [plural]: Easter egg",
+      "ou fiert (noun) [plural]: boiled egg",
+      "gâscă cu ouă de aur (noun) [plural]: golden goose"
+     ]
+    },
+    {
+     "w": "roșii",
+     "he": "אדומות",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "ros (adj) [definite error-unrecognized-form masculine plural]: gnawed, eaten away at; eroded, consumed; careworn, threadbare, shabby, seedy, frayed",
+      "roșu (adj) [plural]: red",
+      "roși (verb) [first-person indicative perfect singular]: to redden, turn red; to blush",
+      "roșie (noun) [plural]: tomato",
+      "pepene roșu (noun) [plural]: watermelon"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בפסחא",
+     "en": "at Easter"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "צובעים",
+     "en": "are dyed"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac sarmalele cu mămăligă.",
+   "he": "אני אוהב/ת סרמלה עם ממליגה.",
+   "en": "I like sarmale with mămăligă.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "are pleasing",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "sarmalele",
+     "he": "הסרמלה (כרוב ממולא)",
+     "en": "the sarmale (stuffed cabbage)",
+     "base": "sarma",
+     "dict": [
+      "sarma (noun) [accusative definite nominative plural]: stuffed cabbage roll",
+      "sarmală (noun) [accusative definite nominative plural]: alternative form of sarma"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "mămăligă",
+     "he": "ממליגה (דייסת תירס)",
+     "en": "mămăligă (polenta)",
+     "base": "mămăligă",
+     "dict": [
+      "mămăligă (noun): mamaliga, cornmeal mush, polenta (a porridge-like dish made of coarse maize-meal); wimp, wuss",
+      "mămăligă (name): a surname"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (plural)"
+    }
+   ]
+  },
+  {
+   "ro": "mâncare tradițională",
+   "he": "אוכל מסורתי",
+   "en": "traditional food",
+   "tokens": [
+    {
+     "w": "mâncare",
+     "he": "אוכל",
+     "en": "food",
+     "base": "mâncare",
+     "dict": [
+      "mâncare (noun): food; the act of eating"
+     ],
+     "teacher": "אוכל"
+    },
+    {
+     "w": "tradițională",
+     "he": "מסורתי",
+     "en": "traditional",
+     "base": "tradițional",
+     "dict": [
+      "tradițional (adj) [feminine singular]: traditional"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce este țuica?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "țuica",
+     "he": "הצויקה (ברנדי שזיפים)",
+     "en": "the țuică (plum brandy)",
+     "base": "țuică",
+     "dict": [
+      "țuică (noun) [accusative definite nominative singular]: brandy (traditional local 40-50% alcoholic beverage similar to Hungarian pálinka and Transylvanian palincă, made mostly from plums); type of brandy; glass of brandy"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce religie are majoritatea românilor?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "religie",
+     "he": "דת",
+     "en": "religion",
+     "base": "religie",
+     "dict": [
+      "religie (noun): religion"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "majoritatea",
+     "he": "הרוב",
+     "en": "the majority",
+     "base": "majoritate",
+     "dict": [
+      "majoritate (noun) [accusative definite nominative singular]: majority"
+     ]
+    },
+    {
+     "w": "românilor",
+     "he": "של הרומנים",
+     "en": "of the Romanians",
+     "base": "român",
+     "dict": [
+      "român (adj) [definite error-unrecognized-form masculine plural]: Romanian",
+      "român (noun) [dative definite genitive plural]: Romanian man"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "רוב הרומנים",
+     "en": "most Romanians"
+    }
+   ]
+  },
+  {
+   "ro": "Pe 24 ianuarie sărbătorim Unirea Principatelor.",
+   "he": "ב-24 בינואר חוגגים את איחוד הנסיכויות.",
+   "en": "On 24 January we celebrate the Union of the Principalities.",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "ב־ (תאריך)",
+     "en": "on (a date)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "24",
+     "he": "24",
+     "en": "24",
+     "base": "24"
+    },
+    {
+     "w": "ianuarie",
+     "he": "ינואר",
+     "en": "January",
+     "base": "ianuarie",
+     "dict": [
+      "ianuarie (noun): January"
+     ],
+     "teacher": "ינואר"
+    },
+    {
+     "w": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate",
+     "base": "a sărbători",
+     "dict": [
+      "sărbători (verb) [first-person indicative plural present]: to celebrate"
+     ]
+    },
+    {
+     "w": "Unirea",
+     "he": "האיחוד",
+     "en": "the Union",
+     "base": "unire",
+     "dict": [
+      "unirea (name): a commune of Alba County, Romania; a village in Unirea, Alba County, Romania; a locality in Bistrița, Bistrița-Năsăud County, Romania"
+     ]
+    },
+    {
+     "w": "Principatelor",
+     "he": "של הנסיכויות",
+     "en": "of the Principalities",
+     "base": "principat",
+     "dict": [
+      "principat (noun) [dative definite genitive plural]: principality"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "איחוד הנסיכויות",
+     "en": "the Union of the Principalities"
+    }
+   ]
+  },
+  {
+   "ro": "Ce sărbătorim pe 1 mai?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate",
+     "base": "a sărbători",
+     "dict": [
+      "sărbători (verb) [first-person indicative plural present]: to celebrate"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ (תאריך)",
+     "en": "on (a date)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "1",
+     "he": "1",
+     "en": "1",
+     "base": "1"
+    },
+    {
+     "w": "mai",
+     "he": "מאי",
+     "en": "May",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De Crăciun, copiii cântă colinde.",
+   "he": "בחג המולד הילדים שרים שירי חג.",
+   "en": "At Christmas, children sing carols.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "ב־ (חג)",
+     "en": "at (a holiday)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "Crăciun",
+     "he": "חג המולד",
+     "en": "Christmas",
+     "base": "crăciun",
+     "dict": [
+      "crăciun (name): Christmas; a surname",
+      "moș crăciun (name) [dative genitive]: Santa Claus",
+      "pom de crăciun (noun) [plural]: Christmas tree (a tree used during the Christmas holiday season)",
+      "brad de crăciun (noun) [plural]: Christmas tree",
+      "crăciuni (verb) [first-person indicative present singular]: to kill (like the pigs before Christmas)"
+     ]
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "cântă",
+     "he": "שרים",
+     "en": "sing",
+     "base": "a cânta",
+     "dict": [
+      "cânta (verb) [present singular third-person]: to sing; to play (an instrument)",
+      "cânta în strună (verb) [present singular third-person]: to do whatever another person pleases."
+     ]
+    },
+    {
+     "w": "colinde",
+     "he": "שירי חג המולד",
+     "en": "carols",
+     "base": "colind",
+     "dict": [
+      "colinda (verb) [subjunctive third-person]: to wander, walk from here to there; to walk from house to house on Christmas Eve or New Year, singing carols",
+      "colindă (noun) [feminine form-of plural]: Christmas carol",
+      "colind (noun) [plural]: carol"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בחג המולד",
+     "en": "at Christmas"
+    }
+   ]
+  },
+  {
+   "ro": "Mămăliga se face din făină de porumb.",
+   "he": "ממליגה עשויה מקמח תירס.",
+   "en": "Mămăligă is made from cornmeal.",
+   "tokens": [
+    {
+     "w": "Mămăliga",
+     "he": "הממליגה",
+     "en": "the mămăligă",
+     "base": "mămăligă",
+     "dict": [
+      "mămăligă (noun) [accusative definite nominative singular]: mamaliga, cornmeal mush, polenta (a porridge-like dish made of coarse maize-meal); wimp, wuss"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "face",
+     "he": "עושה",
+     "en": "makes",
+     "base": "a face",
+     "dict": [
+      "face (verb): to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [canonical]: to make love, to have sex",
+      "face labă (verb) [canonical]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [canonical]: to have sex",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "făină",
+     "he": "קמח",
+     "en": "flour",
+     "base": "făină",
+     "dict": [
+      "făină (noun): flour (ground cereal grains)",
+      "făină (name): a surname"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "porumb",
+     "he": "תירס",
+     "en": "corn",
+     "base": "porumb",
+     "dict": [
+      "porumb (noun): maize, corn; pigeon, dove",
+      "porumb (name): a surname"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "עשויה / מכינים",
+     "en": "is made"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "he": "קמח תירס",
+     "en": "cornmeal"
+    }
+   ]
+  },
+  {
+   "ro": "o tradiție românească",
+   "he": "מסורת רומנית",
+   "en": "a Romanian tradition",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "tradiție",
+     "he": "מסורת",
+     "en": "tradition",
+     "base": "tradiție",
+     "dict": [
+      "tradiție (noun): tradition"
+     ]
+    },
+    {
+     "w": "românească",
+     "he": "רומנית",
+     "en": "Romanian",
+     "base": "românesc",
+     "dict": [
+      "românesc (adj) [feminine singular]: Romanian",
+      "români (verb) [present singular subjunctive third-person]: to Romanianize",
+      "țara românească (name) [accusative definite nominative]: Wallachia (a historical region and former principality in Eastern Europe, now part of southern Romania)",
+      "face o românească (verb) [canonical]: to take the easy way out by skirting regulations, especially in traffic"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunica mea făcea cozonac.",
+   "he": "סבתא שלי הייתה אופה קוזונק.",
+   "en": "My grandmother used to make cozonac.",
+   "tokens": [
+    {
+     "w": "Bunica",
+     "he": "סבתא",
+     "en": "grandma",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "făcea",
+     "he": "הייתה מכינה / אופה",
+     "en": "used to make",
+     "base": "a face",
+     "dict": [
+      "face (verb) [imperfect indicative singular third-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "cozonac",
+     "he": "קוזונק (עוגה מתוקה)",
+     "en": "cozonac (sweet bread)",
+     "base": "cozonac",
+     "dict": [
+      "cozonac (noun): cozonac: a sweet loaf made of egg dough, filled and often braided",
+      "cozonac (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe 1 martie oferim mărțișoare.",
+   "he": "ב-1 במרץ נותנים מרצישורים.",
+   "en": "On 1 March we give mărțișoare.",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "ב־ (תאריך)",
+     "en": "on (a date)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "1",
+     "he": "1",
+     "en": "1",
+     "base": "1"
+    },
+    {
+     "w": "martie",
+     "he": "מרץ",
+     "en": "March",
+     "base": "martie",
+     "dict": [
+      "martie (noun): March"
+     ],
+     "teacher": "מרץ"
+    },
+    {
+     "w": "oferim",
+     "he": "אנחנו נותנים",
+     "en": "we give",
+     "base": "a oferi",
+     "dict": [
+      "oferi (verb) [first-person indicative plural present]: to offer"
+     ]
+    },
+    {
+     "w": "mărțișoare",
+     "he": "מרצישורים",
+     "en": "mărțișoare",
+     "base": "mărțișor",
+     "dict": [
+      "mărțișor (noun) [plural]: March (third month of the Gregorian calendar); trinket worn in honor of March 1 (folk celebration)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Anul Nou este pe 1 ianuarie.",
+   "he": "השנה החדשה חלה ב-1 בינואר.",
+   "en": "New Year is on 1 January.",
+   "tokens": [
+    {
+     "w": "Anul",
+     "he": "השנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "Nou",
+     "he": "החדשה",
+     "en": "New",
+     "base": "nou",
+     "dict": [
+      "nou (adj): new",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "ziua de anul nou (noun) [plural]: New Year's Day",
+      "nou (name): a village in Roșia, Sibiu County, Romania"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "חלה",
+     "en": "is (falls)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "ב־ (תאריך)",
+     "en": "on (a date)",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "1",
+     "he": "1",
+     "en": "1",
+     "base": "1"
+    },
+    {
+     "w": "ianuarie",
+     "he": "ינואר",
+     "en": "January",
+     "base": "ianuarie",
+     "dict": [
+      "ianuarie (noun): January"
+     ],
+     "teacher": "ינואר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "השנה החדשה",
+     "en": "New Year"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place mămăliga.",
+   "he": "אני אוהב/ת ממליגה.",
+   "en": "I like mămăligă.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "is pleasing",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "mămăliga",
+     "he": "הממליגה",
+     "en": "the mămăligă",
+     "base": "mămăligă",
+     "dict": [
+      "mămăligă (noun) [accusative definite nominative singular]: mamaliga, cornmeal mush, polenta (a porridge-like dish made of coarse maize-meal); wimp, wuss"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Majoritatea românilor sunt creștini ortodocși.",
+   "he": "רוב הרומנים הם נוצרים אורתודוקסים.",
+   "en": "Most Romanians are Orthodox Christians.",
+   "tokens": [
+    {
+     "w": "Majoritatea",
+     "he": "הרוב",
+     "en": "the majority",
+     "base": "majoritate",
+     "dict": [
+      "majoritate (noun) [accusative definite nominative singular]: majority"
+     ]
+    },
+    {
+     "w": "românilor",
+     "he": "של הרומנים",
+     "en": "of the Romanians",
+     "base": "român",
+     "dict": [
+      "român (adj) [definite error-unrecognized-form masculine plural]: Romanian",
+      "român (noun) [dative definite genitive plural]: Romanian man"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "creștini",
+     "he": "נוצרים",
+     "en": "Christians",
+     "base": "creștin",
+     "dict": [
+      "creștin (noun) [plural]: Christian; person, man, individual",
+      "creștin (adj) [masculine plural]: Christian"
+     ]
+    },
+    {
+     "w": "ortodocși",
+     "he": "אורתודוקסים",
+     "en": "Orthodox",
+     "base": "ortodox",
+     "dict": [
+      "ortodox (adj) [masculine plural]: Orthodox",
+      "ortodox (noun) [plural]: Orthodox"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "רוב הרומנים",
+     "en": "most Romanians"
+    }
+   ]
+  },
+  {
+   "ro": "Când se oferă mărțișorul?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "oferă",
+     "he": "נותן",
+     "en": "gives",
+     "base": "a oferi",
+     "dict": [
+      "oferi (verb) [present singular third-person]: to offer"
+     ]
+    },
+    {
+     "w": "mărțișorul",
+     "he": "המרצישור",
+     "en": "the mărțișor",
+     "base": "mărțișor"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נותנים",
+     "en": "is given"
+    }
+   ]
+  },
+  {
+   "ro": "Mărțișorul este un simbol al primăverii.",
+   "he": "המרצישור הוא סמל האביב.",
+   "en": "The mărțișor is a symbol of spring.",
+   "tokens": [
+    {
+     "w": "Mărțișorul",
+     "he": "המרצישור",
+     "en": "the mărțișor",
+     "base": "mărțișor"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "simbol",
+     "he": "סמל",
+     "en": "symbol",
+     "base": "simbol",
+     "dict": [
+      "simbol (noun): symbol"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "של",
+     "en": "of",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "primăverii",
+     "he": "האביב",
+     "en": "spring",
+     "base": "primăvară",
+     "dict": [
+      "primăvară (noun) [dative definite genitive singular]: spring (season)",
+      "primăverii (name): a neighbourhood of Bucharest, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi sărbătorim Crăciunul în familie.",
+   "he": "אנחנו חוגגים את חג המולד במשפחה.",
+   "en": "We celebrate Christmas with the family.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate",
+     "base": "a sărbători",
+     "dict": [
+      "sărbători (verb) [first-person indicative plural present]: to celebrate"
+     ]
+    },
+    {
+     "w": "Crăciunul",
+     "he": "חג המולד",
+     "en": "Christmas",
+     "base": "crăciun",
+     "dict": [
+      "crăciun (name) [accusative definite nominative singular]: Christmas; a surname"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "familie",
+     "he": "משפחה",
+     "en": "family",
+     "base": "familie",
+     "dict": [
+      "familie (noun): family",
+      "nume de familie (noun) [plural]: family name",
+      "reuniune de familie (noun) [plural]: family reunion"
+     ],
+     "teacher": "משפחה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "עם המשפחה",
+     "en": "with the family"
+    }
+   ]
+  },
+  {
+   "ro": "De Crăciun se cântă colinde.",
+   "he": "בחג המולד שרים שירי חג.",
+   "en": "At Christmas, carols are sung.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "ב־ (חג)",
+     "en": "at (a holiday)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "Crăciun",
+     "he": "חג המולד",
+     "en": "Christmas",
+     "base": "crăciun",
+     "dict": [
+      "crăciun (name): Christmas; a surname",
+      "moș crăciun (name) [dative genitive]: Santa Claus",
+      "pom de crăciun (noun) [plural]: Christmas tree (a tree used during the Christmas holiday season)",
+      "brad de crăciun (noun) [plural]: Christmas tree",
+      "crăciuni (verb) [first-person indicative present singular]: to kill (like the pigs before Christmas)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "cântă",
+     "he": "שר",
+     "en": "sings",
+     "base": "a cânta",
+     "dict": [
+      "cânta (verb) [present singular third-person]: to sing; to play (an instrument)",
+      "cânta în strună (verb) [present singular third-person]: to do whatever another person pleases."
+     ]
+    },
+    {
+     "w": "colinde",
+     "he": "שירי חג המולד",
+     "en": "carols",
+     "base": "colind",
+     "dict": [
+      "colinda (verb) [subjunctive third-person]: to wander, walk from here to there; to walk from house to house on Christmas Eve or New Year, singing carols",
+      "colindă (noun) [feminine form-of plural]: Christmas carol",
+      "colind (noun) [plural]: carol"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בחג המולד",
+     "en": "at Christmas"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "שרים",
+     "en": "are sung"
+    }
+   ]
+  },
+  {
+   "ro": "Ce sunt papanașii?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "papanașii",
+     "he": "הפפנאש (קינוח)",
+     "en": "papanași (a dessert)",
+     "base": "papanaș",
+     "dict": [
+      "papanaș (noun) [accusative definite nominative plural]: Romanian type of fried pastry made from cheese dough."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce mâncare românească vă place?",
+   "he": "איזה אוכל רומני אתם אוהבים? (בפנייה מנומסת)",
+   "en": "Which Romanian food do you like? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "mâncare",
+     "he": "אוכל",
+     "en": "food",
+     "base": "mâncare",
+     "dict": [
+      "mâncare (noun): food; the act of eating"
+     ],
+     "teacher": "אוכל"
+    },
+    {
+     "w": "românească",
+     "he": "רומני",
+     "en": "Romanian",
+     "base": "românesc",
+     "dict": [
+      "românesc (adj) [feminine singular]: Romanian",
+      "români (verb) [present singular subjunctive third-person]: to Romanianize",
+      "țara românească (name) [accusative definite nominative]: Wallachia (a historical region and former principality in Eastern Europe, now part of southern Romania)",
+      "face o românească (verb) [canonical]: to take the easy way out by skirting regulations, especially in traffic"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "לכם (מנומס)",
+     "en": "to you (pl. / formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "is pleasing",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "אתם אוהבים",
+     "en": "you like (formal)"
+    }
+   ]
+  },
+  {
+   "ro": "Zacusca se face din legume.",
+   "he": "זקוסקה עשויה מירקות.",
+   "en": "Zacuscă is made from vegetables.",
+   "tokens": [
+    {
+     "w": "Zacusca",
+     "he": "הזקוסקה (ממרח ירקות)",
+     "en": "zacuscă (vegetable spread)",
+     "base": "zacuscă",
+     "dict": [
+      "zacuscă (noun) [accusative definite nominative singular]: snack, finger food, hors d'oeuvre; zacusca (a vegetable spread made typically out of roasted eggplant, sauteed onions, tomato paste and roasted peppers)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "face",
+     "he": "עושה",
+     "en": "makes",
+     "base": "a face",
+     "dict": [
+      "face (verb): to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [canonical]: to make love, to have sex",
+      "face labă (verb) [canonical]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [canonical]: to have sex",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "legume",
+     "he": "ירקות",
+     "en": "vegetables",
+     "base": "legumă",
+     "dict": [
+      "legumă (noun) [feminine form-of plural]: vegetable",
+      "grădină de legume (noun) [plural]: vegetable garden",
+      "supă de legume (noun) [plural]: vegetable soup"
+     ],
+     "teacher": "ירקות"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "עשויה / מכינים",
+     "en": "is made"
+    }
+   ]
+  },
+  {
+   "ro": "Ce primesc copiii de la Moș Crăciun?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "primesc",
+     "he": "מקבלים",
+     "en": "receive",
+     "base": "a primi",
+     "dict": [
+      "primi (verb) [first-person indicative present singular]: to receive, to get; to accept, acquiesce; to welcome, receive someone"
+     ]
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "(de la = מ־)",
+     "en": "(de la = from)",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Moș",
+     "he": "סבא",
+     "en": "Old Man",
+     "base": "moș",
+     "dict": [
+      "moș (noun): an old man; Santa Claus, Santa, Saint Nick, Kris Kringle, Santa Claus",
+      "moș crăciun (name) [dative genitive]: Santa Claus",
+      "moș (name): a surname",
+      "moș gerilă (name) [dative genitive]: Ded Moroz, Father Frost"
+     ]
+    },
+    {
+     "w": "Crăciun",
+     "he": "חג המולד",
+     "en": "Christmas",
+     "base": "crăciun",
+     "dict": [
+      "crăciun (name): Christmas; a surname",
+      "moș crăciun (name) [dative genitive]: Santa Claus",
+      "pom de crăciun (noun) [plural]: Christmas tree (a tree used during the Christmas holiday season)",
+      "brad de crăciun (noun) [plural]: Christmas tree",
+      "crăciuni (verb) [first-person indicative present singular]: to kill (like the pigs before Christmas)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "מ־",
+     "en": "from"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "סנטה קלאוס",
+     "en": "Santa Claus"
+    }
+   ]
+  },
+  {
+   "ro": "Ce se face de Paște în România?",
+   "he": "מה עושים ברומניה בפסחא?",
+   "en": "What do people do at Easter in Romania?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "face",
+     "he": "עושה",
+     "en": "makes",
+     "base": "a face",
+     "dict": [
+      "face (verb): to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [canonical]: to make love, to have sex",
+      "face labă (verb) [canonical]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [canonical]: to have sex",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "ב־ (חג)",
+     "en": "at (a holiday)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "Paște",
+     "he": "פסחא",
+     "en": "Easter",
+     "base": "Paște",
+     "dict": [
+      "paște (verb): to graze, feed, browse; to pasture",
+      "paști (name) [alternative]: Easter",
+      "paște (name): Easter (Christian holiday)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "עושים",
+     "en": "is done (people do)"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בפסחא",
+     "en": "at Easter"
+    }
+   ]
+  },
+  {
+   "ro": "De Paște se vopsesc ouă roșii și se face cozonac.",
+   "he": "בפסחא צובעים ביצים אדומות ואופים קוזונק.",
+   "en": "At Easter, eggs are dyed red and cozonac is baked.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "ב־ (חג)",
+     "en": "at (a holiday)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "Paște",
+     "he": "פסחא",
+     "en": "Easter",
+     "base": "Paște",
+     "dict": [
+      "paște (verb): to graze, feed, browse; to pasture",
+      "paști (name) [alternative]: Easter",
+      "paște (name): Easter (Christian holiday)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "vopsesc",
+     "he": "צובעים",
+     "en": "dye (they)",
+     "base": "a vopsi",
+     "dict": [
+      "vopsi (verb) [first-person indicative present singular]: to paint, dye, color"
+     ]
+    },
+    {
+     "w": "ouă",
+     "he": "ביצים",
+     "en": "eggs",
+     "base": "ou",
+     "dict": [
+      "ou (noun) [plural]: egg; ball (testicle)",
+      "oua (verb) [present singular third-person]: to lay eggs",
+      "ou de paști (noun) [plural]: Easter egg",
+      "ou fiert (noun) [plural]: boiled egg",
+      "gâscă cu ouă de aur (noun) [plural]: golden goose"
+     ]
+    },
+    {
+     "w": "roșii",
+     "he": "אדומות",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "ros (adj) [definite error-unrecognized-form masculine plural]: gnawed, eaten away at; eroded, consumed; careworn, threadbare, shabby, seedy, frayed",
+      "roșu (adj) [plural]: red",
+      "roși (verb) [first-person indicative perfect singular]: to redden, turn red; to blush",
+      "roșie (noun) [plural]: tomato",
+      "pepene roșu (noun) [plural]: watermelon"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(סביל / סתמי)",
+     "en": "(passive / impersonal)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "face",
+     "he": "עושה",
+     "en": "makes",
+     "base": "a face",
+     "dict": [
+      "face (verb): to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [canonical]: to make love, to have sex",
+      "face labă (verb) [canonical]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [canonical]: to have sex",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill"
+     ]
+    },
+    {
+     "w": "cozonac",
+     "he": "קוזונק (עוגה מתוקה)",
+     "en": "cozonac (sweet bread)",
+     "base": "cozonac",
+     "dict": [
+      "cozonac (noun): cozonac: a sweet loaf made of egg dough, filled and often braided",
+      "cozonac (name): a surname"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בפסחא",
+     "en": "at Easter"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "צובעים",
+     "en": "are dyed"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "אופים / מכינים",
+     "en": "is made"
+    }
+   ]
+  },
+  {
+   "ro": "Majoritatea românilor sunt ortodocși.",
+   "he": "רוב הרומנים אורתודוקסים.",
+   "en": "Most Romanians are Orthodox.",
+   "tokens": [
+    {
+     "w": "Majoritatea",
+     "he": "הרוב",
+     "en": "the majority",
+     "base": "majoritate",
+     "dict": [
+      "majoritate (noun) [accusative definite nominative singular]: majority"
+     ]
+    },
+    {
+     "w": "românilor",
+     "he": "של הרומנים",
+     "en": "of the Romanians",
+     "base": "român",
+     "dict": [
+      "român (adj) [definite error-unrecognized-form masculine plural]: Romanian",
+      "român (noun) [dative definite genitive plural]: Romanian man"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "ortodocși",
+     "he": "אורתודוקסים",
+     "en": "Orthodox",
+     "base": "ortodox",
+     "dict": [
+      "ortodox (adj) [masculine plural]: Orthodox",
+      "ortodox (noun) [plural]: Orthodox"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "רוב הרומנים",
+     "en": "most Romanians"
+    }
+   ]
+  },
+  {
+   "ro": "Mărțișorul este o tradiție veche.",
+   "he": "המרצישור הוא מסורת עתיקה.",
+   "en": "The mărțișor is an old tradition.",
+   "tokens": [
+    {
+     "w": "Mărțișorul",
+     "he": "המרצישור",
+     "en": "the mărțișor",
+     "base": "mărțișor"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "tradiție",
+     "he": "מסורת",
+     "en": "tradition",
+     "base": "tradiție",
+     "dict": [
+      "tradiție (noun): tradition"
+     ]
+    },
+    {
+     "w": "veche",
+     "he": "עתיקה",
+     "en": "old",
+     "base": "vechi",
+     "dict": [
+      "vechi (adj) [feminine singular]: old",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "lunca veche (name) [canonical feminine]: a village in Lunca Banului, Vaslui County, Romania",
+      "șinca veche (name) [canonical feminine]: a village in Șinca, Brașov County, Romania",
+      "letca veche (name) [canonical feminine]: a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

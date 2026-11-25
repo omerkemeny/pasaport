@@ -1,0 +1,361 @@
+{
+  "id": "vo-13",
+  "titleRo": "În vacanță",
+  "title": {"he": "בחופשה", "en": "On holiday"},
+  "subtitle": {"he": "צ׳ק־אין במלון, הרים או ים, מזג האוויר בחופשה", "en": "Hotel check-in, mountains or sea, holiday weather"},
+  "icon": "🏖",
+  "stamp": "Băile Herculane",
+  "skills": [
+    {"id": "phrases.hotel", "area": "phrases", "title": {"he": "במלון", "en": "At the hotel"}},
+    {"id": "phrases.directions", "area": "phrases", "title": {"he": "לשאול ולהסביר דרך", "en": "Asking & giving directions"}},
+    {"id": "vocab.travel", "area": "vocab", "title": {"he": "חופשה וטיולים", "en": "Holidays & travel"}},
+    {"id": "vocab.weather", "area": "vocab", "title": {"he": "מזג אוויר וטבע", "en": "Weather & nature"}},
+    {"id": "verbs.past-chunks", "area": "verbs", "title": {"he": "זמן עבר כגושים קבועים", "en": "Past tense as fixed chunks"}},
+    {"id": "interview.romania-visits", "area": "interview", "title": {"he": "ביקורים ברומניה", "en": "Visits to Romania"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "בקבלה של המלון", "en": "At the hotel reception"},
+      "body": {
+        "he": "במלון פונים אליכם בנימוס (dumneavoastră). שלושה משפטים קבועים: Bine ați venit! = ברוכים הבאים. Poftiți actele! = הנה המסמכים (כשמגישים משהו). Ședere plăcută! = שהייה נעימה. הרבה מילים כאן דומות לאנגלית: rezervare, recepție, lift. ומה כלול במחיר: cu mic dejun inclus = עם ארוחת בוקר כלולה.",
+        "en": "At the hotel you are addressed politely (dumneavoastră). Three set phrases: Bine ați venit! = Welcome! Poftiți actele! = Here are the documents (said when handing something over). Ședere plăcută! = Have a pleasant stay. Many words here look like English: rezervare, recepție, lift. What the price includes: cu mic dejun inclus = with breakfast included."
+      },
+      "table": [
+        ["Română", "עברית", "English"],
+        ["o rezervare", "הזמנה", "a booking"],
+        ["cazare", "לינה", "accommodation"],
+        ["o cameră", "חדר", "a room"],
+        ["un etaj", "קומה", "a floor"],
+        ["un lift", "מעלית", "a lift"],
+        ["o cartelă de acces", "כרטיס מגנטי לחדר", "a key card"],
+        ["un act de identitate", "תעודה מזהה", "an ID document"],
+        ["un formular", "טופס", "a form"],
+        ["micul dejun", "ארוחת הבוקר", "breakfast"],
+        ["recepția", "דלפק הקבלה", "the reception"]
+      ],
+      "examples": [
+        {"ro": "Bună ziua! Am o rezervare pe numele Levi.", "tr": {"he": "שלום! יש לי הזמנה על השם לוי.", "en": "Hello! I have a booking under the name Levi."}},
+        {"ro": "Vă rog să completați acest formular.", "tr": {"he": "בבקשה מלאו את הטופס הזה.", "en": "Please fill in this form."}},
+        {"ro": "Poftiți actele!", "tr": {"he": "הנה המסמכים!", "en": "Here are the documents!"}}
+      ]
+    },
+    {
+      "title": {"he": "לילות, שעות ואיפה זה", "en": "Nights, times and where things are"},
+      "body": {
+        "he": "כמה לילות: o noapte, două nopți, trei nopți (noapte היא נקבה). מתי ואיפה: La ce oră este micul dejun? Unde este restaurantul? בתשובה תשמעו: pe culoar = לאורך המסדרון, în dreapta / în stânga = בצד ימין / בצד שמאל (אפשר גם la dreapta / la stânga), la etajul doi = בקומה השנייה. ולפנייה רק la: Mergeți la dreapta = לכו ימינה.",
+        "en": "How many nights: o noapte, două nopți, trei nopți (noapte is feminine). When and where: La ce oră este micul dejun? Unde este restaurantul? Answers: pe culoar = along the corridor, în dreapta / în stânga = on the right / left (la dreapta / la stânga also works), la etajul doi = on the second floor. For turning only la: Mergeți la dreapta = go right."
+      },
+      "table": [
+        ["Română", "עברית", "English"],
+        ["o noapte → două nopți", "לילה → שני לילות", "a night → two nights"],
+        ["pe culoar", "לאורך המסדרון", "along the corridor"],
+        ["în dreapta", "בצד ימין", "on the right"],
+        ["în stânga", "בצד שמאל", "on the left"],
+        ["la etajul doi", "בקומה השנייה", "on the second floor"]
+      ],
+      "examples": [
+        {"ro": "Avem o rezervare pentru trei nopți.", "tr": {"he": "יש לנו הזמנה לשלושה לילות.", "en": "We have a booking for three nights."}},
+        {"ro": "Micul dejun este de la ora șapte la ora zece.", "tr": {"he": "ארוחת הבוקר משבע עד עשר.", "en": "Breakfast is from seven to ten."}},
+        {"ro": "Mergeți pe culoar, restaurantul este în dreapta.", "tr": {"he": "לכו לאורך המסדרון, המסעדה בצד ימין.", "en": "Go down the corridor, the restaurant is on the right."}}
+      ]
+    },
+    {
+      "title": {"he": "לשלם, לעזוב, ועבר כביטוי מוכן", "en": "Paying, leaving, and the past as ready phrases"},
+      "body": {
+        "he": "a achita = לשלם חשבון, רשמי יותר מ-a plăti: Trebuie să achit acum? a elibera camera = לפנות את החדר ביום העזיבה. בחופשה מספרים הרבה בעבר. אין צורך ללמוד עכשיו את כל הזמן: שננו גושים. am + צורת עבר = אני (או אנחנו) עשינו; a = הוא או היא; au = הם.",
+        "en": "A achita = to pay a bill, more formal than a plăti: Trebuie să achit acum? A elibera camera = to vacate the room when you leave. Holiday stories use the past. Don't learn the whole tense yet, memorize chunks: am + past form = I (or we) did; a = he or she; au = they."
+      },
+      "table": [
+        ["Română", "עברית", "English"],
+        ["am rezervat", "הזמנתי", "I booked"],
+        ["am plătit", "שילמתי", "I paid"],
+        ["am fost", "הייתי", "I was / I have been"],
+        ["a rezervat", "הוא הזמין / היא הזמינה", "he / she booked"],
+        ["au plecat", "הם יצאו לדרך", "they left"],
+        ["au ajuns", "הם הגיעו", "they arrived"]
+      ],
+      "examples": [
+        {"ro": "— Trebuie să achit acum? — Nu, puteți achita la plecare.", "tr": {"he": "— צריך לשלם עכשיו? — לא, אפשר לשלם בעת העזיבה.", "en": "— Do I have to pay now? — No, you can pay when you leave."}},
+        {"ro": "Am plătit cazarea când am făcut rezervarea.", "tr": {"he": "שילמתי על הלינה כשהזמנתי.", "en": "I paid for the room when I booked."}}
+      ]
+    },
+    {
+      "title": {"he": "בהרים או בים?", "en": "Mountains or seaside?"},
+      "body": {
+        "he": "בחורף נוסעים la munte: pârtie = מסלול סקי, a schia = לעשות סקי, a se da cu sania = לגלוש במזחלת. בקיץ la mare: plajă = חוף, soare. מזג אוויר חדש: Este ceață = יש ערפל, ומעלות: grad → grade. מ-20 ומעלה מוסיפים de. ובראיון: Prefer să merg la munte, pentru că…",
+        "en": "In winter you go la munte: pârtie = ski slope, a schia = to ski, a se da cu sania = to go sledding. In summer la mare: plajă = beach, soare. New weather: Este ceață = it's foggy, and degrees: grad → grade. From 20 up add de. At the interview: Prefer să merg la munte, pentru că…"
+      },
+      "table": [
+        ["Română", "עברית", "English"],
+        ["un grad", "מעלה אחת", "one degree"],
+        ["minus două grade", "מינוס שתי מעלות", "minus two degrees"],
+        ["douăzeci de grade", "עשרים מעלות", "twenty degrees"]
+      ],
+      "examples": [
+        {"ro": "Iarna mergem la munte, la schi.", "tr": {"he": "בחורף אנחנו נוסעים להרים, לעשות סקי.", "en": "In winter we go to the mountains, skiing."}},
+        {"ro": "Sunt minus cinci grade și ninge.", "tr": {"he": "מינוס חמש מעלות ויורד שלג.", "en": "It's minus five degrees and snowing."}},
+        {"ro": "Prefer să merg la mare, pentru că îmi place soarele.", "tr": {"he": "אני מעדיף/ה לנסוע לים, כי אני אוהב/ת שמש.", "en": "I prefer going to the seaside, because I like the sun."}}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "vo-13-l1",
+      "title": {"he": "בקבלה של המלון", "en": "At the hotel reception"},
+      "exercises": [
+        {"id": "vo-13-l1-e01", "type": "match", "skill": "phrases.hotel",
+         "pairs": [
+           {"ro": "rezervare", "tr": {"he": "הזמנה (במלון)", "en": "booking"}},
+           {"ro": "cameră", "tr": {"he": "חדר", "en": "room"}},
+           {"ro": "etaj", "tr": {"he": "קומה", "en": "floor"}},
+           {"ro": "lift", "tr": {"he": "מעלית", "en": "lift"}},
+           {"ro": "recepție", "tr": {"he": "דלפק הקבלה", "en": "reception"}}
+         ]},
+        {"id": "vo-13-l1-e02", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "מה פירוש הביטוי?", "en": "What does this phrase mean?"},
+         "ro": "cartelă de acces",
+         "options": [{"he": "כרטיס מגנטי לחדר", "en": "a key card"}, {"he": "תעודה מזהה", "en": "an ID document"}, {"he": "טופס הרשמה", "en": "a registration form"}],
+         "answer": "a key card",
+         "explain": {"he": "cartelă = כרטיס (מפלסטיק), acces = כניסה: הכרטיס שפותח את דלת החדר. תעודה מזהה היא act de identitate.", "en": "Cartelă = a (plastic) card, acces = access: the card that opens your room door. An ID document is act de identitate."}},
+        {"id": "vo-13-l1-e03", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "מה פירוש הביטוי?", "en": "What does this phrase mean?"},
+         "ro": "act de identitate",
+         "options": [{"he": "תעודה מזהה", "en": "an ID document"}, {"he": "כרטיס מגנטי לחדר", "en": "a key card"}, {"he": "ארוחת בוקר", "en": "breakfast"}],
+         "answer": "an ID document",
+         "explain": {"he": "act = מסמך, identitate = זהות. ברבים acte, ומכאן Poftiți actele! = הנה המסמכים.", "en": "Act = document, identitate = identity. The plural is acte, hence Poftiți actele! = Here are the documents."}},
+        {"id": "vo-13-l1-e04", "type": "listen", "skill": "phrases.hotel",
+         "ro": "Bine ați venit!",
+         "options": [{"he": "ברוכים הבאים!", "en": "Welcome!"}, {"he": "שהייה נעימה!", "en": "Have a pleasant stay!"}, {"he": "נסיעה טובה!", "en": "Have a nice trip!"}],
+         "answer": "Welcome!",
+         "explain": {"he": "מילה במילה: ״טוב שבאתם״. ați = אתם או פנייה מנומסת; לחבר אומרים Bine ai venit!", "en": "Literally 'well you have come'. Ați = you (plural or polite); to a friend you say Bine ai venit!"}},
+        {"id": "vo-13-l1-e05", "type": "match", "skill": "phrases.hotel",
+         "pairs": [
+           {"ro": "formular", "tr": {"he": "טופס", "en": "form"}},
+           {"ro": "mic dejun", "tr": {"he": "ארוחת בוקר", "en": "breakfast"}},
+           {"ro": "inclus", "tr": {"he": "כלול", "en": "included"}},
+           {"ro": "cazare", "tr": {"he": "לינה", "en": "accommodation"}},
+           {"ro": "Poftiți!", "tr": {"he": "בבקשה, קחו!", "en": "Here you are!"}}
+         ]},
+        {"id": "vo-13-l1-e06", "type": "cloze", "skill": "phrases.hotel",
+         "ro": "Camera dumneavoastră este la ___ trei.",
+         "options": ["etajul", "liftul", "formularul"],
+         "answer": "etajul",
+         "tr": {"he": "החדר שלכם בקומה השלישית.", "en": "Your room is on the third floor."},
+         "explain": {"he": "etaj = קומה, ו-la etajul + מספר = בקומה מספר… המעלית (liftul) רק מביאה אתכם לשם.", "en": "Etaj = floor, and la etajul + number = on floor number… The lift (liftul) only takes you there."}},
+        {"id": "vo-13-l1-e07", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "מה מקבלים בקבלה כדי לפתוח את דלת החדר?", "en": "What do you get at reception to open your room door?"},
+         "options": ["o cartelă de acces", "un formular", "un act de identitate"],
+         "answer": "o cartelă de acces",
+         "explain": {"he": "את cartela de acces מקבלים. את act de identitate מראים, ואת formularul ממלאים.", "en": "You receive the cartelă de acces. You show your act de identitate and fill in the formular."}},
+        {"id": "vo-13-l1-e08", "type": "listen", "skill": "phrases.hotel",
+         "ro": "Ședere plăcută!",
+         "options": [{"he": "שהייה נעימה!", "en": "Have a pleasant stay!"}, {"he": "ברוכים הבאים!", "en": "Welcome!"}, {"he": "בתיאבון!", "en": "Enjoy your meal!"}],
+         "answer": "Have a pleasant stay!",
+         "explain": {"he": "ședere = שהייה, plăcută = נעימה, בדיוק כמו Călătorie plăcută! (נסיעה טובה). בתיאבון זה Poftă bună!", "en": "Ședere = stay, plăcută = pleasant, just like Călătorie plăcută! (Have a nice trip). Enjoy your meal is Poftă bună!"}},
+        {"id": "vo-13-l1-e09", "type": "cloze", "skill": "phrases.hotel",
+         "ro": "Avem o cameră cu mic dejun ___.",
+         "options": ["inclus", "etaj", "lift"],
+         "answer": "inclus",
+         "tr": {"he": "יש לנו חדר עם ארוחת בוקר כלולה.", "en": "We have a room with breakfast included."},
+         "explain": {"he": "inclus = כלול, כמו included באנגלית. mic dejun הוא ניטרלי ביחיד, ולכן inclus ולא inclusă.", "en": "Inclus = included. Mic dejun is neuter singular, so inclus, not inclusă."}},
+        {"id": "vo-13-l1-e10", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "פקידת הקבלה מבקשת תעודה מזהה. מה אומרים כשמגישים לה?", "en": "The receptionist asks for your ID. What do you say as you hand it over?"},
+         "options": ["Poftiți actele!", "Bine ați venit!", "Ședere plăcută!"],
+         "answer": "Poftiți actele!",
+         "explain": {"he": "Poftiți! = בבקשה, קחו (כשנותנים משהו). Bine ați venit ו-Ședere plăcută הם מה שפקידת הקבלה אומרת לכם.", "en": "Poftiți! = here you are (when handing something over). Bine ați venit and Ședere plăcută are what the receptionist says to you."}},
+        {"id": "vo-13-l1-e11", "type": "listen", "skill": "phrases.hotel",
+         "ro": "Am o rezervare pe numele Levi.",
+         "options": [
+           {"he": "יש לי הזמנה על השם לוי.", "en": "I have a booking under the name Levi."},
+           {"he": "אני רוצה להזמין חדר על השם לוי.", "en": "I'd like to book a room under the name Levi."},
+           {"he": "יש לי הזמנה לשני לילות.", "en": "I have a booking for two nights."}
+         ],
+         "answer": "I have a booking under the name Levi.",
+         "explain": {"he": "am o rezervare = יש לי הזמנה, pe numele = על השם. ״אני רוצה להזמין״ היה Vreau să rezerv.", "en": "Am o rezervare = I have a booking, pe numele = under the name. 'I'd like to book' would be Vreau să rezerv."}},
+        {"id": "vo-13-l1-e12", "type": "cloze", "skill": "phrases.hotel",
+         "ro": "Vă rog să completați acest ___.",
+         "options": ["formular", "lift", "etaj"],
+         "answer": "formular",
+         "tr": {"he": "בבקשה מלאו את הטופס הזה.", "en": "Please fill in this form."},
+         "explain": {"he": "a completa un formular = למלא טופס: שם, כתובת, מספר תעודה. את lift ואת etaj לא ממלאים.", "en": "A completa un formular = to fill in a form: name, address, ID number. You can't fill in a lift or a floor."}}
+      ]
+    },
+    {
+      "id": "vo-13-l2",
+      "title": {"he": "לילות, ארוחת בוקר ותשלום", "en": "Nights, breakfast and paying"},
+      "exercises": [
+        {"id": "vo-13-l2-e01", "type": "match", "skill": "phrases.hotel",
+         "pairs": [
+           {"ro": "culoar", "tr": {"he": "מסדרון", "en": "corridor"}},
+           {"ro": "în dreapta", "tr": {"he": "בצד ימין", "en": "on the right"}},
+           {"ro": "în stânga", "tr": {"he": "בצד שמאל", "en": "on the left"}},
+           {"ro": "a achita", "tr": {"he": "לשלם (חשבון)", "en": "to pay (a bill)"}},
+           {"ro": "a elibera camera", "tr": {"he": "לפנות את החדר", "en": "to vacate the room"}}
+         ]},
+        {"id": "vo-13-l2-e02", "type": "cloze", "skill": "phrases.hotel",
+         "ro": "Avem o rezervare pentru trei ___.",
+         "options": ["nopți", "noapte", "nopte"],
+         "answer": "nopți",
+         "tr": {"he": "יש לנו הזמנה לשלושה לילות.", "en": "We have a booking for three nights."},
+         "explain": {"he": "noapte (לילה) היא נקבה: o noapte, două nopți. אחרי 2 עד 19 בא הרבים בלי de.", "en": "Noapte (night) is feminine: o noapte, două nopți. After 2 to 19 the plural comes without de."}},
+        {"id": "vo-13-l2-e03", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "פקידת הקבלה אומרת: ״Bună ziua! Bine ați venit!״ מה עונים?", "en": "The receptionist says: 'Bună ziua! Bine ați venit!' What do you answer?"},
+         "options": ["Bună ziua! Am o rezervare pe numele Levi.", "Ședere plăcută!", "Poftă bună!"],
+         "answer": "Bună ziua! Am o rezervare pe numele Levi.",
+         "explain": {"he": "אחרי הברכה אומרים על איזה שם ההזמנה. Ședere plăcută אומרת פקידת הקבלה בסוף, לא האורח.", "en": "After the greeting, say whose name the booking is under. Ședere plăcută is what the receptionist says at the end, not the guest."}},
+        {"id": "vo-13-l2-e04", "type": "listen", "skill": "phrases.hotel",
+         "ro": "Micul dejun este de la ora șapte la ora zece.",
+         "options": [
+           {"he": "ארוחת הבוקר משבע עד עשר.", "en": "Breakfast is from seven to ten."},
+           {"he": "ארוחת הבוקר משבע עד אחת־עשרה.", "en": "Breakfast is from seven to eleven."},
+           {"he": "ארוחת הבוקר בשבע ועשרה.", "en": "Breakfast is at ten past seven."}
+         ],
+         "answer": "Breakfast is from seven to ten.",
+         "explain": {"he": "de la … la … = מ… עד… . zece = 10, ואחת־עשרה היא unsprezece.", "en": "De la … la … = from … to … . Zece = 10, while eleven is unsprezece."}},
+        {"id": "vo-13-l2-e05", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "איך שואלים: ״באיזו שעה ארוחת הבוקר?״", "en": "How do you ask: 'What time is breakfast?'"},
+         "options": ["La ce oră este micul dejun?", "Unde este micul dejun?", "Cât costă micul dejun?"],
+         "answer": "La ce oră este micul dejun?",
+         "explain": {"he": "La ce oră? = באיזו שעה? unde שואל איפה, ו-cât costă שואל כמה זה עולה.", "en": "La ce oră? = at what time? Unde asks where, and cât costă asks how much."}},
+        {"id": "vo-13-l2-e06", "type": "listen", "skill": "phrases.directions",
+         "ro": "Mergeți pe culoar, restaurantul este în dreapta.",
+         "options": [
+           {"he": "לכו לאורך המסדרון, המסעדה בצד ימין.", "en": "Go down the corridor, the restaurant is on the right."},
+           {"he": "לכו לאורך המסדרון, המסעדה בצד שמאל.", "en": "Go down the corridor, the restaurant is on the left."},
+           {"he": "עלו במעלית, המסעדה בקומה השנייה.", "en": "Take the lift, the restaurant is on the second floor."}
+         ],
+         "answer": "Go down the corridor, the restaurant is on the right.",
+         "explain": {"he": "pe culoar = לאורך המסדרון. în dreapta = בצד ימין, în stânga = בצד שמאל.", "en": "Pe culoar = along the corridor. În dreapta = on the right, în stânga = on the left."}},
+        {"id": "vo-13-l2-e07", "type": "cloze", "skill": "phrases.directions",
+         "ro": "Restaurantul nu este în dreapta, este în ___.",
+         "options": ["stânga", "culoar", "lift"],
+         "answer": "stânga",
+         "tr": {"he": "המסעדה לא בצד ימין, היא בצד שמאל.", "en": "The restaurant isn't on the right, it's on the left."},
+         "explain": {"he": "dreapta ↔ stânga, כמו ימין ↔ שמאל. culoar ו-lift הם מקומות, לא כיוון.", "en": "Dreapta ↔ stânga, like right ↔ left. Culoar and lift are places, not a side."}},
+        {"id": "vo-13-l2-e08", "type": "choice", "skill": "phrases.hotel",
+         "prompt": {"he": "מה פירוש הדיאלוג?", "en": "What does this dialogue mean?"},
+         "ro": "— Trebuie să achit acum? — Nu, puteți achita la plecare.",
+         "options": [
+           {"he": "— צריך לשלם עכשיו? — לא, אפשר לשלם בעת העזיבה.", "en": "— Do I have to pay now? — No, you can pay when you leave."},
+           {"he": "— צריך לפנות את החדר עכשיו? — לא, אפשר לפנות בצהריים.", "en": "— Do I have to vacate the room now? — No, you can vacate it at noon."},
+           {"he": "— צריך לשלם עכשיו? — כן, בבקשה, בקבלה.", "en": "— Do I have to pay now? — Yes, please, at reception."}
+         ],
+         "answer": "— Do I have to pay now? — No, you can pay when you leave.",
+         "explain": {"he": "a achita = לשלם חשבון, רשמי יותר מ-a plăti. la plecare = בעת העזיבה (מ-a pleca, לצאת לדרך).", "en": "A achita = to pay a bill, more formal than a plăti. La plecare = on departure (from a pleca, to leave)."}},
+        {"id": "vo-13-l2-e09", "type": "cloze", "skill": "phrases.hotel",
+         "ro": "Vă rog să eliberați ___ până la ora douăsprezece.",
+         "options": ["camera", "liftul", "culoarul"],
+         "answer": "camera",
+         "tr": {"he": "בבקשה פנו את החדר עד השעה שתים־עשרה.", "en": "Please vacate the room by twelve o'clock."},
+         "explain": {"he": "a elibera = לשחרר, לפנות. a elibera camera = לפנות את החדר ביום העזיבה (צ׳ק־אאוט).", "en": "A elibera = to free, to vacate. A elibera camera = to check out of your room on the day you leave."}},
+        {"id": "vo-13-l2-e10", "type": "build", "skill": "phrases.hotel",
+         "tr": {"he": "יש לי הזמנה לשני לילות.", "en": "I have a booking for two nights."},
+         "answer": "Am o rezervare pentru două nopți.",
+         "distractors": ["doi", "noapte", "la"],
+         "explain": {"he": "noapte היא נקבה, ולכן două (לא doi) והרבים nopți. ״ל…״ במובן ״בשביל״ = pentru.", "en": "Noapte is feminine, so două (not doi) and the plural nopți. 'For' = pentru."}},
+        {"id": "vo-13-l2-e11", "type": "build", "skill": "phrases.hotel",
+         "tr": {"he": "אפשר לשלם בעת העזיבה?", "en": "Can I pay when I leave?"},
+         "answer": "Pot să plătesc la plecare?",
+         "distractors": ["plătește", "poate", "cu"],
+         "explain": {"he": "pot să + הפועל באותו גוף: pot să plătesc (אני). plătește ו-poate שייכים ל-el/ea.", "en": "Pot să + the verb in the same person: pot să plătesc (I). Plătește and poate belong to el/ea."}},
+        {"id": "vo-13-l2-e12", "type": "type", "skill": "phrases.hotel",
+         "prompt": {"he": "השלימו את המילה החסרה", "en": "Fill in the missing word"},
+         "ro": "Restaurantul este la ___ doi.",
+         "tr": {"he": "המסעדה בקומה השנייה.", "en": "The restaurant is on the second floor."},
+         "answer": "etajul",
+         "explain": {"he": "etaj + יידוע ‎-ul = etajul. אומרים la etajul doi, ואפשר גם la etajul al doilea.", "en": "Etaj + the article -ul = etajul. You say la etajul doi, or la etajul al doilea."}}
+      ]
+    },
+    {
+      "id": "vo-13-l3",
+      "title": {"he": "בהרים או בים?", "en": "Mountains or seaside?"},
+      "exercises": [
+        {"id": "vo-13-l3-e01", "type": "match", "skill": "vocab.travel",
+         "pairs": [
+           {"ro": "munte", "tr": {"he": "הר", "en": "mountain"}},
+           {"ro": "mare", "tr": {"he": "ים", "en": "sea"}},
+           {"ro": "pârtie", "tr": {"he": "מסלול סקי", "en": "ski slope"}},
+           {"ro": "sanie", "tr": {"he": "מזחלת", "en": "sled"}},
+           {"ro": "plajă", "tr": {"he": "חוף ים", "en": "beach"}}
+         ]},
+        {"id": "vo-13-l3-e02", "type": "choice", "skill": "vocab.weather",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Este ceață.",
+         "options": [{"he": "יש ערפל.", "en": "It's foggy."}, {"he": "מעונן.", "en": "It's cloudy."}, {"he": "נושבת רוח.", "en": "It's windy."}],
+         "answer": "It's foggy.",
+         "explain": {"he": "ceață = ערפל. מעונן הוא Este înnorat, ורוח היא Bate vântul.", "en": "Ceață = fog. Cloudy is Este înnorat, and windy is Bate vântul."}},
+        {"id": "vo-13-l3-e03", "type": "listen", "skill": "vocab.weather",
+         "ro": "Sunt minus două grade și bate vântul.",
+         "options": [
+           {"he": "מינוס שתי מעלות ונושבת רוח.", "en": "It's minus two degrees and windy."},
+           {"he": "שתים־עשרה מעלות ונושבת רוח.", "en": "It's twelve degrees and windy."},
+           {"he": "מינוס שתי מעלות ויורד שלג.", "en": "It's minus two degrees and snowing."}
+         ],
+         "answer": "It's minus two degrees and windy.",
+         "explain": {"he": "grad → grade (מעלות), ולכן sunt ברבים. שתים־עשרה היא douăsprezece, ושלג הוא ninge.", "en": "Grad → grade (degrees), so the plural sunt. Twelve is douăsprezece, and snowing is ninge."}},
+        {"id": "vo-13-l3-e04", "type": "cloze", "skill": "vocab.travel",
+         "ro": "Iarna schiem. Hotelul este aproape de ___.",
+         "options": ["pârtie", "plajă", "culoar"],
+         "answer": "pârtie",
+         "tr": {"he": "בחורף אנחנו עושים סקי. המלון קרוב למסלול הסקי.", "en": "In winter we ski. The hotel is close to the ski slope."},
+         "explain": {"he": "schiem = אנחנו עושים סקי (a schia), ועושים אותו על pârtie. plajă שייכת לים, בקיץ.", "en": "Schiem = we ski (a schia), and you ski on a pârtie. Plajă belongs to the sea, in summer."}},
+        {"id": "vo-13-l3-e05", "type": "choice", "skill": "vocab.travel",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Copiii se dau cu sania.",
+         "options": [{"he": "הילדים גולשים במזחלת.", "en": "The children are sledding."}, {"he": "הילדים עושים סקי.", "en": "The children are skiing."}, {"he": "הילדים משחקים בים.", "en": "The children are playing in the sea."}],
+         "answer": "The children are sledding.",
+         "explain": {"he": "a se da cu sania = לגלוש במזחלת (sanie = מזחלת). ״עושים סקי״ היה Copiii schiază.", "en": "A se da cu sania = to go sledding (sanie = sled). 'Skiing' would be Copiii schiază."}},
+        {"id": "vo-13-l3-e06", "type": "cloze", "skill": "vocab.weather",
+         "ro": "Mergeți mai încet, este ___!",
+         "options": ["ceață", "cald", "soare"],
+         "answer": "ceață",
+         "tr": {"he": "סעו לאט יותר, יש ערפל!", "en": "Drive more slowly, it's foggy!"},
+         "explain": {"he": "בערפל (ceață) לא רואים טוב, ולכן נוסעים לאט. cald = חם, soare = שמש.", "en": "In fog (ceață) you can't see well, so you slow down. Cald = warm, soare = sun."}},
+        {"id": "vo-13-l3-e07", "type": "choice", "skill": "verbs.past-chunks",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Am rezervat o cameră cu vedere la munte.",
+         "options": [
+           {"he": "הזמנתי חדר עם נוף להרים.", "en": "I booked a room with a mountain view."},
+           {"he": "אני רוצה להזמין חדר עם נוף להרים.", "en": "I want to book a room with a mountain view."},
+           {"he": "הזמנתי חדר עם נוף לים.", "en": "I booked a room with a sea view."}
+         ],
+         "answer": "I booked a room with a mountain view.",
+         "explain": {"he": "am + rezervat = הזמנתי (עבר). ״אני רוצה להזמין״ = Vreau să rezerv. vedere la munte = נוף להרים.", "en": "Am + rezervat = I booked (past). 'I want to book' = Vreau să rezerv. Vedere la munte = a mountain view."}},
+        {"id": "vo-13-l3-e08", "type": "listen", "skill": "verbs.past-chunks",
+         "ro": "Au plecat vineri și au ajuns seara.",
+         "options": [
+           {"he": "הם יצאו ביום שישי והגיעו בערב.", "en": "They left on Friday and arrived in the evening."},
+           {"he": "יצאנו ביום שישי והגענו בערב.", "en": "We left on Friday and arrived in the evening."},
+           {"he": "הם יוצאים ביום שישי ומגיעים בערב.", "en": "They leave on Friday and arrive in the evening."}
+         ],
+         "answer": "They left on Friday and arrived in the evening.",
+         "explain": {"he": "au = הם (ei au), ואילו am = אני או אנחנו. plecat = יצאו לדרך, ajuns = הגיעו (a ajunge).", "en": "Au = they (ei au), while am = I or we. Plecat = left, ajuns = arrived (a ajunge)."}},
+        {"id": "vo-13-l3-e09", "type": "choice", "skill": "interview.romania-visits",
+         "prompt": {"he": "השאלה: ״Unde preferați să mergeți în vacanță: la munte sau la mare?״ איזו תשובה מתאימה?", "en": "The question: 'Unde preferați să mergeți în vacanță: la munte sau la mare?' Which answer fits?"},
+         "options": ["Prefer să merg la mare, pentru că îmi place soarele.", "Am fost la Brașov de două ori.", "Am o rezervare pentru două nopți."],
+         "answer": "Prefer să merg la mare, pentru că îmi place soarele.",
+         "explain": {"he": "a prefera = להעדיף, prefer = אני מעדיף/ה. שאלו מה אתם מעדיפים, אז עונים Prefer să merg la… + pentru că (כי) + סיבה.", "en": "A prefera = to prefer, prefer = I prefer. You were asked what you prefer, so answer Prefer să merg la… + pentru că (because) + a reason."}},
+        {"id": "vo-13-l3-e10", "type": "build", "skill": "vocab.travel",
+         "tr": {"he": "בחורף אני מעדיף/ה לנסוע להרים.", "en": "In winter I prefer to go to the mountains."},
+         "answer": "Iarna prefer să merg la munte.",
+         "accept": ["Prefer să merg la munte iarna."],
+         "distractors": ["merge", "preferă", "pe"],
+         "explain": {"he": "prefer să + פועל באותו גוף, כמו vreau să: prefer să merg. iarna (בחורף) בא בלי מילת יחס.", "en": "Prefer să + verb in the same person, like vreau să: prefer să merg. Iarna (in winter) needs no preposition."}},
+        {"id": "vo-13-l3-e11", "type": "type", "skill": "vocab.weather",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "יש ערפל.", "en": "It's foggy."},
+         "answer": "Este ceață.",
+         "accept": ["E ceață."],
+         "explain": {"he": "על מזג האוויר אומרים Este + שם: Este ceață, Este soare. בעברית ״יש ערפל״, ברומנית ״הוא ערפל״.", "en": "For weather, Este + noun: Este ceață, Este soare. Hebrew says 'there is fog', Romanian 'it is fog'."}},
+        {"id": "vo-13-l3-e12", "type": "speak", "skill": "interview.romania-visits",
+         "ro": "Unde ați fost în România? Unde vreți să mergeți?",
+         "tr": {"he": "איפה הייתם ברומניה? לאן אתם רוצים לנסוע? (פנייה מנומסת)", "en": "Where have you been in Romania? Where do you want to go? (formal)"},
+         "model": "Am fost la Brașov și la Sinaia. Vreau să merg la Băile Herculane.",
+         "modelTr": {"he": "הייתי בבראשוב ובסינאיה. אני רוצה לנסוע לבאילה הרקולאנה.", "en": "I have been to Brașov and Sinaia. I want to go to Băile Herculane."},
+         "keywords": [["am", "vreau", "vrem", "prefer", "aș"], ["fost", "merg*", "mers", "vizit*"]],
+         "hint": {"he": "התחילו ב-Am fost la… או Vreau să merg la…", "en": "Start with: Am fost la… or Vreau să merg la…"},
+         "explain": {"he": "ați fost = הייתם (בנימוס); עונים בגוף ראשון: Am fost la… . עוד לא הייתם? Încă nu am fost, dar vreau să merg la…", "en": "Ați fost = have you been (formal); answer in the first person: Am fost la… . Not yet? Încă nu am fost, dar vreau să merg la…"}}
+      ]
+    }
+  ]
+}

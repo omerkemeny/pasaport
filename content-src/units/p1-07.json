@@ -1,0 +1,1159 @@
+{
+ "id": "p1-07",
+ "titleRo": "Culori și forme",
+ "title": {
+  "he": "צבעים וצורות",
+  "en": "Colours & shapes"
+ },
+ "subtitle": {
+  "he": "אדום, כחול, עיגול, כוכב – ו-a vedea",
+  "en": "Red, blue, circle, star – and a vedea"
+ },
+ "icon": "🎨",
+ "stamp": "Sibiu",
+ "skills": [
+  {
+   "id": "vocab.colors-shapes",
+   "area": "vocab",
+   "title": {
+    "he": "צבעים וצורות",
+    "en": "Colours & shapes"
+   }
+  },
+  {
+   "id": "adjectives.agreement",
+   "area": "adjectives",
+   "title": {
+    "he": "התאמת שם התואר",
+    "en": "Adjective agreement"
+   }
+  },
+  {
+   "id": "nouns.plural",
+   "area": "nouns",
+   "title": {
+    "he": "רבים",
+    "en": "Plurals"
+   }
+  },
+  {
+   "id": "verbs.imi-place",
+   "area": "verbs",
+   "title": "îmi place / îmi plac"
+  },
+  {
+   "id": "verbs.group2",
+   "area": "verbs",
+   "title": {
+    "he": "פעלים בקבוצה 2 (‎-ea)",
+    "en": "Group 2 verbs (-ea)"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "הצבע מתאים לשם העצם",
+    "en": "The colour agrees with the noun"
+   },
+   "body": {
+    "he": "ברומנית הצבע בא אחרי שם העצם ומשתנה לפי המין והמספר שלו, כמו בעברית. צורת הנקבה מוסיפה לרוב ‎-ă או ‎-e. שם עצם ניטרלי (un pătrat) מתנהג כמו זכר ביחיד וכמו נקבה ברבים. maro ו-mov לא משתנים אף פעם.",
+    "en": "In Romanian the colour comes after the noun and changes with its gender and number, as in Hebrew. The feminine usually adds -ă or -e. A neuter noun (un pătrat) acts masculine in the singular and feminine in the plural. maro and mov never change."
+   },
+   "examples": [
+    {
+     "ro": "un cerc roșu",
+     "tr": {
+      "he": "עיגול אדום",
+      "en": "a red circle"
+     }
+    },
+    {
+     "ro": "o stea roșie",
+     "tr": {
+      "he": "כוכב אדום",
+      "en": "a red star"
+     }
+    },
+    {
+     "ro": "două pătrate albe",
+     "tr": {
+      "he": "שני ריבועים לבנים",
+      "en": "two white squares"
+     }
+    },
+    {
+     "ro": "două stele maro",
+     "tr": {
+      "he": "שני כוכבים חומים",
+      "en": "two brown stars"
+     }
+    }
+   ],
+   "table": [
+    [
+     "m. / n.",
+     "f.",
+     "pl. (f. / n.)"
+    ],
+    [
+     "roșu",
+     "roșie",
+     "roșii"
+    ],
+    [
+     "galben",
+     "galbenă",
+     "galbene"
+    ],
+    [
+     "albastru",
+     "albastră",
+     "albastre"
+    ],
+    [
+     "negru",
+     "neagră",
+     "negre"
+    ],
+    [
+     "verde",
+     "verde",
+     "verzi"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "צורות ומשפט פשוט",
+    "en": "Shapes and a simple sentence"
+   },
+   "body": {
+    "he": "סדר המשפט: נושא + פועל + תיאור. Steaua este galbenă = הכוכב צהוב. שימו לב: stea היא מילה נקבית ברומנית, אף שבעברית כוכב הוא זכר – לכן galbenă. שואלים על צבע כך: Ce culoare are…?",
+    "en": "Word order: subject + verb + description. Steaua este galbenă = the star is yellow. Note: stea is feminine in Romanian, so galbenă. To ask about a colour: Ce culoare are…? (What colour is…?)"
+   },
+   "examples": [
+    {
+     "ro": "Pătratul este verde.",
+     "tr": {
+      "he": "הריבוע ירוק.",
+      "en": "The square is green."
+     }
+    },
+    {
+     "ro": "Cercurile sunt mari.",
+     "tr": {
+      "he": "העיגולים גדולים.",
+      "en": "The circles are big."
+     }
+    },
+    {
+     "ro": "Ce culoare are mingea?",
+     "tr": {
+      "he": "באיזה צבע הכדור?",
+      "en": "What colour is the ball?"
+     }
+    }
+   ],
+   "table": [
+    [
+     "",
+     "singular",
+     "plural"
+    ],
+    [
+     "n.",
+     "un pătrat",
+     "două pătrate"
+    ],
+    [
+     "n.",
+     "un cerc",
+     "două cercuri"
+    ],
+    [
+     "n.",
+     "un triunghi",
+     "două triunghiuri"
+    ],
+    [
+     "f.",
+     "o stea",
+     "două stele"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "אני אוהב: Îmi place / Îmi plac",
+    "en": "I like: Îmi place / Îmi plac"
+   },
+   "body": {
+    "he": "Îmi place = ״מוצא חן בעיניי״. הפועל מתאים לדבר שאוהבים, לא לאדם: דבר אחד → place, כמה דברים → plac. אחרי Îmi place שם הצבע נשאר בזכר יחיד, גם כשהדוברת אישה. שאלה: Ce culoare îți place?",
+    "en": "Îmi place = 'it pleases me'. The verb agrees with the thing you like, not with the person: one thing → place, several → plac. After Îmi place the colour stays masculine singular, even for a woman speaking. Question: Ce culoare îți place?"
+   },
+   "examples": [
+    {
+     "ro": "Îmi place roșu.",
+     "tr": {
+      "he": "אני אוהב/ת אדום.",
+      "en": "I like red."
+     }
+    },
+    {
+     "ro": "Îmi plac stelele mov.",
+     "tr": {
+      "he": "אני אוהב/ת את הכוכבים הסגולים.",
+      "en": "I like the purple stars."
+     }
+    },
+    {
+     "ro": "Culoarea mea preferată este albastru.",
+     "tr": {
+      "he": "הצבע האהוב עליי הוא כחול.",
+      "en": "My favourite colour is blue."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "a vedea – לראות (קבוצה 2)",
+    "en": "a vedea – to see (group 2)"
+   },
+   "body": {
+    "he": "פעלים שמסתיימים ב-‎-ea: מורידים את ‎-ea ומוסיפים סיומות. ב-vedea יש שני שינויים: ă הופך ל-e, ו-d הופך ל-z לפני i (văd → vezi). eu ו-ei נשמעים אותו דבר: văd.",
+    "en": "Verbs ending in -ea: drop -ea and add endings. vedea has two changes: ă becomes e, and d becomes z before i (văd → vezi). eu and ei share one form: văd."
+   },
+   "table": [
+    [
+     "",
+     "a vedea",
+     "traducere"
+    ],
+    [
+     "eu",
+     "văd",
+     "אני רואה / I see"
+    ],
+    [
+     "tu",
+     "vezi",
+     "אתה רואה / you see"
+    ],
+    [
+     "el / ea",
+     "vede",
+     "הוא רואה / he sees"
+    ],
+    [
+     "noi",
+     "vedem",
+     "אנחנו רואים / we see"
+    ],
+    [
+     "voi",
+     "vedeți",
+     "אתם רואים / you see"
+    ],
+    [
+     "ei / ele",
+     "văd",
+     "הם רואים / they see"
+    ]
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-07-l1",
+   "title": {
+    "he": "צבעים וצורות",
+    "en": "Colours and shapes"
+   },
+   "exercises": [
+    {
+     "id": "p1-07-l1-e01",
+     "type": "match",
+     "skill": "vocab.colors-shapes",
+     "pairs": [
+      {
+       "ro": "roșu",
+       "tr": {
+        "he": "אדום",
+        "en": "red"
+       }
+      },
+      {
+       "ro": "galben",
+       "tr": {
+        "he": "צהוב",
+        "en": "yellow"
+       }
+      },
+      {
+       "ro": "albastru",
+       "tr": {
+        "he": "כחול",
+        "en": "blue"
+       }
+      },
+      {
+       "ro": "verde",
+       "tr": {
+        "he": "ירוק",
+        "en": "green"
+       }
+      },
+      {
+       "ro": "negru",
+       "tr": {
+        "he": "שחור",
+        "en": "black"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-07-l1-e02",
+     "type": "choice",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "alb",
+     "options": [
+      {
+       "he": "לבן",
+       "en": "white"
+      },
+      {
+       "he": "שחור",
+       "en": "black"
+      },
+      {
+       "he": "כתום",
+       "en": "orange"
+      }
+     ],
+     "answer": "white",
+     "explain": {
+      "he": "alb = לבן (כמו ״אלבינו״), וההפך שלו negru = שחור. כתום הוא portocaliu.",
+      "en": "alb = white (think 'albino'); its opposite is negru = black. Orange is portocaliu."
+     }
+    },
+    {
+     "id": "p1-07-l1-e03",
+     "type": "listen",
+     "skill": "vocab.colors-shapes",
+     "ro": "portocaliu",
+     "options": [
+      {
+       "he": "כתום",
+       "en": "orange"
+      },
+      {
+       "he": "חום",
+       "en": "brown"
+      },
+      {
+       "he": "סגול",
+       "en": "purple"
+      }
+     ],
+     "answer": "orange",
+     "explain": {
+      "he": "portocaliu בא מ-portocală (תפוז) – הצבע של התפוז, כתום.",
+      "en": "portocaliu comes from portocală (an orange) – the colour orange."
+     }
+    },
+    {
+     "id": "p1-07-l1-e04",
+     "type": "choice",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "maro",
+     "options": [
+      {
+       "he": "חום",
+       "en": "brown"
+      },
+      {
+       "he": "סגול",
+       "en": "purple"
+      },
+      {
+       "he": "אדום",
+       "en": "red"
+      }
+     ],
+     "answer": "brown",
+     "explain": {
+      "he": "maro = חום (כמו המילה marron בצרפתית). הוא לא משתנה: un cal maro, doi cai maro.",
+      "en": "maro = brown (like French marron). It never changes: un cal maro, doi cai maro."
+     }
+    },
+    {
+     "id": "p1-07-l1-e05",
+     "type": "match",
+     "skill": "vocab.colors-shapes",
+     "pairs": [
+      {
+       "ro": "un cerc",
+       "tr": {
+        "he": "עיגול",
+        "en": "a circle"
+       }
+      },
+      {
+       "ro": "un pătrat",
+       "tr": {
+        "he": "ריבוע",
+        "en": "a square"
+       }
+      },
+      {
+       "ro": "un triunghi",
+       "tr": {
+        "he": "משולש",
+        "en": "a triangle"
+       }
+      },
+      {
+       "ro": "o stea",
+       "tr": {
+        "he": "כוכב",
+        "en": "a star"
+       }
+      },
+      {
+       "ro": "un dreptunghi",
+       "tr": {
+        "he": "מלבן",
+        "en": "a rectangle"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-07-l1-e06",
+     "type": "choice",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "איך אומרים ״סגול״?",
+      "en": "How do you say 'purple'?"
+     },
+     "options": [
+      "mov",
+      "maro",
+      "roșu"
+     ],
+     "answer": "mov",
+     "explain": {
+      "he": "mov = סגול, maro = חום. שניהם לא משתנים במין ובמספר: o stea mov, stele mov.",
+      "en": "mov = purple, maro = brown. Both never change for gender or number: o stea mov, stele mov."
+     }
+    },
+    {
+     "id": "p1-07-l1-e07",
+     "type": "listen",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "un triunghi verde",
+     "options": [
+      "un triunghi verde",
+      "un triunghi negru",
+      "un pătrat verde"
+     ],
+     "answer": "un triunghi verde",
+     "explain": {
+      "he": "triunghi = משולש (tri = שלוש), verde = ירוק. הצבע בא אחרי הצורה.",
+      "en": "triunghi = triangle (tri = three), verde = green. The colour comes after the shape."
+     }
+    },
+    {
+     "id": "p1-07-l1-e08",
+     "type": "cloze",
+     "skill": "adjectives.agreement",
+     "ro": "Mingea este ___.",
+     "options": [
+      "albastră",
+      "albastru",
+      "albastre"
+     ],
+     "answer": "albastră",
+     "tr": {
+      "he": "הכדור כחול.",
+      "en": "The ball is blue."
+     },
+     "explain": {
+      "he": "minge (כדור) היא נקבה ברומנית – o minge – לכן צורת הנקבה albastră. albastru מתאים לזכר.",
+      "en": "minge (ball) is feminine – o minge – so we need the feminine albastră. albastru is masculine."
+     }
+    },
+    {
+     "id": "p1-07-l1-e09",
+     "type": "choice",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does the sentence mean?"
+     },
+     "ro": "Steaua este galbenă.",
+     "options": [
+      {
+       "he": "הכוכב צהוב.",
+       "en": "The star is yellow."
+      },
+      {
+       "he": "העיגול צהוב.",
+       "en": "The circle is yellow."
+      },
+      {
+       "he": "הכוכב ירוק.",
+       "en": "The star is green."
+      }
+     ],
+     "answer": "The star is yellow.",
+     "explain": {
+      "he": "steaua = הכוכב (o stea), galbenă = צהובה. העיגול היה cercul.",
+      "en": "steaua = the star (o stea), galbenă = yellow. 'The circle' would be cercul."
+     }
+    },
+    {
+     "id": "p1-07-l1-e10",
+     "type": "build",
+     "skill": "adjectives.agreement",
+     "tr": {
+      "he": "יש לי עיגול אדום.",
+      "en": "I have a red circle."
+     },
+     "answer": "Eu am un cerc roșu.",
+     "accept": [
+      "Am un cerc roșu."
+     ],
+     "distractors": [
+      "roșie",
+      "o",
+      "are"
+     ],
+     "explain": {
+      "he": "cerc הוא ניטרלי, וביחיד הוא מתנהג כמו זכר: un cerc roșu. roșie היא צורת הנקבה (o stea roșie).",
+      "en": "cerc is neuter and acts masculine in the singular: un cerc roșu. roșie is feminine (o stea roșie)."
+     }
+    },
+    {
+     "id": "p1-07-l1-e11",
+     "type": "type",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "ירוק",
+      "en": "green"
+     },
+     "answer": "verde",
+     "explain": {
+      "he": "verde = ירוק, ונשאר verde גם בנקבה: un cerc verde, o stea verde.",
+      "en": "verde = green, and stays verde in the feminine too: un cerc verde, o stea verde."
+     }
+    },
+    {
+     "id": "p1-07-l1-e12",
+     "type": "listen",
+     "skill": "vocab.colors-shapes",
+     "ro": "Pătratul este negru.",
+     "answer": "Pătratul este negru.",
+     "tr": {
+      "he": "הריבוע שחור.",
+      "en": "The square is black."
+     },
+     "explain": {
+      "he": "pătratul = הריבוע (ה- בסוף המילה: ‎-ul). negru = שחור; בנקבה: neagră.",
+      "en": "pătratul = the square ('the' at the end: -ul). negru = black; feminine: neagră."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-07-l2",
+   "title": {
+    "he": "זכר, נקבה ורבים",
+    "en": "Masculine, feminine, plural"
+   },
+   "exercises": [
+    {
+     "id": "p1-07-l2-e01",
+     "type": "match",
+     "skill": "nouns.plural",
+     "pairs": [
+      {
+       "ro": "două pătrate",
+       "tr": {
+        "he": "שני ריבועים",
+        "en": "two squares"
+       }
+      },
+      {
+       "ro": "două cercuri",
+       "tr": {
+        "he": "שני עיגולים",
+        "en": "two circles"
+       }
+      },
+      {
+       "ro": "două stele",
+       "tr": {
+        "he": "שני כוכבים",
+        "en": "two stars"
+       }
+      },
+      {
+       "ro": "două triunghiuri",
+       "tr": {
+        "he": "שני משולשים",
+        "en": "two triangles"
+       }
+      },
+      {
+       "ro": "două dreptunghiuri",
+       "tr": {
+        "he": "שני מלבנים",
+        "en": "two rectangles"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-07-l2-e02",
+     "type": "choice",
+     "skill": "adjectives.agreement",
+     "prompt": {
+      "he": "איך אומרים ״כוכב צהוב״?",
+      "en": "How do you say 'a yellow star'?"
+     },
+     "options": [
+      "o stea galbenă",
+      "o stea galben",
+      "un stea galben"
+     ],
+     "answer": "o stea galbenă",
+     "explain": {
+      "he": "stea היא נקבה (o stea), ולכן גם הצבע בנקבה: galbenă. בעברית כוכב זכר – אל תתבלבלו.",
+      "en": "stea is feminine (o stea), so the colour is feminine too: galbenă. In Hebrew 'star' is masculine – don't let that mislead you."
+     }
+    },
+    {
+     "id": "p1-07-l2-e03",
+     "type": "cloze",
+     "skill": "adjectives.agreement",
+     "ro": "Am două pătrate ___.",
+     "options": [
+      "albe",
+      "albi",
+      "alb"
+     ],
+     "answer": "albe",
+     "tr": {
+      "he": "יש לי שני ריבועים לבנים.",
+      "en": "I have two white squares."
+     },
+     "explain": {
+      "he": "pătrat הוא ניטרלי: ברבים הוא מתנהג כמו נקבה, ולכן albe (ולא albi של הזכר). לכן גם două ולא doi.",
+      "en": "pătrat is neuter: in the plural it acts feminine, so albe (not masculine albi). That's also why it's două, not doi."
+     }
+    },
+    {
+     "id": "p1-07-l2-e04",
+     "type": "cloze",
+     "skill": "adjectives.agreement",
+     "ro": "Pătratele sunt ___.",
+     "options": [
+      "mari",
+      "mare",
+      "mic"
+     ],
+     "answer": "mari",
+     "tr": {
+      "he": "הריבועים גדולים.",
+      "en": "The squares are big."
+     },
+     "explain": {
+      "he": "pătratele ברבים, אז גם התואר ברבים: mare → mari. mare ו-mic הם צורות יחיד.",
+      "en": "pătratele is plural, so the adjective is plural too: mare → mari. mare and mic are singular."
+     }
+    },
+    {
+     "id": "p1-07-l2-e05",
+     "type": "listen",
+     "skill": "nouns.plural",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "două stele roșii",
+     "options": [
+      "două stele roșii",
+      "o stea roșie",
+      "două stele negre"
+     ],
+     "answer": "două stele roșii",
+     "explain": {
+      "he": "stea ברבים: stele. roșu ברבים: roșii (עם שני i בסוף).",
+      "en": "stea in the plural: stele. roșu in the plural: roșii (two i's at the end)."
+     }
+    },
+    {
+     "id": "p1-07-l2-e06",
+     "type": "choice",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "מה פירוש הביטוי?",
+      "en": "What does this mean?"
+     },
+     "ro": "o rochie roșie",
+     "options": [
+      {
+       "he": "שמלה אדומה",
+       "en": "a red dress"
+      },
+      {
+       "he": "שמלה ירוקה",
+       "en": "a green dress"
+      },
+      {
+       "he": "נעליים אדומות",
+       "en": "red shoes"
+      }
+     ],
+     "answer": "a red dress",
+     "explain": {
+      "he": "rochie = שמלה (נקבה, o rochie), ולכן roșie בנקבה. נעליים הן pantofi.",
+      "en": "rochie = dress (feminine, o rochie), hence feminine roșie. Shoes are pantofi."
+     }
+    },
+    {
+     "id": "p1-07-l2-e07",
+     "type": "cloze",
+     "skill": "adjectives.agreement",
+     "ro": "Pantofii sunt ___.",
+     "options": [
+      "verzi",
+      "verde",
+      "verdă"
+     ],
+     "answer": "verzi",
+     "tr": {
+      "he": "הנעליים ירוקות.",
+      "en": "The shoes are green."
+     },
+     "explain": {
+      "he": "verde זהה בזכר ובנקבה ביחיד; ברבים d הופך ל-z: verzi. ״verdă״ לא קיים.",
+      "en": "verde is the same for masculine and feminine singular; in the plural d becomes z: verzi. 'verdă' does not exist."
+     }
+    },
+    {
+     "id": "p1-07-l2-e08",
+     "type": "choice",
+     "skill": "adjectives.agreement",
+     "prompt": {
+      "he": "השלימו: o mașină albă → două mașini …",
+      "en": "Complete: o mașină albă → două mașini …"
+     },
+     "options": [
+      "albe",
+      "albi",
+      "albă"
+     ],
+     "answer": "albe",
+     "explain": {
+      "he": "נקבה ברבים מקבלת ‎-e: albă → albe. albi הוא זכר ברבים (doi băieți albi).",
+      "en": "Feminine plural takes -e: albă → albe. albi is masculine plural."
+     }
+    },
+    {
+     "id": "p1-07-l2-e09",
+     "type": "build",
+     "skill": "adjectives.agreement",
+     "tr": {
+      "he": "יש לי שני כוכבים צהובים.",
+      "en": "I have two yellow stars."
+     },
+     "answer": "Am două stele galbene.",
+     "distractors": [
+      "galbenă",
+      "doi",
+      "are"
+     ],
+     "explain": {
+      "he": "stele נקבה ברבים: două (לא doi) ו-galbene (לא galbenă, שהיא יחיד).",
+      "en": "stele is feminine plural: două (not doi) and galbene (not singular galbenă)."
+     }
+    },
+    {
+     "id": "p1-07-l2-e10",
+     "type": "build",
+     "skill": "adjectives.agreement",
+     "tr": {
+      "he": "הכדור שלי כחול.",
+      "en": "My ball is blue."
+     },
+     "answer": "Mingea mea este albastră.",
+     "distractors": [
+      "meu",
+      "albastru",
+      "sunt"
+     ],
+     "explain": {
+      "he": "mingea נקבה, ולכן גם mea וגם albastră בנקבה. meu ו-albastru הם לזכר.",
+      "en": "mingea is feminine, so both mea and albastră are feminine. meu and albastru are masculine."
+     }
+    },
+    {
+     "id": "p1-07-l2-e11",
+     "type": "type",
+     "skill": "adjectives.agreement",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "כוכב לבן",
+      "en": "a white star"
+     },
+     "answer": "o stea albă",
+     "accept": [
+      "stea albă"
+     ],
+     "hint": {
+      "he": "stea היא נקבה.",
+      "en": "stea is feminine."
+     },
+     "explain": {
+      "he": "o stea (נקבה) + albă (alb + ă). הצבע בא אחרי שם העצם, הפוך מאנגלית.",
+      "en": "o stea (feminine) + albă (alb + ă). The colour comes after the noun, unlike English."
+     }
+    },
+    {
+     "id": "p1-07-l2-e12",
+     "type": "type",
+     "skill": "adjectives.agreement",
+     "prompt": {
+      "he": "השלימו את הצבע בצורה הנכונה",
+      "en": "Fill in the colour in the right form"
+     },
+     "ro": "Cercurile sunt ___. (negru)",
+     "answer": "negre",
+     "tr": {
+      "he": "העיגולים שחורים.",
+      "en": "The circles are black."
+     },
+     "explain": {
+      "he": "cerc ניטרלי, ולכן ברבים מקבל צורת נקבה: negre. negri מתאים לזכר ברבים.",
+      "en": "cerc is neuter, so in the plural it takes the feminine form: negre. negri is masculine plural."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-07-l3",
+   "title": {
+    "he": "אני אוהב/ת, אני רואה",
+    "en": "I like, I see"
+   },
+   "exercises": [
+    {
+     "id": "p1-07-l3-e01",
+     "type": "choice",
+     "skill": "verbs.imi-place",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does the question mean?"
+     },
+     "ro": "Ce culoare îți place?",
+     "options": [
+      {
+       "he": "איזה צבע אתה אוהב?",
+       "en": "What colour do you like?"
+      },
+      {
+       "he": "באיזה צבע הכדור?",
+       "en": "What colour is the ball?"
+      },
+      {
+       "he": "איזו צורה יש לך?",
+       "en": "What shape do you have?"
+      }
+     ],
+     "answer": "What colour do you like?",
+     "explain": {
+      "he": "îți place = ״מוצא חן בעיניך״, כלומר אתה אוהב. על התשובה עונים: Îmi place…",
+      "en": "îți place = 'pleases you', i.e. you like. The answer starts: Îmi place…"
+     }
+    },
+    {
+     "id": "p1-07-l3-e02",
+     "type": "cloze",
+     "skill": "verbs.imi-place",
+     "ro": "Îmi ___ stelele.",
+     "options": [
+      "plac",
+      "place",
+      "placi"
+     ],
+     "answer": "plac",
+     "tr": {
+      "he": "אני אוהב/ת את הכוכבים.",
+      "en": "I like the stars."
+     },
+     "explain": {
+      "he": "הפועל מתאים למה שאוהבים: stelele ברבים → plac. place רק לדבר אחד.",
+      "en": "The verb agrees with what is liked: stelele is plural → plac. place is for one thing."
+     }
+    },
+    {
+     "id": "p1-07-l3-e03",
+     "type": "choice",
+     "skill": "verbs.imi-place",
+     "prompt": {
+      "he": "איך אומרים ״אני אוהבת כחול״?",
+      "en": "How does a woman say 'I like blue'?"
+     },
+     "options": [
+      "Îmi place albastru.",
+      "Îmi plac albastru.",
+      "Îmi place albastră."
+     ],
+     "answer": "Îmi place albastru.",
+     "explain": {
+      "he": "צבע אחד → place. ואחרי Îmi place שם הצבע נשאר בזכר יחיד, גם כשאישה מדברת.",
+      "en": "One colour → place. After Îmi place the colour stays masculine singular, even when a woman speaks."
+     }
+    },
+    {
+     "id": "p1-07-l3-e04",
+     "type": "match",
+     "skill": "verbs.group2",
+     "pairs": [
+      {
+       "ro": "eu văd",
+       "tr": {
+        "he": "אני רואה",
+        "en": "I see"
+       }
+      },
+      {
+       "ro": "tu vezi",
+       "tr": {
+        "he": "אתה רואה",
+        "en": "you see (sg.)"
+       }
+      },
+      {
+       "ro": "el vede",
+       "tr": {
+        "he": "הוא רואה",
+        "en": "he sees"
+       }
+      },
+      {
+       "ro": "noi vedem",
+       "tr": {
+        "he": "אנחנו רואים",
+        "en": "we see"
+       }
+      },
+      {
+       "ro": "voi vedeți",
+       "tr": {
+        "he": "אתם רואים",
+        "en": "you see (pl.)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-07-l3-e05",
+     "type": "cloze",
+     "skill": "verbs.group2",
+     "ro": "Tu ___ un cerc verde.",
+     "options": [
+      "vezi",
+      "vede",
+      "vedeți"
+     ],
+     "answer": "vezi",
+     "tr": {
+      "he": "אתה רואה עיגול ירוק.",
+      "en": "You see a green circle."
+     },
+     "explain": {
+      "he": "עם tu הסיומת היא ‎-i, ו-d הופך ל-z: vezi. vede ל-el/ea, vedeți ל-voi.",
+      "en": "With tu the ending is -i and d turns into z: vezi. vede is for el/ea, vedeți for voi."
+     }
+    },
+    {
+     "id": "p1-07-l3-e06",
+     "type": "listen",
+     "skill": "verbs.group2",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "Noi vedem un triunghi.",
+     "options": [
+      "Noi vedem un triunghi.",
+      "Voi vedeți un triunghi.",
+      "Ei văd un triunghi."
+     ],
+     "answer": "Noi vedem un triunghi.",
+     "explain": {
+      "he": "noi → ‎-em: vedem (אנחנו רואים). ‎-eți שייך ל-voi.",
+      "en": "noi → -em: vedem (we see). -eți belongs to voi."
+     }
+    },
+    {
+     "id": "p1-07-l3-e07",
+     "type": "type",
+     "skill": "verbs.group2",
+     "prompt": {
+      "he": "הטו את הפועל",
+      "en": "Conjugate the verb"
+     },
+     "ro": "Ea ___ o stea albă. (a vedea)",
+     "answer": "vede",
+     "accept": [
+      "ea vede"
+     ],
+     "tr": {
+      "he": "היא רואה כוכב לבן.",
+      "en": "She sees a white star."
+     },
+     "explain": {
+      "he": "el/ea → ‎-e: vede. בלי שינוי של d, כי אין i אחריו.",
+      "en": "el/ea → -e: vede. No d → z change, because no i follows."
+     }
+    },
+    {
+     "id": "p1-07-l3-e08",
+     "type": "type",
+     "skill": "verbs.group2",
+     "prompt": {
+      "he": "הטו את הפועל",
+      "en": "Conjugate the verb"
+     },
+     "ro": "Eu ___ două pătrate. (a vedea)",
+     "answer": "văd",
+     "accept": [
+      "eu văd"
+     ],
+     "tr": {
+      "he": "אני רואה שני ריבועים.",
+      "en": "I see two squares."
+     },
+     "explain": {
+      "he": "עם eu אין סיומת, וה-e של השורש הופך ל-ă: văd. אותה צורה גם ל-ei.",
+      "en": "eu has no ending and the stem e becomes ă: văd. ei uses the same form."
+     }
+    },
+    {
+     "id": "p1-07-l3-e09",
+     "type": "build",
+     "skill": "verbs.group2",
+     "tr": {
+      "he": "אתם רואים מלבן סגול.",
+      "en": "You (pl.) see a purple rectangle."
+     },
+     "answer": "Voi vedeți un dreptunghi mov.",
+     "distractors": [
+      "vedem",
+      "vede",
+      "o"
+     ],
+     "explain": {
+      "he": "voi → vedeți. dreptunghi ניטרלי, ולכן un; mov לא משתנה אף פעם.",
+      "en": "voi → vedeți. dreptunghi is neuter, so un; mov never changes."
+     }
+    },
+    {
+     "id": "p1-07-l3-e10",
+     "type": "build",
+     "skill": "verbs.imi-place",
+     "tr": {
+      "he": "אני אוהב/ת את העיגולים האדומים.",
+      "en": "I like the red circles."
+     },
+     "answer": "Îmi plac cercurile roșii.",
+     "distractors": [
+      "place",
+      "roșie",
+      "sunt"
+     ],
+     "explain": {
+      "he": "cercurile ברבים → plac. roșii ברבים, כי cerc ניטרלי ומתנהג כנקבה ברבים.",
+      "en": "cercurile is plural → plac. roșii is plural, since neuter cerc acts feminine in the plural."
+     }
+    },
+    {
+     "id": "p1-07-l3-e11",
+     "type": "choice",
+     "skill": "vocab.colors-shapes",
+     "prompt": {
+      "he": "הפקיד שואל: ״Care este culoarea dumneavoastră preferată?״ מה עונים?",
+      "en": "The official asks: 'Care este culoarea dumneavoastră preferată?' What do you answer?"
+     },
+     "options": [
+      "Culoarea mea preferată este verde.",
+      "Eu văd un cerc verde.",
+      "Am două pătrate verzi."
+     ],
+     "answer": "Culoarea mea preferată este verde.",
+     "explain": {
+      "he": "culoarea preferată = הצבע המועדף. עונים באותה מילה: Culoarea mea preferată este…",
+      "en": "culoarea preferată = favourite colour. Answer with the same words: Culoarea mea preferată este…"
+     }
+    },
+    {
+     "id": "p1-07-l3-e12",
+     "type": "speak",
+     "skill": "verbs.imi-place",
+     "ro": "Ce culoare vă place?",
+     "tr": {
+      "he": "איזה צבע אתם אוהבים / אתה אוהב (בפנייה מנומסת)?",
+      "en": "What colour do you like? (formal)"
+     },
+     "model": "Îmi place verde. Îmi plac și stelele galbene.",
+     "modelTr": {
+      "he": "אני אוהב/ת ירוק. אני אוהב/ת גם את הכוכבים הצהובים.",
+      "en": "I like green. I also like the yellow stars."
+     },
+     "keywords": [
+      [
+       "place",
+       "plac",
+       "preferată",
+       "prefer"
+      ]
+     ],
+     "hint": {
+      "he": "התחילו ב-Îmi place…",
+      "en": "Start with: Îmi place…"
+     },
+     "explain": {
+      "he": "בשאלה המנומסת vă place (לכם/לך), ובתשובה על עצמכם îmi place.",
+      "en": "The formal question uses vă place; about yourself you answer îmi place."
+     }
+    }
+   ]
+  }
+ ]
+}

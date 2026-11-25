@@ -1,0 +1,2242 @@
+{
+ "unit": "p1-06",
+ "lessons": {
+  "p1-06-l1": {
+   "words": [
+    {
+     "ro": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning"
+    },
+    {
+     "ro": "seara",
+     "he": "בערב",
+     "en": "in the evening"
+    },
+    {
+     "ro": "noaptea",
+     "he": "בלילה",
+     "en": "at night"
+    },
+    {
+     "ro": "acum",
+     "he": "עכשיו",
+     "en": "now"
+    },
+    {
+     "ro": "ieri",
+     "he": "אתמול",
+     "en": "yesterday"
+    },
+    {
+     "ro": "devreme",
+     "he": "מוקדם",
+     "en": "early"
+    },
+    {
+     "ro": "târziu",
+     "he": "מאוחר",
+     "en": "late"
+    },
+    {
+     "ro": "ceas",
+     "he": "שעון",
+     "en": "clock / watch"
+    },
+    {
+     "ro": "oră",
+     "he": "שעה",
+     "en": "hour"
+    },
+    {
+     "ro": "minut",
+     "he": "דקה",
+     "en": "minute"
+    },
+    {
+     "ro": "Mă trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up"
+    },
+    {
+     "ro": "Mă culc",
+     "he": "אני הולך/ת לישון",
+     "en": "I go to bed"
+    }
+   ],
+   "guide": [
+    2
+   ]
+  },
+  "p1-06-l2": {
+   "words": [
+    {
+     "ro": "Cât este ora?",
+     "he": "מה השעה?",
+     "en": "what time is it?"
+    },
+    {
+     "ro": "Este ora",
+     "he": "השעה (היא)",
+     "en": "it is … o'clock"
+    },
+    {
+     "ro": "două",
+     "he": "שתיים",
+     "en": "two"
+    },
+    {
+     "ro": "și jumătate",
+     "he": "וחצי",
+     "en": "half past"
+    },
+    {
+     "ro": "și un sfert",
+     "he": "ורבע",
+     "en": "quarter past"
+    },
+    {
+     "ro": "fără un sfert",
+     "he": "רבע ל־",
+     "en": "quarter to"
+    },
+    {
+     "ro": "fără",
+     "he": "פחות",
+     "en": "to (minus)"
+    },
+    {
+     "ro": "la ora",
+     "he": "בשעה",
+     "en": "at … o'clock"
+    },
+    {
+     "ro": "La ce oră?",
+     "he": "באיזו שעה?",
+     "en": "at what time?"
+    },
+    {
+     "ro": "ajungi",
+     "he": "את/ה מגיע/ה",
+     "en": "you arrive"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p1-06-l3": {
+   "words": [
+    {
+     "ro": "merg",
+     "he": "אני הולך/ת",
+     "en": "I go"
+    },
+    {
+     "ro": "mergi",
+     "he": "את/ה הולך/ת",
+     "en": "you go"
+    },
+    {
+     "ro": "merge",
+     "he": "הוא/היא הולך/ת",
+     "en": "he / she goes"
+    },
+    {
+     "ro": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go"
+    },
+    {
+     "ro": "mergeți",
+     "he": "אתם הולכים",
+     "en": "you go (pl.)"
+    },
+    {
+     "ro": "serviciu",
+     "he": "עבודה",
+     "en": "work"
+    },
+    {
+     "ro": "acasă",
+     "he": "הביתה / בבית",
+     "en": "home"
+    },
+    {
+     "ro": "școală",
+     "he": "בית ספר",
+     "en": "school"
+    },
+    {
+     "ro": "magazin",
+     "he": "חנות",
+     "en": "shop"
+    },
+    {
+     "ro": "vin",
+     "he": "אני בא/ה",
+     "en": "I come"
+    }
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "devreme",
+   "he": "מוקדם",
+   "en": "early",
+   "tokens": [
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "ceas",
+   "he": "שעון",
+   "en": "clock / watch",
+   "tokens": [
+    {
+     "w": "ceas",
+     "he": "שעון",
+     "en": "clock / watch",
+     "base": "ceas",
+     "dict": [
+      "ceas (noun): hour; clock, watch",
+      "turn cu ceas (noun) [plural]: clock tower"
+     ],
+     "teacher": "שעון"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ieri, astăzi, mâine.",
+   "he": "אתמול, היום, מחר.",
+   "en": "Yesterday, today, tomorrow.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Acum este dimineață.",
+   "he": "עכשיו בוקר.",
+   "en": "It's morning now.",
+   "tokens": [
+    {
+     "w": "Acum",
+     "he": "עכשיו",
+     "en": "now",
+     "base": "acum",
+     "dict": [
+      "acum (adv): now; right now; at present.; ago"
+     ],
+     "teacher": "עכשיו"
+    },
+    {
+     "w": "este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "dimineață",
+     "he": "בוקר",
+     "en": "morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun): morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă trezesc devreme, la ora șase.",
+   "he": "אני מתעורר/ת מוקדם, בשש.",
+   "en": "I wake up early, at six.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ne vedem seara.",
+   "he": "נתראה בערב.",
+   "en": "See you in the evening.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "זה את זה",
+     "en": "each other",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "vedem",
+     "he": "אנחנו רואים",
+     "en": "we see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative plural present]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נתראה",
+     "en": "see you"
+    }
+   ]
+  },
+  {
+   "ro": "Mă culc târziu.",
+   "he": "אני הולך/ת לישון מאוחר.",
+   "en": "I go to bed late.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "culc",
+     "he": "אני שוכב/ת",
+     "en": "I lie down",
+     "base": "a se culca",
+     "dict": [
+      "culca (verb) [first-person indicative present singular]: to lie down, recline; to go to bed; to sleep with"
+     ]
+    },
+    {
+     "w": "târziu",
+     "he": "מאוחר",
+     "en": "late",
+     "base": "târziu",
+     "dict": [
+      "târziu (adj): late",
+      "târziu (adv): late",
+      "târziu (name): a surname",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "מאוחר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני הולך/ת לישון",
+     "en": "I go to bed"
+    }
+   ]
+  },
+  {
+   "ro": "acum",
+   "he": "עכשיו",
+   "en": "now",
+   "tokens": [
+    {
+     "w": "acum",
+     "he": "עכשיו",
+     "en": "now",
+     "base": "acum",
+     "dict": [
+      "acum (adv): now; right now; at present.; ago"
+     ],
+     "teacher": "עכשיו"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Astăzi mă culc devreme.",
+   "he": "היום אני הולך/ת לישון מוקדם.",
+   "en": "Today I am going to bed early.",
+   "tokens": [
+    {
+     "w": "Astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "culc",
+     "he": "אני שוכב/ת",
+     "en": "I lie down",
+     "base": "a se culca",
+     "dict": [
+      "culca (verb) [first-person indicative present singular]: to lie down, recline; to go to bed; to sleep with"
+     ]
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אני הולך/ת לישון",
+     "en": "I go to bed"
+    }
+   ]
+  },
+  {
+   "ro": "Cât este ora?",
+   "he": "מה השעה?",
+   "en": "What time is it?",
+   "tokens": [
+    {
+     "w": "Cât",
+     "he": "כמה",
+     "en": "how much",
+     "base": "cât",
+     "dict": [
+      "cât (pron): how much",
+      "cât (det): how much",
+      "cât (adv): how much",
+      "cât (noun): quotient"
+     ],
+     "teacher": "כמה? (זכר יחיד / כמות כללית)"
+    },
+    {
+     "w": "este",
+     "he": "(להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה השעה?",
+     "en": "what time is it?"
+    }
+   ]
+  },
+  {
+   "ro": "Este ora două.",
+   "he": "השעה שתיים.",
+   "en": "It's two o'clock.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "două",
+     "he": "שתיים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora trei și jumătate.",
+   "he": "שלוש וחצי (3:30)",
+   "en": "half past three (3:30)",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "jumătate",
+     "he": "חצי",
+     "en": "half",
+     "base": "jumătate",
+     "dict": [
+      "jumătate (noun): half",
+      "jumătate (name): a surname",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ],
+     "teacher": "חצי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora cinci fără un sfert.",
+   "he": "רבע לחמש (4:45)",
+   "en": "quarter to five (4:45)",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "fără",
+     "he": "פחות (בלי)",
+     "en": "to (lit. without)",
+     "base": "fără",
+     "dict": [
+      "fără (prep): without; free",
+      "ministru fără portofoliu (noun) [plural]: minister without portfolio",
+      "fără cusur (adj) [feminine singular]: flawless, perfect",
+      "sat fără câini (noun) [plural]: a lawless place"
+     ],
+     "teacher": "בלי"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "sfert",
+     "he": "רבע",
+     "en": "quarter",
+     "base": "sfert",
+     "dict": [
+      "sfert (noun): quarter, fourth"
+     ],
+     "teacher": "רבע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "רבע לחמש",
+     "en": "quarter to five"
+    }
+   ]
+  },
+  {
+   "ro": "Este ora opt fără zece.",
+   "he": "השעה עשרה לשמונה (7:50).",
+   "en": "It's ten to eight (7:50).",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "fără",
+     "he": "פחות (בלי)",
+     "en": "to (lit. without)",
+     "base": "fără",
+     "dict": [
+      "fără (prep): without; free",
+      "ministru fără portofoliu (noun) [plural]: minister without portfolio",
+      "fără cusur (adj) [feminine singular]: flawless, perfect",
+      "sat fără câini (noun) [plural]: a lawless place"
+     ],
+     "teacher": "בלי"
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "עשרה לשמונה",
+     "en": "ten to eight"
+    }
+   ]
+  },
+  {
+   "ro": "Ne vedem la ora șase.",
+   "he": "נתראה בשש.",
+   "en": "See you at six.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "זה את זה",
+     "en": "each other",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "vedem",
+     "he": "אנחנו רואים",
+     "en": "we see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative plural present]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נתראה",
+     "en": "see you"
+    }
+   ]
+  },
+  {
+   "ro": "La ce oră ajungi?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "oră",
+     "he": "שעה",
+     "en": "hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun): hour; class"
+     ]
+    },
+    {
+     "w": "ajungi",
+     "he": "את/ה מגיע/ה",
+     "en": "you arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb) [indicative present second-person singular]: to overtake, to catch up; to arrive; to reach"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora unsprezece.",
+   "he": "השעה אחת עשרה.",
+   "en": "It's eleven o'clock.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "unsprezece",
+     "he": "אחת עשרה",
+     "en": "eleven",
+     "base": "unsprezece",
+     "dict": [
+      "unsprezece (num): eleven"
+     ],
+     "teacher": "שתיים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora nouă și jumătate.",
+   "he": "השעה תשע וחצי.",
+   "en": "It's half past nine.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "jumătate",
+     "he": "חצי",
+     "en": "half",
+     "base": "jumătate",
+     "dict": [
+      "jumătate (noun): half",
+      "jumătate (name): a surname",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ],
+     "teacher": "חצי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă trezesc la ora șapte dimineața.",
+   "he": "אני מתעורר/ת בשבע בבוקר.",
+   "en": "I wake up at seven in the morning.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu merg la serviciu dimineața.",
+   "he": "אני הולך/ת לעבודה בבוקר.",
+   "en": "I go to work in the morning.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi mergem acasă seara.",
+   "he": "אנחנו הולכים הביתה בערב.",
+   "en": "We go home in the evening.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mergeți la școală?",
+   "he": "אתם הולכים לבית הספר?",
+   "en": "Are you (pl.) going to school?",
+   "tokens": [
+    {
+     "w": "Mergeți",
+     "he": "אתם הולכים",
+     "en": "you go (pl.)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative plural present second-person]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ei merg la magazin. (a merge)",
+   "he": "הם הולכים לחנות.",
+   "en": "They are going to the shop.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "הם הולכים",
+     "en": "they go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tu mergi acasă devreme? (a merge)",
+   "he": "את/ה הולך/ת הביתה מוקדם?",
+   "en": "Are you going home early?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "את/ה",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "mergi",
+     "he": "את/ה הולך/ת",
+     "en": "you go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative present second-person singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La ce oră mergi la serviciu?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "oră",
+     "he": "שעה",
+     "en": "hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun): hour; class"
+     ]
+    },
+    {
+     "w": "mergi",
+     "he": "את/ה הולך/ת",
+     "en": "you go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative present second-person singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâine vin devreme.",
+   "he": "מחר אני בא/ה מוקדם.",
+   "en": "Tomorrow I'm coming early.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "vin",
+     "he": "אני בא/ה",
+     "en": "I come",
+     "base": "a veni",
+     "dict": [
+      "vin (noun): wine",
+      "veni (verb) [first-person form-of indicative present singular subjunctive]: to come"
+     ]
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vineri mă culc târziu, la ora unu noaptea.",
+   "he": "ביום שישי אני הולך/ת לישון מאוחר, באחת בלילה.",
+   "en": "On Friday I go to bed late, at one in the morning.",
+   "tokens": [
+    {
+     "w": "Vineri",
+     "he": "(ב)יום שישי",
+     "en": "(on) Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ],
+     "teacher": "שישי"
+    },
+    {
+     "w": "mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "culc",
+     "he": "אני שוכב/ת",
+     "en": "I lie down",
+     "base": "a se culca",
+     "dict": [
+      "culca (verb) [first-person indicative present singular]: to lie down, recline; to go to bed; to sleep with"
+     ]
+    },
+    {
+     "w": "târziu",
+     "he": "מאוחר",
+     "en": "late",
+     "base": "târziu",
+     "dict": [
+      "târziu (adj): late",
+      "târziu (adv): late",
+      "târziu (name): a surname",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "מאוחר"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "unu",
+     "he": "אחת",
+     "en": "one",
+     "base": "unu",
+     "dict": [
+      "unu (num): one",
+      "unu (pron): you (second person plural pronoun)"
+     ]
+    },
+    {
+     "w": "noaptea",
+     "he": "בלילה",
+     "en": "at night",
+     "base": "noapte",
+     "dict": [
+      "noapte (noun) [accusative definite nominative singular]: night",
+      "noaptea (adv): at night"
+     ],
+     "teacher": "לילה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אני הולך/ת לישון",
+     "en": "I go to bed"
+    }
+   ]
+  },
+  {
+   "ro": "Eu merg la serviciu la ora nouă.",
+   "he": "אני הולך/ת לעבודה בשעה תשע.",
+   "en": "I go to work at nine o'clock.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La ce oră?",
+   "he": "באיזו שעה?",
+   "en": "At what time?",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "oră",
+     "he": "שעה",
+     "en": "hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun): hour; class"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La ce oră mergeți la serviciu?",
+   "he": "באיזו שעה אתם הולכים לעבודה? (פנייה מנומסת)",
+   "en": "What time do you go to work? (formal)",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "oră",
+     "he": "שעה",
+     "en": "hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun): hour; class"
+     ]
+    },
+    {
+     "w": "mergeți",
+     "he": "אתה הולך (מנומס)",
+     "en": "you go (polite)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative plural present second-person]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merg la serviciu la ora opt dimineața.",
+   "he": "אני הולך/ת לעבודה בשמונה בבוקר.",
+   "en": "I go to work at eight in the morning.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cât este ora? Este ora două.",
+   "he": "מה השעה? השעה שתיים.",
+   "en": "What time is it? It's two o'clock.",
+   "tokens": [
+    {
+     "w": "Cât",
+     "he": "כמה",
+     "en": "how much",
+     "base": "cât",
+     "dict": [
+      "cât (pron): how much",
+      "cât (det): how much",
+      "cât (adv): how much",
+      "cât (noun): quotient"
+     ],
+     "teacher": "כמה? (זכר יחיד / כמות כללית)"
+    },
+    {
+     "w": "este",
+     "he": "(להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "două",
+     "he": "שתיים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה השעה?",
+     "en": "what time is it?"
+    }
+   ]
+  },
+  {
+   "ro": "La ce oră ajungi? La ora opt.",
+   "he": "באיזו שעה את/ה מגיע/ה? בשמונה.",
+   "en": "What time do you arrive? At eight.",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "oră",
+     "he": "שעה",
+     "en": "hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun): hour; class"
+     ]
+    },
+    {
+     "w": "ajungi",
+     "he": "את/ה מגיע/ה",
+     "en": "you arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb) [indicative present second-person singular]: to overtake, to catch up; to arrive; to reach"
+     ]
+    },
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este ora opt dimineața.",
+   "he": "השעה שמונה בבוקר.",
+   "en": "It's eight in the morning.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă trezesc devreme.",
+   "he": "אני מתעורר/ת מוקדם.",
+   "en": "I wake up early.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "(חוזר, אני)",
+     "en": "(reflexive, me)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

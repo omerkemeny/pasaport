@@ -1,0 +1,2439 @@
+{
+ "unit": "p2-03",
+ "lessons": {
+  "p2-03-l1": {
+   "words": [
+    {
+     "ro": "pacient",
+     "he": "מטופל",
+     "en": "patient"
+    },
+    {
+     "ro": "rețetă",
+     "he": "מרשם",
+     "en": "prescription"
+    },
+    {
+     "ro": "medicament",
+     "he": "תרופה",
+     "en": "medicine"
+    },
+    {
+     "ro": "febră",
+     "he": "חום (כשחולים)",
+     "en": "fever"
+    },
+    {
+     "ro": "o durere",
+     "he": "כאב",
+     "en": "a pain"
+    },
+    {
+     "ro": "o injecție",
+     "he": "זריקה",
+     "en": "an injection"
+    },
+    {
+     "ro": "gât",
+     "he": "גרון / צוואר",
+     "en": "throat, neck"
+    },
+    {
+     "ro": "Ce te doare?",
+     "he": "מה כואב לך?",
+     "en": "what hurts?"
+    },
+    {
+     "ro": "Mă doare capul",
+     "he": "כואב לי הראש",
+     "en": "my head hurts"
+    },
+    {
+     "ro": "stomatolog",
+     "he": "רופא שיניים",
+     "en": "dentist"
+    },
+    {
+     "ro": "pediatru",
+     "he": "רופא ילדים",
+     "en": "paediatrician"
+    },
+    {
+     "ro": "Mă dor ochii",
+     "he": "כואבות לי העיניים",
+     "en": "my eyes hurt"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p2-03-l2": {
+   "words": [
+    {
+     "ro": "Nu mă simt bine",
+     "he": "אני לא מרגיש/ה טוב",
+     "en": "I don't feel well"
+    },
+    {
+     "ro": "Mă doare spatele",
+     "he": "כואב לי הגב",
+     "en": "my back hurts"
+    },
+    {
+     "ro": "durere de cap",
+     "he": "כאב ראש",
+     "en": "headache"
+    },
+    {
+     "ro": "farmacistul",
+     "he": "הרוקח",
+     "en": "the pharmacist"
+    },
+    {
+     "ro": "o consultație",
+     "he": "בדיקה אצל רופא",
+     "en": "a check-up"
+    },
+    {
+     "ro": "Ce vă doare?",
+     "he": "מה כואב לך? (מנומס)",
+     "en": "what hurts? (polite)"
+    },
+    {
+     "ro": "O să merg",
+     "he": "אלך",
+     "en": "I will go"
+    },
+    {
+     "ro": "voi merge",
+     "he": "אלך (רשמי)",
+     "en": "I will go (formal)"
+    },
+    {
+     "ro": "o să meargă",
+     "he": "הוא ילך / היא תלך",
+     "en": "he / she will go"
+    },
+    {
+     "ro": "cartier",
+     "he": "שכונה",
+     "en": "neighbourhood"
+    },
+    {
+     "ro": "bolnavi",
+     "he": "חולים",
+     "en": "ill (pl.)"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "p2-03-l3": {
+   "words": [
+    {
+     "ro": "voi lua",
+     "he": "אקח",
+     "en": "I will take"
+    },
+    {
+     "ro": "vei lua",
+     "he": "תיקח",
+     "en": "you will take"
+    },
+    {
+     "ro": "va lua",
+     "he": "ייקח",
+     "en": "he will take"
+    },
+    {
+     "ro": "vom lua",
+     "he": "ניקח",
+     "en": "we will take"
+    },
+    {
+     "ro": "vor lua",
+     "he": "ייקחו",
+     "en": "they will take"
+    },
+    {
+     "ro": "o să luăm",
+     "he": "ניקח",
+     "en": "we will take"
+    },
+    {
+     "ro": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning"
+    },
+    {
+     "ro": "Veți lua",
+     "he": "תיקח/י (מנומס)",
+     "en": "you will take (polite)"
+    },
+    {
+     "ro": "seara",
+     "he": "בערב",
+     "en": "in the evening"
+    },
+    {
+     "ro": "Ce o să faceți",
+     "he": "מה תעשה/י? (מנומס)",
+     "en": "what will you do? (polite)"
+    },
+    {
+     "ro": "o să iau",
+     "he": "אקח",
+     "en": "I will take"
+    }
+   ],
+   "guide": [
+    3,
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "o durere",
+   "he": "כאב",
+   "en": "a pain",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "durere",
+     "he": "כאב",
+     "en": "pain",
+     "base": "durere",
+     "dict": [
+      "durere (noun): pain, ache, suffering; sorrow, torment; trouble"
+     ],
+     "teacher": "כאב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am febră.",
+   "he": "יש לי חום.",
+   "en": "I have a fever.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o injecție",
+   "he": "זריקה",
+   "en": "an injection",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "injecție",
+     "he": "זריקה",
+     "en": "injection",
+     "base": "injecție",
+     "dict": [
+      "injecție (noun): injection"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce te doare?",
+   "he": "מה כואב לך?",
+   "en": "What hurts?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "te",
+     "he": "אותך",
+     "en": "you",
+     "base": "te",
+     "dict": [
+      "te (pron): you; yourself",
+      "tu (pron) [accusative error-unrecognized-form]: you (singular), thou",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "te-am (contraction) [alternative Internet]: contraction of te + am"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה כואב לך?",
+     "en": "what hurts?"
+    }
+   ]
+  },
+  {
+   "ro": "Am febră și mă doare capul.",
+   "he": "יש לי חום וכואב לי הראש.",
+   "en": "I have a fever and my head hurts.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mă",
+     "he": "אותי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "capul",
+     "he": "הראש",
+     "en": "the head",
+     "base": "cap",
+     "dict": [
+      "cap (noun) [accusative definite nominative singular]: head; cape (headland)",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "îi face capul calendar (verb) [canonical]: to make weary by talking too much",
+      "băga capul la cutie (verb) [canonical]: to hide, to shelter, to avoid retaliation",
+      "bate la cap (verb) [alternative]: to pester; synonym of i se urca la cap (“to go to one’s head”)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "כואב לי הראש",
+     "en": "my head hurts"
+    }
+   ]
+  },
+  {
+   "ro": "Mă dor ochii.",
+   "he": "כואבות לי העיניים.",
+   "en": "My eyes hurt.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "אותי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "dor",
+     "he": "כואבות",
+     "en": "hurt (pl.)",
+     "base": "a durea",
+     "dict": [
+      "dor (noun): wistfulness, melancholy, nostalgia, longing; a feeling of missing someone or something",
+      "durea (verb) [form-of indicative plural present third-person]: to hurt, ache (cause pain)",
+      "doar (adv) [alternative archaic regional]: just, only, merely; only (exclusively); obviously, as is plain to see, after all"
+     ]
+    },
+    {
+     "w": "ochii",
+     "he": "העיניים",
+     "en": "the eyes",
+     "base": "ochi",
+     "dict": [
+      "ochi (noun) [accusative definite nominative plural]: eye; loop; ring in a hob",
+      "ochi (verb) [first-person indicative perfect singular]: to aim, take aim; to set eyes on, set sights on; to look intently at, stare at",
+      "ochi maro (noun) [accusative definite nominative plural]: brown eye (anus)",
+      "își vedea moartea cu ochii (verb) [canonical]: to cheat death",
+      "scoate ochii (verb) [canonical]: to maliciously remind or criticise someone for his faults or errors; to try to impress; to fight bitterly"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "כואבות לי העיניים",
+     "en": "my eyes hurt"
+    }
+   ]
+  },
+  {
+   "ro": "Doctorul scrie o rețetă pentru medicamente.",
+   "he": "הרופא כותב מרשם לתרופות.",
+   "en": "The doctor writes a prescription for medicine.",
+   "tokens": [
+    {
+     "w": "Doctorul",
+     "he": "הרופא",
+     "en": "the doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun) [accusative definite nominative singular]: doctor"
+     ]
+    },
+    {
+     "w": "scrie",
+     "he": "כותב",
+     "en": "writes",
+     "base": "a scrie",
+     "dict": [
+      "scrie (verb): to write; (of something in/on which something is written) to indicate in written form, to say",
+      "scri (verb) [present singular third-person]: alternative form of scrie"
+     ],
+     "teacher": "לכתוב"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rețetă",
+     "he": "מרשם",
+     "en": "prescription",
+     "base": "rețetă",
+     "dict": [
+      "rețetă (noun): recipe; prescription"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל / ל־",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "medicamente",
+     "he": "תרופות",
+     "en": "medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [plural]: medicine, drug, medication"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o consultație",
+   "he": "בדיקה אצל רופא",
+   "en": "a check-up",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "consultație",
+     "he": "בדיקה (אצל רופא)",
+     "en": "check-up",
+     "base": "consultație",
+     "dict": [
+      "consultație (noun): consultation"
+     ],
+     "teacher": "בדיקה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "— Ce vă doare? — Mă doare gâtul.",
+   "he": "— מה כואב לך? — כואב לי הגרון.",
+   "en": "— What hurts? — My throat hurts.",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "vă",
+     "he": "אותך (מנומס)",
+     "en": "you (polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "Mă",
+     "he": "אותי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "gâtul",
+     "he": "הגרון",
+     "en": "the throat",
+     "base": "gât",
+     "dict": [
+      "gât (noun) [accusative definite nominative singular]: throat; neck"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה כואב לך? (מנומס)",
+     "en": "what hurts? (polite)"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "כואב לי הגרון",
+     "en": "my throat hurts"
+    }
+   ]
+  },
+  {
+   "ro": "Mă dor dinții. Merg la stomatolog.",
+   "he": "כואבות לי השיניים. אני הולך/ת לרופא שיניים.",
+   "en": "My teeth hurt. I'm going to the dentist.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "אותי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "dor",
+     "he": "כואבות",
+     "en": "hurt (pl.)",
+     "base": "a durea",
+     "dict": [
+      "dor (noun): wistfulness, melancholy, nostalgia, longing; a feeling of missing someone or something",
+      "durea (verb) [form-of indicative plural present third-person]: to hurt, ache (cause pain)",
+      "doar (adv) [alternative archaic regional]: just, only, merely; only (exclusively); obviously, as is plain to see, after all"
+     ]
+    },
+    {
+     "w": "dinții",
+     "he": "השיניים",
+     "en": "the teeth",
+     "base": "dinte",
+     "dict": [
+      "dinte (noun) [accusative definite nominative plural]: tooth"
+     ]
+    },
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "stomatolog",
+     "he": "רופא שיניים",
+     "en": "dentist",
+     "base": "stomatolog",
+     "dict": [
+      "stomatolog (noun): stomatologist, dentist"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "כואבות לי השיניים",
+     "en": "my teeth hurt"
+    }
+   ]
+  },
+  {
+   "ro": "O să merg la doctor.",
+   "he": "אני אלך לרופא.",
+   "en": "I will go to the doctor.",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "ללכת (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine voi merge la farmacie.",
+   "he": "עתיד",
+   "en": "Future",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "farmacie",
+     "he": "בית מרקחת",
+     "en": "pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun): pharmacy"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "Farmacia din cartier este modernă.",
+   "he": "בית המרקחת בשכונה מודרני.",
+   "en": "The pharmacy in the neighbourhood is modern.",
+   "tokens": [
+    {
+     "w": "Farmacia",
+     "he": "בית המרקחת",
+     "en": "the pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun) [accusative definite nominative singular]: pharmacy"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "ב־ / מ־",
+     "en": "in / from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "cartier",
+     "he": "שכונה",
+     "en": "neighbourhood",
+     "base": "cartier",
+     "dict": [
+      "cartier (noun): quarter, district (part of town), neighbourhood"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "modernă",
+     "he": "מודרני (נ׳)",
+     "en": "modern (f.)",
+     "base": "modern",
+     "dict": [
+      "modern (adj) [feminine singular]: modern"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Medicamentele sunt scumpe. (scump)",
+   "he": "התרופות יקרות.",
+   "en": "The medicines are expensive.",
+   "tokens": [
+    {
+     "w": "Medicamentele",
+     "he": "התרופות",
+     "en": "the medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative plural]: medicine, drug, medication"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "scumpe",
+     "he": "יקרות",
+     "en": "expensive (pl.)",
+     "base": "scump",
+     "dict": [
+      "scump (adj) [feminine neuter plural]: expensive",
+      "piatră scumpă (noun) [plural]: precious stone"
+     ]
+    },
+    {
+     "w": "scump",
+     "he": "יקר",
+     "en": "expensive",
+     "base": "scump",
+     "dict": [
+      "scump (adj): expensive"
+     ],
+     "teacher": "יקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am febră și mă doare gâtul.",
+   "he": "יש לי חום וכואב לי הגרון.",
+   "en": "I have a fever and my throat hurts.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "mă",
+     "he": "אותי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "gâtul",
+     "he": "הגרון",
+     "en": "the throat",
+     "base": "gât",
+     "dict": [
+      "gât (noun) [accusative definite nominative singular]: throat; neck"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "כואב לי הגרון",
+     "en": "my throat hurts"
+    }
+   ]
+  },
+  {
+   "ro": "Merg la farmacie cu rețeta.",
+   "he": "אני הולך/ת לבית המרקחת עם המרשם.",
+   "en": "I'm going to the pharmacy with the prescription.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "farmacie",
+     "he": "בית מרקחת",
+     "en": "pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun): pharmacy"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "rețeta",
+     "he": "המרשם",
+     "en": "the prescription",
+     "base": "rețetă",
+     "dict": [
+      "rețetă (noun) [accusative definite nominative singular]: recipe; prescription"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâine eu voi merge la spital.",
+   "he": "מחר אני אלך לבית החולים.",
+   "en": "Tomorrow I will go to the hospital.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "Noi o să luăm medicamentele.",
+   "he": "אנחנו ניקח את התרופות.",
+   "en": "We will take the medicine.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "luăm",
+     "he": "לקחת (אנחנו)",
+     "en": "take (we)",
+     "base": "a lua",
+     "dict": [
+      "lua (verb) [first-person indicative plural present]: to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "lua în seamă (verb) [first-person indicative plural present]: synonym of băga în seamă (“give attention”)",
+      "lua la pulă (verb) [first-person indicative plural present]: to make fun of, to fuck with, to take the piss"
+     ]
+    },
+    {
+     "w": "medicamentele",
+     "he": "התרופות",
+     "en": "the medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative plural]: medicine, drug, medication"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "ניקח",
+     "en": "we will take"
+    }
+   ]
+  },
+  {
+   "ro": "Voi merge la doctor.",
+   "he": "אני",
+   "en": "I",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "Eu o să merg la doctor mâine. (a merge)",
+   "he": "אני אלך לרופא מחר.",
+   "en": "I will go to the doctor tomorrow.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "ללכת (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "Doctorul va veni la ora zece.",
+   "he": "הרופא יגיע בשעה עשר.",
+   "en": "The doctor will come at ten o'clock.",
+   "tokens": [
+    {
+     "w": "Doctorul",
+     "he": "הרופא",
+     "en": "the doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun) [accusative definite nominative singular]: doctor"
+     ]
+    },
+    {
+     "w": "va",
+     "he": "(עתיד, הוא)",
+     "en": "will (he)",
+     "base": "va",
+     "dict": [
+      "voi (verb) [indicative present singular third-person]: will; to want; to want to, intend, be inclined to",
+      "va (verb): will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vrea (verb) [indicative present singular third-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "veni",
+     "he": "לבוא",
+     "en": "come",
+     "base": "a veni",
+     "dict": [
+      "veni (verb): to come",
+      "veni pe nepusă masă (verb) [canonical]: to come unexpectedly",
+      "veni de hac (verb) [canonical]: to overcome, to defeat"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "יבוא",
+     "en": "will come"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "בשעה עשר",
+     "en": "at ten o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine o să merg la stomatolog.",
+   "he": "מחר אלך לרופא שיניים.",
+   "en": "Tomorrow I'll go to the dentist.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "ללכת (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "stomatolog",
+     "he": "רופא שיניים",
+     "en": "dentist",
+     "base": "stomatolog",
+     "dict": [
+      "stomatolog (noun): stomatologist, dentist"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "Pacienții vor lua medicamentele dimineața.",
+   "he": "המטופלים ייקחו את התרופות בבוקר.",
+   "en": "The patients will take the medicine in the morning.",
+   "tokens": [
+    {
+     "w": "Pacienții",
+     "he": "המטופלים",
+     "en": "the patients",
+     "base": "pacient",
+     "dict": [
+      "pacient (adj) [definite error-unrecognized-form masculine plural]: patient",
+      "pacient (noun) [accusative definite nominative plural]: patient"
+     ]
+    },
+    {
+     "w": "vor",
+     "he": "(עתיד, הם)",
+     "en": "will (they)",
+     "base": "vor",
+     "dict": [
+      "voi (verb) [indicative plural present third-person]: will; to want; to want to, intend, be inclined to",
+      "vrea (verb) [form-of indicative plural present third-person]: to want; Used to form other tenses.",
+      "vor (verb): will",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ]
+    },
+    {
+     "w": "lua",
+     "he": "לקחת",
+     "en": "take",
+     "base": "a lua",
+     "dict": [
+      "lua (verb): to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "lua viața (verb) [canonical]: to take someone's life",
+      "o lua din loc (verb) [canonical]: to get going, to depart"
+     ]
+    },
+    {
+     "w": "medicamentele",
+     "he": "התרופות",
+     "en": "the medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative plural]: medicine, drug, medication"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בבוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ייקחו",
+     "en": "will take"
+    }
+   ]
+  },
+  {
+   "ro": "Mă doare gâtul.",
+   "he": "כואב לי הגרון.",
+   "en": "My throat hurts.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "אותי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "gâtul",
+     "he": "הגרון",
+     "en": "the throat",
+     "base": "gât",
+     "dict": [
+      "gât (noun) [accusative definite nominative singular]: throat; neck"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "כואב לי הגרון",
+     "en": "my throat hurts"
+    }
+   ]
+  },
+  {
+   "ro": "Veți lua medicamentul dimineața și seara.",
+   "he": "תיקח/י את התרופה בבוקר ובערב.",
+   "en": "You will take the medicine morning and evening.",
+   "tokens": [
+    {
+     "w": "Veți",
+     "he": "(עתיד, את/ה, מנומס)",
+     "en": "will (you, polite)",
+     "base": "veți",
+     "dict": [
+      "voi (verb) [indicative plural present second-person]: will; to want; to want to, intend, be inclined to",
+      "vrea (verb) [indicative plural present second-person]: to want; Used to form other tenses.",
+      "veți (verb): will"
+     ]
+    },
+    {
+     "w": "lua",
+     "he": "לקחת",
+     "en": "take",
+     "base": "a lua",
+     "dict": [
+      "lua (verb): to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "lua viața (verb) [canonical]: to take someone's life",
+      "o lua din loc (verb) [canonical]: to get going, to depart"
+     ]
+    },
+    {
+     "w": "medicamentul",
+     "he": "התרופה",
+     "en": "the medicine",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative singular]: medicine, drug, medication"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בבוקר"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "תיקח/י (מנומס)",
+     "en": "you will take (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Ce o să faceți mâine?",
+   "he": "מה תעשו מחר? (פנייה מנומסת)",
+   "en": "What will you do tomorrow? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "faceți",
+     "he": "לעשות (את/ה, מנומס)",
+     "en": "do (you, polite)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative plural present second-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative plural present second-person]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative plural present second-person]: to have sex"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "תעשה/י (מנומס)",
+     "en": "will you do (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine o să merg la doctor și o să iau medicamentele.",
+   "he": "מחר אלך לרופא ואקח את התרופות.",
+   "en": "Tomorrow I'll go to the doctor and take the medicine.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "ללכת (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "iau",
+     "he": "לקחת (אני)",
+     "en": "take (I)",
+     "base": "a lua",
+     "dict": [
+      "lua (verb) [first-person indicative present singular]: to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "ii (verb) [imperfect indicative plural third-person]: to go",
+      "lua în seamă (verb) [first-person indicative present singular]: synonym of băga în seamă (“give attention”)",
+      "lua la pulă (verb) [first-person indicative present singular]: to make fun of, to fuck with, to take the piss"
+     ]
+    },
+    {
+     "w": "medicamentele",
+     "he": "התרופות",
+     "en": "the medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative plural]: medicine, drug, medication"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "אלך",
+     "en": "I will go"
+    },
+    {
+     "from": 7,
+     "to": 9,
+     "he": "אקח",
+     "en": "I will take"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine o să merg la doctor.",
+   "he": "מחר אלך לרופא.",
+   "en": "Tomorrow I'll go to the doctor.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "ללכת (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "אלך",
+     "en": "I will go"
+    }
+   ]
+  },
+  {
+   "ro": "O să iau medicamentele seara.",
+   "he": "אקח את התרופות בערב.",
+   "en": "I'll take the medicine in the evening.",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "iau",
+     "he": "לקחת (אני)",
+     "en": "take (I)",
+     "base": "a lua",
+     "dict": [
+      "lua (verb) [first-person indicative present singular]: to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "ii (verb) [imperfect indicative plural third-person]: to go",
+      "lua în seamă (verb) [first-person indicative present singular]: synonym of băga în seamă (“give attention”)",
+      "lua la pulă (verb) [first-person indicative present singular]: to make fun of, to fuck with, to take the piss"
+     ]
+    },
+    {
+     "w": "medicamentele",
+     "he": "התרופות",
+     "en": "the medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative plural]: medicine, drug, medication"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אקח",
+     "en": "I will take"
+    }
+   ]
+  },
+  {
+   "ro": "Mihai o să meargă la farmacie.",
+   "he": "מיהאי ילך לבית המרקחת.",
+   "en": "Mihai will go to the pharmacy.",
+   "tokens": [
+    {
+     "w": "Mihai",
+     "he": "מיהאי",
+     "en": "Mihai",
+     "base": "Mihai",
+     "dict": [
+      "mihai (name): a male given name comparable to Michael"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "meargă",
+     "he": "ללכת (הוא)",
+     "en": "go (he)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [subjunctive third-person]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [subjunctive third-person]: to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [participle past]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [subjunctive third-person]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "farmacie",
+     "he": "בית מרקחת",
+     "en": "pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun): pharmacy"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "ילך",
+     "en": "will go"
+    }
+   ]
+  },
+  {
+   "ro": "Veți lua medicamentul dimineața.",
+   "he": "תיקח/י את התרופה בבוקר. (veți: פנייה מנומסת)",
+   "en": "You will take the medicine in the morning. (veți: polite address)",
+   "tokens": [
+    {
+     "w": "Veți",
+     "he": "(עתיד, את/ה, מנומס)",
+     "en": "will (you, polite)",
+     "base": "veți",
+     "dict": [
+      "voi (verb) [indicative plural present second-person]: will; to want; to want to, intend, be inclined to",
+      "vrea (verb) [indicative plural present second-person]: to want; Used to form other tenses.",
+      "veți (verb): will"
+     ]
+    },
+    {
+     "w": "lua",
+     "he": "לקחת",
+     "en": "take",
+     "base": "a lua",
+     "dict": [
+      "lua (verb): to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "lua viața (verb) [canonical]: to take someone's life",
+      "o lua din loc (verb) [canonical]: to get going, to depart"
+     ]
+    },
+    {
+     "w": "medicamentul",
+     "he": "התרופה",
+     "en": "the medicine",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [accusative definite nominative singular]: medicine, drug, medication"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בבוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "תיקח/י (מנומס)",
+     "en": "you will take (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Vom merge la spital.",
+   "he": "נלך לבית החולים.",
+   "en": "We will go to the hospital.",
+   "tokens": [
+    {
+     "w": "Vom",
+     "he": "(עתיד, אנחנו)",
+     "en": "will (we)",
+     "base": "vom",
+     "dict": [
+      "voi (verb) [first-person indicative plural present]: will; to want; to want to, intend, be inclined to",
+      "vom (verb): will",
+      "vrea (verb) [first-person indicative plural present]: to want; Used to form other tenses.",
+      "voame (verb) [first-person indicative present singular]: obsolete form of voma (“to vomit”)"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נלך",
+     "en": "we will go"
+    }
+   ]
+  }
+ ]
+}

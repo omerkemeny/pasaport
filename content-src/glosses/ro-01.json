@@ -1,0 +1,1640 @@
+{
+ "unit": "ro-01",
+ "lessons": {
+  "ro-01-l1": {
+   "words": [
+    {
+     "ro": "drapel",
+     "he": "דגל",
+     "en": "flag"
+    },
+    {
+     "ro": "imn",
+     "he": "המנון",
+     "en": "anthem"
+    },
+    {
+     "ro": "stemă",
+     "he": "סמל המדינה",
+     "en": "coat of arms"
+    },
+    {
+     "ro": "capitală",
+     "he": "בירה",
+     "en": "capital (city)"
+    },
+    {
+     "ro": "monedă",
+     "he": "מטבע",
+     "en": "currency"
+    },
+    {
+     "ro": "țară",
+     "he": "מדינה, ארץ",
+     "en": "country"
+    },
+    {
+     "ro": "acvilă",
+     "he": "עיט",
+     "en": "eagle"
+    },
+    {
+     "ro": "Ziua Națională",
+     "he": "היום הלאומי",
+     "en": "National Day"
+    },
+    {
+     "ro": "leul",
+     "he": "הלאו",
+     "en": "the leu"
+    },
+    {
+     "ro": "Uniunea Europeană",
+     "he": "האיחוד האירופי",
+     "en": "the European Union"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "ro-01-l2": {
+   "words": [
+    {
+     "ro": "culori",
+     "he": "צבעים",
+     "en": "colours"
+    },
+    {
+     "ro": "roșu",
+     "he": "אדום",
+     "en": "red"
+    },
+    {
+     "ro": "lei",
+     "he": "לאי (רבים של leu)",
+     "en": "lei (plural of leu)"
+    },
+    {
+     "ro": "vorbim",
+     "he": "אנחנו מדברים",
+     "en": "we speak"
+    },
+    {
+     "ro": "limba",
+     "he": "השפה",
+     "en": "the language"
+    },
+    {
+     "ro": "decembrie",
+     "he": "דצמבר",
+     "en": "December"
+    },
+    {
+     "ro": "NATO",
+     "he": "נאט״ו",
+     "en": "NATO"
+    },
+    {
+     "ro": "din",
+     "he": "מאז",
+     "en": "since"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "ro-01-l3": {
+   "words": [
+    {
+     "ro": "oficială",
+     "he": "רשמית",
+     "en": "official"
+    },
+    {
+     "ro": "ține",
+     "he": "מחזיק",
+     "en": "holds"
+    },
+    {
+     "ro": "cruce",
+     "he": "צלב",
+     "en": "cross"
+    },
+    {
+     "ro": "cioc",
+     "he": "מקור (של ציפור)",
+     "en": "beak"
+    },
+    {
+     "ro": "Versurile",
+     "he": "המילים (של שיר)",
+     "en": "the lyrics"
+    },
+    {
+     "ro": "începe",
+     "he": "מתחיל",
+     "en": "begins"
+    },
+    {
+     "ro": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate"
+    },
+    {
+     "ro": "Marea Unire",
+     "he": "האיחוד הגדול",
+     "en": "the Great Union"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Imnul național",
+   "he": "ההמנון הלאומי",
+   "en": "the national anthem",
+   "tokens": [
+    {
+     "w": "Imnul",
+     "he": "ההמנון",
+     "en": "the anthem",
+     "base": "imn",
+     "dict": [
+      "imn (noun) [accusative definite nominative singular]: hymn"
+     ]
+    },
+    {
+     "w": "național",
+     "he": "הלאומי",
+     "en": "national",
+     "base": "național",
+     "dict": [
+      "național (adj): national"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce pasăre este pe stema României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזו / מה",
+     "en": "what, which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "pasăre",
+     "he": "ציפור",
+     "en": "bird",
+     "base": "pasăre",
+     "dict": [
+      "pasăre (noun): bird",
+      "pasăre (name): a surname"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "יש / נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "stema",
+     "he": "הסמל",
+     "en": "the coat of arms",
+     "base": "stemă",
+     "dict": [
+      "stemă (noun) [accusative definite nominative singular]: coat of arms; corona"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Care este moneda României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "מה / איזה",
+     "en": "what, which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "moneda",
+     "he": "המטבע",
+     "en": "the currency",
+     "base": "monedă",
+     "dict": [
+      "monedă (noun) [accusative definite nominative singular]: coin; currency"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum se numește imnul național?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "numește",
+     "he": "קורא בשם",
+     "en": "names",
+     "base": "a numi",
+     "dict": [
+      "numi (verb) [present singular third-person]: to name; to be called"
+     ]
+    },
+    {
+     "w": "imnul",
+     "he": "ההמנון",
+     "en": "the anthem",
+     "base": "imn",
+     "dict": [
+      "imn (noun) [accusative definite nominative singular]: hymn"
+     ]
+    },
+    {
+     "w": "național",
+     "he": "הלאומי",
+     "en": "national",
+     "base": "național",
+     "dict": [
+      "național (adj): national"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נקרא",
+     "en": "is called"
+    }
+   ]
+  },
+  {
+   "ro": "România este în Uniunea Europeană din 2007.",
+   "he": "רומניה באיחוד האירופי מאז 2007.",
+   "en": "Romania has been in the European Union since 2007.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Uniunea",
+     "he": "האיחוד",
+     "en": "the union",
+     "base": "uniune",
+     "dict": [
+      "uniune (noun) [accusative definite nominative singular]: union, connection, association, alliance",
+      "униуня совиетикэ (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Sovietică.",
+      "униуня републичилор советиче сочиалисте (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Republicilor Sovietice Socialiste."
+     ]
+    },
+    {
+     "w": "Europeană",
+     "he": "האירופי",
+     "en": "European",
+     "base": "european",
+     "dict": [
+      "european (adj) [feminine singular]: European",
+      "european (noun) [feminine]: European"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מאז",
+     "en": "since",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "2007",
+     "he": "2007",
+     "en": "2007",
+     "base": "2007"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Moneda României este leul.",
+   "he": "המטבע של רומניה הוא הלאו.",
+   "en": "Romania's currency is the leu.",
+   "tokens": [
+    {
+     "w": "Moneda",
+     "he": "המטבע",
+     "en": "the currency",
+     "base": "monedă",
+     "dict": [
+      "monedă (noun) [accusative definite nominative singular]: coin; currency"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "leul",
+     "he": "הלאו",
+     "en": "the leu",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [accusative definite nominative singular]: lion; leu (Romanian and Moldovan unit of currency)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Drapelul României are trei culori.",
+   "he": "לדגל רומניה יש שלושה צבעים.",
+   "en": "Romania's flag has three colours.",
+   "tokens": [
+    {
+     "w": "Drapelul",
+     "he": "הדגל",
+     "en": "the flag",
+     "base": "drapel",
+     "dict": [
+      "drapel (noun) [accusative definite nominative singular]: flag, banner, standard"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלושה",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "culori",
+     "he": "צבעים",
+     "en": "colours",
+     "base": "culoare",
+     "dict": [
+      "culoare (noun) [plural]: color",
+      "culoare locală (noun) [plural]: local color",
+      "culoare fundamentală (noun) [plural]: primary colour",
+      "culoare primară (noun) [plural]: primary colour",
+      "cod de culori (noun) [plural]: colour code"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Drapelul este albastru, galben și roșu.",
+   "he": "הדגל כחול, צהוב ואדום.",
+   "en": "The flag is blue, yellow and red.",
+   "tokens": [
+    {
+     "w": "Drapelul",
+     "he": "הדגל",
+     "en": "the flag",
+     "base": "drapel",
+     "dict": [
+      "drapel (noun) [accusative definite nominative singular]: flag, banner, standard"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "albastru",
+     "he": "כחול",
+     "en": "blue",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj): blue; blue, sad"
+     ]
+    },
+    {
+     "w": "galben",
+     "he": "צהוב",
+     "en": "yellow",
+     "base": "galben",
+     "dict": [
+      "galben (adj): yellow",
+      "galben (noun): gold coin",
+      "galben (name): a surname",
+      "aușel cu cap galben (noun) [plural]: goldcrest (Regulus regulus)",
+      "codobatură cu cap galben (noun) [plural]: citrine wagtail (Motacilla citreola)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În România vorbim limba română.",
+   "he": "ברומניה אנחנו מדברים רומנית.",
+   "en": "In Romania we speak Romanian.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "vorbim",
+     "he": "אנחנו מדברים",
+     "en": "we speak",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [first-person indicative plural present]: to speak; to talk"
+     ]
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe stemă este o acvilă.",
+   "he": "על הסמל יש עיט.",
+   "en": "There is an eagle on the coat of arms.",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "stemă",
+     "he": "הסמל",
+     "en": "the coat of arms",
+     "base": "stemă",
+     "dict": [
+      "stemă (noun): coat of arms; corona"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "acvilă",
+     "he": "עיט",
+     "en": "eagle",
+     "base": "acvilă",
+     "dict": [
+      "acvilă (noun): eagle; A seal or coat of arms featuring an eagle"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "România este în NATO din 2004.",
+   "he": "רומניה בנאט״ו מאז 2004.",
+   "en": "Romania has been in NATO since 2004.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "NATO",
+     "he": "נאט״ו",
+     "en": "NATO",
+     "base": "NATO"
+    },
+    {
+     "w": "din",
+     "he": "מאז",
+     "en": "since",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "2004",
+     "he": "2004",
+     "en": "2004",
+     "base": "2004"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Care este limba oficială a României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "מה / איזו",
+     "en": "what, which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "oficială",
+     "he": "הרשמית",
+     "en": "official",
+     "base": "oficial",
+     "dict": [
+      "oficial (adj) [feminine singular]: official"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "של",
+     "en": "of (f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe stemă, acvila ține o cruce în cioc.",
+   "he": "בסמל, העיט מחזיק צלב במקורו.",
+   "en": "On the coat of arms, the eagle holds a cross in its beak.",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "על / ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "stemă",
+     "he": "הסמל",
+     "en": "the coat of arms",
+     "base": "stemă",
+     "dict": [
+      "stemă (noun): coat of arms; corona"
+     ]
+    },
+    {
+     "w": "acvila",
+     "he": "העיט",
+     "en": "the eagle",
+     "base": "acvilă",
+     "dict": [
+      "acvilă (noun) [accusative definite nominative singular]: eagle; A seal or coat of arms featuring an eagle"
+     ]
+    },
+    {
+     "w": "ține",
+     "he": "מחזיק",
+     "en": "holds",
+     "base": "a ține",
+     "dict": [
+      "ține (verb): to hold; to hold on; to be a part of a whole, to be subordinate in a system, to belong",
+      "ținea (verb) [present singular third-person]: alternative form of ține",
+      "ține pasul (verb) [canonical]: to keep up",
+      "își ține gura (verb) [canonical]: to keep one's mouth shut",
+      "ține minte (verb) [canonical]: to remember (commit to memory); to remember (recall)"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cruce",
+     "he": "צלב",
+     "en": "cross",
+     "base": "cruce",
+     "dict": [
+      "cruce (noun): cross",
+      "cruce (name): a surname"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "cioc",
+     "he": "מקור (של ציפור)",
+     "en": "beak",
+     "base": "cioc",
+     "dict": [
+      "cioc (noun): beak",
+      "cioc (intj): knock, bang, used to imitate a repeated knock on a hard object or material",
+      "cioc (name): a surname",
+      "cufundar cu cioc alb (noun) [plural]: yellow-billed loon (Gavia adamsii)",
+      "gâscă cu cioc scurt (noun) [plural]: pink-footed goose (Anser brachyrhynchus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Versurile imnului sunt de Andrei Mureșanu.",
+   "he": "מילות ההמנון הן של אנדריי מורשאנו.",
+   "en": "The anthem's lyrics are by Andrei Mureșanu.",
+   "tokens": [
+    {
+     "w": "Versurile",
+     "he": "המילים (של שיר)",
+     "en": "the lyrics",
+     "base": "vers",
+     "dict": [
+      "vers (noun) [accusative definite nominative plural]: verse; lyric"
+     ]
+    },
+    {
+     "w": "imnului",
+     "he": "של ההמנון",
+     "en": "of the anthem",
+     "base": "imn",
+     "dict": [
+      "imn (noun) [dative definite genitive singular]: hymn"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מאת / של",
+     "en": "by",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "Andrei",
+     "he": "אנדריי",
+     "en": "Andrei",
+     "base": "Andrei",
+     "dict": [
+      "andrei (name): a male given name from Ancient Greek, equivalent to English Andrew",
+      "andreea (name) [masculine]: a female given name from Ancient Greek, equivalent to English Andrea"
+     ]
+    },
+    {
+     "w": "Mureșanu",
+     "he": "מורשאנו",
+     "en": "Mureșanu",
+     "base": "Mureșanu",
+     "dict": [
+      "mureșanu (name): a surname transferred from the place name"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum începe imnul național?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "începe",
+     "he": "מתחיל",
+     "en": "begins",
+     "base": "a începe",
+     "dict": [
+      "începe (verb): to begin, to commence; to begin"
+     ]
+    },
+    {
+     "w": "imnul",
+     "he": "ההמנון",
+     "en": "the anthem",
+     "base": "imn",
+     "dict": [
+      "imn (noun) [accusative definite nominative singular]: hymn"
+     ]
+    },
+    {
+     "w": "național",
+     "he": "הלאומי",
+     "en": "national",
+     "base": "național",
+     "dict": [
+      "național (adj): national"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce sărbătorim pe 1 decembrie?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate",
+     "base": "a sărbători",
+     "dict": [
+      "sărbători (verb) [first-person indicative plural present]: to celebrate"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "1",
+     "he": "1",
+     "en": "1",
+     "base": "1"
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Drapelul României este albastru, galben și roșu.",
+   "he": "דגל רומניה כחול, צהוב ואדום.",
+   "en": "Romania's flag is blue, yellow and red.",
+   "tokens": [
+    {
+     "w": "Drapelul",
+     "he": "הדגל",
+     "en": "the flag",
+     "base": "drapel",
+     "dict": [
+      "drapel (noun) [accusative definite nominative singular]: flag, banner, standard"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "albastru",
+     "he": "כחול",
+     "en": "blue",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj): blue; blue, sad"
+     ]
+    },
+    {
+     "w": "galben",
+     "he": "צהוב",
+     "en": "yellow",
+     "base": "galben",
+     "dict": [
+      "galben (adj): yellow",
+      "galben (noun): gold coin",
+      "galben (name): a surname",
+      "aușel cu cap galben (noun) [plural]: goldcrest (Regulus regulus)",
+      "codobatură cu cap galben (noun) [plural]: citrine wagtail (Motacilla citreola)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "„Deșteaptă-te, române!” este imnul național din 1990.",
+   "he": "„התעורר, רומני!” הוא ההמנון הלאומי מאז 1990.",
+   "en": "“Wake up, Romanian!” has been the national anthem since 1990.",
+   "tokens": [
+    {
+     "w": "Deșteaptă-te",
+     "he": "התעורר",
+     "en": "wake up",
+     "base": "a se deștepta"
+    },
+    {
+     "w": "române",
+     "he": "רומני! (פנייה)",
+     "en": "Romanian! (calling)",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine neuter plural]: Romanian",
+      "român (noun) [singular vocative]: Romanian man",
+      "română (noun) [dative genitive indefinite]: The Romanian language."
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "imnul",
+     "he": "ההמנון",
+     "en": "the anthem",
+     "base": "imn",
+     "dict": [
+      "imn (noun) [accusative definite nominative singular]: hymn"
+     ]
+    },
+    {
+     "w": "național",
+     "he": "הלאומי",
+     "en": "national",
+     "base": "național",
+     "dict": [
+      "național (adj): national"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מאז",
+     "en": "since",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "1990",
+     "he": "1990",
+     "en": "1990",
+     "base": "1990"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "România este în Uniunea Europeană.",
+   "he": "רומניה באיחוד האירופי.",
+   "en": "Romania is in the European Union.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Uniunea",
+     "he": "האיחוד",
+     "en": "the union",
+     "base": "uniune",
+     "dict": [
+      "uniune (noun) [accusative definite nominative singular]: union, connection, association, alliance",
+      "униуня совиетикэ (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Sovietică.",
+      "униуня републичилор советиче сочиалисте (name) [romanization]: Post-1930s Cyrillic spelling of Uniunea Republicilor Sovietice Socialiste."
+     ]
+    },
+    {
+     "w": "Europeană",
+     "he": "האירופי",
+     "en": "European",
+     "base": "european",
+     "dict": [
+      "european (adj) [feminine singular]: European",
+      "european (noun) [feminine]: European"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe stemă este o acvilă de aur.",
+   "he": "על הסמל יש עיט זהוב.",
+   "en": "There is a golden eagle on the coat of arms.",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "stemă",
+     "he": "הסמל",
+     "en": "the coat of arms",
+     "base": "stemă",
+     "dict": [
+      "stemă (noun): coat of arms; corona"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "acvilă",
+     "he": "עיט",
+     "en": "eagle",
+     "base": "acvilă",
+     "dict": [
+      "acvilă (noun): eagle; A seal or coat of arms featuring an eagle"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־ (עשוי מ־)",
+     "en": "of (made of)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "aur",
+     "he": "זהב",
+     "en": "gold",
+     "base": "aur",
+     "dict": [
+      "aur (noun): gold",
+      "aur (name): a surname",
+      "epocă de aur (noun) [plural]: golden age",
+      "mină de aur (noun) [plural]: gold mine",
+      "gol de aur (noun) [plural]: golden goal"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Deșteaptă-te, române, din somnul cel de moarte",
+   "he": "התעורר, רומני, משנת המוות (השורה הראשונה)",
+   "en": "Wake up, Romanian, from your deathly sleep (first line)",
+   "tokens": [
+    {
+     "w": "Deșteaptă-te",
+     "he": "התעורר",
+     "en": "wake up",
+     "base": "a se deștepta"
+    },
+    {
+     "w": "române",
+     "he": "רומני! (פנייה)",
+     "en": "Romanian! (calling)",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine neuter plural]: Romanian",
+      "român (noun) [singular vocative]: Romanian man",
+      "română (noun) [dative genitive indefinite]: The Romanian language."
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "somnul",
+     "he": "השינה",
+     "en": "the sleep",
+     "base": "somn",
+     "dict": [
+      "somn (noun) [accusative definite nominative singular]: sleep; lack of sleep, sleepiness; sheatfish"
+     ]
+    },
+    {
+     "w": "cel",
+     "he": "ה־ (מיידע)",
+     "en": "the",
+     "base": "cel",
+     "dict": [
+      "cel (det): that",
+      "cel (article): the",
+      "cel (pron): the one (that is)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "moarte",
+     "he": "מוות",
+     "en": "death",
+     "base": "moarte",
+     "dict": [
+      "mort (adj) [feminine neuter plural]: dead",
+      "moarte (noun): death",
+      "unghi mort (noun) [plural]: dead angle",
+      "spațiu mort (noun) [plural]: dead space",
+      "limbă moartă (noun) [plural]: dead language"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 6,
+     "he": "שנת המוות",
+     "en": "the deathly sleep"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3054 @@
+{
+ "unit": "p2-06",
+ "lessons": {
+  "p2-06-l1": {
+   "words": [
+    {
+     "ro": "rapid",
+     "he": "מהיר",
+     "en": "fast"
+    },
+    {
+     "ro": "lent",
+     "he": "איטי",
+     "en": "slow"
+    },
+    {
+     "ro": "comod",
+     "he": "נוח",
+     "en": "comfortable"
+    },
+    {
+     "ro": "periculos",
+     "he": "מסוכן",
+     "en": "dangerous"
+    },
+    {
+     "ro": "Avionul",
+     "he": "המטוס",
+     "en": "the plane"
+    },
+    {
+     "ro": "Motocicleta",
+     "he": "האופנוע",
+     "en": "the motorbike"
+    },
+    {
+     "ro": "periculoasă",
+     "he": "מסוכנת (נ׳)",
+     "en": "dangerous (f.)"
+    },
+    {
+     "ro": "o călătorie",
+     "he": "נסיעה, מסע",
+     "en": "a trip"
+    },
+    {
+     "ro": "Bicicleta",
+     "he": "האופניים",
+     "en": "the bicycle"
+    },
+    {
+     "ro": "lentă",
+     "he": "איטית (נ׳)",
+     "en": "slow (f.)"
+    },
+    {
+     "ro": "Metroul",
+     "he": "הרכבת התחתית",
+     "en": "the metro"
+    },
+    {
+     "ro": "Tramvaiul",
+     "he": "החשמלית",
+     "en": "the tram"
+    }
+   ],
+   "guide": [
+    3
+   ]
+  },
+  "p2-06-l2": {
+   "words": [
+    {
+     "ro": "lângă",
+     "he": "ליד",
+     "en": "next to"
+    },
+    {
+     "ro": "în fața",
+     "he": "מול, לפני",
+     "en": "in front of"
+    },
+    {
+     "ro": "în spatele",
+     "he": "מאחורי",
+     "en": "behind"
+    },
+    {
+     "ro": "Stația",
+     "he": "התחנה",
+     "en": "the stop"
+    },
+    {
+     "ro": "parcului",
+     "he": "של הפארק",
+     "en": "of the park"
+    },
+    {
+     "ro": "aeroportului",
+     "he": "של שדה התעופה",
+     "en": "of the airport"
+    },
+    {
+     "ro": "hotelului",
+     "he": "של המלון",
+     "en": "of the hotel"
+    },
+    {
+     "ro": "gării",
+     "he": "של תחנת הרכבת",
+     "en": "of the railway station"
+    },
+    {
+     "ro": "casei",
+     "he": "של הבית",
+     "en": "of the house"
+    },
+    {
+     "ro": "Stația de metrou",
+     "he": "תחנת הרכבת התחתית",
+     "en": "the metro station"
+    },
+    {
+     "ro": "muzeului",
+     "he": "של המוזיאון",
+     "en": "of the museum"
+    },
+    {
+     "ro": "Stația de autobuz",
+     "he": "תחנת האוטובוס",
+     "en": "the bus stop"
+    }
+   ],
+   "guide": [
+    2
+   ]
+  },
+  "p2-06-l3": {
+   "words": [
+    {
+     "ro": "o să ajung",
+     "he": "אגיע",
+     "en": "I will arrive"
+    },
+    {
+     "ro": "o să vii",
+     "he": "תבוא",
+     "en": "you will come"
+    },
+    {
+     "ro": "va ajunge",
+     "he": "יגיע / תגיע",
+     "en": "he / she will arrive"
+    },
+    {
+     "ro": "vom veni",
+     "he": "נבוא",
+     "en": "we will come"
+    },
+    {
+     "ro": "vor ajunge",
+     "he": "יגיעו",
+     "en": "they will arrive"
+    },
+    {
+     "ro": "Voi veni",
+     "he": "אבוא",
+     "en": "I will come"
+    },
+    {
+     "ro": "Voi mergeți",
+     "he": "אתם הולכים",
+     "en": "you (pl.) go"
+    },
+    {
+     "ro": "o să vină",
+     "he": "יבוא / תבוא",
+     "en": "he / she will come"
+    },
+    {
+     "ro": "la timp",
+     "he": "בזמן",
+     "en": "on time"
+    },
+    {
+     "ro": "săptămâna viitoare",
+     "he": "בשבוע הבא",
+     "en": "next week"
+    },
+    {
+     "ro": "Cum veți ajunge",
+     "he": "איך תגיע/י? (מנומס)",
+     "en": "how will you get there? (polite)"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Avionul este rapid.",
+   "he": "המטוס מהיר.",
+   "en": "The plane is fast.",
+   "tokens": [
+    {
+     "w": "Avionul",
+     "he": "המטוס",
+     "en": "the plane",
+     "base": "avion",
+     "dict": [
+      "avion (noun) [accusative definite nominative singular]: aeroplane"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "rapid",
+     "he": "מהיר",
+     "en": "fast",
+     "base": "rapid",
+     "dict": [
+      "rapid (adj): fast, quick, rapid, swift, speedy, prompt, expeditious",
+      "rapid (adv): quickly, rapidly, swiftly, speedily, promptly, expeditiously"
+     ],
+     "teacher": "מהיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Motocicleta este periculoasă.",
+   "he": "האופנוע מסוכן.",
+   "en": "The motorbike is dangerous.",
+   "tokens": [
+    {
+     "w": "Motocicleta",
+     "he": "האופנוע",
+     "en": "the motorbike",
+     "base": "motocicletă",
+     "dict": [
+      "motocicletă (noun) [accusative definite nominative singular]: motorcycle"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "periculoasă",
+     "he": "מסוכן (נ׳)",
+     "en": "dangerous (f.)",
+     "base": "periculos",
+     "dict": [
+      "periculos (adj) [feminine singular]: dangerous (full of danger), hazardous, perilous"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Avionul este mai rapid decât trenul.",
+   "he": "המטוס מהיר יותר מהרכבת.",
+   "en": "The plane is faster than the train.",
+   "tokens": [
+    {
+     "w": "Avionul",
+     "he": "המטוס",
+     "en": "the plane",
+     "base": "avion",
+     "dict": [
+      "avion (noun) [accusative definite nominative singular]: aeroplane"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "rapid",
+     "he": "מהיר",
+     "en": "fast",
+     "base": "rapid",
+     "dict": [
+      "rapid (adj): fast, quick, rapid, swift, speedy, prompt, expeditious",
+      "rapid (adv): quickly, rapidly, swiftly, speedily, promptly, expeditiously"
+     ],
+     "teacher": "מהיר"
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Trenul este mai scump decât autobuzul.",
+   "he": "הרכבת יקרה יותר מהאוטובוס.",
+   "en": "The train is more expensive than the bus.",
+   "tokens": [
+    {
+     "w": "Trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "scump",
+     "he": "יקר",
+     "en": "expensive",
+     "base": "scump",
+     "dict": [
+      "scump (adj): expensive"
+     ],
+     "teacher": "יקר"
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o călătorie",
+   "he": "נסיעה, מסע",
+   "en": "a trip",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "călătorie",
+     "he": "נסיעה, מסע",
+     "en": "trip, journey",
+     "base": "călătorie",
+     "dict": [
+      "călătorie (noun): travel",
+      "ghid de călătorie (noun) [plural]: travel guide (book)"
+     ],
+     "teacher": "נסיעה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bicicleta este mai lentă decât mașina.",
+   "he": "האופניים איטיים יותר מהמכונית.",
+   "en": "The bicycle is slower than the car.",
+   "tokens": [
+    {
+     "w": "Bicicleta",
+     "he": "האופניים",
+     "en": "the bicycle",
+     "base": "bicicletă",
+     "dict": [
+      "bicicletă (noun) [accusative definite feminine form-of nominative singular]: bicycle"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "lentă",
+     "he": "איטית (נ׳)",
+     "en": "slow (f.)",
+     "base": "lent",
+     "dict": [
+      "lent (adj) [feminine singular]: slow",
+      "lentă (noun): ribbon, band"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "mașina",
+     "he": "המכונית",
+     "en": "the car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [accusative definite nominative singular]: car; machine",
+      "mașina (verb): to machinate"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Metroul este mai rapid.",
+   "he": "הרכבת התחתית מהירה יותר.",
+   "en": "The metro is faster.",
+   "tokens": [
+    {
+     "w": "Metroul",
+     "he": "הרכבת התחתית",
+     "en": "the metro",
+     "base": "metrou",
+     "dict": [
+      "metro (noun) [accusative definite nominative singular]: alternative form of metrou",
+      "metrou (noun) [accusative definite nominative singular]: subway; underground; metro"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "rapid",
+     "he": "מהיר",
+     "en": "fast",
+     "base": "rapid",
+     "dict": [
+      "rapid (adj): fast, quick, rapid, swift, speedy, prompt, expeditious",
+      "rapid (adv): quickly, rapidly, swiftly, speedily, promptly, expeditiously"
+     ],
+     "teacher": "מהיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Taxiul costă cincizeci de lei. Autobuzul costă cinci lei.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Taxiul",
+     "he": "המונית",
+     "en": "the taxi",
+     "base": "taxi",
+     "dict": [
+      "taxi (noun) [accusative definite nominative singular]: taxi"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "cincizeci",
+     "he": "חמישים",
+     "en": "fifty",
+     "base": "cincizeci",
+     "dict": [
+      "cinzeci (num) [alternative]: fifty",
+      "cincizeci (num): fifty",
+      "cincizeci și una (num) [canonical neuter]: fifty-one",
+      "cincizeci și una (adj) [canonical feminine]: fifty-first",
+      "cincizeci și două (num) [canonical neuter]: fifty-two"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מילית אחרי מספר)",
+     "en": "(link after numbers)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    },
+    {
+     "w": "Autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמישה",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "לאי",
+     "en": "lei",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tramvaiul este la fel de lent ca autobuzul.",
+   "he": "החשמלית איטית כמו האוטובוס.",
+   "en": "The tram is as slow as the bus.",
+   "tokens": [
+    {
+     "w": "Tramvaiul",
+     "he": "החשמלית",
+     "en": "the tram",
+     "base": "tramvai",
+     "dict": [
+      "tramvai (noun) [accusative definite nominative singular]: tram, streetcar"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "fel",
+     "he": "אופן, סוג",
+     "en": "way, kind",
+     "base": "fel",
+     "dict": [
+      "fel (noun): sort, type, kind; manner, style, way; course of a meal"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "lent",
+     "he": "איטי",
+     "en": "slow",
+     "base": "lent",
+     "dict": [
+      "lent (adj): slow"
+     ],
+     "teacher": "איטי"
+    },
+    {
+     "w": "ca",
+     "he": "כמו",
+     "en": "as, like",
+     "base": "ca",
+     "dict": [
+      "ca (adv): than; as",
+      "ca (conj): because; in order to",
+      "ca două picături de apă (prep_phrase) [canonical]: like two peas in a pod",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything."
+     ]
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "באותה מידה",
+     "en": "as (equally)"
+    }
+   ]
+  },
+  {
+   "ro": "Autobuzul este mai lent decât metroul.",
+   "he": "האוטובוס איטי יותר מהרכבת התחתית.",
+   "en": "The bus is slower than the metro.",
+   "tokens": [
+    {
+     "w": "Autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "lent",
+     "he": "איטי",
+     "en": "slow",
+     "base": "lent",
+     "dict": [
+      "lent (adj): slow"
+     ],
+     "teacher": "איטי"
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "metroul",
+     "he": "הרכבת התחתית",
+     "en": "the metro",
+     "base": "metrou",
+     "dict": [
+      "metro (noun) [accusative definite nominative singular]: alternative form of metrou",
+      "metrou (noun) [accusative definite nominative singular]: subway; underground; metro"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "rapid",
+   "he": "מהיר",
+   "en": "fast",
+   "tokens": [
+    {
+     "w": "rapid",
+     "he": "מהיר",
+     "en": "fast",
+     "base": "rapid",
+     "dict": [
+      "rapid (adj): fast, quick, rapid, swift, speedy, prompt, expeditious",
+      "rapid (adv): quickly, rapidly, swiftly, speedily, promptly, expeditiously"
+     ],
+     "teacher": "מהיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Stația este în fața parcului.",
+   "he": "התחנה מול הפארק.",
+   "en": "The stop is in front of the park.",
+   "tokens": [
+    {
+     "w": "Stația",
+     "he": "התחנה",
+     "en": "the stop",
+     "base": "stație",
+     "dict": [
+      "stație (noun) [accusative definite nominative singular]: station; stop"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fața",
+     "he": "החזית",
+     "en": "the front",
+     "base": "față",
+     "dict": [
+      "față (noun) [accusative definite nominative singular]: face; visage; aspect",
+      "fața (name): a village in Albac, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "parcului",
+     "he": "של הפארק",
+     "en": "of the park",
+     "base": "parc",
+     "dict": [
+      "parc (noun) [dative definite genitive singular]: park; garden; terrace"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מול, לפני",
+     "en": "in front of"
+    }
+   ]
+  },
+  {
+   "ro": "Taxiul este în fața aeroportului.",
+   "he": "המונית מול נמל התעופה.",
+   "en": "The taxi is in front of the airport.",
+   "tokens": [
+    {
+     "w": "Taxiul",
+     "he": "המונית",
+     "en": "the taxi",
+     "base": "taxi",
+     "dict": [
+      "taxi (noun) [accusative definite nominative singular]: taxi"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fața",
+     "he": "החזית",
+     "en": "the front",
+     "base": "față",
+     "dict": [
+      "față (noun) [accusative definite nominative singular]: face; visage; aspect",
+      "fața (name): a village in Albac, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "aeroportului",
+     "he": "של שדה התעופה",
+     "en": "of the airport",
+     "base": "aeroport",
+     "dict": [
+      "aeroport (noun) [dative definite genitive singular]: airport"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מול, לפני",
+     "en": "in front of"
+    }
+   ]
+  },
+  {
+   "ro": "Hotelul este în fața gării.",
+   "he": "המלון מול תחנת הרכבת.",
+   "en": "The hotel is in front of the railway station.",
+   "tokens": [
+    {
+     "w": "Hotelul",
+     "he": "המלון",
+     "en": "the hotel",
+     "base": "hotel",
+     "dict": [
+      "hotel (noun) [accusative definite nominative singular]: hotel"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fața",
+     "he": "החזית",
+     "en": "the front",
+     "base": "față",
+     "dict": [
+      "față (noun) [accusative definite nominative singular]: face; visage; aspect",
+      "fața (name): a village in Albac, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "gării",
+     "he": "של תחנת הרכבת",
+     "en": "of the railway station",
+     "base": "gară",
+     "dict": [
+      "gară (noun) [dative definite genitive singular]: terminal, station, railway station"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מול, לפני",
+     "en": "in front of"
+    }
+   ]
+  },
+  {
+   "ro": "Stația este lângă hotel.",
+   "he": "התחנה ליד המלון.",
+   "en": "The stop is next to the hotel.",
+   "tokens": [
+    {
+     "w": "Stația",
+     "he": "התחנה",
+     "en": "the stop",
+     "base": "stație",
+     "dict": [
+      "stație (noun) [accusative definite nominative singular]: station; stop"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "lângă",
+     "he": "ליד",
+     "en": "next to",
+     "base": "lângă",
+     "dict": [
+      "lângă (prep): beside, next to, by, near (to), close to, alongside"
+     ],
+     "teacher": "ליד"
+    },
+    {
+     "w": "hotel",
+     "he": "מלון",
+     "en": "hotel",
+     "base": "hotel",
+     "dict": [
+      "hotel (noun): hotel"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Stația de metrou este în spatele muzeului.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Stația",
+     "he": "התחנה",
+     "en": "the stop",
+     "base": "stație",
+     "dict": [
+      "stație (noun) [accusative definite nominative singular]: station; stop"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "metrou",
+     "he": "רכבת תחתית",
+     "en": "metro",
+     "base": "metrou",
+     "dict": [
+      "metrou (noun): subway; underground; metro",
+      "stație de metrou (noun) [plural]: metro station"
+     ],
+     "teacher": "מטוס"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "spatele",
+     "he": "הגב, החלק האחורי",
+     "en": "the back",
+     "base": "spate",
+     "dict": [
+      "spate (noun) [accusative definite nominative singular]: back (anatomy); back (part, side) of something; shoulder",
+      "spată (noun) [accusative definite nominative plural]: shoulder blade; part of a weaving loom resembling a comb; a type of broadsword"
+     ]
+    },
+    {
+     "w": "muzeului",
+     "he": "של המוזיאון",
+     "en": "of the museum",
+     "base": "muzeu",
+     "dict": [
+      "muzeu (noun) [dative definite genitive singular]: museum (building or institution)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "תחנת הרכבת התחתית",
+     "en": "the metro station"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "מאחורי",
+     "en": "behind"
+    }
+   ]
+  },
+  {
+   "ro": "Stația este în fața hotelului.",
+   "he": "התחנה מול המלון.",
+   "en": "The stop is in front of the hotel.",
+   "tokens": [
+    {
+     "w": "Stația",
+     "he": "התחנה",
+     "en": "the stop",
+     "base": "stație",
+     "dict": [
+      "stație (noun) [accusative definite nominative singular]: station; stop"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fața",
+     "he": "החזית",
+     "en": "the front",
+     "base": "față",
+     "dict": [
+      "față (noun) [accusative definite nominative singular]: face; visage; aspect",
+      "fața (name): a village in Albac, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "hotelului",
+     "he": "של המלון",
+     "en": "of the hotel",
+     "base": "hotel",
+     "dict": [
+      "hotel (noun) [dative definite genitive singular]: hotel"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מול, לפני",
+     "en": "in front of"
+    }
+   ]
+  },
+  {
+   "ro": "Stația de autobuz este în fața aeroportului. (aeroport)",
+   "he": "תחנת האוטובוס מול נמל התעופה.",
+   "en": "The bus stop is in front of the airport.",
+   "tokens": [
+    {
+     "w": "Stația",
+     "he": "התחנה",
+     "en": "the stop",
+     "base": "stație",
+     "dict": [
+      "stație (noun) [accusative definite nominative singular]: station; stop"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "autobuz",
+     "he": "אוטובוס",
+     "en": "bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun): bus",
+      "șofer de autobuz (noun) [plural]: bus driver"
+     ],
+     "teacher": "אוטובוס"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fața",
+     "he": "החזית",
+     "en": "the front",
+     "base": "față",
+     "dict": [
+      "față (noun) [accusative definite nominative singular]: face; visage; aspect",
+      "fața (name): a village in Albac, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "aeroportului",
+     "he": "של שדה התעופה",
+     "en": "of the airport",
+     "base": "aeroport",
+     "dict": [
+      "aeroport (noun) [dative definite genitive singular]: airport"
+     ]
+    },
+    {
+     "w": "aeroport",
+     "he": "שדה תעופה (צורת מילון)",
+     "en": "airport (base form)",
+     "base": "aeroport",
+     "dict": [
+      "aeroport (noun): airport"
+     ],
+     "teacher": "שדה תעופה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "תחנת האוטובוס",
+     "en": "the bus stop"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "מול, לפני",
+     "en": "in front of"
+    }
+   ]
+  },
+  {
+   "ro": "Hotelul nostru este în spatele gării.",
+   "he": "המלון שלנו מאחורי תחנת הרכבת.",
+   "en": "Our hotel is behind the railway station.",
+   "tokens": [
+    {
+     "w": "Hotelul",
+     "he": "המלון",
+     "en": "the hotel",
+     "base": "hotel",
+     "dict": [
+      "hotel (noun) [accusative definite nominative singular]: hotel"
+     ]
+    },
+    {
+     "w": "nostru",
+     "he": "שלנו",
+     "en": "our",
+     "base": "nostru",
+     "dict": [
+      "noi (pron) [masculine possessive singular]: we; us",
+      "nostru (det): our",
+      "nostru (pron): ours"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "spatele",
+     "he": "הגב, החלק האחורי",
+     "en": "the back",
+     "base": "spate",
+     "dict": [
+      "spate (noun) [accusative definite nominative singular]: back (anatomy); back (part, side) of something; shoulder",
+      "spată (noun) [accusative definite nominative plural]: shoulder blade; part of a weaving loom resembling a comb; a type of broadsword"
+     ]
+    },
+    {
+     "w": "gării",
+     "he": "של תחנת הרכבת",
+     "en": "of the railway station",
+     "base": "gară",
+     "dict": [
+      "gară (noun) [dative definite genitive singular]: terminal, station, railway station"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "מאחורי",
+     "en": "behind"
+    }
+   ]
+  },
+  {
+   "ro": "lângă gară",
+   "he": "ליד תחנת הרכבת",
+   "en": "next to the railway station",
+   "tokens": [
+    {
+     "w": "lângă",
+     "he": "ליד",
+     "en": "next to",
+     "base": "lângă",
+     "dict": [
+      "lângă (prep): beside, next to, by, near (to), close to, alongside"
+     ],
+     "teacher": "ליד"
+    },
+    {
+     "w": "gară",
+     "he": "תחנת רכבת",
+     "en": "railway station",
+     "base": "gară",
+     "dict": [
+      "gara (verb) [indicative perfect singular third-person]: to garage",
+      "gară (noun): terminal, station, railway station",
+      "șef de gară (noun) [plural]: stationmaster",
+      "dormi ca valiza în gară (verb) [canonical]: sleep like a log, sleep obliviously",
+      "face ca trenul (verb) [alternative]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâine eu o să ajung cu metroul.",
+   "he": "מחר אני אגיע ברכבת התחתית.",
+   "en": "Tomorrow I'll arrive by metro.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ajung",
+     "he": "להגיע (אני)",
+     "en": "arrive (I)",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb) [first-person indicative present singular]: to overtake, to catch up; to arrive; to reach"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "metroul",
+     "he": "הרכבת התחתית",
+     "en": "the metro",
+     "base": "metrou",
+     "dict": [
+      "metro (noun) [accusative definite nominative singular]: alternative form of metrou",
+      "metrou (noun) [accusative definite nominative singular]: subway; underground; metro"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "אגיע",
+     "en": "I will arrive"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "ברכבת התחתית",
+     "en": "by metro"
+    }
+   ]
+  },
+  {
+   "ro": "Voi veni mâine.",
+   "he": "אני (עזר לעתיד: אבוא)",
+   "en": "I will (future helper)",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "veni",
+     "he": "לבוא",
+     "en": "come",
+     "base": "a veni",
+     "dict": [
+      "veni (verb): to come",
+      "veni pe nepusă masă (verb) [canonical]: to come unexpectedly",
+      "veni de hac (verb) [canonical]: to overcome, to defeat"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אבוא",
+     "en": "I will come"
+    }
+   ]
+  },
+  {
+   "ro": "Ea o să vină cu autobuzul.",
+   "he": "היא תבוא באוטובוס.",
+   "en": "She will come by bus.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "vină",
+     "he": "לבוא (היא)",
+     "en": "come (she)",
+     "base": "a veni",
+     "dict": [
+      "veni (verb) [subjunctive third-person]: to come",
+      "vină (noun): guilt, fault; cause",
+      "veni de hac (verb) [subjunctive third-person]: to overcome, to defeat",
+      "da vina (verb) [alternative obsolete]: to blame, lay the blame; to accuse"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "תבוא",
+     "en": "she will come"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "באוטובוס",
+     "en": "by bus"
+    }
+   ]
+  },
+  {
+   "ro": "Ei vor ajunge la timp la gară.",
+   "he": "הם יגיעו בזמן לתחנת הרכבת.",
+   "en": "They will arrive at the station on time.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "vor",
+     "he": "(עתיד, הם)",
+     "en": "will (they)",
+     "base": "vor",
+     "dict": [
+      "voi (verb) [indicative plural present third-person]: will; to want; to want to, intend, be inclined to",
+      "vrea (verb) [form-of indicative plural present third-person]: to want; Used to form other tenses.",
+      "vor (verb): will",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ]
+    },
+    {
+     "w": "ajunge",
+     "he": "להגיע",
+     "en": "arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb): to overtake, to catch up; to arrive; to reach",
+      "ajunge (intj): stop it!, enough!",
+      "ajunge cuțitul la os (verb) [canonical]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [canonical]: to become very poor"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "timp",
+     "he": "זמן",
+     "en": "time",
+     "base": "timp",
+     "dict": [
+      "timp (noun): time; weather",
+      "călătorie în timp (noun) [plural]: time travel",
+      "limită de timp (noun) [plural]: time limit",
+      "perioadă de timp (noun) [plural]: time period"
+     ],
+     "teacher": "זמן"
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "gară",
+     "he": "תחנת רכבת",
+     "en": "railway station",
+     "base": "gară",
+     "dict": [
+      "gara (verb) [indicative perfect singular third-person]: to garage",
+      "gară (noun): terminal, station, railway station",
+      "șef de gară (noun) [plural]: stationmaster",
+      "dormi ca valiza în gară (verb) [canonical]: sleep like a log, sleep obliviously",
+      "face ca trenul (verb) [alternative]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "יגיעו",
+     "en": "they will arrive"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בזמן",
+     "en": "on time"
+    }
+   ]
+  },
+  {
+   "ro": "Sora mea o să vină la noi săptămâna viitoare.",
+   "he": "אחותי תבוא אלינו בשבוע הבא.",
+   "en": "My sister will come to us next week.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "vină",
+     "he": "לבוא (היא)",
+     "en": "come (she)",
+     "base": "a veni",
+     "dict": [
+      "veni (verb) [subjunctive third-person]: to come",
+      "vină (noun): guilt, fault; cause",
+      "veni de hac (verb) [subjunctive third-person]: to overcome, to defeat",
+      "da vina (verb) [alternative obsolete]: to blame, lay the blame; to accuse"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "אל",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "noi",
+     "he": "אנחנו (אחרי מילת יחס)",
+     "en": "us",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "săptămâna",
+     "he": "ה־שבוע",
+     "en": "the week",
+     "base": "săptămână",
+     "dict": [
+      "săptămână (noun) [accusative definite nominative singular]: week"
+     ]
+    },
+    {
+     "w": "viitoare",
+     "he": "הבא",
+     "en": "next",
+     "base": "viitor",
+     "dict": [
+      "viitor (adj) [feminine singular]: future; next; prospective",
+      "viitor (noun) [feminine form-of]: future"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "תבוא",
+     "en": "she will come"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "אלינו",
+     "en": "to us (our place)"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "בשבוע הבא",
+     "en": "next week"
+    }
+   ]
+  },
+  {
+   "ro": "Vom ajunge la timp cu metroul.",
+   "he": "נגיע בזמן ברכבת התחתית.",
+   "en": "We'll arrive on time by metro.",
+   "tokens": [
+    {
+     "w": "Vom",
+     "he": "(עתיד, אנחנו)",
+     "en": "will (we)",
+     "base": "vom",
+     "dict": [
+      "voi (verb) [first-person indicative plural present]: will; to want; to want to, intend, be inclined to",
+      "vom (verb): will",
+      "vrea (verb) [first-person indicative plural present]: to want; Used to form other tenses.",
+      "voame (verb) [first-person indicative present singular]: obsolete form of voma (“to vomit”)"
+     ]
+    },
+    {
+     "w": "ajunge",
+     "he": "להגיע",
+     "en": "arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb): to overtake, to catch up; to arrive; to reach",
+      "ajunge (intj): stop it!, enough!",
+      "ajunge cuțitul la os (verb) [canonical]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [canonical]: to become very poor"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "timp",
+     "he": "זמן",
+     "en": "time",
+     "base": "timp",
+     "dict": [
+      "timp (noun): time; weather",
+      "călătorie în timp (noun) [plural]: time travel",
+      "limită de timp (noun) [plural]: time limit",
+      "perioadă de timp (noun) [plural]: time period"
+     ],
+     "teacher": "זמן"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "metroul",
+     "he": "הרכבת התחתית",
+     "en": "the metro",
+     "base": "metrou",
+     "dict": [
+      "metro (noun) [accusative definite nominative singular]: alternative form of metrou",
+      "metrou (noun) [accusative definite nominative singular]: subway; underground; metro"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נגיע",
+     "en": "we will arrive"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "בזמן",
+     "en": "on time"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "ברכבת התחתית",
+     "en": "by metro"
+    }
+   ]
+  },
+  {
+   "ro": "Ei o să vină cu avionul. (a veni)",
+   "he": "הם יבואו במטוס.",
+   "en": "They will come by plane.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "vină",
+     "he": "לבוא (הם)",
+     "en": "come (they)",
+     "base": "a veni",
+     "dict": [
+      "veni (verb) [subjunctive third-person]: to come",
+      "vină (noun): guilt, fault; cause",
+      "veni de hac (verb) [subjunctive third-person]: to overcome, to defeat",
+      "da vina (verb) [alternative obsolete]: to blame, lay the blame; to accuse"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "avionul",
+     "he": "המטוס",
+     "en": "the plane",
+     "base": "avion",
+     "dict": [
+      "avion (noun) [accusative definite nominative singular]: aeroplane"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "veni",
+     "he": "לבוא",
+     "en": "come",
+     "base": "a veni",
+     "dict": [
+      "veni (verb): to come",
+      "veni pe nepusă masă (verb) [canonical]: to come unexpectedly",
+      "veni de hac (verb) [canonical]: to overcome, to defeat"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 3,
+     "he": "יבואו",
+     "en": "they will come"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "במטוס",
+     "en": "by plane"
+    }
+   ]
+  },
+  {
+   "ro": "Voi ajunge mâine.",
+   "he": "אני אגיע מחר.",
+   "en": "I will arrive tomorrow.",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "ajunge",
+     "he": "להגיע",
+     "en": "arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb): to overtake, to catch up; to arrive; to reach",
+      "ajunge (intj): stop it!, enough!",
+      "ajunge cuțitul la os (verb) [canonical]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [canonical]: to become very poor"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אגיע",
+     "en": "I will arrive"
+    }
+   ]
+  },
+  {
+   "ro": "Cum veți ajunge în România?",
+   "he": "איך תגיעו לרומניה? (בנימוס)",
+   "en": "How will you get to Romania? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "veți",
+     "he": "(עתיד, את/ה, מנומס)",
+     "en": "will (you, polite)",
+     "base": "veți",
+     "dict": [
+      "voi (verb) [indicative plural present second-person]: will; to want; to want to, intend, be inclined to",
+      "vrea (verb) [indicative plural present second-person]: to want; Used to form other tenses.",
+      "veți (verb): will"
+     ]
+    },
+    {
+     "w": "ajunge",
+     "he": "להגיע",
+     "en": "arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb): to overtake, to catch up; to arrive; to reach",
+      "ajunge (intj): stop it!, enough!",
+      "ajunge cuțitul la os (verb) [canonical]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [canonical]: to become very poor"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ל־",
+     "en": "to",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "תגיע/י (מנומס)",
+     "en": "you will get (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Voi ajunge cu avionul la București. Avionul este mai rapid decât trenul.",
+   "he": "אגיע במטוס לבוקרשט. המטוס מהיר יותר מהרכבת.",
+   "en": "I'll get to Bucharest by plane. The plane is faster than the train.",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "(עתיד, אני)",
+     "en": "will (I)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "ajunge",
+     "he": "להגיע",
+     "en": "arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb): to overtake, to catch up; to arrive; to reach",
+      "ajunge (intj): stop it!, enough!",
+      "ajunge cuțitul la os (verb) [canonical]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [canonical]: to become very poor"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "avionul",
+     "he": "המטוס",
+     "en": "the plane",
+     "base": "avion",
+     "dict": [
+      "avion (noun) [accusative definite nominative singular]: aeroplane"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    },
+    {
+     "w": "Avionul",
+     "he": "המטוס",
+     "en": "the plane",
+     "base": "avion",
+     "dict": [
+      "avion (noun) [accusative definite nominative singular]: aeroplane"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "rapid",
+     "he": "מהיר",
+     "en": "fast",
+     "base": "rapid",
+     "dict": [
+      "rapid (adj): fast, quick, rapid, swift, speedy, prompt, expeditious",
+      "rapid (adv): quickly, rapidly, swiftly, speedily, promptly, expeditiously"
+     ],
+     "teacher": "מהיר"
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אגיע",
+     "en": "I will arrive"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "במטוס",
+     "en": "by plane"
+    }
+   ]
+  },
+  {
+   "ro": "Trenul va ajunge la gară la ora zece.",
+   "he": "הרכבת תגיע לתחנה בשעה עשר.",
+   "en": "The train will arrive at the station at ten.",
+   "tokens": [
+    {
+     "w": "Trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    },
+    {
+     "w": "va",
+     "he": "(עתיד, הוא/היא)",
+     "en": "will (it)",
+     "base": "va",
+     "dict": [
+      "voi (verb) [indicative present singular third-person]: will; to want; to want to, intend, be inclined to",
+      "va (verb): will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vrea (verb) [indicative present singular third-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "ajunge",
+     "he": "להגיע",
+     "en": "arrive",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb): to overtake, to catch up; to arrive; to reach",
+      "ajunge (intj): stop it!, enough!",
+      "ajunge cuțitul la os (verb) [canonical]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [canonical]: to become very poor"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "gară",
+     "he": "תחנת רכבת",
+     "en": "railway station",
+     "base": "gară",
+     "dict": [
+      "gara (verb) [indicative perfect singular third-person]: to garage",
+      "gară (noun): terminal, station, railway station",
+      "șef de gară (noun) [plural]: stationmaster",
+      "dormi ca valiza în gară (verb) [canonical]: sleep like a log, sleep obliviously",
+      "face ca trenul (verb) [alternative]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "תגיע",
+     "en": "will arrive"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "בשעה עשר",
+     "en": "at ten o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "O să ajungem la timp.",
+   "he": "נגיע בזמן.",
+   "en": "We'll arrive on time.",
+   "tokens": [
+    {
+     "w": "O",
+     "he": "(סימן עתיד)",
+     "en": "(future marker: will)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "(חלק מסימן העתיד)",
+     "en": "(part of the future marker)",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ajungem",
+     "he": "להגיע (אנחנו)",
+     "en": "arrive (we)",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb) [first-person indicative plural present]: to overtake, to catch up; to arrive; to reach"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "timp",
+     "he": "זמן",
+     "en": "time",
+     "base": "timp",
+     "dict": [
+      "timp (noun): time; weather",
+      "călătorie în timp (noun) [plural]: time travel",
+      "limită de timp (noun) [plural]: time limit",
+      "perioadă de timp (noun) [plural]: time period"
+     ],
+     "teacher": "זמן"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "נגיע",
+     "en": "we will arrive"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בזמן",
+     "en": "on time"
+    }
+   ]
+  },
+  {
+   "ro": "Voi veniți mâine?",
+   "he": "אתם באים מחר?",
+   "en": "Are you (pl.) coming tomorrow?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "veniți",
+     "he": "אתם באים",
+     "en": "you come (pl.)",
+     "base": "a veni",
+     "dict": [
+      "veni (verb) [indicative plural present second-person]: to come",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Voi veți veni cu trenul.",
+   "he": "אתם תבואו ברכבת.",
+   "en": "You (pl.) will come by train.",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "veți",
+     "he": "(עתיד, אתם)",
+     "en": "will (you pl.)",
+     "base": "veți",
+     "dict": [
+      "voi (verb) [indicative plural present second-person]: will; to want; to want to, intend, be inclined to",
+      "vrea (verb) [indicative plural present second-person]: to want; Used to form other tenses.",
+      "veți (verb): will"
+     ]
+    },
+    {
+     "w": "veni",
+     "he": "לבוא",
+     "en": "come",
+     "base": "a veni",
+     "dict": [
+      "veni (verb): to come",
+      "veni pe nepusă masă (verb) [canonical]: to come unexpectedly",
+      "veni de hac (verb) [canonical]: to overcome, to defeat"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (means of)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "תבואו",
+     "en": "you will come (pl.)"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "ברכבת",
+     "en": "by train"
+    }
+   ]
+  },
+  {
+   "ro": "Taxiul este lângă aeroport.",
+   "he": "המונית ליד נמל התעופה.",
+   "en": "The taxi is next to the airport.",
+   "tokens": [
+    {
+     "w": "Taxiul",
+     "he": "המונית",
+     "en": "the taxi",
+     "base": "taxi",
+     "dict": [
+      "taxi (noun) [accusative definite nominative singular]: taxi"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "lângă",
+     "he": "ליד",
+     "en": "next to",
+     "base": "lângă",
+     "dict": [
+      "lângă (prep): beside, next to, by, near (to), close to, alongside"
+     ],
+     "teacher": "ליד"
+    },
+    {
+     "w": "aeroport",
+     "he": "שדה תעופה",
+     "en": "airport",
+     "base": "aeroport",
+     "dict": [
+      "aeroport (noun): airport"
+     ],
+     "teacher": "שדה תעופה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Parcul este în spatele gării.",
+   "he": "הפארק מאחורי תחנת הרכבת.",
+   "en": "The park is behind the railway station.",
+   "tokens": [
+    {
+     "w": "Parcul",
+     "he": "הפארק",
+     "en": "the park",
+     "base": "parc",
+     "dict": [
+      "parc (noun) [accusative definite nominative singular]: park; garden; terrace"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "spatele",
+     "he": "הגב, החלק האחורי",
+     "en": "the back",
+     "base": "spate",
+     "dict": [
+      "spate (noun) [accusative definite nominative singular]: back (anatomy); back (part, side) of something; shoulder",
+      "spată (noun) [accusative definite nominative plural]: shoulder blade; part of a weaving loom resembling a comb; a type of broadsword"
+     ]
+    },
+    {
+     "w": "gării",
+     "he": "של תחנת הרכבת",
+     "en": "of the railway station",
+     "base": "gară",
+     "dict": [
+      "gară (noun) [dative definite genitive singular]: terminal, station, railway station"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מאחורי",
+     "en": "behind"
+    }
+   ]
+  },
+  {
+   "ro": "Motocicleta este mai periculoasă decât bicicleta.",
+   "he": "האופנוע מסוכן יותר מהאופניים.",
+   "en": "The motorbike is more dangerous than the bicycle.",
+   "tokens": [
+    {
+     "w": "Motocicleta",
+     "he": "האופנוע",
+     "en": "the motorbike",
+     "base": "motocicletă",
+     "dict": [
+      "motocicletă (noun) [accusative definite nominative singular]: motorcycle"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "periculoasă",
+     "he": "מסוכן (נ׳)",
+     "en": "dangerous (f.)",
+     "base": "periculos",
+     "dict": [
+      "periculos (adj) [feminine singular]: dangerous (full of danger), hazardous, perilous"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "bicicleta",
+     "he": "האופניים",
+     "en": "the bicycle",
+     "base": "bicicletă",
+     "dict": [
+      "bicicletă (noun) [accusative definite feminine form-of nominative singular]: bicycle"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

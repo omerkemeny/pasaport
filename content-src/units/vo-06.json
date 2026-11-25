@@ -1,0 +1,1208 @@
+{
+  "id": "vo-06",
+  "titleRo": "Oraș și drum",
+  "title": {
+    "he": "עיר ודרך",
+    "en": "City & getting around"
+  },
+  "subtitle": {
+    "he": "מקומות בעיר, כיוונים, תחבורה",
+    "en": "Places in town, directions, transport"
+  },
+  "icon": "🗺️",
+  "stamp": "Slobozia",
+  "skills": [
+    {
+      "id": "vocab.city",
+      "area": "vocab",
+      "title": {
+        "he": "העיר ומקומות",
+        "en": "City & places"
+      }
+    },
+    {
+      "id": "vocab.directions",
+      "area": "vocab",
+      "title": {
+        "he": "כיוונים ומקום",
+        "en": "Directions & space"
+      }
+    },
+    {
+      "id": "vocab.transport",
+      "area": "vocab",
+      "title": {
+        "he": "תחבורה",
+        "en": "Transport"
+      }
+    },
+    {
+      "id": "phrases.directions",
+      "area": "phrases",
+      "title": {
+        "he": "לשאול ולהסביר דרך",
+        "en": "Asking & giving directions"
+      }
+    },
+    {
+      "id": "phrases.prepositions",
+      "area": "phrases",
+      "title": {
+        "he": "מילות יחס (în, la, pe, cu…)",
+        "en": "Prepositions (în, la, pe, cu…)"
+      }
+    },
+    {
+      "id": "nouns.plural",
+      "area": "nouns",
+      "title": {
+        "he": "רבים",
+        "en": "Plurals"
+      }
+    }
+  ],
+  "guide": [
+    {
+      "title": {
+        "he": "מילות יחס: la, în, pe, cu",
+        "en": "Prepositions: la, în, pe, cu"
+      },
+      "body": {
+        "he": "la – למקום שהולכים אליו לצורך מסוים: la școală, la spital, la birou, la magazin. în – בתוך: în oraș, în sat, în parc. pe – על רחוב: pe stradă, pe strada Unirii. אחרי מילת יחס שם העצם בא בלי יידוע – חוץ מ-cu: cu mașina, cu trenul, cu autobuzul. וברגל: pe jos.",
+        "en": "la – a place you go to for a purpose: la școală, la spital, la birou, la magazin. în – inside: în oraș, în sat, în parc. pe – on a street: pe stradă, pe strada Unirii. After a preposition the noun has no article – except after cu: cu mașina, cu trenul, cu autobuzul. On foot: pe jos."
+      },
+      "examples": [
+        {
+          "ro": "Copiii sunt la școală.",
+          "tr": {
+            "he": "הילדים בבית הספר.",
+            "en": "The children are at school."
+          }
+        },
+        {
+          "ro": "Locuiesc într-un sat mic.",
+          "tr": {
+            "he": "אני גר בכפר קטן.",
+            "en": "I live in a small village."
+          }
+        },
+        {
+          "ro": "Merg la birou cu trenul.",
+          "tr": {
+            "he": "אני נוסע למשרד ברכבת.",
+            "en": "I go to the office by train."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "ימינה, שמאלה, ישר",
+        "en": "Right, left, straight on"
+      },
+      "body": {
+        "he": "la dreapta = ימינה, la stânga = שמאלה, drept înainte = ישר קדימה. aproape ו-departe מקבלים de, כמו 'קרוב ל…': aproape de parc, departe de aeroport. הוראות לנהג מונית בפנייה מנומסת: Opriți aici! Mergeți mai încet! והביטוי הקבוע M-am rătăcit = הלכתי לאיבוד.",
+        "en": "la dreapta = to the right, la stânga = to the left, drept înainte = straight ahead. aproape and departe take de: aproape de parc, departe de aeroport. Polite orders to a taxi driver: Opriți aici! Mergeți mai încet! And the fixed phrase M-am rătăcit = I'm lost."
+      },
+      "examples": [
+        {
+          "ro": "Mergeți drept înainte, apoi la stânga.",
+          "tr": {
+            "he": "לכו ישר, ואחר כך שמאלה.",
+            "en": "Go straight ahead, then left."
+          }
+        },
+        {
+          "ro": "Stația este aproape de parc.",
+          "tr": {
+            "he": "התחנה קרובה לפארק.",
+            "en": "The stop is near the park."
+          }
+        },
+        {
+          "ro": "Mă puteți duce acolo?",
+          "tr": {
+            "he": "אתה יכול לקחת אותי לשם?",
+            "en": "Can you take me there?"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "למעלה, למטה, בפנים, בחוץ",
+        "en": "Up, down, inside, outside"
+      },
+      "body": {
+        "he": "זוגות קלים לזכירה: sus ↔ jos (למעלה ↔ למטה), înăuntru ↔ afară (בפנים ↔ בחוץ), în față ↔ în spate (מלפנים ↔ מאחור), aproape ↔ departe (קרוב ↔ רחוק). מילים אלה לא משתנות לפי מין ומספר.",
+        "en": "Easy pairs: sus ↔ jos (up ↔ down), înăuntru ↔ afară (inside ↔ outside), în față ↔ în spate (in front ↔ behind), aproape ↔ departe (near ↔ far). These words never change for gender or number."
+      },
+      "examples": [
+        {
+          "ro": "Copiii sunt sus, eu sunt jos.",
+          "tr": {
+            "he": "הילדים למעלה, אני למטה.",
+            "en": "The children are upstairs, I'm downstairs."
+          }
+        },
+        {
+          "ro": "Afară plouă.",
+          "tr": {
+            "he": "בחוץ יורד גשם.",
+            "en": "It's raining outside."
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "he": "רבים של מקומות וכלי תחבורה",
+        "en": "Plurals of places and vehicles"
+      },
+      "body": {
+        "he": "רוב שמות המקומות והכלים הם ניטרליים ומקבלים ‎-e או ‎-uri ברבים. שמות נקבה ב-‎-ă/-ie מקבלים ‎-i או ‎-e. שימו לב לשינויים: stradă → străzi, școală → școli, avion → avioane.",
+        "en": "Most place and vehicle nouns are neuter and take -e or -uri in the plural. Feminine nouns in -ă/-ie take -i or -e. Watch the changes: stradă → străzi, școală → școli, avion → avioane."
+      },
+      "table": [
+        [
+          "singular",
+          "plural",
+          "singular",
+          "plural"
+        ],
+        [
+          "oraș",
+          "orașe",
+          "stradă",
+          "străzi"
+        ],
+        [
+          "magazin",
+          "magazine",
+          "școală",
+          "școli"
+        ],
+        [
+          "tren",
+          "trenuri",
+          "mașină",
+          "mașini"
+        ],
+        [
+          "parc",
+          "parcuri",
+          "stație",
+          "stații"
+        ],
+        [
+          "bilet",
+          "bilete",
+          "bicicletă",
+          "biciclete"
+        ]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "vo-06-l1",
+      "title": {
+        "he": "בעיר",
+        "en": "In town"
+      },
+      "exercises": [
+        {
+          "id": "vo-06-l1-e01",
+          "type": "match",
+          "skill": "vocab.city",
+          "pairs": [
+            {
+              "ro": "oraș",
+              "tr": {
+                "he": "עיר",
+                "en": "city"
+              }
+            },
+            {
+              "ro": "sat",
+              "tr": {
+                "he": "כפר",
+                "en": "village"
+              }
+            },
+            {
+              "ro": "școală",
+              "tr": {
+                "he": "בית ספר",
+                "en": "school"
+              }
+            },
+            {
+              "ro": "spital",
+              "tr": {
+                "he": "בית חולים",
+                "en": "hospital"
+              }
+            },
+            {
+              "ro": "magazin",
+              "tr": {
+                "he": "חנות",
+                "en": "shop"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-06-l1-e02",
+          "type": "choice",
+          "skill": "vocab.city",
+          "prompt": {
+            "he": "מה פירוש המילה?",
+            "en": "What does this mean?"
+          },
+          "ro": "birou",
+          "options": [
+            {
+              "he": "משרד",
+              "en": "office"
+            },
+            {
+              "he": "שדה תעופה",
+              "en": "airport"
+            },
+            {
+              "he": "תחנה",
+              "en": "station"
+            }
+          ],
+          "answer": "office",
+          "explain": {
+            "he": "birou = משרד (וגם שולחן כתיבה). שדה תעופה זה aeroport, ותחנה זה stație.",
+            "en": "birou = office (also a desk). Airport is aeroport, station is stație."
+          }
+        },
+        {
+          "id": "vo-06-l1-e03",
+          "type": "match",
+          "skill": "vocab.city",
+          "pairs": [
+            {
+              "ro": "parc",
+              "tr": {
+                "he": "פארק",
+                "en": "park"
+              }
+            },
+            {
+              "ro": "stradă",
+              "tr": {
+                "he": "רחוב",
+                "en": "street"
+              }
+            },
+            {
+              "ro": "stație",
+              "tr": {
+                "he": "תחנה",
+                "en": "stop / station"
+              }
+            },
+            {
+              "ro": "aeroport",
+              "tr": {
+                "he": "שדה תעופה",
+                "en": "airport"
+              }
+            },
+            {
+              "ro": "birou",
+              "tr": {
+                "he": "משרד",
+                "en": "office"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-06-l1-e04",
+          "type": "cloze",
+          "skill": "phrases.prepositions",
+          "ro": "Copiii învață ___ școală.",
+          "options": [
+            "la",
+            "cu",
+            "pe"
+          ],
+          "answer": "la",
+          "tr": {
+            "he": "הילדים לומדים בבית הספר.",
+            "en": "The children study at school."
+          },
+          "explain": {
+            "he": "עם מוסדות כמו בית ספר, בית חולים ומשרד משתמשים ב-la: la școală. cu = עם, pe = על.",
+            "en": "With institutions like school, hospital, office use la: la școală. cu = with, pe = on."
+          }
+        },
+        {
+          "id": "vo-06-l1-e05",
+          "type": "cloze",
+          "skill": "phrases.prepositions",
+          "ro": "Locuiesc ___ strada Florilor.",
+          "options": [
+            "pe",
+            "la",
+            "cu"
+          ],
+          "answer": "pe",
+          "tr": {
+            "he": "אני גר ברחוב הפרחים.",
+            "en": "I live on Flowers Street."
+          },
+          "explain": {
+            "he": "גרים 'על' רחוב: pe strada… – בעברית אומרים 'ברחוב', ולכן קל לטעות ולכתוב la.",
+            "en": "You live 'on' a street: pe strada… – Hebrew says 'in the street', so la is a common slip."
+          }
+        },
+        {
+          "id": "vo-06-l1-e06",
+          "type": "choice",
+          "skill": "vocab.city",
+          "prompt": {
+            "he": "איפה עובד רופא?",
+            "en": "Where does a doctor work?"
+          },
+          "ro": "Unde lucrează medicul?",
+          "options": [
+            "La spital.",
+            "La magazin.",
+            "În parc."
+          ],
+          "answer": "La spital.",
+          "explain": {
+            "he": "spital = בית חולים, ושם עובד רופא. magazin = חנות, parc = פארק.",
+            "en": "spital = hospital, where a doctor works. magazin = shop, parc = park."
+          }
+        },
+        {
+          "id": "vo-06-l1-e07",
+          "type": "listen",
+          "skill": "vocab.city",
+          "ro": "Locuiesc într-un sat.",
+          "options": [
+            "Locuiesc într-un sat.",
+            "Locuiesc într-un oraș.",
+            "Lucrez într-un sat."
+          ],
+          "answer": "Locuiesc într-un sat.",
+          "explain": {
+            "he": "שמעתם locuiesc (אני גר) ו-sat (כפר). într-un = în + un.",
+            "en": "You heard locuiesc (I live) and sat (village). într-un = în + un."
+          }
+        },
+        {
+          "id": "vo-06-l1-e08",
+          "type": "choice",
+          "skill": "nouns.plural",
+          "prompt": {
+            "he": "מה הרבים של stradă?",
+            "en": "What is the plural of stradă?"
+          },
+          "options": [
+            "străzi",
+            "strade",
+            "stradă"
+          ],
+          "answer": "străzi",
+          "explain": {
+            "he": "stradă → străzi: ‎-ă הופכת ל-‎-i, ‎d הופכת ל-z ו-a ל-ă. כך גם școală → școli.",
+            "en": "stradă → străzi: -ă becomes -i, d becomes z and a becomes ă. Likewise școală → școli."
+          }
+        },
+        {
+          "id": "vo-06-l1-e09",
+          "type": "cloze",
+          "skill": "vocab.city",
+          "ro": "Merg la ___ cu taxiul, am avion la ora zece.",
+          "options": [
+            "aeroport",
+            "spital",
+            "școală"
+          ],
+          "answer": "aeroport",
+          "tr": {
+            "he": "אני נוסע לשדה התעופה במונית, יש לי טיסה בעשר.",
+            "en": "I'm taking a taxi to the airport, I have a flight at ten."
+          },
+          "explain": {
+            "he": "מי שיש לו טיסה (am avion) נוסע ל-aeroport, שדה התעופה. spital = בית חולים, școală = בית ספר.",
+            "en": "If you have a flight (am avion) you go to the aeroport. spital = hospital, școală = school."
+          }
+        },
+        {
+          "id": "vo-06-l1-e10",
+          "type": "build",
+          "skill": "phrases.prepositions",
+          "tr": {
+            "he": "הילדים שלי בבית הספר.",
+            "en": "My children are at school."
+          },
+          "answer": "Copiii mei sunt la școală.",
+          "distractors": [
+            "pe",
+            "cu",
+            "de"
+          ],
+          "explain": {
+            "he": "la școală – עם מוסדות משתמשים ב-la, ואחריו שם העצם בלי יידוע (לא școala). pe = על, cu = עם.",
+            "en": "la școală – institutions take la, and the noun has no article after it (not școala). pe = on, cu = with."
+          }
+        },
+        {
+          "id": "vo-06-l1-e11",
+          "type": "type",
+          "skill": "vocab.city",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "חנות",
+            "en": "shop"
+          },
+          "answer": "magazin",
+          "accept": [
+            "un magazin",
+            "magazinul"
+          ],
+          "explain": {
+            "he": "magazin = חנות. ברבים: magazine. בלי קשר ל'מגזין' – עיתון זה revistă.",
+            "en": "magazin = shop. Plural: magazine. Not a magazine – that is revistă."
+          }
+        },
+        {
+          "id": "vo-06-l1-e12",
+          "type": "listen",
+          "skill": "vocab.city",
+          "ro": "Orașul are un parc mare.",
+          "answer": "Orașul are un parc mare.",
+          "tr": {
+            "he": "בעיר יש פארק גדול.",
+            "en": "The city has a big park."
+          },
+          "explain": {
+            "he": "orașul = העיר (‎-ul בסוף), are מ-a avea. mare זהה בזכר ובנקבה ביחיד.",
+            "en": "orașul = the city (-ul ending), are from a avea. mare is the same for both genders in the singular."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vo-06-l2",
+      "title": {
+        "he": "ימינה, שמאלה, ישר",
+        "en": "Right, left, straight on"
+      },
+      "exercises": [
+        {
+          "id": "vo-06-l2-e01",
+          "type": "match",
+          "skill": "vocab.directions",
+          "pairs": [
+            {
+              "ro": "sus",
+              "tr": {
+                "he": "למעלה",
+                "en": "up"
+              }
+            },
+            {
+              "ro": "jos",
+              "tr": {
+                "he": "למטה",
+                "en": "down"
+              }
+            },
+            {
+              "ro": "stânga",
+              "tr": {
+                "he": "שמאל",
+                "en": "left"
+              }
+            },
+            {
+              "ro": "dreapta",
+              "tr": {
+                "he": "ימין",
+                "en": "right"
+              }
+            },
+            {
+              "ro": "înăuntru",
+              "tr": {
+                "he": "בפנים",
+                "en": "inside"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-06-l2-e02",
+          "type": "match",
+          "skill": "vocab.directions",
+          "pairs": [
+            {
+              "ro": "în față",
+              "tr": {
+                "he": "מלפנים",
+                "en": "in front"
+              }
+            },
+            {
+              "ro": "în spate",
+              "tr": {
+                "he": "מאחור",
+                "en": "behind"
+              }
+            },
+            {
+              "ro": "aproape",
+              "tr": {
+                "he": "קרוב",
+                "en": "near"
+              }
+            },
+            {
+              "ro": "departe",
+              "tr": {
+                "he": "רחוק",
+                "en": "far"
+              }
+            },
+            {
+              "ro": "afară",
+              "tr": {
+                "he": "בחוץ",
+                "en": "outside"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-06-l2-e03",
+          "type": "choice",
+          "skill": "phrases.directions",
+          "prompt": {
+            "he": "מה פירוש הביטוי?",
+            "en": "What does this mean?"
+          },
+          "ro": "Drept înainte",
+          "options": [
+            {
+              "he": "ישר קדימה",
+              "en": "straight ahead"
+            },
+            {
+              "he": "ימינה",
+              "en": "to the right"
+            },
+            {
+              "he": "אחורה",
+              "en": "back"
+            }
+          ],
+          "answer": "straight ahead",
+          "explain": {
+            "he": "drept înainte = ישר קדימה. ימינה זה la dreapta – אל תתבלבלו בין drept ל-dreapta!",
+            "en": "drept înainte = straight ahead. Right is la dreapta – don't mix up drept and dreapta!"
+          }
+        },
+        {
+          "id": "vo-06-l2-e04",
+          "type": "choice",
+          "skill": "phrases.directions",
+          "prompt": {
+            "he": "מה פירוש השיחה?",
+            "en": "What does this exchange mean?"
+          },
+          "ro": "— Unde este autobuzul? — Nu este aici.",
+          "options": [
+            {
+              "he": "— איפה האוטובוס? — הוא לא כאן.",
+              "en": "— Where is the bus? — It's not here."
+            },
+            {
+              "he": "— מתי האוטובוס? — הוא כאן.",
+              "en": "— When is the bus? — It's here."
+            },
+            {
+              "he": "— איפה התחנה? — היא קרובה.",
+              "en": "— Where is the stop? — It's near."
+            }
+          ],
+          "answer": "— Where is the bus? — It's not here.",
+          "explain": {
+            "he": "unde = איפה (מתי זה când). nu este aici = לא כאן; ההפך: este aici.",
+            "en": "unde = where (when is când). nu este aici = it's not here; the opposite: este aici."
+          }
+        },
+        {
+          "id": "vo-06-l2-e05",
+          "type": "cloze",
+          "skill": "vocab.directions",
+          "ro": "Spitalul nu este departe, este ___.",
+          "options": [
+            "aproape",
+            "afară",
+            "sus"
+          ],
+          "answer": "aproape",
+          "tr": {
+            "he": "בית החולים לא רחוק, הוא קרוב.",
+            "en": "The hospital isn't far, it's near."
+          },
+          "explain": {
+            "he": "ההפך של departe (רחוק) הוא aproape (קרוב). afară = בחוץ, sus = למעלה.",
+            "en": "The opposite of departe (far) is aproape (near). afară = outside, sus = up."
+          }
+        },
+        {
+          "id": "vo-06-l2-e06",
+          "type": "cloze",
+          "skill": "phrases.directions",
+          "ro": "Stația este aproape ___ parc.",
+          "options": [
+            "de",
+            "la",
+            "cu"
+          ],
+          "answer": "de",
+          "tr": {
+            "he": "התחנה קרובה לפארק.",
+            "en": "The stop is near the park."
+          },
+          "explain": {
+            "he": "aproape de / departe de – תמיד עם de. בעברית 'קרוב ל…', ולכן הטעות הנפוצה היא la.",
+            "en": "aproape de / departe de – always de. Hebrew says 'near to', so la is the usual slip."
+          }
+        },
+        {
+          "id": "vo-06-l2-e07",
+          "type": "listen",
+          "skill": "phrases.directions",
+          "ro": "Mergeți drept înainte și apoi la dreapta.",
+          "options": [
+            {
+              "he": "לכו ישר ואחר כך ימינה.",
+              "en": "Go straight ahead and then right."
+            },
+            {
+              "he": "לכו ימינה ואחר כך ישר.",
+              "en": "Go right and then straight ahead."
+            },
+            {
+              "he": "לכו שמאלה ואחר כך ישר.",
+              "en": "Go left and then straight ahead."
+            }
+          ],
+          "answer": "Go straight ahead and then right.",
+          "explain": {
+            "he": "קודם drept înainte (ישר), apoi (אחר כך) la dreapta (ימינה). שמאלה היה la stânga.",
+            "en": "First drept înainte, apoi (then) la dreapta (right). Left would be la stânga."
+          }
+        },
+        {
+          "id": "vo-06-l2-e08",
+          "type": "cloze",
+          "skill": "vocab.directions",
+          "ro": "Afară plouă, dar noi suntem ___, în casă.",
+          "options": [
+            "înăuntru",
+            "afară",
+            "aproape"
+          ],
+          "answer": "înăuntru",
+          "tr": {
+            "he": "בחוץ יורד גשם, אבל אנחנו בפנים, בבית.",
+            "en": "It's raining outside, but we are inside, in the house."
+          },
+          "explain": {
+            "he": "în casă = בבית, כלומר înăuntru (בפנים). afară = בחוץ – ההפך.",
+            "en": "în casă = in the house, i.e. înăuntru (inside). afară = outside – the opposite."
+          }
+        },
+        {
+          "id": "vo-06-l2-e09",
+          "type": "choice",
+          "skill": "vocab.directions",
+          "prompt": {
+            "he": "במכונית. מה פירוש המשפט?",
+            "en": "In the car. What does this mean?"
+          },
+          "ro": "Copiii stau în spate, eu stau în față.",
+          "options": [
+            {
+              "he": "הילדים יושבים מאחור, אני יושב מקדימה.",
+              "en": "The children sit in the back, I sit in front."
+            },
+            {
+              "he": "הילדים יושבים מקדימה, אני יושב מאחור.",
+              "en": "The children sit in front, I sit in the back."
+            },
+            {
+              "he": "הילדים בחוץ, אני בפנים.",
+              "en": "The children are outside, I'm inside."
+            }
+          ],
+          "answer": "The children sit in the back, I sit in front.",
+          "explain": {
+            "he": "în spate = מאחור, în față = מקדימה. stau מ-a sta = לשבת, להימצא.",
+            "en": "în spate = in the back, în față = in front. stau is from a sta = to sit, to stay."
+          }
+        },
+        {
+          "id": "vo-06-l2-e10",
+          "type": "build",
+          "skill": "phrases.directions",
+          "tr": {
+            "he": "סליחה, איפה התחנה?",
+            "en": "Excuse me, where is the stop?"
+          },
+          "answer": "Scuzați, unde este stația?",
+          "distractors": [
+            "stație",
+            "când",
+            "cine"
+          ],
+          "explain": {
+            "he": "stația = התחנה (יידוע ‎-a), כי שואלים על תחנה מסוימת. când = מתי, cine = מי.",
+            "en": "stația = the stop (article -a), a specific one. când = when, cine = who."
+          }
+        },
+        {
+          "id": "vo-06-l2-e11",
+          "type": "type",
+          "skill": "phrases.directions",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "ישר קדימה",
+            "en": "straight ahead"
+          },
+          "answer": "drept înainte",
+          "accept": [
+            "tot înainte",
+            "înainte",
+            "tot drept"
+          ],
+          "explain": {
+            "he": "drept înainte = ישר קדימה. שומעים גם tot înainte באותו מובן.",
+            "en": "drept înainte = straight ahead. You'll also hear tot înainte."
+          }
+        },
+        {
+          "id": "vo-06-l2-e12",
+          "type": "type",
+          "skill": "phrases.directions",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "בית החולים משמאל.",
+            "en": "The hospital is on the left."
+          },
+          "answer": "Spitalul este la stânga.",
+          "accept": [
+            "Spitalul e la stânga.",
+            "Spitalul este în stânga.",
+            "Spitalul este pe stânga.",
+            "Spitalul e pe stânga.",
+            "Spitalul e în stânga."
+          ],
+          "explain": {
+            "he": "spitalul = בית החולים (עם יידוע). 'משמאל' = la stânga; ימין זה la dreapta.",
+            "en": "spitalul = the hospital (with article). 'On the left' = la stânga; right is la dreapta."
+          }
+        },
+        {
+          "id": "vo-06-l2-e13",
+          "type": "listen",
+          "skill": "vocab.directions",
+          "ro": "Copiii sunt sus, eu sunt jos.",
+          "options": [
+            {
+              "he": "הילדים למעלה, אני למטה.",
+              "en": "The children are upstairs, I'm downstairs."
+            },
+            {
+              "he": "הילדים למטה, אני למעלה.",
+              "en": "The children are downstairs, I'm upstairs."
+            },
+            {
+              "he": "הילדים בחוץ, אני בפנים.",
+              "en": "The children are outside, I'm inside."
+            }
+          ],
+          "answer": "The children are upstairs, I'm downstairs.",
+          "explain": {
+            "he": "sus = למעלה, jos = למטה. טריק: pe jos = ברגל – כלומר למטה, על הקרקע.",
+            "en": "sus = up, jos = down. Trick: pe jos = on foot – down on the ground."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vo-06-l3",
+      "title": {
+        "he": "ברכבת, באוטובוס, במונית",
+        "en": "By train, bus and taxi"
+      },
+      "exercises": [
+        {
+          "id": "vo-06-l3-e01",
+          "type": "match",
+          "skill": "vocab.transport",
+          "pairs": [
+            {
+              "ro": "mașină",
+              "tr": {
+                "he": "מכונית",
+                "en": "car"
+              }
+            },
+            {
+              "ro": "autobuz",
+              "tr": {
+                "he": "אוטובוס",
+                "en": "bus"
+              }
+            },
+            {
+              "ro": "tren",
+              "tr": {
+                "he": "רכבת",
+                "en": "train"
+              }
+            },
+            {
+              "ro": "avion",
+              "tr": {
+                "he": "מטוס",
+                "en": "plane"
+              }
+            },
+            {
+              "ro": "bicicletă",
+              "tr": {
+                "he": "אופניים",
+                "en": "bicycle"
+              }
+            }
+          ]
+        },
+        {
+          "id": "vo-06-l3-e02",
+          "type": "choice",
+          "skill": "vocab.transport",
+          "prompt": {
+            "he": "מה פירוש המילה?",
+            "en": "What does this mean?"
+          },
+          "ro": "bilet",
+          "options": [
+            {
+              "he": "כרטיס",
+              "en": "ticket"
+            },
+            {
+              "he": "נסיעה",
+              "en": "trip"
+            },
+            {
+              "he": "כביש",
+              "en": "road"
+            }
+          ],
+          "answer": "ticket",
+          "explain": {
+            "he": "bilet = כרטיס: un bilet de tren = כרטיס רכבת. נסיעה זה călătorie, וכביש זה drum.",
+            "en": "bilet = ticket: un bilet de tren = a train ticket. Trip is călătorie, road is drum."
+          }
+        },
+        {
+          "id": "vo-06-l3-e03",
+          "type": "choice",
+          "skill": "vocab.transport",
+          "prompt": {
+            "he": "מה מאחלים למי שיוצא לדרך?",
+            "en": "What do you wish someone setting off?"
+          },
+          "ro": "Călătorie plăcută!",
+          "options": [
+            {
+              "he": "נסיעה טובה!",
+              "en": "Have a nice trip!"
+            },
+            {
+              "he": "כרטיס זול!",
+              "en": "A cheap ticket!"
+            },
+            {
+              "he": "כביש ארוך!",
+              "en": "A long road!"
+            }
+          ],
+          "answer": "Have a nice trip!",
+          "explain": {
+            "he": "călătorie = נסיעה, טיול; plăcută = נעימה. 'כביש' זה drum ו'כרטיס' זה bilet.",
+            "en": "călătorie = trip, journey; plăcută = pleasant. 'Road' is drum, 'ticket' is bilet."
+          }
+        },
+        {
+          "id": "vo-06-l3-e04",
+          "type": "cloze",
+          "skill": "phrases.prepositions",
+          "ro": "Mergem la mare ___ mașina.",
+          "options": [
+            "cu",
+            "pe",
+            "la"
+          ],
+          "answer": "cu",
+          "tr": {
+            "he": "אנחנו נוסעים לים במכונית.",
+            "en": "We're going to the seaside by car."
+          },
+          "explain": {
+            "he": "עם כלי תחבורה: cu + יידוע – cu mașina, cu trenul. בעברית אומרים 'ב…', אבל ברומנית 'עם'.",
+            "en": "With vehicles: cu + article – cu mașina, cu trenul. Hebrew says 'in', Romanian says 'with'."
+          }
+        },
+        {
+          "id": "vo-06-l3-e05",
+          "type": "cloze",
+          "skill": "vocab.transport",
+          "ro": "Pe ___ sunt multe mașini.",
+          "options": [
+            "drum",
+            "bilet",
+            "avion"
+          ],
+          "answer": "drum",
+          "tr": {
+            "he": "יש הרבה מכוניות על הכביש.",
+            "en": "There are many cars on the road."
+          },
+          "explain": {
+            "he": "drum = כביש, דרך – ועליו נוסעות מכוניות. bilet = כרטיס, avion = מטוס.",
+            "en": "drum = road, way – that's where cars drive. bilet = ticket, avion = plane."
+          }
+        },
+        {
+          "id": "vo-06-l3-e06",
+          "type": "choice",
+          "skill": "phrases.directions",
+          "prompt": {
+            "he": "מה פירוש השאלה?",
+            "en": "What does this question mean?"
+          },
+          "ro": "Cât durează?",
+          "options": [
+            {
+              "he": "כמה זמן זה לוקח?",
+              "en": "How long does it take?"
+            },
+            {
+              "he": "כמה זה עולה?",
+              "en": "How much does it cost?"
+            },
+            {
+              "he": "כמה זה רחוק?",
+              "en": "How far is it?"
+            }
+          ],
+          "answer": "How long does it take?",
+          "explain": {
+            "he": "a dura = להימשך, ולכן Cât durează? = כמה זמן זה לוקח. 'כמה זה עולה' זה Cât costă?",
+            "en": "a dura = to last, so Cât durează? = how long does it take. 'How much is it' is Cât costă?"
+          }
+        },
+        {
+          "id": "vo-06-l3-e07",
+          "type": "listen",
+          "skill": "phrases.directions",
+          "ro": "Când vine trenul?",
+          "options": [
+            {
+              "he": "מתי הרכבת מגיעה?",
+              "en": "When does the train come?"
+            },
+            {
+              "he": "איפה הרכבת?",
+              "en": "Where is the train?"
+            },
+            {
+              "he": "לאן הרכבת נוסעת?",
+              "en": "Where is the train going?"
+            }
+          ],
+          "answer": "When does the train come?",
+          "explain": {
+            "he": "când = מתי, vine מ-a veni (לבוא). 'איפה' היה unde.",
+            "en": "când = when, vine is from a veni (to come). 'Where' would be unde."
+          }
+        },
+        {
+          "id": "vo-06-l3-e08",
+          "type": "choice",
+          "skill": "phrases.directions",
+          "prompt": {
+            "he": "אתם במונית ורוצים לרדת כאן. מה אומרים לנהג?",
+            "en": "You're in a taxi and want to get out here. What do you tell the driver?"
+          },
+          "options": [
+            "Opriți aici, vă rog.",
+            "Mergeți mai repede, vă rog.",
+            "Mă puteți duce acolo?"
+          ],
+          "answer": "Opriți aici, vă rog.",
+          "explain": {
+            "he": "opriți מ-a opri (לעצור), בפנייה מנומסת. Mergeți mai repede = סע מהר יותר, ו-Mă puteți duce acolo? = תוכל לקחת אותי לשם?",
+            "en": "opriți is polite a opri (to stop). Mergeți mai repede = drive faster; Mă puteți duce acolo? = can you take me there?"
+          }
+        },
+        {
+          "id": "vo-06-l3-e09",
+          "type": "cloze",
+          "skill": "phrases.directions",
+          "ro": "Am avion la ora zece. Mergeți mai ___, vă rog!",
+          "options": [
+            "repede",
+            "încet",
+            "aproape"
+          ],
+          "answer": "repede",
+          "tr": {
+            "he": "יש לי טיסה בעשר. סע יותר מהר, בבקשה!",
+            "en": "I have a flight at ten. Please drive faster!"
+          },
+          "explain": {
+            "he": "ממהרים לטיסה, ולכן mai repede (יותר מהר). mai încet = יותר לאט – ההפך.",
+            "en": "You're rushing to a flight, so mai repede (faster). mai încet = slower – the opposite."
+          }
+        },
+        {
+          "id": "vo-06-l3-e10",
+          "type": "build",
+          "skill": "phrases.directions",
+          "tr": {
+            "he": "הלכתי לאיבוד. זו הדרך הנכונה?",
+            "en": "I'm lost. Is this the right way?"
+          },
+          "answer": "M-am rătăcit. Este drumul corect?",
+          "distractors": [
+            "drum",
+            "corectă",
+            "unde"
+          ],
+          "explain": {
+            "he": "M-am rătăcit הוא ביטוי קבוע. בעברית 'דרך' היא נקבה, אבל drumul מתנהג כזכר, ולכן corect ולא corectă.",
+            "en": "M-am rătăcit is a fixed phrase. Hebrew 'derech' is feminine, but drumul agrees as masculine, so corect, not corectă."
+          }
+        },
+        {
+          "id": "vo-06-l3-e11",
+          "type": "build",
+          "skill": "phrases.prepositions",
+          "tr": {
+            "he": "אני נוסע באוטובוס, לא ברכבת.",
+            "en": "I go by bus, not by train."
+          },
+          "answer": "Merg cu autobuzul, nu cu trenul.",
+          "distractors": [
+            "autobuz",
+            "tren",
+            "în"
+          ],
+          "explain": {
+            "he": "אחרי cu שם העצם מקבל יידוע: cu autobuzul, cu trenul – לא cu autobuz.",
+            "en": "After cu the noun takes the article: cu autobuzul, cu trenul – not cu autobuz."
+          }
+        },
+        {
+          "id": "vo-06-l3-e12",
+          "type": "type",
+          "skill": "vocab.transport",
+          "prompt": {
+            "he": "כתבו ברומנית",
+            "en": "Write in Romanian"
+          },
+          "tr": {
+            "he": "אני צריך כרטיס.",
+            "en": "I need a ticket."
+          },
+          "answer": "Am nevoie de un bilet.",
+          "accept": [
+            "Îmi trebuie un bilet.",
+            "Eu am nevoie de un bilet."
+          ],
+          "explain": {
+            "he": "Am nevoie de… = אני צריך (מילולית: יש לי צורך ב…). אל תשכחו את de, ואת un לפני bilet.",
+            "en": "Am nevoie de… = I need (literally: I have need of…). Don't drop de, or the un before bilet."
+          }
+        },
+        {
+          "id": "vo-06-l3-e13",
+          "type": "speak",
+          "skill": "phrases.directions",
+          "ro": "Cum mergeți la muncă?",
+          "tr": {
+            "he": "איך אתה מגיע לעבודה? (בפנייה מנומסת)",
+            "en": "How do you get to work? (formal)"
+          },
+          "model": "Merg la muncă cu mașina. Biroul meu este departe de casă.",
+          "modelTr": {
+            "he": "אני נוסע לעבודה במכונית. המשרד שלי רחוק מהבית.",
+            "en": "I go to work by car. My office is far from home."
+          },
+          "keywords": [
+            [
+              "merg",
+              "vin",
+              "duc",
+              "lucrez",
+              "conduc",
+              "iau",
+              "ajung",
+              "folosesc"
+            ],
+            [
+              "cu",
+              "jos",
+              "acasă",
+              "aproape",
+              "departe",
+              "autobuz*",
+              "metrou*",
+              "tren*",
+              "masin*",
+              "taxi*",
+              "bicicl*"
+            ]
+          ],
+          "hint": {
+            "he": "התחילו ב-Merg la muncă cu…",
+            "en": "Start with: Merg la muncă cu…"
+          },
+          "explain": {
+            "he": "עונים בגוף ראשון: merg + cu + כלי תחבורה עם יידוע (cu autobuzul), או pe jos אם הולכים ברגל.",
+            "en": "Answer in the first person: merg + cu + vehicle with article (cu autobuzul), or pe jos if you walk."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "gr-03",
+  "titleRo": "Articolul",
+  "title": {"he": "un, o, niște וה' הידיעה", "en": "Articles: un, o, niște and \"the\""},
+  "subtitle": {"he": "\"a\" לפני המילה, \"the\" בסופה", "en": "\"A\" before the word, \"the\" at its end"},
+  "icon": "🔤",
+  "stamp": "Botoșani",
+  "skills": [
+    {"id": "articles.indefinite", "area": "articles", "title": {"he": "תווית מסתמת (un, o, niște)", "en": "Indefinite article (un, o, niște)"}},
+    {"id": "articles.definite", "area": "articles", "title": {"he": "יידוע בסוף המילה (‎-ul, -a, -le)", "en": "Definite article (-ul, -a, -le)"}},
+    {"id": "articles.definite-plural", "area": "articles", "title": {"he": "יידוע ברבים (‎-i, -le)", "en": "Definite plural (-i, -le)"}},
+    {"id": "articles.usage", "area": "articles", "title": {"he": "מתי יש יידוע ומתי לא", "en": "When to use or drop the article"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "un, o, niște – \"אחד\" ו\"כמה\"", "en": "un, o, niște – \"a\" and \"some\""},
+      "body": {
+        "he": "בעברית אומרים פשוט \"ספר\"; ברומנית צריך מילה לפני שם העצם: un לזכר ולניטרלי (un băiat, un pix), o לנקבה (o fată). ברבים (בכל המינים) ועם דברים שלא סופרים: niște = כמה, קצת (niște fructe, niște pâine). אחרי sunt + מקצוע אין un/o: Ea este profesoară – אבל עם שם תואר כן: Ea este o profesoară bună.",
+        "en": "Hebrew just says \"book\"; Romanian needs a word before the noun: un for masculine and neuter (un băiat, un pix), o for feminine (o fată). In the plural (any gender) and with uncountables: niște = some (niște fructe, niște pâine). After sunt + a job there is no un/o: Ea este profesoară – but with an adjective there is: Ea este o profesoară bună."
+      },
+      "examples": [
+        {"ro": "un câine", "tr": {"he": "כלב", "en": "a dog"}},
+        {"ro": "o casă", "tr": {"he": "בית", "en": "a house"}},
+        {"ro": "niște mere", "tr": {"he": "כמה תפוחים", "en": "some apples"}}
+      ]
+    },
+    {
+      "title": {"he": "ה' הידיעה – בסוף המילה", "en": "\"The\" goes at the end"},
+      "body": {
+        "he": "בעברית ה' הידיעה באה בהתחלה (הבית); ברומנית היא נדבקת לסוף המילה. זכר וניטרלי: ‎+ul (băiat → băiatul, pix → pixul), ‎-e → ‎+le (frate → fratele), ‎-u → ‎+l (fiu → fiul). נקבה: ‎-ă → ‎-a (casă → casa), ‎-e → ‎+a (carte → cartea), ‎-ie → ‎-ia (familie → familia), ‎-ea → ‎+ua (cafea → cafeaua). ושימו לב: zi → ziua.",
+        "en": "In Hebrew \"the\" comes first (ha-bayit); in Romanian it sticks to the end of the word. Masculine and neuter: +ul (băiat → băiatul, pix → pixul), -e → +le (frate → fratele), -u → +l (fiu → fiul). Feminine: -ă → -a (casă → casa), -e → +a (carte → cartea), -ie → -ia (familie → familia), -ea → +ua (cafea → cafeaua). And note: zi → ziua."
+      },
+      "table": [["", "un / o …", "the …"], ["m.", "băiat", "băiatul"], ["m.", "frate", "fratele"], ["n.", "pix", "pixul"], ["f.", "casă", "casa"], ["f.", "carte", "cartea"], ["f.", "cafea", "cafeaua"]]
+    },
+    {
+      "title": {"he": "יידוע ברבים: ‎-i או ‎-le", "en": "The plural: -i or -le"},
+      "body": {
+        "he": "ברבים זה פשוט יותר. זכר מוסיף עוד i: băieți → băieții, frați → frații, copii → copiii (שלושה i!). נקבה וניטרלי מוסיפים ‎-le: fete → fetele, cărți → cărțile, pixuri → pixurile, scaune → scaunele. טריק לזיכרון: ‎-ii בסוף = \"ה…ים\" של הזכר; ‎-le = כל השאר.",
+        "en": "The plural is simpler. Masculine adds another i: băieți → băieții, frați → frații, copii → copiii (three i's!). Feminine and neuter add -le: fete → fetele, cărți → cărțile, pixuri → pixurile, scaune → scaunele. Memory trick: final -ii = \"the\" for masculine plurals; -le = everything else."
+      },
+      "table": [["", "רבים / pl.", "מיודע / the …"], ["m.", "băieți", "băieții"], ["m.", "copii", "copiii"], ["f.", "fete", "fetele"], ["n.", "pixuri", "pixurile"]]
+    },
+    {
+      "title": {"he": "מתי כן ומתי לא", "en": "When yes, when no"},
+      "body": {
+        "he": "יש יידוע: בנושא המשפט (Cartea este aici), אחרי îmi place (Îmi place cafeaua), אחרי cu עם כלי או תחבורה (cu trenul), וכשיש פרט מזהה (pe scaunul alb). אין יידוע: אחרי מספר (trei frați), אחרי mult, puțin, câți, ואחרי רוב מילות היחס – în parc, pe masă, la școală – גם כשבעברית אומרים \"בפארק\".",
+        "en": "Use it: for the subject (Cartea este aici), after îmi place (Îmi place cafeaua), after cu with a tool or transport (cu trenul), and when a detail identifies the noun (pe scaunul alb). Drop it: after numbers (trei frați), after mult, puțin, câți, and after most prepositions – în parc, pe masă, la școală – even where English and Hebrew say \"the\"."
+      },
+      "examples": [
+        {"ro": "Cartea este pe masă.", "tr": {"he": "הספר על השולחן.", "en": "The book is on the table."}},
+        {"ro": "Merg la școală cu autobuzul.", "tr": {"he": "אני נוסע/ת לבית הספר באוטובוס.", "en": "I go to school by bus."}},
+        {"ro": "Telefonul este pe scaunul alb.", "tr": {"he": "הטלפון על הכיסא הלבן.", "en": "The phone is on the white chair."}}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gr-03-l1",
+      "title": {"he": "un, o, niște ו-‎-ul / -a", "en": "un, o, niște and -ul / -a"},
+      "exercises": [
+        {"id": "gr-03-l1-e01", "type": "match", "skill": "articles.definite",
+         "pairs": [
+           {"ro": "băiatul", "tr": {"he": "הילד", "en": "the boy"}},
+           {"ro": "fata", "tr": {"he": "הילדה", "en": "the girl"}},
+           {"ro": "pixul", "tr": {"he": "העט", "en": "the pen"}},
+           {"ro": "casa", "tr": {"he": "הבית", "en": "the house"}},
+           {"ro": "fratele", "tr": {"he": "האח", "en": "the brother"}}
+         ]},
+        {"id": "gr-03-l1-e02", "type": "cloze", "skill": "articles.indefinite",
+         "ro": "Mâncăm ___ mere.", "options": ["niște", "un", "o"], "answer": "niște",
+         "tr": {"he": "אנחנו אוכלים כמה תפוחים.", "en": "We are eating some apples."},
+         "explain": {"he": "mere הוא רבים, ולפני רבים – בכל המינים – אומרים niște (כמה). un ו-o הם רק ליחיד.", "en": "mere is plural, and before a plural – any gender – you say niște (some). un and o are singular only."}},
+        {"id": "gr-03-l1-e03", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "מה פירוש המילה?", "en": "What does this mean?"},
+         "ro": "casa",
+         "options": [{"he": "הבית", "en": "the house"}, {"he": "בית", "en": "a house"}, {"he": "בתים", "en": "houses"}],
+         "answer": "the house",
+         "explain": {"he": "casă → casa: ה-‎-ă הופכת ל-‎-a, וזו ה' הידיעה. \"בית\" סתם הוא o casă.", "en": "casă → casa: the -ă turns into -a, and that is \"the\". \"A house\" is o casă."}},
+        {"id": "gr-03-l1-e04", "type": "cloze", "skill": "articles.indefinite",
+         "ro": "Vreau ___ cafea, vă rog.", "options": ["o", "un", "doi"], "answer": "o",
+         "tr": {"he": "אני רוצה קפה, בבקשה.", "en": "I'd like a coffee, please."},
+         "explain": {"he": "cafea היא נקבה (‎-ea), ולכן o cafea. כך מזמינים בבית קפה.", "en": "cafea is feminine (-ea), so o cafea. That's how you order in a café."}},
+        {"id": "gr-03-l1-e05", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "איך אומרים \"הילד\"?", "en": "How do you say \"the boy\"?"},
+         "options": ["băiatul", "băiata", "un băiat"], "answer": "băiatul",
+         "explain": {"he": "băiat הוא זכר שמסתיים בעיצור, ולכן ‎+ul: băiatul. un băiat = ילד כלשהו.", "en": "băiat is masculine and ends in a consonant, so +ul: băiatul. un băiat = a boy."}},
+        {"id": "gr-03-l1-e06", "type": "cloze", "skill": "articles.definite",
+         "ro": "___ este pe masă.", "options": ["Telefonul", "Telefon", "Telefona"], "answer": "Telefonul",
+         "tr": {"he": "הטלפון על השולחן.", "en": "The phone is on the table."},
+         "explain": {"he": "נושא המשפט ברומנית מקבל יידוע: Telefonul (ניטרלי, ‎+ul). ושימו לב: pe masă – בלי יידוע אחרי מילת יחס.", "en": "The subject takes the article: Telefonul (neuter, +ul). And note: pe masă – no article after a preposition."}},
+        {"id": "gr-03-l1-e07", "type": "listen", "skill": "articles.definite",
+         "ro": "Mama este acasă.",
+         "options": [{"he": "אמא בבית", "en": "Mum is at home"}, {"he": "אמא בעבודה", "en": "Mum is at work"}, {"he": "אמא בפארק", "en": "Mum is in the park"}],
+         "answer": "Mum is at home",
+         "explain": {"he": "mamă → mama (‎-ă → ‎-a): ברומנית \"האמא\", ובעברית פשוט \"אמא\". acasă = בבית.", "en": "mamă → mama (-ă → -a): literally \"the mother\", in English just \"Mum\". acasă = at home."}},
+        {"id": "gr-03-l1-e08", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "איך אומרים \"האח\"?", "en": "How do you say \"the brother\"?"},
+         "options": ["fratele", "fratul", "frateul"], "answer": "fratele",
+         "explain": {"he": "מילים בזכר שמסתיימות ב-‎-e מקבלות ‎-le: frate → fratele, câine → câinele.", "en": "Masculine nouns ending in -e take -le: frate → fratele, câine → câinele."}},
+        {"id": "gr-03-l1-e09", "type": "cloze", "skill": "articles.definite",
+         "ro": "___ este interesantă.", "options": ["Cartea", "Carte", "Cartă"], "answer": "Cartea",
+         "tr": {"he": "הספר מעניין.", "en": "The book is interesting."},
+         "explain": {"he": "carte (נקבה שמסתיימת ב-‎-e) → מוסיפים ‎-a: cartea. כנושא המשפט היא צריכה יידוע.", "en": "carte (feminine in -e) → add -a: cartea. As the subject it needs the article."}},
+        {"id": "gr-03-l1-e10", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "איך אומרים \"הקפה\"?", "en": "How do you say \"the coffee\"?"},
+         "options": ["cafeaua", "cafea", "cafeala"], "answer": "cafeaua",
+         "explain": {"he": "מילים שמסתיימות ב-‎-ea מקבלות ‎+ua: cafea → cafeaua, stea → steaua. cafea לבד = קפה (לא מיודע).", "en": "Nouns ending in -ea take +ua: cafea → cafeaua, stea → steaua. cafea alone = coffee (no \"the\")."}},
+        {"id": "gr-03-l1-e11", "type": "build", "skill": "articles.definite",
+         "tr": {"he": "לילד יש כלב.", "en": "The boy has a dog."},
+         "answer": "Băiatul are un câine.", "distractors": ["băiat", "o", "sunt"],
+         "explain": {"he": "Băiatul – נושא מיודע (‎+ul); un câine – כלב כלשהו, לא מיודע. בדיוק כמו בעברית: הילד / כלב.", "en": "Băiatul – the subject, with the article (+ul); un câine – some dog, no article. Just like English: the boy / a dog."}},
+        {"id": "gr-03-l1-e12", "type": "type", "skill": "articles.definite",
+         "prompt": {"he": "כתבו ברומנית (מיודע)", "en": "Write in Romanian (with \"the\")"},
+         "tr": {"he": "השולחן", "en": "the table"}, "answer": "masa",
+         "explain": {"he": "masă → masa: ה-‎-ă הופכת ל-‎-a. רק אות אחת משתנה, והמשמעות היא \"השולחן\".", "en": "masă → masa: the -ă becomes -a. Only one letter changes, and it means \"the table\"."}}
+      ]
+    },
+    {
+      "id": "gr-03-l2",
+      "title": {"he": "יידוע ברבים", "en": "The definite plural"},
+      "exercises": [
+        {"id": "gr-03-l2-e01", "type": "match", "skill": "articles.definite-plural",
+         "pairs": [
+           {"ro": "copiii", "tr": {"he": "הילדים", "en": "the children"}},
+           {"ro": "fetele", "tr": {"he": "הילדות", "en": "the girls"}},
+           {"ro": "frații", "tr": {"he": "האחים", "en": "the brothers"}},
+           {"ro": "pixurile", "tr": {"he": "העטים", "en": "the pens"}},
+           {"ro": "cărțile", "tr": {"he": "הספרים", "en": "the books"}}
+         ]},
+        {"id": "gr-03-l2-e02", "type": "choice", "skill": "articles.definite-plural",
+         "prompt": {"he": "איך אומרים \"הבנים\"?", "en": "How do you say \"the boys\"?"},
+         "options": ["băieții", "băiețile", "băieți"], "answer": "băieții",
+         "explain": {"he": "בזכר ברבים מוסיפים עוד i: băieți → băieții. băieți לבד = בנים (לא מיודע).", "en": "Masculine plurals add another i: băieți → băieții. băieți alone = boys (no \"the\")."}},
+        {"id": "gr-03-l2-e03", "type": "choice", "skill": "articles.definite-plural",
+         "prompt": {"he": "איך אומרים \"הבתים\"?", "en": "How do you say \"the houses\"?"},
+         "options": ["casele", "caseli", "case"], "answer": "casele",
+         "explain": {"he": "נקבה ברבים מוסיפה ‎-le: case → casele. case לבד = בתים.", "en": "Feminine plurals add -le: case → casele. case alone = houses."}},
+        {"id": "gr-03-l2-e04", "type": "cloze", "skill": "articles.definite-plural",
+         "ro": "___ sunt pe masă.", "options": ["Cărțile", "Cărți", "Cărțiile"], "answer": "Cărțile",
+         "tr": {"he": "הספרים על השולחן.", "en": "The books are on the table."},
+         "explain": {"he": "נושא המשפט מקבל יידוע: cărți + le = cărțile. \"Cărți sunt…\" בלי יידוע לא נשמע טבעי ברומנית.", "en": "The subject takes the article: cărți + le = cărțile. \"Cărți sunt…\" without it doesn't sound natural."}},
+        {"id": "gr-03-l2-e05", "type": "listen", "skill": "articles.definite-plural",
+         "ro": "Copiii sunt acasă.", "answer": "Copiii sunt acasă.",
+         "tr": {"he": "הילדים בבית.", "en": "The children are at home."},
+         "explain": {"he": "copil → copii (ילדים) → copiii (הילדים): שלושה i! בדיבור כמעט לא שומעים את ההבדל, אבל בכתב רואים.", "en": "copil → copii (children) → copiii (the children): three i's! You barely hear the difference, but you see it in writing."}},
+        {"id": "gr-03-l2-e06", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "איך אומרים \"המשפחה\"?", "en": "How do you say \"the family\"?"},
+         "options": ["familia", "familiea", "familiel"], "answer": "familia",
+         "explain": {"he": "‎-ie → ‎-ia: familie → familia, femeie → femeia. ה-e האחרונה נופלת ובמקומה a.", "en": "-ie → -ia: familie → familia, femeie → femeia. The final e drops and a takes its place."}},
+        {"id": "gr-03-l2-e07", "type": "cloze", "skill": "articles.usage",
+         "ro": "Îmi place ___.", "options": ["cafeaua", "cafea", "o cafea"], "answer": "cafeaua",
+         "tr": {"he": "אני אוהב/ת קפה.", "en": "I like coffee."},
+         "explain": {"he": "אחרי îmi place שם העצם מיודע: Îmi place cafeaua – גם כשבעברית אומרים סתם \"קפה\".", "en": "After îmi place the noun takes the article: Îmi place cafeaua – even though English just says \"coffee\"."}},
+        {"id": "gr-03-l2-e08", "type": "cloze", "skill": "articles.definite",
+         "ro": "Sunt acasă toată ___.", "options": ["ziua", "zi", "zia"], "answer": "ziua",
+         "tr": {"he": "אני בבית כל היום.", "en": "I'm at home all day."},
+         "explain": {"he": "zi → ziua – צורה מיוחדת. ואחרי tot / toată שם העצם תמיד מיודע: toată ziua.", "en": "zi → ziua – a special form. And after tot / toată the noun always takes the article: toată ziua."}},
+        {"id": "gr-03-l2-e09", "type": "cloze", "skill": "articles.usage",
+         "ro": "Îmi plac ___.", "options": ["florile", "flori", "floarea"], "answer": "florile",
+         "tr": {"he": "אני אוהב/ת פרחים.", "en": "I like flowers."},
+         "explain": {"he": "îmi plac (ברבים) + שם עצם מיודע ברבים: flori + le = florile. floarea היא ביחיד ולא מתאימה ל-plac.", "en": "îmi plac (plural) + a plural noun with the article: flori + le = florile. floarea is singular and doesn't fit plac."}},
+        {"id": "gr-03-l2-e10", "type": "choice", "skill": "articles.definite-plural",
+         "prompt": {"he": "איך אומרים \"הרכבות\"?", "en": "How do you say \"the trains\"?"},
+         "options": ["trenurile", "trenurii", "trenuri"], "answer": "trenurile",
+         "explain": {"he": "ניטרלי ברבים מתנהג כמו נקבה ומוסיף ‎-le: trenuri → trenurile, pixuri → pixurile.", "en": "Neuter plurals behave like feminine and add -le: trenuri → trenurile, pixuri → pixurile."}},
+        {"id": "gr-03-l2-e11", "type": "build", "skill": "articles.definite-plural",
+         "tr": {"he": "ההורים והאחים בישראל.", "en": "The parents and the brothers are in Israel."},
+         "answer": "Părinții și frații sunt în Israel.", "accept": ["Frații și părinții sunt în Israel."],
+         "distractors": ["părinți", "frați", "este"],
+         "explain": {"he": "שני הנושאים בזכר רבים, ולכן ‎-ii: părinți → părinții, frați → frații. והפועל ברבים: sunt.", "en": "Both subjects are masculine plural, so -ii: părinți → părinții, frați → frații. And the plural verb: sunt."}},
+        {"id": "gr-03-l2-e12", "type": "type", "skill": "articles.definite-plural",
+         "prompt": {"he": "כתבו ברומנית (מיודע)", "en": "Write in Romanian (with \"the\")"},
+         "tr": {"he": "האחיות", "en": "the sisters"}, "answer": "surorile",
+         "explain": {"he": "soră → surori → surorile: נקבה ברבים מוסיפה ‎-le.", "en": "soră → surori → surorile: feminine plurals add -le."}}
+      ]
+    },
+    {
+      "id": "gr-03-l3",
+      "title": {"he": "מתי יש יידוע ומתי לא", "en": "With or without the article"},
+      "exercises": [
+        {"id": "gr-03-l3-e01", "type": "match", "skill": "articles.usage",
+         "pairs": [
+           {"ro": "în parc", "tr": {"he": "בפארק", "en": "in the park"}},
+           {"ro": "pe masă", "tr": {"he": "על השולחן", "en": "on the table"}},
+           {"ro": "la școală", "tr": {"he": "בבית הספר", "en": "at school"}},
+           {"ro": "la magazin", "tr": {"he": "בחנות", "en": "at the shop"}},
+           {"ro": "cu mașina", "tr": {"he": "במכונית", "en": "by car"}}
+         ]},
+        {"id": "gr-03-l3-e02", "type": "cloze", "skill": "articles.usage",
+         "ro": "Copiii sunt în ___.", "options": ["parc", "parcul", "un parcul"], "answer": "parc",
+         "tr": {"he": "הילדים בפארק.", "en": "The children are in the park."},
+         "explain": {"he": "אחרי רוב מילות היחס (în, pe, la) אין יידוע: în parc – אף שבעברית אומרים \"בפארק\".", "en": "After most prepositions (în, pe, la) there is no article: în parc – although English says \"in the park\"."}},
+        {"id": "gr-03-l3-e03", "type": "choice", "skill": "articles.usage",
+         "prompt": {"he": "איך אומרים \"ברכבת\" (כאמצעי תחבורה)?", "en": "How do you say \"by train\"?"},
+         "options": ["cu trenul", "cu tren", "pe tren"], "answer": "cu trenul",
+         "explain": {"he": "cu עם כלי או תחבורה הוא היוצא מן הכלל: אחריו בא יידוע – cu trenul, cu autobuzul, cu pixul.", "en": "cu with a tool or transport is the exception: it takes the article – cu trenul, cu autobuzul, cu pixul."}},
+        {"id": "gr-03-l3-e04", "type": "cloze", "skill": "articles.usage",
+         "ro": "Cartea este pe ___.", "options": ["masă", "masa", "o masa"], "answer": "masă",
+         "tr": {"he": "הספר על השולחן.", "en": "The book is on the table."},
+         "explain": {"he": "Cartea – נושא, עם יידוע; pe masă – אחרי מילת יחס, בלי יידוע. זה המבנה הקלאסי.", "en": "Cartea – the subject, with the article; pe masă – after a preposition, no article. The classic pattern."}},
+        {"id": "gr-03-l3-e05", "type": "cloze", "skill": "articles.usage",
+         "ro": "Am trei ___.", "options": ["frați", "frații", "fratele"], "answer": "frați",
+         "tr": {"he": "יש לי שלושה אחים.", "en": "I have three brothers."},
+         "explain": {"he": "אחרי מספר אין יידוע: trei frați. frații = האחים.", "en": "No article after a number: trei frați. frații = the brothers."}},
+        {"id": "gr-03-l3-e06", "type": "choice", "skill": "articles.usage",
+         "prompt": {"he": "איזה משפט נכון?", "en": "Which sentence is correct?"},
+         "options": ["Telefonul este pe scaunul alb.", "Telefonul este pe scaun alb.", "Telefon este pe scaunul alb."],
+         "answer": "Telefonul este pe scaunul alb.",
+         "explain": {"he": "כשיש פרט מזהה (alb – הלבן) אחרי מילת היחס, מוסיפים יידוע: pe scaunul alb. בלי פרט: pe scaun. והנושא תמיד מיודע: Telefonul.", "en": "When a detail (alb – white) identifies the noun after a preposition, add the article: pe scaunul alb. Without it: pe scaun. And the subject is always definite: Telefonul."}},
+        {"id": "gr-03-l3-e07", "type": "listen", "skill": "articles.usage",
+         "ro": "Merg la școală.", "options": ["Merg la școală.", "Merg la școala.", "Merg la școli."], "answer": "Merg la școală.",
+         "explain": {"he": "la + שם עצם בלי פרט נוסף = בלי יידוע: la școală (‎-ă בסוף, לא ‎-a).", "en": "la + a noun with no extra detail = no article: la școală (final -ă, not -a)."}},
+        {"id": "gr-03-l3-e08", "type": "cloze", "skill": "articles.usage",
+         "ro": "Mergem la muncă cu ___.", "options": ["autobuzul", "autobuz", "un autobuzul"], "answer": "autobuzul",
+         "tr": {"he": "אנחנו נוסעים לעבודה באוטובוס.", "en": "We go to work by bus."},
+         "explain": {"he": "cu + תחבורה → יידוע: cu autobuzul. אבל la muncă – בלי יידוע, כמו אחרי רוב מילות היחס.", "en": "cu + transport → article: cu autobuzul. But la muncă – no article, as after most prepositions."}},
+        {"id": "gr-03-l3-e09", "type": "build", "skill": "articles.usage",
+         "tr": {"he": "אמא נוסעת לחנות במכונית.", "en": "Mum goes to the shop by car."},
+         "answer": "Mama merge la magazin cu mașina.", "accept": ["Mama merge cu mașina la magazin."],
+         "distractors": ["mașini", "magazinul", "este"],
+         "explain": {"he": "Mama – נושא, עם יידוע; la magazin – אחרי מילת יחס, בלי; cu mașina – cu + תחבורה, עם יידוע.", "en": "Mama – the subject, with the article; la magazin – after a preposition, without; cu mașina – cu + transport, with the article."}},
+        {"id": "gr-03-l3-e10", "type": "type", "skill": "articles.usage",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "בעיר", "en": "in the city"}, "answer": "în oraș",
+         "explain": {"he": "אחרי în אין יידוע: în oraș. רק כשמוסיפים פרט מזהה – în orașul vechi (בעיר העתיקה).", "en": "No article after în: în oraș. Only with an identifying detail – în orașul vechi (in the old city)."}},
+        {"id": "gr-03-l3-e11", "type": "type", "skill": "articles.usage",
+         "prompt": {"he": "השלימו בצורה הנכונה של oraș", "en": "Fill in the right form of oraș"},
+         "ro": "Îmi place ___.", "tr": {"he": "אני אוהב/ת את העיר.", "en": "I like the city."},
+         "answer": "orașul",
+         "explain": {"he": "אחרי îmi place בא יידוע: oraș → orașul (ניטרלי, ‎+ul). השוו: în oraș – בלי יידוע.", "en": "îmi place takes the article: oraș → orașul (neuter, +ul). Compare: în oraș – no article."}},
+        {"id": "gr-03-l3-e12", "type": "speak", "skill": "articles.usage",
+         "ro": "Cum mergeți la serviciu?",
+         "tr": {"he": "איך את/ה מגיע/ה לעבודה? (בפנייה מנומסת)", "en": "How do you get to work? (formal)"},
+         "model": "Merg la serviciu cu mașina.",
+         "modelTr": {"he": "אני נוסע/ת לעבודה במכונית.", "en": "I go to work by car."},
+         "keywords": [["merg", "mergem", "vin", "iau", "conduc", "lucrez"], ["cu", "pe jos", "jos", "autobuzul", "trenul", "metroul", "mașina", "acasă"]],
+         "hint": {"he": "התחילו ב-Merg la serviciu cu… (autobuzul, trenul, mașina)", "en": "Start with Merg la serviciu cu… (autobuzul, trenul, mașina)"},
+         "explain": {"he": "cu + תחבורה תמיד עם יידוע: cu mașina, cu autobuzul, cu trenul. ואם הולכים ברגל: pe jos.", "en": "cu + transport always takes the article: cu mașina, cu autobuzul, cu trenul. If you walk: pe jos."}}
+      ]
+    }
+  ]
+}

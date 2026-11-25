@@ -1,0 +1,287 @@
+{
+  "id": "gr-08",
+  "titleRo": "Verbe: grupele 1 și 2",
+  "title": {"he": "פעלים: קבוצות 1 ו-2", "en": "Verbs: groups 1 and 2"},
+  "subtitle": {"he": "הווה: אני עובד, אני שר, אני רואה, אני יכול", "en": "Present tense: I work, I sing, I see, I can"},
+  "icon": "⚡️",
+  "stamp": "Galați",
+  "skills": [
+    {"id": "verbs.group1", "area": "verbs", "title": {"he": "פעלים בקבוצה 1 (‎-a)", "en": "Group 1 verbs (-a)"}},
+    {"id": "verbs.group1-ez", "area": "verbs", "title": {"he": "קבוצה 1 עם ‎-ez (lucrez)", "en": "Group 1 with -ez (lucrez)"}},
+    {"id": "verbs.group2", "area": "verbs", "title": {"he": "פעלים בקבוצה 2 (‎-ea)", "en": "Group 2 verbs (-ea)"}},
+    {"id": "verbs.a-avea", "area": "verbs", "title": {"he": "הפועל a avea (יש לי)", "en": "Verb a avea (to have)"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "קבוצה 1: פעלי ‎-a בלי ‎-ez", "en": "Group 1: -a verbs without -ez"},
+      "body": {
+        "he": "מורידים את ה-a של שם הפועל ומוסיפים סיומת לפי הגוף (terminație = סיומת). כמו בעבר בעברית (שרתי, שרנו), הסיומת מראה מי עושה, ולכן אפשר לוותר על eu, tu. שימו לב: el/ea ו-ei/ele זהים (cântă). לפני ‎-i האות t הופכת ל-ț (cânți), ולפעמים e הופך ל-ea (pleacă).",
+        "en": "Drop the final -a and add an ending for each person (terminație = ending). As in the Hebrew past tense, the ending shows who acts, so eu, tu can be dropped. Note: el/ea and ei/ele are identical (cântă). Before -i, t becomes ț (cânți), and sometimes e becomes ea (pleacă)."
+      },
+      "table": [
+        ["", "a cânta", "a pleca", "terminație"],
+        ["eu", "cânt", "plec", "–"],
+        ["tu", "cânți", "pleci", "-i"],
+        ["el / ea", "cântă", "pleacă", "-ă"],
+        ["noi", "cântăm", "plecăm", "-ăm"],
+        ["voi", "cântați", "plecați", "-ați"],
+        ["ei / ele", "cântă", "pleacă", "-ă"]
+      ],
+      "examples": [
+        {"ro": "Plec acasă.", "tr": {"he": "אני הולך/ת הביתה.", "en": "I'm leaving for home."}},
+        {"ro": "Copiii cântă frumos.", "tr": {"he": "הילדים שרים יפה.", "en": "The children sing beautifully."}},
+        {"ro": "Învățăm limba română.", "tr": {"he": "אנחנו לומדים רומנית.", "en": "We are learning Romanian."}}
+      ]
+    },
+    {
+      "title": {"he": "קבוצה 1 עם ‎-ez", "en": "Group 1 with -ez"},
+      "body": {
+        "he": "חלק מפעלי ‎-a מוסיפים ‎-ez בגופים eu, tu, el/ea, ei/ele. ב-noi וב-voi אין ‎-ez: lucrăm, lucrați. אין כלל שמנבא זאת, לכן לומדים כל פועל יחד עם צורת eu שלו: a lucra → lucrez, a dansa → dansez. אחרי i כותבים ‎-em: studiem.",
+        "en": "Some -a verbs add -ez for eu, tu, el/ea, ei/ele. Noi and voi have no -ez: lucrăm, lucrați. No rule predicts it, so learn each verb with its eu form: a lucra → lucrez, a dansa → dansez. After i, noi takes -em: studiem."
+      },
+      "table": [
+        ["", "a lucra", "a studia", "terminație"],
+        ["eu", "lucrez", "studiez", "-ez"],
+        ["tu", "lucrezi", "studiezi", "-ezi"],
+        ["el / ea", "lucrează", "studiează", "-ează"],
+        ["noi", "lucrăm", "studiem", "-ăm / -em"],
+        ["voi", "lucrați", "studiați", "-ați"],
+        ["ei / ele", "lucrează", "studiează", "-ează"]
+      ],
+      "examples": [
+        {"ro": "Lucrez la o bancă.", "tr": {"he": "אני עובד/ת בבנק.", "en": "I work at a bank."}},
+        {"ro": "Fiica mea studiează medicina.", "tr": {"he": "הבת שלי לומדת רפואה.", "en": "My daughter studies medicine."}},
+        {"ro": "Unde lucrați?", "tr": {"he": "איפה אתם עובדים? (בנימוס)", "en": "Where do you work? (formal)"}}
+      ]
+    },
+    {
+      "title": {"he": "קבוצה 2: פעלי ‎-ea", "en": "Group 2: -ea verbs"},
+      "body": {
+        "he": "כאן דווקא eu ו-ei זהים (văd, pot), ו-el/ea מסתיימים ב-‎-e. בגזע יש שינויים קטנים: e→ă (văd), d→z לפני i (vezi), o→oa (poate). ב-noi וב-voi ההטעמה על הסיומת: vedem, puteți. בראיון שימושי מאוד: Puteți repeta, vă rog?",
+        "en": "Here eu and ei are identical (văd, pot), and el/ea end in -e. The stem changes a little: e→ă (văd), d→z before i (vezi), o→oa (poate). In noi and voi the ending is stressed: vedem, puteți. Very useful at the interview: Puteți repeta, vă rog?"
+      },
+      "table": [
+        ["", "a vedea", "a putea", "terminație"],
+        ["eu", "văd", "pot", "–"],
+        ["tu", "vezi", "poți", "-i"],
+        ["el / ea", "vede", "poate", "-e"],
+        ["noi", "vedem", "putem", "-em"],
+        ["voi", "vedeți", "puteți", "-eți"],
+        ["ei / ele", "văd", "pot", "–"]
+      ],
+      "examples": [
+        {"ro": "Nu văd bine.", "tr": {"he": "אני לא רואה טוב.", "en": "I can't see well."}},
+        {"ro": "Puteți repeta, vă rog?", "tr": {"he": "אפשר לחזור על זה, בבקשה?", "en": "Could you repeat, please?"}}
+      ]
+    },
+    {
+      "title": {"he": "שלושה פעלים מיוחדים: a avea, a vrea, a bea", "en": "Three special verbs: a avea, a vrea, a bea"},
+      "body": {
+        "he": "שלושה פעלים חשובים מקבוצה 2 עם צורות מיוחדות שכדאי לשנן: a avea (יש ל־), a vrea (לרצות), a bea (לשתות). שימו לב במיוחד לגוף ei: ei au, ei vor (ולא vreau!), ei beau (כמו eu beau).",
+        "en": "Three key group 2 verbs with special forms worth memorizing: a avea (to have), a vrea (to want), a bea (to drink). Watch the ei form: ei au, ei vor (not vreau!), ei beau (same as eu beau)."
+      },
+      "table": [
+        ["", "a avea", "a vrea", "a bea"],
+        ["eu", "am", "vreau", "beau"],
+        ["tu", "ai", "vrei", "bei"],
+        ["el / ea", "are", "vrea", "bea"],
+        ["noi", "avem", "vrem", "bem"],
+        ["voi", "aveți", "vreți", "beți"],
+        ["ei / ele", "au", "vor", "beau"]
+      ],
+      "examples": [
+        {"ro": "Avem doi copii.", "tr": {"he": "יש לנו שני ילדים.", "en": "We have two children."}},
+        {"ro": "Vreau o cafea, vă rog.", "tr": {"he": "אני רוצה קפה, בבקשה.", "en": "I'd like a coffee, please."}},
+        {"ro": "Ei nu beau cafea.", "tr": {"he": "הם לא שותים קפה.", "en": "They don't drink coffee."}}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gr-08-l1",
+      "title": {"he": "קבוצה 1: cânt, lucrez", "en": "Group 1: cânt, lucrez"},
+      "exercises": [
+        {"id": "gr-08-l1-e01", "type": "match", "skill": "verbs.group1",
+         "pairs": [
+           {"ro": "a lucra", "tr": {"he": "לעבוד", "en": "to work"}},
+           {"ro": "a cânta", "tr": {"he": "לשיר", "en": "to sing"}},
+           {"ro": "a învăța", "tr": {"he": "ללמוד", "en": "to learn"}},
+           {"ro": "a pleca", "tr": {"he": "לצאת, לעזוב", "en": "to leave"}},
+           {"ro": "a dansa", "tr": {"he": "לרקוד", "en": "to dance"}}
+         ]},
+        {"id": "gr-08-l1-e02", "type": "choice", "skill": "verbs.group1",
+         "prompt": {"he": "מהי הצורה של a cânta בגוף eu (אני)?", "en": "What is the eu (I) form of a cânta?"},
+         "options": ["cânt", "cânți", "cântă", "cântăm"], "answer": "cânt",
+         "explain": {"he": "בגוף eu מורידים את ה-a ולא מוסיפים כלום: a cânta → cânt. cântă היא צורת el/ea וגם ei/ele.", "en": "For eu, drop the -a and add nothing: a cânta → cânt. cântă is the el/ea and also the ei/ele form."}},
+        {"id": "gr-08-l1-e03", "type": "cloze", "skill": "verbs.group1",
+         "ro": "Ea ___ foarte frumos.", "options": ["cântă", "cânt", "cânți"], "answer": "cântă",
+         "tr": {"he": "היא שרה יפה מאוד.", "en": "She sings very beautifully."},
+         "explain": {"he": "el/ea מקבלים ‎-ă: cântă. cânt = אני, cânți = אתה/את.", "en": "el/ea takes -ă: cântă. cânt is 'I', cânți is 'you'."}},
+        {"id": "gr-08-l1-e04", "type": "listen", "skill": "verbs.group1-ez",
+         "ro": "Lucrez la o bancă.",
+         "options": ["Lucrez la o bancă.", "Lucrează la o bancă.", "Lucrăm la o bancă."], "answer": "Lucrez la o bancă.",
+         "explain": {"he": "שמעתם lucrez: הסיומת ‎-ez מסמנת eu (אני עובד/ת בבנק). lucrează = הוא/היא/הם, lucrăm = אנחנו.", "en": "You heard lucrez: the ending -ez marks eu (I work at a bank). lucrează = he/she/they, lucrăm = we."}},
+        {"id": "gr-08-l1-e05", "type": "choice", "skill": "verbs.group1-ez",
+         "prompt": {"he": "מי יכול להיות הנושא של המשפט?", "en": "Who can be the subject of this sentence?"},
+         "ro": "Lucrează la o școală.",
+         "options": [{"he": "הוא/היא, או הם/הן", "en": "he/she, or they"}, {"he": "רק אני", "en": "only I"}, {"he": "רק אנחנו", "en": "only we"}],
+         "answer": "he/she, or they",
+         "explain": {"he": "בקבוצה 1 צורת el/ea זהה לצורת ei/ele: lucrează. רק ההקשר או כינוי הגוף מגלים מי עובד.", "en": "In group 1 the el/ea form is identical to the ei/ele form: lucrează. Only context or a pronoun tells you who works."}},
+        {"id": "gr-08-l1-e06", "type": "cloze", "skill": "verbs.group1",
+         "ro": "Noi ___ limba română.", "options": ["învățăm", "învață", "învăț", "învățați"], "answer": "învățăm",
+         "tr": {"he": "אנחנו לומדים רומנית.", "en": "We are learning Romanian."},
+         "explain": {"he": "noi מקבל ‎-ăm: învățăm. הסיומת ‎-ați (învățați) שייכת ל-voi.", "en": "noi takes -ăm: învățăm. The ending -ați (învățați) belongs to voi."}},
+        {"id": "gr-08-l1-e07", "type": "choice", "skill": "verbs.group1-ez",
+         "prompt": {"he": "איך אומרים 'אתה עובד' (tu)?", "en": "How do you say 'you work' (tu)?"},
+         "options": ["lucrezi", "lucrează", "lucrați", "lucrez"], "answer": "lucrezi",
+         "explain": {"he": "tu מקבל ‎-ezi: lucrezi. lucrați היא צורת voi, וגם הפנייה המנומסת dumneavoastră.", "en": "tu takes -ezi: lucrezi. lucrați is the voi form, also used for polite dumneavoastră."}},
+        {"id": "gr-08-l1-e08", "type": "cloze", "skill": "verbs.group1-ez",
+         "ro": "Eu ___ în fiecare sâmbătă.", "options": ["dansez", "dans", "dansează"], "answer": "dansez",
+         "tr": {"he": "אני רוקד/ת כל שבת.", "en": "I dance every Saturday."},
+         "explain": {"he": "a dansa הוא פועל עם ‎-ez, לכן eu dansez. dans הוא שם העצם 'ריקוד', ו-dansează = הוא/הם.", "en": "a dansa is an -ez verb, so eu dansez. dans is the noun 'dance', and dansează = he/they."}},
+        {"id": "gr-08-l1-e09", "type": "build", "skill": "verbs.group1-ez",
+         "tr": {"he": "בעלי עובד בבנק.", "en": "My husband works at a bank."},
+         "answer": "Soțul meu lucrează la o bancă.", "distractors": ["lucrez", "lucrăm", "în"],
+         "explain": {"he": "soțul meu = הוא, לכן lucrează (‎-ează). עובדים la o bancă — במקום עבודה משתמשים ב-la.", "en": "soțul meu = he, so lucrează (-ează). You work la o bancă: use la for a workplace."}},
+        {"id": "gr-08-l1-e10", "type": "type", "skill": "verbs.group1",
+         "ro": "Mâine ei ___ în România. (a pleca)", "answer": "pleacă",
+         "tr": {"he": "מחר הם נוסעים לרומניה.", "en": "Tomorrow they are leaving for Romania."},
+         "hint": {"he": "בקבוצה 1, ei נראה כמו el.", "en": "In group 1, ei looks like el."},
+         "explain": {"he": "ei = el: ‎-ă. בגזע ה-e הופך ל-ea: plec → pleacă (כמו chem → cheamă).", "en": "ei = el: -ă. The stem e becomes ea: plec → pleacă (like chem → cheamă)."}},
+        {"id": "gr-08-l1-e11", "type": "type", "skill": "verbs.group1-ez",
+         "ro": "Voi ___ mult? (a lucra)", "answer": "lucrați",
+         "tr": {"he": "אתם עובדים הרבה?", "en": "Do you (pl.) work a lot?"},
+         "explain": {"he": "ב-noi וב-voi אין ‎-ez: lucrăm, lucrați. ‎-ați היא הסיומת של voi בכל קבוצה 1.", "en": "noi and voi drop -ez: lucrăm, lucrați. -ați is the voi ending throughout group 1."}},
+        {"id": "gr-08-l1-e12", "type": "build", "skill": "verbs.group1",
+         "tr": {"he": "הילדים שרים ורוקדים הרבה.", "en": "The children sing and dance a lot."},
+         "answer": "Copiii cântă și dansează mult.", "accept": ["Copiii dansează și cântă mult."], "distractors": ["cânt", "dansez", "dansăm"],
+         "explain": {"he": "copiii = הם, ובקבוצה 1 ei = el: cântă, dansează. cânt ו-dansez הן צורות eu.", "en": "copiii = they, and in group 1 ei = el: cântă, dansează. cânt and dansez are eu forms."}}
+      ]
+    },
+    {
+      "id": "gr-08-l2",
+      "title": {"he": "קבוצה 2: văd, pot, vreau, am", "en": "Group 2: văd, pot, vreau, am"},
+      "exercises": [
+        {"id": "gr-08-l2-e01", "type": "match", "skill": "verbs.group2",
+         "pairs": [
+           {"ro": "a vedea", "tr": {"he": "לראות", "en": "to see"}},
+           {"ro": "a putea", "tr": {"he": "יכול, להיות מסוגל", "en": "can, to be able"}},
+           {"ro": "a vrea", "tr": {"he": "לרצות", "en": "to want"}},
+           {"ro": "a bea", "tr": {"he": "לשתות", "en": "to drink"}},
+           {"ro": "a avea", "tr": {"he": "יש ל־", "en": "to have"}}
+         ]},
+        {"id": "gr-08-l2-e02", "type": "choice", "skill": "verbs.group2",
+         "prompt": {"he": "מהי הצורה של a vedea בגוף eu?", "en": "What is the eu form of a vedea?"},
+         "options": ["văd", "ved", "vede", "vedem"], "answer": "văd",
+         "explain": {"he": "ב-eu נופלת הסיומת ‎-ea, וב-a vedea התנועה משתנה: e→ă, כלומר văd. vede = הוא/היא.", "en": "For eu the -ea goes, and in a vedea the vowel changes e→ă: văd. vede = he/she."}},
+        {"id": "gr-08-l2-e03", "type": "cloze", "skill": "verbs.group2",
+         "ro": "Tu ___ marea de la fereastră?", "options": ["vezi", "vede", "văd"], "answer": "vezi",
+         "tr": {"he": "אתה רואה את הים מהחלון?", "en": "Can you see the sea from the window?"},
+         "explain": {"he": "tu מקבל ‎-i, ולפני i ה-d הופך ל-z: văd → vezi.", "en": "tu takes -i, and before i the d turns into z: văd → vezi."}},
+        {"id": "gr-08-l2-e04", "type": "choice", "skill": "verbs.group2",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this mean?"},
+         "ro": "Nu pot azi.",
+         "options": [{"he": "אני לא יכול/ה היום", "en": "I can't today"}, {"he": "הוא לא יכול היום", "en": "He can't today"}, {"he": "אתה לא יכול היום", "en": "You can't today"}],
+         "answer": "I can't today",
+         "explain": {"he": "pot = אני יכול/ה. בקבוצה 2 eu = ei, כך ש-pot יכול לציין גם 'הם יכולים'. 'הוא יכול' = poate, 'אתה יכול' = poți.", "en": "pot = I can. In group 2 eu = ei, so pot can also mean 'they can'. 'He can' = poate, 'you can' = poți."}},
+        {"id": "gr-08-l2-e05", "type": "cloze", "skill": "verbs.group2",
+         "ro": "___ repeta, vă rog?", "options": ["Puteți", "Poate", "Putem"], "answer": "Puteți",
+         "tr": {"he": "אפשר לחזור על זה, בבקשה? (פנייה מנומסת)", "en": "Could you repeat, please? (formal)"},
+         "explain": {"he": "פנייה מנומסת משתמשת בצורת voi: puteți (‎-eți), וזה מתאים ל-vă rog. משפט מציל חיים בראיון!", "en": "Polite address uses the voi form: puteți (-eți), matching vă rog. A lifesaver at the interview!"}},
+        {"id": "gr-08-l2-e06", "type": "cloze", "skill": "verbs.a-avea",
+         "ro": "Noi ___ doi copii.", "options": ["avem", "aveți", "au", "am"], "answer": "avem",
+         "tr": {"he": "יש לנו שני ילדים.", "en": "We have two children."},
+         "explain": {"he": "בעברית 'יש לנו', וברומנית פועל רגיל עם נושא: noi avem. am = לי, au = להם.", "en": "Hebrew says 'there is to us'; Romanian uses a normal verb: noi avem. am = I have, au = they have."}},
+        {"id": "gr-08-l2-e07", "type": "listen", "skill": "verbs.a-avea",
+         "ro": "Ei au o casă mare.", "answer": "Ei au o casă mare.",
+         "tr": {"he": "יש להם בית גדול.", "en": "They have a big house."},
+         "explain": {"he": "ei au היא צורה קצרה וחריגה של a avea (כמו eu am). 'יש לו' = el are.", "en": "ei au is a short irregular form of a avea (like eu am). 'He has' = el are."}},
+        {"id": "gr-08-l2-e08", "type": "listen", "skill": "verbs.group2",
+         "ro": "Vreau o cafea, vă rog.",
+         "options": [{"he": "אני רוצה קפה, בבקשה", "en": "I'd like a coffee, please"}, {"he": "הוא רוצה קפה, בבקשה", "en": "He wants a coffee, please"}, {"he": "אנחנו רוצים קפה, בבקשה", "en": "We want a coffee, please"}],
+         "answer": "I'd like a coffee, please",
+         "explain": {"he": "vreau (עם u בסוף) = אני רוצה. vrea = הוא/היא, vrem = אנחנו.", "en": "vreau (with a final u) = I want. vrea = he/she, vrem = we."}},
+        {"id": "gr-08-l2-e09", "type": "choice", "skill": "verbs.group2",
+         "prompt": {"he": "השלימו: ei ___ (a vrea)", "en": "Complete: ei ___ (a vrea)"},
+         "options": ["vor", "vreau", "vrea", "vreți"], "answer": "vor",
+         "explain": {"he": "a vrea חריג: ei vor (הם רוצים). vreau = אני, כך שדווקא כאן eu ו-ei שונים.", "en": "a vrea is irregular: ei vor (they want). vreau = I, so here eu and ei differ."}},
+        {"id": "gr-08-l2-e10", "type": "build", "skill": "verbs.group2",
+         "tr": {"he": "אני שותה קפה בבוקר.", "en": "I drink coffee in the morning."},
+         "answer": "Eu beau cafea dimineața.",
+         "accept": ["Dimineața eu beau cafea.", "Dimineața beau cafea.", "Beau cafea dimineața."],
+         "distractors": ["bea", "bem", "bei"],
+         "explain": {"he": "a bea: eu beau (עם u), el bea, noi bem, tu bei. גם ei beau, בדיוק כמו eu.", "en": "a bea: eu beau (with u), el bea, noi bem, tu bei. ei beau too, exactly like eu."}},
+        {"id": "gr-08-l2-e11", "type": "type", "skill": "verbs.a-avea",
+         "ro": "Voi ___ un câine? (a avea)", "answer": "aveți",
+         "tr": {"he": "יש לכם כלב?", "en": "Do you (pl.) have a dog?"},
+         "explain": {"he": "ב-noi וב-voi הפועל a avea סדיר: avem, aveți (‎-eți כמו puteți).", "en": "In noi and voi, a avea is regular: avem, aveți (-eți like puteți)."}},
+        {"id": "gr-08-l2-e12", "type": "type", "skill": "verbs.group2",
+         "ro": "Diseară noi ___ un film. (a vedea)", "answer": "vedem",
+         "tr": {"he": "הערב אנחנו רואים סרט.", "en": "Tonight we're watching a film."},
+         "explain": {"he": "noi מקבל ‎-em: vedem. אין שינוי בגזע, כי ההטעמה על הסיומת (ve-DEM).", "en": "noi takes -em: vedem. No stem change, because the stress is on the ending (ve-DEM)."}}
+      ]
+    },
+    {
+      "id": "gr-08-l3",
+      "title": {"he": "מדברים על העבודה והיום", "en": "Talking about work and the day"},
+      "exercises": [
+        {"id": "gr-08-l3-e01", "type": "choice", "skill": "verbs.group1",
+         "prompt": {"he": "איך אומרים 'אתה שר' (tu)?", "en": "How do you say 'you sing' (tu)?"},
+         "options": ["cânți", "cântezi", "cântă"], "answer": "cânți",
+         "explain": {"he": "tu מקבל ‎-i, ולפני i ה-t הופך ל-ț: cânt → cânți (וכך invit → inviți). ל-a cânta אין ‎-ez.", "en": "tu takes -i, and before i the t becomes ț: cânt → cânți (likewise invit → inviți). a cânta has no -ez."}},
+        {"id": "gr-08-l3-e02", "type": "choice", "skill": "verbs.group2",
+         "prompt": {"he": "văd (מ-a vedea) היא הצורה של…", "en": "văd (from a vedea) is the form for…"},
+         "options": [{"he": "eu וגם ei/ele", "en": "eu and also ei/ele"}, {"he": "el/ea וגם ei/ele", "en": "el/ea and also ei/ele"}, {"he": "tu וגם voi", "en": "tu and also voi"}],
+         "answer": "eu and also ei/ele",
+         "explain": {"he": "בקבוצה 2 eu = ei (văd, pot), ואילו בקבוצה 1 el = ei (cântă, lucrează). כדאי לזכור את שני הזוגות.", "en": "In group 2 eu = ei (văd, pot), while in group 1 el = ei (cântă, lucrează). Remember both pairs."}},
+        {"id": "gr-08-l3-e03", "type": "cloze", "skill": "verbs.group1-ez",
+         "ro": "Fiica mea ___ la un spital.", "options": ["lucrează", "lucrez", "lucră"], "answer": "lucrează",
+         "tr": {"he": "הבת שלי עובדת בבית חולים.", "en": "My daughter works at a hospital."},
+         "explain": {"he": "בפעלי ‎-ez, el/ea מקבלים ‎-ează: lucrează. הצורה lucră לא קיימת, ו-lucrez = אני.", "en": "With -ez verbs, el/ea takes -ează: lucrează. lucră does not exist, and lucrez = I."}},
+        {"id": "gr-08-l3-e04", "type": "cloze", "skill": "verbs.group1",
+         "ro": "Copiii ___ engleză la școală.", "options": ["învață", "învăță", "învățăm"], "answer": "învață",
+         "tr": {"he": "הילדים לומדים אנגלית בבית הספר.", "en": "The children learn English at school."},
+         "explain": {"he": "ei = el: învață. התנועה בגזע משתנה: eu învăț, tu înveți, el/ei învață. הצורה învăță לא קיימת.", "en": "ei = el: învață. The stem vowel shifts: eu învăț, tu înveți, el/ei învață. învăță does not exist."}},
+        {"id": "gr-08-l3-e05", "type": "type", "skill": "verbs.group1-ez",
+         "ro": "Eu ___ ca inginer. (a lucra)", "answer": "lucrez",
+         "tr": {"he": "אני עובד כמהנדס.", "en": "I work as an engineer."},
+         "explain": {"he": "eu + ‎-ez: lucrez. התוספת ‎-ez מופיעה רק ב-eu, tu, el/ea, ei/ele.", "en": "eu + -ez: lucrez. The -ez appears only with eu, tu, el/ea, ei/ele."}},
+        {"id": "gr-08-l3-e06", "type": "type", "skill": "verbs.group2",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "אנחנו רוצים קפה.", "en": "We want a coffee."},
+         "answer": "Vrem o cafea.", "accept": ["Noi vrem o cafea.", "Vrem cafea.", "Noi vrem cafea."],
+         "explain": {"he": "noi vrem: צורה קצרה, בלי ‎-ea. אל תתבלבלו עם vreau (אני רוצה).", "en": "noi vrem: a short form without -ea. Don't confuse it with vreau (I want)."}},
+        {"id": "gr-08-l3-e07", "type": "build", "skill": "verbs.group1",
+         "tr": {"he": "בשבת אנחנו אוכלים עם המשפחה.", "en": "On Saturdays we eat with the family."},
+         "answer": "Sâmbăta mâncăm cu familia.", "accept": ["Mâncăm cu familia sâmbăta."],
+         "distractors": ["mănâncă", "mănânc"],
+         "explain": {"he": "a mânca: eu mănânc, el mănâncă, אבל noi mâncăm. כשההטעמה עוברת לסיומת, הגזע מתקצר ל-mânc-.", "en": "a mânca: eu mănânc, el mănâncă, but noi mâncăm. When the stress moves to the ending, the stem shortens to mânc-."}},
+        {"id": "gr-08-l3-e08", "type": "choice", "skill": "verbs.group1-ez",
+         "prompt": {"he": "בראיון שואלים אתכם: Ce lucrați? מה עונים?", "en": "At the interview you're asked: Ce lucrați? What do you answer?"},
+         "ro": "Ce lucrați?",
+         "options": ["Lucrez ca profesor.", "Lucrați ca profesor.", "Lucrează ca profesor."], "answer": "Lucrez ca profesor.",
+         "explain": {"he": "השאלה בצורת voi המנומסת (lucrați), אבל על עצמכם עונים בגוף eu: Lucrez…", "en": "The question uses polite voi (lucrați), but you answer about yourself with eu: Lucrez…"}},
+        {"id": "gr-08-l3-e09", "type": "listen", "skill": "verbs.group2",
+         "ro": "Nu vedem bine.",
+         "options": ["Nu vedem bine.", "Nu vedeți bine.", "Nu vede bine."], "answer": "Nu vedem bine.",
+         "explain": {"he": "vedem (‎-em) = אנחנו רואים. vedeți = אתם, vede = הוא/היא.", "en": "vedem (-em) = we see. vedeți = you (pl.), vede = he/she."}},
+        {"id": "gr-08-l3-e10", "type": "type", "skill": "verbs.group2",
+         "ro": "Tu ___ apă sau suc? (a bea)", "answer": "bei",
+         "tr": {"he": "אתה שותה מים או מיץ?", "en": "Do you drink water or juice?"},
+         "explain": {"he": "a bea: tu bei (‎-i), בדיוק כמו vrei מ-a vrea. eu beau, el bea.", "en": "a bea: tu bei (-i), just like vrei from a vrea. eu beau, el bea."}},
+        {"id": "gr-08-l3-e11", "type": "build", "skill": "verbs.group1-ez",
+         "tr": {"he": "אנחנו גרים ועובדים בחיפה.", "en": "We live and work in Haifa."},
+         "answer": "Locuim și lucrăm în Haifa.", "accept": ["Lucrăm și locuim în Haifa."], "distractors": ["lucrează", "lucrez", "pe"],
+         "explain": {"he": "ב-noi אין ‎-ez: lucrăm, עם הסיומת ‎-ăm. עם שם עיר משתמשים ב-în.", "en": "noi has no -ez: lucrăm, with -ăm. With a city name use în."}},
+        {"id": "gr-08-l3-e12", "type": "speak", "skill": "verbs.group1-ez",
+         "ro": "Unde lucrați?",
+         "tr": {"he": "איפה אתם עובדים? (פנייה מנומסת)", "en": "Where do you work? (formal)"},
+         "model": "Lucrez la o firmă din Tel Aviv.",
+         "modelTr": {"he": "אני עובד/ת בחברה בתל אביב.", "en": "I work at a company in Tel Aviv."},
+         "keywords": [["lucrez", "lucrăm", "sunt"]],
+         "hint": {"he": "התחילו ב-Lucrez la…", "en": "Start with: Lucrez la…"},
+         "explain": {"he": "עונים בגוף eu: Lucrez la… (מקום) או Lucrez ca… (מקצוע). מי שלא עובד אומר: Sunt pensionar / pensionară.", "en": "Answer with eu: Lucrez la… (place) or Lucrez ca… (job). If you don't work: Sunt pensionar / pensionară."}}
+      ]
+    }
+  ]
+}

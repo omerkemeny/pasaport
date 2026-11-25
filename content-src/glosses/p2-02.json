@@ -1,0 +1,2616 @@
+{
+ "unit": "p2-02",
+ "lessons": {
+  "p2-02-l1": {
+   "words": [
+    {
+     "ro": "stradă",
+     "he": "רחוב",
+     "en": "street"
+    },
+    {
+     "ro": "parc",
+     "he": "פארק",
+     "en": "park"
+    },
+    {
+     "ro": "spital",
+     "he": "בית חולים",
+     "en": "hospital"
+    },
+    {
+     "ro": "muzeu",
+     "he": "מוזיאון",
+     "en": "museum"
+    },
+    {
+     "ro": "bancă",
+     "he": "בנק",
+     "en": "bank"
+    },
+    {
+     "ro": "semafor",
+     "he": "רמזור",
+     "en": "traffic light"
+    },
+    {
+     "ro": "trecere de pietoni",
+     "he": "מעבר חצייה",
+     "en": "pedestrian crossing"
+    },
+    {
+     "ro": "stație",
+     "he": "תחנה",
+     "en": "stop (bus, tram)"
+    },
+    {
+     "ro": "Nu traversați",
+     "he": "אל תחצו",
+     "en": "don't cross"
+    },
+    {
+     "ro": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday"
+    },
+    {
+     "ro": "am fost",
+     "he": "הייתי",
+     "en": "I was"
+    },
+    {
+     "ro": "am mers",
+     "he": "הלכתי",
+     "en": "I went"
+    }
+   ],
+   "guide": [
+    0,
+    3
+   ]
+  },
+  "p2-02-l2": {
+   "words": [
+    {
+     "ro": "am mâncat",
+     "he": "אכלתי",
+     "en": "I ate"
+    },
+    {
+     "ro": "am văzut",
+     "he": "ראיתי",
+     "en": "I saw"
+    },
+    {
+     "ro": "am cumpărat",
+     "he": "קניתי",
+     "en": "I bought"
+    },
+    {
+     "ro": "vizitat",
+     "he": "ביקר",
+     "en": "visited"
+    },
+    {
+     "ro": "a mers",
+     "he": "הלך / הלכה",
+     "en": "he / she went"
+    },
+    {
+     "ro": "Au cumpărat",
+     "he": "הם קנו",
+     "en": "they bought"
+    },
+    {
+     "ro": "medicamente",
+     "he": "תרופות",
+     "en": "medicines"
+    },
+    {
+     "ro": "Ați mâncat",
+     "he": "אכלתם",
+     "en": "did you eat (pl.)"
+    },
+    {
+     "ro": "ai fost",
+     "he": "היית",
+     "en": "you were"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "p2-02-l3": {
+   "words": [
+    {
+     "ro": "ați făcut",
+     "he": "עשיתם",
+     "en": "you did (pl.)"
+    },
+    {
+     "ro": "au mers",
+     "he": "הם הלכו",
+     "en": "they went"
+    },
+    {
+     "ro": "Prietenii mei",
+     "he": "החברים שלי",
+     "en": "my friends"
+    },
+    {
+     "ro": "ați văzut",
+     "he": "ראיתם",
+     "en": "you saw (pl.)"
+    },
+    {
+     "ro": "Am traversat",
+     "he": "חציתי",
+     "en": "I crossed"
+    },
+    {
+     "ro": "plecat",
+     "he": "יצא / עזב",
+     "en": "left"
+    },
+    {
+     "ro": "a fost",
+     "he": "היה / הייתה",
+     "en": "was"
+    },
+    {
+     "ro": "apoi",
+     "he": "אחר כך",
+     "en": "then"
+    },
+    {
+     "ro": "Seara",
+     "he": "בערב",
+     "en": "in the evening"
+    },
+    {
+     "ro": "Ați fost",
+     "he": "היית (מנומס)",
+     "en": "have you been (polite)"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Traversăm strada pe trecerea de pietoni.",
+   "he": "אנחנו חוצים את הרחוב במעבר החצייה.",
+   "en": "We cross the street at the pedestrian crossing.",
+   "tokens": [
+    {
+     "w": "Traversăm",
+     "he": "אנחנו חוצים",
+     "en": "we cross",
+     "base": "a traversa",
+     "dict": [
+      "traversa (verb) [first-person indicative plural present]: to cross (go across)"
+     ]
+    },
+    {
+     "w": "strada",
+     "he": "הרחוב",
+     "en": "the street",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun) [accusative definite feminine form-of nominative singular]: street"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ / על",
+     "en": "on / at",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "trecerea",
+     "he": "המעבר",
+     "en": "the crossing",
+     "base": "trecere",
+     "dict": [
+      "trecere (noun) [accusative definite nominative singular]: the act of passing; passage"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "pietoni",
+     "he": "הולכי רגל",
+     "en": "pedestrians",
+     "base": "pieton",
+     "dict": [
+      "pieton (noun) [plural]: pedestrian",
+      "trecere de pietoni (noun) [plural]: pedestrian crossing, zebra crossing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "מעבר החצייה",
+     "en": "the pedestrian crossing"
+    }
+   ]
+  },
+  {
+   "ro": "Nu traversați pe roșu!",
+   "he": "אל תחצו באדום!",
+   "en": "Don't cross on red!",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "אל",
+     "en": "don't",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "traversați",
+     "he": "תחצו (ציווי)",
+     "en": "cross! (plural / polite)",
+     "base": "a traversa",
+     "dict": [
+      "traversa (verb) [indicative plural present second-person]: to cross (go across)"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ / על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ieri am mers la bancă.",
+   "he": "אתמול הלכתי לבנק.",
+   "en": "Yesterday I went to the bank.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "bancă",
+     "he": "בנק",
+     "en": "bank",
+     "base": "bancă",
+     "dict": [
+      "bancă (noun): bench; bank (financial institution); jar",
+      "bilet de bancă (noun) [plural]: banknote",
+      "hârtie de bancă (noun) [plural]: banknote"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הלכתי",
+     "en": "I went"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri am fost în parc.",
+   "he": "אתמול הייתי בפארק.",
+   "en": "Yesterday I was in the park.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הייתי",
+     "en": "I was"
+    }
+   ]
+  },
+  {
+   "ro": "Ați văzut muzeul nou?",
+   "he": "ראיתם את המוזיאון החדש?",
+   "en": "Did you see the new museum?",
+   "tokens": [
+    {
+     "w": "Ați",
+     "he": "אתם (עבר)",
+     "en": "you (pl., past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "văzut",
+     "he": "ראה",
+     "en": "saw",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [participle past]: to see; to watch out, to take care (to); to be seen, to be visible",
+      "văzut (noun): seeing",
+      "vedea lumina zilei (verb) [participle past]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [participle past]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [participle past]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    },
+    {
+     "w": "muzeul",
+     "he": "המוזיאון",
+     "en": "the museum",
+     "base": "muzeu",
+     "dict": [
+      "muzeu (noun) [accusative definite nominative singular]: museum (building or institution)"
+     ]
+    },
+    {
+     "w": "nou",
+     "he": "חדש",
+     "en": "new",
+     "base": "nou",
+     "dict": [
+      "nou (adj): new",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "ziua de anul nou (noun) [plural]: New Year's Day",
+      "nou (name): a village in Roșia, Sibiu County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "ראיתם",
+     "en": "did you see"
+    }
+   ]
+  },
+  {
+   "ro": "Ea a mers la spital.",
+   "he": "היא הלכה לבית החולים.",
+   "en": "She went to the hospital.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "היא (עבר)",
+     "en": "she (past)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הלכה",
+     "en": "went"
+    }
+   ]
+  },
+  {
+   "ro": "Noi am vizitat muzeul.",
+   "he": "ביקרנו במוזיאון.",
+   "en": "We visited the museum.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אנחנו (עבר)",
+     "en": "we (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "muzeul",
+     "he": "המוזיאון",
+     "en": "the museum",
+     "base": "muzeu",
+     "dict": [
+      "muzeu (noun) [accusative definite nominative singular]: museum (building or institution)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ביקרנו",
+     "en": "we visited"
+    }
+   ]
+  },
+  {
+   "ro": "Au cumpărat medicamente.",
+   "he": "הם / הן (ei / ele)",
+   "en": "they (ei / ele)",
+   "tokens": [
+    {
+     "w": "Au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "cumpărat",
+     "he": "קנה",
+     "en": "bought",
+     "base": "a cumpăra",
+     "dict": [
+      "cumpăra (verb) [participle past]: to buy, purchase",
+      "cumpărat (adj): bought"
+     ]
+    },
+    {
+     "w": "medicamente",
+     "he": "תרופות",
+     "en": "medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [plural]: medicine, drug, medication"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הם קנו",
+     "en": "they bought"
+    }
+   ]
+  },
+  {
+   "ro": "Ați mâncat la restaurant?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ați",
+     "he": "אתם (עבר)",
+     "en": "you (pl. / polite, past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "mâncat",
+     "he": "אכל",
+     "en": "ate",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [participle past]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch",
+      "mânca rahat (verb) [participle past]: to bullshit",
+      "mânca bătaie (verb) [participle past]: to receive a beating",
+      "mânca ca un porc (verb) [participle past]: to eat like a horse",
+      "mânca căcat (verb) [participle past]: to bullshit"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אכלתם",
+     "en": "did you eat"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri am mers la farmacie.",
+   "he": "אתמול הלכתי לבית המרקחת.",
+   "en": "Yesterday I went to the pharmacy.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "farmacie",
+     "he": "בית מרקחת",
+     "en": "pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun): pharmacy"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הלכתי",
+     "en": "I went"
+    }
+   ]
+  },
+  {
+   "ro": "Fratele meu a vizitat muzeul.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "muzeul",
+     "he": "המוזיאון",
+     "en": "the museum",
+     "base": "muzeu",
+     "dict": [
+      "muzeu (noun) [accusative definite nominative singular]: museum (building or institution)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "ביקר",
+     "en": "visited"
+    }
+   ]
+  },
+  {
+   "ro": "Am cumpărat medicamente de la farmacie.",
+   "he": "קניתי תרופות בבית המרקחת.",
+   "en": "I bought medicine at the pharmacy.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "cumpărat",
+     "he": "קנה",
+     "en": "bought",
+     "base": "a cumpăra",
+     "dict": [
+      "cumpăra (verb) [participle past]: to buy, purchase",
+      "cumpărat (adj): bought"
+     ]
+    },
+    {
+     "w": "medicamente",
+     "he": "תרופות",
+     "en": "medicines",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun) [plural]: medicine, drug, medication"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "farmacie",
+     "he": "בית מרקחת",
+     "en": "pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun): pharmacy"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קניתי",
+     "en": "I bought"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "מ־",
+     "en": "from"
+    }
+   ]
+  },
+  {
+   "ro": "Unde ai fost ieri?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "ai",
+     "he": "את/ה (עבר)",
+     "en": "you (past)",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "היית",
+     "en": "you were"
+    }
+   ]
+  },
+  {
+   "ro": "Ei au mers în parc.",
+   "he": "הם הלכו לפארק.",
+   "en": "They went to the park.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ל־",
+     "en": "to",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הלכו",
+     "en": "went"
+    }
+   ]
+  },
+  {
+   "ro": "Prietenii mei au mers în parc.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Prietenii",
+     "he": "החברים",
+     "en": "the friends",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun) [accusative definite nominative plural]: friend; boyfriend",
+      "prietenie (noun) [plural]: friendship"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ל־",
+     "en": "to",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "הלכו",
+     "en": "went"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri eu am mers la spital. (a merge)",
+   "he": "אתמול הלכתי לבית החולים.",
+   "en": "Yesterday I went to the hospital.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "הלכתי",
+     "en": "I went"
+    }
+   ]
+  },
+  {
+   "ro": "Voi ați văzut farmacia nouă? (a vedea)",
+   "he": "ראיתם את בית המרקחת החדש?",
+   "en": "Have you seen the new pharmacy?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "ați",
+     "he": "אתם (עבר)",
+     "en": "you (pl., past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "văzut",
+     "he": "ראה",
+     "en": "saw",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [participle past]: to see; to watch out, to take care (to); to be seen, to be visible",
+      "văzut (noun): seeing",
+      "vedea lumina zilei (verb) [participle past]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [participle past]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [participle past]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    },
+    {
+     "w": "farmacia",
+     "he": "בית המרקחת",
+     "en": "the pharmacy",
+     "base": "farmacie",
+     "dict": [
+      "farmacie (noun) [accusative definite nominative singular]: pharmacy"
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "חדש (נ׳)",
+     "en": "new (f.)",
+     "base": "nou",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "vedea",
+     "he": "לראות",
+     "en": "see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb): to see; to watch out, to take care (to); to be seen, to be visible",
+      "vz (verb) [participle past]: alternative form of vzt (“seen”)",
+      "vedea lumina zilei (verb) [canonical]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [canonical]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [canonical]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "ראיתם",
+     "en": "have you seen"
+    }
+   ]
+  },
+  {
+   "ro": "Am traversat strada la semafor.",
+   "he": "חציתי את הרחוב ברמזור.",
+   "en": "I crossed the street at the traffic light.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "traversat",
+     "he": "חצה",
+     "en": "crossed",
+     "base": "a traversa",
+     "dict": [
+      "traversa (verb) [participle past]: to cross (go across)"
+     ]
+    },
+    {
+     "w": "strada",
+     "he": "הרחוב",
+     "en": "the street",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun) [accusative definite feminine form-of nominative singular]: street"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "semafor",
+     "he": "רמזור",
+     "en": "traffic light",
+     "base": "semafor",
+     "dict": [
+      "semafor (noun): traffic light; semaphore"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "חציתי",
+     "en": "I crossed"
+    }
+   ]
+  },
+  {
+   "ro": "Trenul a plecat la ora opt. (a pleca)",
+   "he": "הרכבת יצאה בשמונה.",
+   "en": "The train left at eight.",
+   "tokens": [
+    {
+     "w": "Trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "plecat",
+     "he": "יצא",
+     "en": "left",
+     "base": "a pleca",
+     "dict": [
+      "pleca (verb) [participle past]: to leave, depart; to bow",
+      "plecat (noun): gone, left"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "pleca",
+     "he": "לצאת",
+     "en": "leave",
+     "base": "a pleca",
+     "dict": [
+      "pleca (verb): to leave, depart; to bow"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "יצאה",
+     "en": "left"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "בשעה שמונה",
+     "en": "at eight o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri Dana a fost în oraș. A mers la bancă, apoi a vizitat un muzeu. Seara a mâncat cu prietenii.",
+   "he": "אכלה עם חברים",
+   "en": "She ate with friends",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "Dana",
+     "he": "דנה",
+     "en": "Dana",
+     "base": "Dana",
+     "dict": [
+      "dană (noun) [accusative definite nominative singular]: A berth; A warehouse in a port or at customs; A group of barges moored side by side at the same dock"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לזמן עבר)",
+     "en": "(past tense helper)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "town",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    },
+    {
+     "w": "A",
+     "he": "היא (עבר)",
+     "en": "she (past)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "bancă",
+     "he": "בנק",
+     "en": "bank",
+     "base": "bancă",
+     "dict": [
+      "bancă (noun): bench; bank (financial institution); jar",
+      "bilet de bancă (noun) [plural]: banknote",
+      "hârtie de bancă (noun) [plural]: banknote"
+     ]
+    },
+    {
+     "w": "apoi",
+     "he": "אחר כך",
+     "en": "then",
+     "base": "apoi",
+     "dict": [
+      "apoi (adv): subsequently, afterwards, next, then; Introduces a new point: besides.; then, in that case"
+     ],
+     "teacher": "ואז"
+    },
+    {
+     "w": "a",
+     "he": "היא (עבר)",
+     "en": "she (past)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "muzeu",
+     "he": "מוזיאון",
+     "en": "museum",
+     "base": "muzeu",
+     "dict": [
+      "muzeu (noun): museum (building or institution)"
+     ]
+    },
+    {
+     "w": "Seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    },
+    {
+     "w": "a",
+     "he": "היא (עבר)",
+     "en": "she (past)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "mâncat",
+     "he": "אכל",
+     "en": "ate",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [participle past]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch",
+      "mânca rahat (verb) [participle past]: to bullshit",
+      "mânca bătaie (verb) [participle past]: to receive a beating",
+      "mânca ca un porc (verb) [participle past]: to eat like a horse",
+      "mânca căcat (verb) [participle past]: to bullshit"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "prietenii",
+     "he": "החברים",
+     "en": "the friends",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun) [accusative definite nominative plural]: friend; boyfriend",
+      "prietenie (noun) [plural]: friendship"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "הייתה",
+     "en": "was"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "היא הלכה",
+     "en": "she went"
+    },
+    {
+     "from": 11,
+     "to": 12,
+     "he": "ביקרה",
+     "en": "visited"
+    },
+    {
+     "from": 16,
+     "to": 17,
+     "he": "אכלה",
+     "en": "ate"
+    }
+   ]
+  },
+  {
+   "ro": "Seara am mâncat la restaurant.",
+   "he": "בערב אכלנו במסעדה.",
+   "en": "In the evening we ate at a restaurant.",
+   "tokens": [
+    {
+     "w": "Seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    },
+    {
+     "w": "am",
+     "he": "אנחנו (עבר)",
+     "en": "we (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mâncat",
+     "he": "אכל",
+     "en": "ate",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [participle past]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch",
+      "mânca rahat (verb) [participle past]: to bullshit",
+      "mânca bătaie (verb) [participle past]: to receive a beating",
+      "mânca ca un porc (verb) [participle past]: to eat like a horse",
+      "mânca căcat (verb) [participle past]: to bullshit"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אכלנו",
+     "en": "we ate"
+    }
+   ]
+  },
+  {
+   "ro": "Am cumpărat pâine.",
+   "he": "קניתי לחם.",
+   "en": "I bought bread.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "cumpărat",
+     "he": "קנה",
+     "en": "bought",
+     "base": "a cumpăra",
+     "dict": [
+      "cumpăra (verb) [participle past]: to buy, purchase",
+      "cumpărat (adj): bought"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קניתי",
+     "en": "I bought"
+    }
+   ]
+  },
+  {
+   "ro": "Ce ați făcut ieri?",
+   "he": "מה עשיתם אתמול? (פנייה מנומסת)",
+   "en": "What did you do yesterday? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "ați",
+     "he": "את/ה (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "făcut",
+     "he": "עשה",
+     "en": "did",
+     "base": "a face",
+     "dict": [
+      "face (verb) [participle past]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [participle past]: to make love, to have sex",
+      "făcut (adj): done; made",
+      "face labă (verb) [participle past]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [participle past]: to have sex"
+     ]
+    },
+    {
+     "w": "ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "עשית (מנומס)",
+     "en": "did you do (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Ieri am fost în oraș. Am mers la bancă și am mâncat la un restaurant.",
+   "he": "אתמול הייתי בעיר. הלכתי לבנק ואכלתי במסעדה.",
+   "en": "Yesterday I was in town. I went to the bank and ate at a restaurant.",
+   "tokens": [
+    {
+     "w": "Ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "town",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    },
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mers",
+     "he": "הלך",
+     "en": "went",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [participle past]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [participle past]: to walk; to move; to go (take oneself to somewhere)",
+      "mers (noun): going, walking, movement; pace, gait",
+      "îi merge gura (verb) [participle past]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "bancă",
+     "he": "בנק",
+     "en": "bank",
+     "base": "bancă",
+     "dict": [
+      "bancă (noun): bench; bank (financial institution); jar",
+      "bilet de bancă (noun) [plural]: banknote",
+      "hârtie de bancă (noun) [plural]: banknote"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mâncat",
+     "he": "אכל",
+     "en": "ate",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [participle past]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch",
+      "mânca rahat (verb) [participle past]: to bullshit",
+      "mânca bătaie (verb) [participle past]: to receive a beating",
+      "mânca ca un porc (verb) [participle past]: to eat like a horse",
+      "mânca căcat (verb) [participle past]: to bullshit"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הייתי",
+     "en": "I was"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "הלכתי",
+     "en": "I went"
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "he": "אכלתי",
+     "en": "I ate"
+    }
+   ]
+  },
+  {
+   "ro": "Am mâncat la restaurant.",
+   "he": "אכלתי במסעדה.",
+   "en": "I ate at a restaurant.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "mâncat",
+     "he": "אכל",
+     "en": "ate",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [participle past]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch",
+      "mânca rahat (verb) [participle past]: to bullshit",
+      "mânca bătaie (verb) [participle past]: to receive a beating",
+      "mânca ca un porc (verb) [participle past]: to eat like a horse",
+      "mânca căcat (verb) [participle past]: to bullshit"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אכלתי",
+     "en": "I ate"
+    }
+   ]
+  },
+  {
+   "ro": "Au vizitat orașul.",
+   "he": "הם ביקרו בעיר.",
+   "en": "They visited the city.",
+   "tokens": [
+    {
+     "w": "Au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "vizitat",
+     "he": "ביקר",
+     "en": "visited",
+     "base": "a vizita",
+     "dict": [
+      "vizita (verb) [participle past]: to visit",
+      "vizitat (adj): visited"
+     ]
+    },
+    {
+     "w": "orașul",
+     "he": "העיר",
+     "en": "the city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun) [accusative definite nominative singular]: city, town"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הם ביקרו",
+     "en": "they visited"
+    }
+   ]
+  },
+  {
+   "ro": "Ați fost în România? — Da, am fost.",
+   "he": "הייתם ברומניה? — כן, הייתי.",
+   "en": "Have you been to Romania? — Yes, I have.",
+   "tokens": [
+    {
+     "w": "Ați",
+     "he": "את/ה (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "היית (מנומס)",
+     "en": "have you been (polite)"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "הייתי",
+     "en": "I have been"
+    }
+   ]
+  },
+  {
+   "ro": "Am o casă în oraș.",
+   "he": "יש לי בית בעיר. (הווה)",
+   "en": "I have a house in town. (present)",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "town",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am văzut orașul.",
+   "he": "ראיתי את העיר. (עבר)",
+   "en": "I saw the city. (past)",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "văzut",
+     "he": "ראה",
+     "en": "saw",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [participle past]: to see; to watch out, to take care (to); to be seen, to be visible",
+      "văzut (noun): seeing",
+      "vedea lumina zilei (verb) [participle past]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [participle past]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [participle past]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    },
+    {
+     "w": "orașul",
+     "he": "העיר",
+     "en": "the city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun) [accusative definite nominative singular]: city, town"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "ראיתי",
+     "en": "I saw"
+    }
+   ]
+  }
+ ]
+}

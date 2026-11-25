@@ -1,0 +1,282 @@
+{
+  "id": "gr-09",
+  "titleRo": "Verbe: grupele 3 și 4",
+  "title": {"he": "פעלים: קבוצות 3 ו-4", "en": "Verbs: groups 3 and 4"},
+  "subtitle": {"he": "הווה: אני הולך, אני עושה, אני מדבר, אני גר", "en": "Present tense: I go, I do, I speak, I live"},
+  "icon": "🌀",
+  "stamp": "Brăila",
+  "skills": [
+    {"id": "verbs.group3", "area": "verbs", "title": {"he": "פעלים בקבוצה 3 (‎-e)", "en": "Group 3 verbs (-e)"}},
+    {"id": "verbs.group4", "area": "verbs", "title": {"he": "פעלים בקבוצה 4 (‎-i / -î)", "en": "Group 4 verbs (-i / -î)"}},
+    {"id": "verbs.group4-esc", "area": "verbs", "title": {"he": "קבוצה 4 עם ‎-esc (citesc)", "en": "Group 4 with -esc (citesc)"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "קבוצה 3: פעלי ‎-e", "en": "Group 3: -e verbs"},
+      "body": {
+        "he": "הסיומות: ‎–, ‎-i, ‎-e, ‎-em, ‎-eți, ‎–. כמו בקבוצה 2, eu = ei (merg, fac), אבל ההטעמה נשארת בגזע: MER-gem, FA-ceți. אחרי תנועה מוסיפים u: scriu, ו-tu scrii (שתי i). ב-a pune וב-a spune ה-n נופל לפני i: pui, spui.",
+        "en": "Endings: –, -i, -e, -em, -eți, –. As in group 2, eu = ei (merg, fac), but the stress stays on the stem: MER-gem, FA-ceți. After a vowel, eu adds u: scriu, and tu scrii (two i's). In a pune and a spune the n drops before i: pui, spui."
+      },
+      "table": [
+        ["", "a merge", "a face", "a scrie"],
+        ["eu", "merg", "fac", "scriu"],
+        ["tu", "mergi", "faci", "scrii"],
+        ["el / ea", "merge", "face", "scrie"],
+        ["noi", "mergem", "facem", "scriem"],
+        ["voi", "mergeți", "faceți", "scrieți"],
+        ["ei / ele", "merg", "fac", "scriu"]
+      ],
+      "examples": [
+        {"ro": "Ce faceți?", "tr": {"he": "מה שלומכם? (מילולית: מה אתם עושים?)", "en": "How are you? (literally: what are you doing?)"}},
+        {"ro": "Nu înțeleg.", "tr": {"he": "אני לא מבין/ה.", "en": "I don't understand."}},
+        {"ro": "Copiii merg la școală.", "tr": {"he": "הילדים הולכים לבית הספר.", "en": "The children go to school."}}
+      ]
+    },
+    {
+      "title": {"he": "קבוצה 4: פעלי ‎-i בלי ‎-esc", "en": "Group 4: -i verbs without -esc"},
+      "body": {
+        "he": "הסיומות: ‎–, ‎-i, ‎-e, ‎-im, ‎-iți, ‎–, ושוב eu = ei. שינויי גזע: o→oa (doarme). a veni משנה תנועה: vin, vii, vine, אבל venim, veniți. a ști: știu, știi, știe. כך גם a fugi (fug, fuge) ו-a oferi (ofer, אבל el oferă).",
+        "en": "Endings: –, -i, -e, -im, -iți, –, and again eu = ei. Stem changes: o→oa (doarme). a veni shifts its vowel: vin, vii, vine, but venim, veniți. a ști: știu, știi, știe. Likewise a fugi (fug, fuge) and a oferi (ofer, but el oferă)."
+      },
+      "table": [
+        ["", "a dormi", "a veni", "a ști"],
+        ["eu", "dorm", "vin", "știu"],
+        ["tu", "dormi", "vii", "știi"],
+        ["el / ea", "doarme", "vine", "știe"],
+        ["noi", "dormim", "venim", "știm"],
+        ["voi", "dormiți", "veniți", "știți"],
+        ["ei / ele", "dorm", "vin", "știu"]
+      ],
+      "examples": [
+        {"ro": "Nu știu.", "tr": {"he": "אני לא יודע/ת.", "en": "I don't know."}},
+        {"ro": "Vin din Israel.", "tr": {"he": "אני בא/ה מישראל.", "en": "I come from Israel."}},
+        {"ro": "Bebelușul doarme.", "tr": {"he": "התינוק ישן.", "en": "The baby is sleeping."}}
+      ]
+    },
+    {
+      "title": {"he": "קבוצה 4 עם ‎-esc", "en": "Group 4 with -esc"},
+      "body": {
+        "he": "רוב פעלי ‎-i מוסיפים ‎-esc: ‎-esc, ‎-ești, ‎-ește, ‎-im, ‎-iți, ‎-esc. גם כאן eu = ei (citesc). לפני i ו-e ה-sc הופך ל-șt: citești, citește. ב-noi וב-voi אין ‎-esc: locuim, vorbiți.",
+        "en": "Most -i verbs add -esc: -esc, -ești, -ește, -im, -iți, -esc. Here too eu = ei (citesc). Before i and e, sc becomes șt: citești, citește. Noi and voi have no -esc: locuim, vorbiți."
+      },
+      "table": [
+        ["", "a citi", "a vorbi", "a locui"],
+        ["eu", "citesc", "vorbesc", "locuiesc"],
+        ["tu", "citești", "vorbești", "locuiești"],
+        ["el / ea", "citește", "vorbește", "locuiește"],
+        ["noi", "citim", "vorbim", "locuim"],
+        ["voi", "citiți", "vorbiți", "locuiți"],
+        ["ei / ele", "citesc", "vorbesc", "locuiesc"]
+      ],
+      "examples": [
+        {"ro": "Vorbesc puțin românește.", "tr": {"he": "אני מדבר/ת קצת רומנית.", "en": "I speak a little Romanian."}},
+        {"ro": "Locuim în Haifa.", "tr": {"he": "אנחנו גרים בחיפה.", "en": "We live in Haifa."}},
+        {"ro": "Iubesc România.", "tr": {"he": "אני אוהב/ת את רומניה.", "en": "I love Romania."}}
+      ]
+    },
+    {
+      "title": {"he": "פעלי ‎-î: a coborî, a hotărî", "en": "-î verbs: a coborî, a hotărî"},
+      "body": {
+        "he": "מעט פעלים מסתיימים ב-î. a coborî (לרדת) הולך בלי תוספת: cobor, coboară, וב-noi וב-voi ‎-âm, ‎-âți. a hotărî (להחליט) מקבל ‎-ăsc, כמו ‎-esc אבל עם ă: hotărăsc, hotărăște, hotărâm.",
+        "en": "A few verbs end in -î. a coborî (to go down, get off) takes no extra syllable: cobor, coboară, and -âm, -âți for noi and voi. a hotărî (to decide) adds -ăsc, like -esc but with ă: hotărăsc, hotărăște, hotărâm."
+      },
+      "table": [
+        ["", "a coborî", "a hotărî"],
+        ["eu", "cobor", "hotărăsc"],
+        ["tu", "cobori", "hotărăști"],
+        ["el / ea", "coboară", "hotărăște"],
+        ["noi", "coborâm", "hotărâm"],
+        ["voi", "coborâți", "hotărâți"],
+        ["ei / ele", "coboară", "hotărăsc"]
+      ],
+      "examples": [
+        {"ro": "Coborâm aici.", "tr": {"he": "אנחנו יורדים כאן.", "en": "We get off here."}},
+        {"ro": "Hotărăsc mâine.", "tr": {"he": "אני מחליט/ה מחר.", "en": "I'll decide tomorrow."}}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "gr-09-l1",
+      "title": {"he": "קבוצה 3: merg, fac, scriu", "en": "Group 3: merg, fac, scriu"},
+      "exercises": [
+        {"id": "gr-09-l1-e01", "type": "match", "skill": "verbs.group3",
+         "pairs": [
+           {"ro": "a merge", "tr": {"he": "ללכת", "en": "to go"}},
+           {"ro": "a face", "tr": {"he": "לעשות", "en": "to do, to make"}},
+           {"ro": "a scrie", "tr": {"he": "לכתוב", "en": "to write"}},
+           {"ro": "a spune", "tr": {"he": "להגיד", "en": "to say"}},
+           {"ro": "a înțelege", "tr": {"he": "להבין", "en": "to understand"}}
+         ]},
+        {"id": "gr-09-l1-e02", "type": "choice", "skill": "verbs.group3",
+         "prompt": {"he": "מהי הצורה של a face בגוף eu (אני)?", "en": "What is the eu (I) form of a face?"},
+         "options": ["fac", "faci", "face", "facem"], "answer": "fac",
+         "explain": {"he": "בקבוצה 3, eu מאבד את ה-e: a face → fac. face היא צורת el/ea.", "en": "In group 3, eu drops the -e: a face → fac. face is the el/ea form."}},
+        {"id": "gr-09-l1-e03", "type": "cloze", "skill": "verbs.group3",
+         "ro": "Bună ziua! Ce ___?", "options": ["faceți", "face", "facem"], "answer": "faceți",
+         "tr": {"he": "שלום! מה שלומכם? (פנייה מנומסת)", "en": "Hello! How are you? (formal)"},
+         "explain": {"he": "Ce faceți? הוא מילולית 'מה אתם עושים?', וזו הדרך המנומסת לשאול מה שלומך. voi ו-dumneavoastră מקבלים ‎-eți.", "en": "Ce faceți? is literally 'what are you doing?', the polite way to ask how someone is. voi and dumneavoastră take -eți."}},
+        {"id": "gr-09-l1-e04", "type": "choice", "skill": "verbs.group3",
+         "prompt": {"he": "merg (מ-a merge) היא הצורה של…", "en": "merg (from a merge) is the form for…"},
+         "options": [{"he": "eu וגם ei/ele", "en": "eu and also ei/ele"}, {"he": "רק tu", "en": "only tu"}, {"he": "el/ea וגם ei/ele", "en": "el/ea and also ei/ele"}],
+         "answer": "eu and also ei/ele",
+         "explain": {"he": "בקבוצה 3 (כמו בקבוצה 2) eu = ei: eu merg, ei merg. el/ea מקבלים ‎-e: merge.", "en": "In group 3 (as in group 2) eu = ei: eu merg, ei merg. el/ea takes -e: merge."}},
+        {"id": "gr-09-l1-e05", "type": "listen", "skill": "verbs.group3",
+         "ro": "Nu înțeleg.",
+         "options": [{"he": "אני לא מבין/ה", "en": "I don't understand"}, {"he": "הוא לא מבין", "en": "He doesn't understand"}, {"he": "אנחנו לא מבינים", "en": "We don't understand"}],
+         "answer": "I don't understand",
+         "explain": {"he": "înțeleg בלי סיומת = אני (או הם). 'הוא מבין' = înțelege, 'אנחנו מבינים' = înțelegem.", "en": "înțeleg with no ending = I (or they). 'He understands' = înțelege, 'we understand' = înțelegem."}},
+        {"id": "gr-09-l1-e06", "type": "cloze", "skill": "verbs.group3",
+         "ro": "Copiii ___ la școală pe jos.", "options": ["merg", "merge", "mergem"], "answer": "merg",
+         "tr": {"he": "הילדים הולכים לבית הספר ברגל.", "en": "The children walk to school."},
+         "explain": {"he": "copiii = הם, ובקבוצה 3 ei = eu: merg. merge היא רק צורת el/ea.", "en": "copiii = they, and in group 3 ei = eu: merg. merge is only the el/ea form."}},
+        {"id": "gr-09-l1-e07", "type": "choice", "skill": "verbs.group3",
+         "prompt": {"he": "איך כותבים 'אתה כותב' (tu)?", "en": "How do you spell 'you write' (tu)?"},
+         "options": ["scrii", "scri", "scriu", "scrie"], "answer": "scrii",
+         "explain": {"he": "הגזע scri- ועוד סיומת tu ‎-i נותנים scrii, עם שתי i. scriu = אני/הם, scrie = הוא/היא.", "en": "Stem scri- plus the tu ending -i gives scrii, with two i's. scriu = I/they, scrie = he/she."}},
+        {"id": "gr-09-l1-e08", "type": "cloze", "skill": "verbs.group3",
+         "ro": "Ce ___ în cafea? Lapte?", "options": ["pui", "puni", "pune"], "answer": "pui",
+         "tr": {"he": "מה אתה שם בקפה? חלב?", "en": "What do you put in your coffee? Milk?"},
+         "explain": {"he": "ב-a pune ה-n נופל לפני הסיומת ‎-i: pun → pui (וכך spun → spui). pune = הוא/היא.", "en": "In a pune the n drops before the ending -i: pun → pui (likewise spun → spui). pune = he/she."}},
+        {"id": "gr-09-l1-e09", "type": "build", "skill": "verbs.group3",
+         "tr": {"he": "סליחה, אני לא מבין/ה את השאלה.", "en": "Sorry, I don't understand the question."},
+         "answer": "Scuzați, nu înțeleg întrebarea.", "distractors": ["înțelege", "înțelegem"],
+         "explain": {"he": "eu înțeleg, בלי סיומת. משפט מציל חיים בראיון; אפשר להוסיף: Puteți repeta, vă rog?", "en": "eu înțeleg, no ending. A lifesaver at the interview; you can add: Puteți repeta, vă rog?"}},
+        {"id": "gr-09-l1-e10", "type": "type", "skill": "verbs.group3",
+         "ro": "Vinerea noi ___ la piață. (a merge)", "answer": "mergem",
+         "tr": {"he": "בימי שישי אנחנו הולכים לשוק.", "en": "On Fridays we go to the market."},
+         "explain": {"he": "noi מקבל ‎-em: mergem. ההטעמה נשארת בגזע: MER-gem (ולא כמו ve-DEM בקבוצה 2).", "en": "noi takes -em: mergem. The stress stays on the stem: MER-gem (unlike ve-DEM in group 2)."}},
+        {"id": "gr-09-l1-e11", "type": "type", "skill": "verbs.group3",
+         "ro": "Ea ___ un e-mail. (a scrie)", "answer": "scrie",
+         "tr": {"he": "היא כותבת אימייל.", "en": "She is writing an email."},
+         "explain": {"he": "el/ea מקבלים ‎-e: scrie. שימו לב להבדל בסוף: scriu (אני/הם) מול scrie (הוא/היא).", "en": "el/ea takes -e: scrie. Mind the last letter: scriu (I/they) vs scrie (he/she)."}},
+        {"id": "gr-09-l1-e12", "type": "build", "skill": "verbs.group3",
+         "tr": {"he": "בשבת אנחנו עושים קניות.", "en": "On Saturdays we go shopping."},
+         "answer": "Sâmbăta facem cumpărături.", "accept": ["Facem cumpărături sâmbăta."],
+         "distractors": ["fac", "face", "faceți"],
+         "explain": {"he": "noi facem (‎-em). a face cumpărături = 'לעשות קניות', בדיוק כמו בעברית.", "en": "noi facem (-em). a face cumpărături = 'to do shopping', just like Hebrew."}}
+      ]
+    },
+    {
+      "id": "gr-09-l2",
+      "title": {"he": "קבוצה 4: vorbesc, dorm, vin", "en": "Group 4: vorbesc, dorm, vin"},
+      "exercises": [
+        {"id": "gr-09-l2-e01", "type": "match", "skill": "verbs.group4",
+         "pairs": [
+           {"ro": "a vorbi", "tr": {"he": "לדבר", "en": "to speak"}},
+           {"ro": "a citi", "tr": {"he": "לקרוא", "en": "to read"}},
+           {"ro": "a dormi", "tr": {"he": "לישון", "en": "to sleep"}},
+           {"ro": "a veni", "tr": {"he": "לבוא", "en": "to come"}},
+           {"ro": "a ști", "tr": {"he": "לדעת", "en": "to know"}}
+         ]},
+        {"id": "gr-09-l2-e02", "type": "choice", "skill": "verbs.group4-esc",
+         "prompt": {"he": "מהי הצורה של a vorbi בגוף eu?", "en": "What is the eu form of a vorbi?"},
+         "options": ["vorbesc", "vorbești", "vorbește", "vorbim"], "answer": "vorbesc",
+         "explain": {"he": "a vorbi מקבל ‎-esc בגוף eu: vorbesc. vorbește = הוא/היא, vorbim = אנחנו.", "en": "a vorbi adds -esc for eu: vorbesc. vorbește = he/she, vorbim = we."}},
+        {"id": "gr-09-l2-e03", "type": "cloze", "skill": "verbs.group4-esc",
+         "ro": "Eu ___ ziarul dimineața.", "options": ["citesc", "citește", "citim"], "answer": "citesc",
+         "tr": {"he": "אני קורא/ת את העיתון בבוקר.", "en": "I read the newspaper in the morning."},
+         "explain": {"he": "eu מקבל ‎-esc: citesc. citește = הוא/היא, citim = אנחנו.", "en": "eu takes -esc: citesc. citește = he/she, citim = we."}},
+        {"id": "gr-09-l2-e04", "type": "choice", "skill": "verbs.group4-esc",
+         "prompt": {"he": "citesc היא הצורה של…", "en": "citesc is the form for…"},
+         "options": [{"he": "eu וגם ei/ele", "en": "eu and also ei/ele"}, {"he": "רק el/ea", "en": "only el/ea"}, {"he": "noi וגם voi", "en": "noi and also voi"}],
+         "answer": "eu and also ei/ele",
+         "explain": {"he": "גם בקבוצה 4 eu = ei: citesc. el/ea = citește, ו-noi/voi = citim, citiți (בלי ‎-esc).", "en": "In group 4 too, eu = ei: citesc. el/ea = citește, and noi/voi = citim, citiți (no -esc)."}},
+        {"id": "gr-09-l2-e05", "type": "cloze", "skill": "verbs.group4-esc",
+         "ro": "Noi ___ în Haifa.", "options": ["locuim", "locuiesc", "locuiește"], "answer": "locuim",
+         "tr": {"he": "אנחנו גרים בחיפה.", "en": "We live in Haifa."},
+         "explain": {"he": "ב-noi וב-voi אין ‎-esc: locuim, locuiți. locuiesc = אני/הם.", "en": "noi and voi have no -esc: locuim, locuiți. locuiesc = I/they."}},
+        {"id": "gr-09-l2-e06", "type": "listen", "skill": "verbs.group4",
+         "ro": "Vine mâine.",
+         "options": ["Vine mâine.", "Vin mâine.", "Venim mâine."], "answer": "Vine mâine.",
+         "explain": {"he": "vine (עם e בסוף) = הוא/היא בא/ה. vin = אני/הם, ו-venim = אנחנו: ב-noi חוזר ה-e של veni.", "en": "vine (with a final e) = he/she comes. vin = I/they, and venim = we: noi gets back the e of veni."}},
+        {"id": "gr-09-l2-e07", "type": "choice", "skill": "verbs.group4",
+         "prompt": {"he": "השלימו: el ___ (a dormi)", "en": "Complete: el ___ (a dormi)"},
+         "options": ["doarme", "dorme", "dorm", "dormește"], "answer": "doarme",
+         "explain": {"he": "a dormi הולך בלי ‎-esc. ב-el/ea ה-o הופך ל-oa: doarme (כמו poate ו-înoată).", "en": "a dormi takes no -esc. In el/ea the o becomes oa: doarme (like poate and înoată)."}},
+        {"id": "gr-09-l2-e08", "type": "cloze", "skill": "verbs.group4",
+         "ro": "___ unde este consulatul?", "options": ["Știți", "Știe", "Știu"], "answer": "Știți",
+         "tr": {"he": "אתם יודעים איפה הקונסוליה? (פנייה מנומסת)", "en": "Do you know where the consulate is? (formal)"},
+         "explain": {"he": "פנייה מנומסת = צורת voi: știți (‎-iți). știu = אני יודע/ת, știe = הוא/היא יודע/ת.", "en": "Polite address = the voi form: știți (-iți). știu = I know, știe = he/she knows."}},
+        {"id": "gr-09-l2-e09", "type": "cloze", "skill": "verbs.group4-esc",
+         "ro": "Fiul meu ___ engleză foarte bine.", "options": ["vorbește", "vorbești", "vorbesc"], "answer": "vorbește",
+         "tr": {"he": "הבן שלי מדבר אנגלית טוב מאוד.", "en": "My son speaks English very well."},
+         "explain": {"he": "el/ea מקבלים ‎-ește, ו-tu מקבל ‎-ești. ה-sc הופך ל-șt לפני e ו-i.", "en": "el/ea takes -ește, tu takes -ești. sc turns into șt before e and i."}},
+        {"id": "gr-09-l2-e10", "type": "build", "skill": "verbs.group4-esc",
+         "tr": {"he": "אני מדבר/ת קצת רומנית.", "en": "I speak a little Romanian."},
+         "answer": "Vorbesc puțin românește.", "distractors": ["vorbește", "vorbiți", "mult"],
+         "explain": {"he": "eu vorbesc, המשפט שכל מרואיין צריך. românește = 'ברומנית', בלי limba.", "en": "eu vorbesc, the sentence every interviewee needs. românește = 'in Romanian', no limba needed."}},
+        {"id": "gr-09-l2-e11", "type": "type", "skill": "verbs.group4",
+         "ro": "Tu ___ cu mine? (a veni)", "answer": "vii",
+         "tr": {"he": "אתה בא איתי?", "en": "Are you coming with me?"},
+         "explain": {"he": "a veni: tu vii (שתי i). ה-n נופל לפני i, בדיוק כמו pui מ-a pune.", "en": "a veni: tu vii (two i's). The n drops before i, just like pui from a pune."}},
+        {"id": "gr-09-l2-e12", "type": "type", "skill": "verbs.group4",
+         "ro": "Eu nu ___. (a ști)", "answer": "știu",
+         "tr": {"he": "אני לא יודע/ת.", "en": "I don't know."},
+         "explain": {"he": "a ști: eu știu, עם u בסוף (כמו scriu). știi = אתה/את, știe = הוא/היא.", "en": "a ști: eu știu, ending in u (like scriu). știi = you, știe = he/she."}}
+      ]
+    },
+    {
+      "id": "gr-09-l3",
+      "title": {"he": "מדברים על עצמנו: שפות, בית, משפחה", "en": "About ourselves: languages, home, family"},
+      "exercises": [
+        {"id": "gr-09-l3-e01", "type": "choice", "skill": "verbs.group4",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this mean?"},
+         "ro": "Coborâm la stația următoare.",
+         "options": [{"he": "אנחנו יורדים בתחנה הבאה", "en": "We get off at the next stop"}, {"he": "אני יורד/ת בתחנה הבאה", "en": "I get off at the next stop"}, {"he": "הם יורדים בתחנה הבאה", "en": "They get off at the next stop"}],
+         "answer": "We get off at the next stop",
+         "explain": {"he": "a coborî = לרדת. בפעלי ‎-î, noi מקבל ‎-âm: coborâm. 'אני יורד' = cobor, 'הם יורדים' = coboară.", "en": "a coborî = to get off. With -î verbs, noi takes -âm: coborâm. 'I get off' = cobor, 'they get off' = coboară."}},
+        {"id": "gr-09-l3-e02", "type": "cloze", "skill": "verbs.group4-esc",
+         "ro": "Părinții mei ___ în Ierusalim.", "options": ["locuiesc", "locuiește", "locuim"], "answer": "locuiesc",
+         "tr": {"he": "ההורים שלי גרים בירושלים.", "en": "My parents live in Jerusalem."},
+         "explain": {"he": "părinții = הם, ו-ei = eu: locuiesc. locuiește = הוא/היא, locuim = אנחנו.", "en": "părinții = they, and ei = eu: locuiesc. locuiește = he/she, locuim = we."}},
+        {"id": "gr-09-l3-e03", "type": "cloze", "skill": "verbs.group4",
+         "ro": "Sâmbăta, copiii ___ până la zece.", "options": ["dorm", "doarme", "dormesc"], "answer": "dorm",
+         "tr": {"he": "בשבת הילדים ישנים עד עשר.", "en": "On Saturdays the children sleep until ten."},
+         "explain": {"he": "a dormi הולך בלי ‎-esc, ו-ei = eu: dorm. doarme = הוא/היא, והצורה dormesc לא קיימת.", "en": "a dormi takes no -esc, and ei = eu: dorm. doarme = he/she, and dormesc does not exist."}},
+        {"id": "gr-09-l3-e04", "type": "build", "skill": "verbs.group4-esc",
+         "tr": {"he": "אנחנו גרים בחיפה כבר חמש שנים.", "en": "We have been living in Haifa for five years."},
+         "answer": "Locuim în Haifa de cinci ani.", "accept": ["De cinci ani locuim în Haifa."],
+         "distractors": ["locuiesc", "locuiește"],
+         "explain": {"he": "noi locuim, בלי ‎-esc. כמו בעברית, אומרים זאת בהווה: locuim… de cinci ani = 'גרים כבר חמש שנים'.", "en": "noi locuim, no -esc. Romanian uses the present here: locuim… de cinci ani, where English says 'have been living'."}},
+        {"id": "gr-09-l3-e05", "type": "type", "skill": "verbs.group3",
+         "ro": "Ce ___ în weekend? (a face, tu)", "answer": "faci",
+         "tr": {"he": "מה אתה עושה בסוף השבוע?", "en": "What do you do at the weekend?"},
+         "explain": {"he": "tu מקבל ‎-i: faci. לפני i ה-c נשמע 'צ'' (פאצ'), אבל נכתב c.", "en": "tu takes -i: faci. Before i the c sounds like 'ch' (fach), but it is spelled c."}},
+        {"id": "gr-09-l3-e06", "type": "choice", "skill": "verbs.group4-esc",
+         "prompt": {"he": "בראיון שואלים: Vorbiți românește? מה עונים?", "en": "At the interview you're asked: Vorbiți românește? What do you answer?"},
+         "ro": "Vorbiți românește?",
+         "options": ["Da, vorbesc puțin.", "Da, vorbiți puțin.", "Da, vorbește puțin."], "answer": "Da, vorbesc puțin.",
+         "explain": {"he": "שואלים בצורת voi המנומסת (vorbiți), ועל עצמכם עונים בגוף eu: vorbesc.", "en": "The question uses polite voi (vorbiți); about yourself you answer with eu: vorbesc."}},
+        {"id": "gr-09-l3-e07", "type": "build", "skill": "verbs.group4-esc",
+         "tr": {"he": "הילדים שלי קוראים הרבה.", "en": "My children read a lot."},
+         "answer": "Copiii mei citesc mult.", "distractors": ["citește", "citim"],
+         "explain": {"he": "copiii = הם, ולכן citesc (זהה ל-eu). citește היא רק צורת הוא/היא.", "en": "copiii = they, so citesc (same as eu). citește is only he/she."}},
+        {"id": "gr-09-l3-e08", "type": "cloze", "skill": "verbs.group4",
+         "ro": "Voi ___ mâine la noi?", "options": ["veniți", "vin", "vine"], "answer": "veniți",
+         "tr": {"he": "אתם באים אלינו מחר?", "en": "Are you (pl.) coming to our place tomorrow?"},
+         "explain": {"he": "voi מקבל ‎-iți: veniți. ב-noi וב-voi הגזע חוזר ל-ven-; vin ו-vine הן צורות היחיד ו-ei.", "en": "voi takes -iți: veniți. In noi and voi the stem goes back to ven-; vin and vine are singular and ei forms."}},
+        {"id": "gr-09-l3-e09", "type": "listen", "skill": "verbs.group4-esc",
+         "ro": "Unde locuiți acum?", "answer": "Unde locuiți acum?",
+         "tr": {"he": "איפה אתם גרים עכשיו? (פנייה מנומסת)", "en": "Where do you live now? (formal)"},
+         "explain": {"he": "locuiți היא צורת voi ו-dumneavoastră, בלי ‎-esc. שאלה נפוצה מאוד בראיון.", "en": "locuiți is the voi and dumneavoastră form, no -esc. A very common interview question."}},
+        {"id": "gr-09-l3-e10", "type": "type", "skill": "verbs.group3",
+         "ro": "Ce ___ tu? (a spune)", "answer": "spui",
+         "tr": {"he": "מה אתה אומר?", "en": "What are you saying?"},
+         "explain": {"he": "a spune מתנהג כמו a pune: ה-n נופל לפני ‎-i, ולכן spui (ולא spuni).", "en": "a spune works like a pune: the n drops before -i, so spui (not spuni)."}},
+        {"id": "gr-09-l3-e11", "type": "type", "skill": "verbs.group3",
+         "ro": "___ întrebarea? (a înțelege, voi)", "answer": "Înțelegeți",
+         "tr": {"he": "אתם מבינים את השאלה?", "en": "Do you (pl.) understand the question?"},
+         "explain": {"he": "voi מקבל ‎-eți: înțelegeți. כך הבוחן עשוי לשאול אתכם בראיון.", "en": "voi takes -eți: înțelegeți. The interviewer may ask you exactly this."}},
+        {"id": "gr-09-l3-e12", "type": "speak", "skill": "verbs.group4-esc",
+         "ro": "Ce limbi vorbiți?",
+         "tr": {"he": "אילו שפות אתם דוברים? (פנייה מנומסת)", "en": "What languages do you speak? (formal)"},
+         "model": "Vorbesc ebraică, engleză și puțin românește.",
+         "modelTr": {"he": "אני מדבר/ת עברית, אנגלית וקצת רומנית.", "en": "I speak Hebrew, English and a little Romanian."},
+         "keywords": [["vorbesc", "vorbim"]],
+         "hint": {"he": "התחילו ב-Vorbesc…", "en": "Start with: Vorbesc…"},
+         "explain": {"he": "עונים בגוף eu: Vorbesc… ומונים את השפות. 'קצת רומנית' = puțin românește.", "en": "Answer with eu: Vorbesc… and list the languages. 'A little Romanian' = puțin românește."}}
+      ]
+    }
+  ]
+}

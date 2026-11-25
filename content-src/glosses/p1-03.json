@@ -1,0 +1,1611 @@
+{
+ "unit": "p1-03",
+ "lessons": {
+  "p1-03-l1": {
+   "words": [
+    {
+     "ro": "mamă",
+     "he": "אמא",
+     "en": "mother"
+    },
+    {
+     "ro": "frate",
+     "he": "אח",
+     "en": "brother"
+    },
+    {
+     "ro": "tată",
+     "he": "אבא",
+     "en": "father"
+    },
+    {
+     "ro": "soră",
+     "he": "אחות",
+     "en": "sister"
+    },
+    {
+     "ro": "familie",
+     "he": "משפחה",
+     "en": "family"
+    },
+    {
+     "ro": "bunică",
+     "he": "סבתא",
+     "en": "grandmother"
+    },
+    {
+     "ro": "soț",
+     "he": "בעל",
+     "en": "husband"
+    },
+    {
+     "ro": "fiică",
+     "he": "בת",
+     "en": "daughter"
+    },
+    {
+     "ro": "soție",
+     "he": "אישה (בת זוג)",
+     "en": "wife"
+    },
+    {
+     "ro": "bunic",
+     "he": "סבא",
+     "en": "grandfather"
+    },
+    {
+     "ro": "și",
+     "he": "ו־",
+     "en": "and"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p1-03-l2": {
+   "words": [
+    {
+     "ro": "ai",
+     "he": "יש לך",
+     "en": "you have"
+    },
+    {
+     "ro": "am",
+     "he": "יש לי",
+     "en": "I have"
+    },
+    {
+     "ro": "are",
+     "he": "יש לו / לה",
+     "en": "he / she has"
+    },
+    {
+     "ro": "avem",
+     "he": "יש לנו",
+     "en": "we have"
+    },
+    {
+     "ro": "au",
+     "he": "יש להם",
+     "en": "they have"
+    },
+    {
+     "ro": "fiu",
+     "he": "בן",
+     "en": "son"
+    },
+    {
+     "ro": "unchi",
+     "he": "דוד (אח של הורה)",
+     "en": "uncle"
+    },
+    {
+     "ro": "mătușă",
+     "he": "דודה",
+     "en": "aunt"
+    },
+    {
+     "ro": "nepot",
+     "he": "נכד / אחיין",
+     "en": "grandson / nephew"
+    },
+    {
+     "ro": "nepoată",
+     "he": "נכדה / אחיינית",
+     "en": "granddaughter / niece"
+    },
+    {
+     "ro": "verișor",
+     "he": "בן דוד",
+     "en": "cousin (m.)"
+    },
+    {
+     "ro": "aveți",
+     "he": "יש לכם",
+     "en": "you have (pl.)"
+    }
+   ],
+   "guide": [
+    1
+   ]
+  },
+  "p1-03-l3": {
+   "words": [
+    {
+     "ro": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)"
+    },
+    {
+     "ro": "mare",
+     "he": "גדול",
+     "en": "big"
+    },
+    {
+     "ro": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)"
+    },
+    {
+     "ro": "bun",
+     "he": "טוב",
+     "en": "good"
+    },
+    {
+     "ro": "copii",
+     "he": "ילדים",
+     "en": "children"
+    },
+    {
+     "ro": "Da",
+     "he": "כן",
+     "en": "yes"
+    },
+    {
+     "ro": "frați",
+     "he": "אחים",
+     "en": "brothers"
+    },
+    {
+     "ro": "sau",
+     "he": "או",
+     "en": "or"
+    },
+    {
+     "ro": "surori",
+     "he": "אחיות",
+     "en": "sisters"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "mamă",
+   "he": "אמא",
+   "en": "mother",
+   "tokens": [
+    {
+     "w": "mamă",
+     "he": "אמא",
+     "en": "mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun): mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends",
+      "mamă (intj): dang, damn, wow (expressing surprise).",
+      "unchi după mamă (noun) [plural]: maternal uncle"
+     ],
+     "teacher": "אמא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "frate",
+   "he": "אח",
+   "en": "brother",
+   "tokens": [
+    {
+     "w": "frate",
+     "he": "אח",
+     "en": "brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun): brother; dude",
+      "frate (name): a surname"
+     ],
+     "teacher": "אח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "bunică",
+   "he": "סבתא",
+   "en": "grandmother",
+   "tokens": [
+    {
+     "w": "bunică",
+     "he": "סבתא",
+     "en": "grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun): grandmother",
+      "bunică (name): a surname"
+     ],
+     "teacher": "סבתא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "soț",
+   "he": "בעל",
+   "en": "husband",
+   "tokens": [
+    {
+     "w": "soț",
+     "he": "בעל",
+     "en": "husband",
+     "base": "soț",
+     "dict": [
+      "soț (noun): husband"
+     ],
+     "teacher": "בעל"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "fiică",
+   "he": "בת",
+   "en": "daughter",
+   "tokens": [
+    {
+     "w": "fiică",
+     "he": "בת",
+     "en": "daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun): daughter"
+     ],
+     "teacher": "בת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "soție",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "soție",
+     "he": "אישה (בת זוג)",
+     "en": "wife",
+     "base": "soție",
+     "dict": [
+      "soț (noun) [feminine]: husband",
+      "soție (noun): wife"
+     ],
+     "teacher": "אישה (בת זוג)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am o soră.",
+   "he": "יש לי אחות.",
+   "en": "I have a sister.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "soră",
+     "he": "אחות",
+     "en": "sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun): sister"
+     ],
+     "teacher": "אחות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "tată",
+   "he": "אבא",
+   "en": "father",
+   "tokens": [
+    {
+     "w": "tată",
+     "he": "אבא",
+     "en": "father",
+     "base": "tată",
+     "dict": [
+      "tată (noun): father",
+      "unchi după tată (noun) [plural]: paternal uncle"
+     ],
+     "teacher": "אבא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am un frate și o soră.",
+   "he": "יש לי אח ואחות.",
+   "en": "I have a brother and a sister.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "frate",
+     "he": "אח",
+     "en": "brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun): brother; dude",
+      "frate (name): a surname"
+     ],
+     "teacher": "אח"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "soră",
+     "he": "אחות",
+     "en": "sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun): sister"
+     ],
+     "teacher": "אחות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ai o soră?",
+   "he": "יש לך אחות?",
+   "en": "Do you have a sister?",
+   "tokens": [
+    {
+     "w": "Ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "soră",
+     "he": "אחות",
+     "en": "sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun): sister"
+     ],
+     "teacher": "אחות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea are un fiu.",
+   "he": "יש לה בן.",
+   "en": "She has a son.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "בן",
+     "en": "son",
+     "base": "fiu",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi avem o bunică.",
+   "he": "יש לנו סבתא.",
+   "en": "We have a grandmother.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "bunică",
+     "he": "סבתא",
+     "en": "grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun): grandmother",
+      "bunică (name): a surname"
+     ],
+     "teacher": "סבתא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ei au un nepot.",
+   "he": "יש להם נכד.",
+   "en": "They have a grandson.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "יש להם",
+     "en": "they have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "nepot",
+     "he": "נכד",
+     "en": "grandson",
+     "base": "nepot",
+     "dict": [
+      "nepot (noun): grandson; nephew; descendant",
+      "nepoată (noun) [masculine]: granddaughter; niece"
+     ],
+     "teacher": "נכד"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am un unchi.",
+   "he": "יש לי דוד.",
+   "en": "I have an uncle.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "unchi",
+     "he": "דוד (אח של הורה)",
+     "en": "uncle",
+     "base": "unchi",
+     "dict": [
+      "unchi (noun): uncle",
+      "unchi după mamă (noun) [plural]: maternal uncle",
+      "unchi după tată (noun) [plural]: paternal uncle"
+     ],
+     "teacher": "דוד (אח של הורה)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tu ai un frate?",
+   "he": "יש לך אח?",
+   "en": "Do you have a brother?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "את/ה",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "frate",
+     "he": "אח",
+     "en": "brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun): brother; dude",
+      "frate (name): a surname"
+     ],
+     "teacher": "אח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Voi aveți o bunică în Israel? (a avea)",
+   "he": "יש לכם סבתא בישראל?",
+   "en": "Do you (pl.) have a grandmother in Israel?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לכם",
+     "en": "you have (pl.)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "bunică",
+     "he": "סבתא",
+     "en": "grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun): grandmother",
+      "bunică (name): a surname"
+     ],
+     "teacher": "סבתא"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "avea",
+     "he": "יש ל־ (שם הפועל)",
+     "en": "have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb): to have; to stand; Used to form other tenses.",
+      "avea grijă (verb) [canonical]: to take care of, look after; to be careful; to watch out, be wary, exercise caution",
+      "avea dreptate (verb) [canonical]: to be correct, be right",
+      "avea nevoie de (verb) [canonical]: to need",
+      "avea de gând (verb) [canonical]: to intend"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "El are o soție și un fiu.",
+   "he": "יש לו אישה ובן.",
+   "en": "He has a wife and a son.",
+   "tokens": [
+    {
+     "w": "El",
+     "he": "הוא",
+     "en": "he",
+     "base": "el",
+     "dict": [
+      "el (pron): he; him",
+      "ea (pron) [masculine]: she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "soție",
+     "he": "אישה (בת זוג)",
+     "en": "wife",
+     "base": "soție",
+     "dict": [
+      "soț (noun) [feminine]: husband",
+      "soție (noun): wife"
+     ],
+     "teacher": "אישה (בת זוג)"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "בן",
+     "en": "son",
+     "base": "fiu",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am o fiică.",
+   "he": "יש לי בת.",
+   "en": "I have a daughter.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fiică",
+     "he": "בת",
+     "en": "daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun): daughter"
+     ],
+     "teacher": "בת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am o familie mare.",
+   "he": "יש לי משפחה גדולה.",
+   "en": "I have a big family.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "familie",
+     "he": "משפחה",
+     "en": "family",
+     "base": "familie",
+     "dict": [
+      "familie (noun): family",
+      "nume de familie (noun) [plural]: family name",
+      "reuniune de familie (noun) [plural]: family reunion"
+     ],
+     "teacher": "משפחה"
+    },
+    {
+     "w": "mare",
+     "he": "גדולה",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Dan este un tată bun.",
+   "he": "דן הוא אבא טוב.",
+   "en": "Dan is a good father.",
+   "tokens": [
+    {
+     "w": "Dan",
+     "he": "דן",
+     "en": "Dan",
+     "base": "Dan"
+    },
+    {
+     "w": "este",
+     "he": "הוא (להיות)",
+     "en": "he is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "tată",
+     "he": "אבא",
+     "en": "father",
+     "base": "tată",
+     "dict": [
+      "tată (noun): father",
+      "unchi după tată (noun) [plural]: paternal uncle"
+     ],
+     "teacher": "אבא"
+    },
+    {
+     "w": "bun",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj): good",
+      "bun (noun): good, asset, possession; grandfather",
+      "lua de bun (verb) [canonical]: take at face value"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am o nepoată.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "nepoată",
+     "he": "נכדה / אחיינית",
+     "en": "granddaughter / niece",
+     "base": "nepoată",
+     "dict": [
+      "nepot (noun) [feminine]: grandson; nephew; descendant",
+      "nepoată (noun): granddaughter; niece"
+     ],
+     "teacher": "נכדה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am un unchi în România.",
+   "he": "יש לי דוד ברומניה.",
+   "en": "I have an uncle in Romania.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "unchi",
+     "he": "דוד (אח של הורה)",
+     "en": "uncle",
+     "base": "unchi",
+     "dict": [
+      "unchi (noun): uncle",
+      "unchi după mamă (noun) [plural]: maternal uncle",
+      "unchi după tată (noun) [plural]: paternal uncle"
+     ],
+     "teacher": "דוד (אח של הורה)"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aveți copii?",
+   "he": "יש לך ילדים?",
+   "en": "Do you have children?",
+   "tokens": [
+    {
+     "w": "Aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "copii",
+     "he": "ילדים",
+     "en": "children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [plural]: child",
+      "copie (noun) [plural]: copy",
+      "copil din flori (noun) [plural]: love child",
+      "grădină de copii (noun) [plural]: kindergarten",
+      "grădiniță de copii (noun) [plural]: kindergarten"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Da, am un fiu și o fiică.",
+   "he": "כן, יש לי בן ובת.",
+   "en": "Yes, I have a son and a daughter.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "בן",
+     "en": "son",
+     "base": "fiu",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fiică",
+     "he": "בת",
+     "en": "daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun): daughter"
+     ],
+     "teacher": "בת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Avem un bunic.",
+   "he": "יש לנו סבא.",
+   "en": "We have a grandfather.",
+   "tokens": [
+    {
+     "w": "Avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "bunic",
+     "he": "סבא",
+     "en": "grandfather",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun): grandfather; grandparents",
+      "bunică (noun) [masculine]: grandmother"
+     ],
+     "teacher": "סבא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aveți frați sau surori?",
+   "he": "יש לך אחים או אחיות? (בפנייה מנומסת)",
+   "en": "Do you have brothers or sisters? (polite)",
+   "tokens": [
+    {
+     "w": "Aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "frați",
+     "he": "אחים",
+     "en": "brothers",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [plural]: brother; dude",
+      "frate de sânge (noun) [plural]: blood brother",
+      "frate vitreg (noun) [plural]: half brother",
+      "frate de lapte (noun) [plural]: milk brother",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ]
+    },
+    {
+     "w": "sau",
+     "he": "או",
+     "en": "or",
+     "base": "sau",
+     "dict": [
+      "sau (conj): or",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "או"
+    },
+    {
+     "w": "surori",
+     "he": "אחיות",
+     "en": "sisters",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [plural]: sister",
+      "suroră (noun) [plural]: alternative form of soră",
+      "soră de lapte (noun) [plural]: milk sister"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Da, am un frate și o soră.",
+   "he": "כן, יש לי אח ואחות.",
+   "en": "Yes, I have a brother and a sister.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "frate",
+     "he": "אח",
+     "en": "brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun): brother; dude",
+      "frate (name): a surname"
+     ],
+     "teacher": "אח"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "soră",
+     "he": "אחות",
+     "en": "sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun): sister"
+     ],
+     "teacher": "אחות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Avem o familie mare.",
+   "he": "יש לנו משפחה גדולה.",
+   "en": "We have a big family.",
+   "tokens": [
+    {
+     "w": "Avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "familie",
+     "he": "משפחה",
+     "en": "family",
+     "base": "familie",
+     "dict": [
+      "familie (noun): family",
+      "nume de familie (noun) [plural]: family name",
+      "reuniune de familie (noun) [plural]: family reunion"
+     ],
+     "teacher": "משפחה"
+    },
+    {
+     "w": "mare",
+     "he": "גדולה",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

@@ -1,0 +1,2017 @@
+{
+ "unit": "vo-02",
+ "lessons": {
+  "vo-02-l1": {
+   "words": [
+    {
+     "ro": "casă",
+     "he": "בית",
+     "en": "house"
+    },
+    {
+     "ro": "apartament",
+     "he": "דירה",
+     "en": "apartment"
+    },
+    {
+     "ro": "cameră",
+     "he": "חדר",
+     "en": "room"
+    },
+    {
+     "ro": "bucătărie",
+     "he": "מטבח",
+     "en": "kitchen"
+    },
+    {
+     "ro": "baie",
+     "he": "חדר אמבטיה",
+     "en": "bathroom"
+    },
+    {
+     "ro": "ușă",
+     "he": "דלת",
+     "en": "door"
+    },
+    {
+     "ro": "masă",
+     "he": "שולחן",
+     "en": "table"
+    },
+    {
+     "ro": "scaun",
+     "he": "כיסא",
+     "en": "chair"
+    },
+    {
+     "ro": "pat",
+     "he": "מיטה",
+     "en": "bed"
+    },
+    {
+     "ro": "fereastră",
+     "he": "חלון",
+     "en": "window"
+    },
+    {
+     "ro": "acasă",
+     "he": "בבית",
+     "en": "at home"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "vo-02-l2": {
+   "words": [
+    {
+     "ro": "podea",
+     "he": "רצפה",
+     "en": "floor"
+    },
+    {
+     "ro": "perete",
+     "he": "קיר",
+     "en": "wall"
+    },
+    {
+     "ro": "tavan",
+     "he": "תקרה",
+     "en": "ceiling"
+    },
+    {
+     "ro": "acoperiș",
+     "he": "גג",
+     "en": "roof"
+    },
+    {
+     "ro": "frigider",
+     "he": "מקרר",
+     "en": "fridge"
+    },
+    {
+     "ro": "cuptor",
+     "he": "תנור",
+     "en": "oven"
+    },
+    {
+     "ro": "aragaz",
+     "he": "כיריים",
+     "en": "stove"
+    },
+    {
+     "ro": "televizor",
+     "he": "טלוויזיה",
+     "en": "TV set"
+    },
+    {
+     "ro": "telefon",
+     "he": "טלפון",
+     "en": "phone"
+    },
+    {
+     "ro": "internet",
+     "he": "אינטרנט",
+     "en": "internet"
+    },
+    {
+     "ro": "pe",
+     "he": "על",
+     "en": "on"
+    }
+   ],
+   "guide": [
+    3
+   ]
+  },
+  "vo-02-l3": {
+   "words": [
+    {
+     "ro": "scaune",
+     "he": "כיסאות",
+     "en": "chairs"
+    },
+    {
+     "ro": "paturi",
+     "he": "מיטות",
+     "en": "beds"
+    },
+    {
+     "ro": "pereți",
+     "he": "קירות",
+     "en": "walls"
+    },
+    {
+     "ro": "televizoare",
+     "he": "טלוויזיות",
+     "en": "TV sets"
+    },
+    {
+     "ro": "mese",
+     "he": "שולחנות",
+     "en": "tables"
+    },
+    {
+     "ro": "ferestre",
+     "he": "חלונות",
+     "en": "windows"
+    },
+    {
+     "ro": "uși",
+     "he": "דלתות",
+     "en": "doors"
+    },
+    {
+     "ro": "băi",
+     "he": "חדרי אמבטיה",
+     "en": "bathrooms"
+    },
+    {
+     "ro": "case",
+     "he": "בתים",
+     "en": "houses"
+    },
+    {
+     "ro": "telefoane",
+     "he": "טלפונים",
+     "en": "phones"
+    },
+    {
+     "ro": "locuiți",
+     "he": "אתם גרים (מנומס)",
+     "en": "you live (formal)"
+    }
+   ],
+   "guide": [
+    2,
+    1
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "ușă",
+   "he": "דלת",
+   "en": "door",
+   "tokens": [
+    {
+     "w": "ușă",
+     "he": "דלת",
+     "en": "door",
+     "base": "ușă",
+     "dict": [
+      "ușă (noun): door"
+     ],
+     "teacher": "דלת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Apartamentul are trei camere.",
+   "he": "בדירה יש שלושה חדרים.",
+   "en": "The apartment has three rooms.",
+   "tokens": [
+    {
+     "w": "Apartamentul",
+     "he": "הדירה",
+     "en": "the apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun) [accusative definite nominative singular]: apartment"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלושה",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am un apartament mic în Haifa.",
+   "he": "יש לי דירה קטנה בחיפה.",
+   "en": "I have a small apartment in Haifa.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "mic",
+     "he": "קטן",
+     "en": "small",
+     "base": "mic",
+     "dict": [
+      "mic (adj): little, small",
+      "mic (noun): little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "nimic (adv) [alternative regional syncope]: synonym of deloc (“not at all”)",
+      "nimic (noun) [alternative regional syncope]: nothingness; trifle, nothing, bagatelle",
+      "nimic (pron) [alternative regional syncope]: nothing"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Haifa",
+     "he": "חיפה",
+     "en": "Haifa",
+     "base": "Haifa"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În bucătărie avem o masă și patru scaune.",
+   "he": "במטבח יש לנו שולחן וארבעה כיסאות.",
+   "en": "In the kitchen we have a table and four chairs.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "bucătărie",
+     "he": "מטבח",
+     "en": "kitchen",
+     "base": "bucătărie",
+     "dict": [
+      "bucătărie (noun): kitchen (room); cuisine",
+      "mănușă de bucătărie (noun) [plural]: oven glove"
+     ],
+     "teacher": "מטבח"
+    },
+    {
+     "w": "avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "masă",
+     "he": "שולחן",
+     "en": "table",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "patru",
+     "he": "ארבעה",
+     "en": "four",
+     "base": "patru",
+     "dict": [
+      "patru (num): four",
+      "despica firul în patru (verb) [canonical]: to split hairs",
+      "патру (num) [romanization]: Post-1930s Cyrillic spelling of patru. (four)"
+     ],
+     "teacher": "שש"
+    },
+    {
+     "w": "scaune",
+     "he": "כיסאות",
+     "en": "chairs",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun) [plural]: chair, seat; stool; throne, seat of power, by extension capital",
+      "scaun electric (noun) [plural]: electric chair",
+      "scaun cu rotile (noun) [plural]: wheelchair",
+      "scaun rulant (noun) [plural]: wheelchair",
+      "scaun de wc (noun) [plural]: toilet seat"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc într-un apartament cu două camere.",
+   "he": "אני גר בדירה עם שני חדרים.",
+   "en": "I live in an apartment with two rooms.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "într-un",
+     "he": "ב־ (+ סתמי)",
+     "en": "in a",
+     "base": "într-un",
+     "dict": [
+      "într-un (contraction): contraction of în + un: in a; into a"
+     ]
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "două",
+     "he": "שני",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Patul este în cameră.",
+   "he": "המיטה בחדר.",
+   "en": "The bed is in the room.",
+   "tokens": [
+    {
+     "w": "Patul",
+     "he": "המיטה",
+     "en": "the bed",
+     "base": "pat",
+     "dict": [
+      "pat (noun) [accusative definite nominative singular]: bed"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "cameră",
+     "he": "חדר",
+     "en": "room",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun): room; chamber; camera (device for taking still or moving pictures)",
+      "antenă de cameră (noun) [plural]: rabbit ears"
+     ],
+     "teacher": "חדר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Masa și scaunele sunt în bucătărie.",
+   "he": "השולחן והכיסאות במטבח.",
+   "en": "The table and the chairs are in the kitchen.",
+   "tokens": [
+    {
+     "w": "Masa",
+     "he": "השולחן",
+     "en": "the table",
+     "base": "masă",
+     "dict": [
+      "masa (verb): to massage",
+      "masă (noun) [accusative definite feminine form-of nominative singular]: table; meal; mass"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "scaunele",
+     "he": "הכיסאות",
+     "en": "the chairs",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun) [accusative definite nominative plural]: chair, seat; stool; throne, seat of power, by extension capital"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "נמצאים",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "bucătărie",
+     "he": "מטבח",
+     "en": "kitchen",
+     "base": "bucătărie",
+     "dict": [
+      "bucătărie (noun): kitchen (room); cuisine",
+      "mănușă de bucătărie (noun) [plural]: oven glove"
+     ],
+     "teacher": "מטבח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Laptele este în frigider.",
+   "he": "החלב במקרר.",
+   "en": "The milk is in the fridge.",
+   "tokens": [
+    {
+     "w": "Laptele",
+     "he": "החלב",
+     "en": "the milk",
+     "base": "lapte",
+     "dict": [
+      "lapte (noun) [accusative definite nominative singular]: milk; type of milk"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "frigider",
+     "he": "מקרר",
+     "en": "fridge",
+     "base": "frigider",
+     "dict": [
+      "frigider (noun): refrigerator"
+     ],
+     "teacher": "מקרר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Televizorul este pe perete.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Televizorul",
+     "he": "הטלוויזיה",
+     "en": "the TV",
+     "base": "televizor"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "perete",
+     "he": "קיר",
+     "en": "wall",
+     "base": "perete",
+     "dict": [
+      "perete (noun): wall",
+      "perete (name): a surname",
+      "gazetă de perete (noun) [plural]: wall newspaper"
+     ],
+     "teacher": "קיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Telefonul meu este pe podea.",
+   "he": "הטלפון שלי על הרצפה.",
+   "en": "My phone is on the floor.",
+   "tokens": [
+    {
+     "w": "Telefonul",
+     "he": "הטלפון",
+     "en": "the phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [accusative definite nominative singular]: telephone"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "podea",
+     "he": "רצפה",
+     "en": "floor",
+     "base": "podea",
+     "dict": [
+      "podea (noun): floor",
+      "podi (verb) [imperfect indicative singular third-person]: to floor; to pave"
+     ],
+     "teacher": "רצפה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pâinea este în cuptor.",
+   "he": "הלחם בתנור.",
+   "en": "The bread is in the oven.",
+   "tokens": [
+    {
+     "w": "Pâinea",
+     "he": "הלחם",
+     "en": "the bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun) [accusative definite nominative singular]: bread; loaf of bread",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes",
+      "lua pâinea de la gură (verb) [canonical]: to deprive someone of their livelihood"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "cuptor",
+     "he": "תנור",
+     "en": "oven",
+     "base": "cuptor",
+     "dict": [
+      "cuptor (noun): oven; July (seventh month of the Gregorian calendar)",
+      "cuptor (name): a surname"
+     ],
+     "teacher": "תנור"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bucătăria are un frigider mare.",
+   "he": "במטבח יש מקרר גדול.",
+   "en": "The kitchen has a big fridge.",
+   "tokens": [
+    {
+     "w": "Bucătăria",
+     "he": "המטבח",
+     "en": "the kitchen",
+     "base": "bucătărie",
+     "dict": [
+      "bucătărie (noun) [accusative definite nominative singular]: kitchen (room); cuisine"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "frigider",
+     "he": "מקרר",
+     "en": "fridge",
+     "base": "frigider",
+     "dict": [
+      "frigider (noun): refrigerator"
+     ],
+     "teacher": "מקרר"
+    },
+    {
+     "w": "mare",
+     "he": "גדול",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "acoperiș",
+   "he": "גג",
+   "en": "roof",
+   "tokens": [
+    {
+     "w": "acoperiș",
+     "he": "גג",
+     "en": "roof",
+     "base": "acoperiș",
+     "dict": [
+      "acoperiș (noun): roof"
+     ],
+     "teacher": "גג"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am internet și televizor.",
+   "he": "יש לי אינטרנט וטלוויזיה.",
+   "en": "I have internet and a TV.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "internet",
+     "he": "אינטרנט",
+     "en": "internet",
+     "base": "internet",
+     "dict": [
+      "adresă de internet (noun) [plural]: Internet address"
+     ],
+     "teacher": "אינטרנט"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "televizor",
+     "he": "טלוויזיה",
+     "en": "TV set",
+     "base": "televizor",
+     "dict": [
+      "televizor (noun): a television set (the device)"
+     ],
+     "teacher": "טלוויזיה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Telefonul meu este pe masă.",
+   "he": "הטלפון שלי על השולחן.",
+   "en": "My phone is on the table.",
+   "tokens": [
+    {
+     "w": "Telefonul",
+     "he": "הטלפון",
+     "en": "the phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [accusative definite nominative singular]: telephone"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "masă",
+     "he": "שולחן",
+     "en": "table",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În apartament avem două paturi.",
+   "he": "בדירה יש לנו שתי מיטות.",
+   "en": "In the apartment we have two beds.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתי",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "paturi",
+     "he": "מיטות",
+     "en": "beds",
+     "base": "pat",
+     "dict": [
+      "pat (noun) [plural]: bed"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Camera are patru pereți albi.",
+   "he": "לחדר יש ארבעה קירות לבנים.",
+   "en": "The room has four white walls.",
+   "tokens": [
+    {
+     "w": "Camera",
+     "he": "החדר",
+     "en": "the room",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [accusative definite feminine form-of nominative singular]: room; chamber; camera (device for taking still or moving pictures)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "patru",
+     "he": "ארבעה",
+     "en": "four",
+     "base": "patru",
+     "dict": [
+      "patru (num): four",
+      "despica firul în patru (verb) [canonical]: to split hairs",
+      "патру (num) [romanization]: Post-1930s Cyrillic spelling of patru. (four)"
+     ],
+     "teacher": "שש"
+    },
+    {
+     "w": "pereți",
+     "he": "קירות",
+     "en": "walls",
+     "base": "perete",
+     "dict": [
+      "perete (noun) [plural]: wall"
+     ]
+    },
+    {
+     "w": "albi",
+     "he": "לבנים",
+     "en": "white (pl.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [masculine plural]: white; white (Caucasian)",
+      "alb (noun) [plural]: the color white; white person",
+      "albi (name): a village in Slimnic, Sibiu County, Romania",
+      "albi (verb): to whiten; to bleach; to go white",
+      "urs alb (noun) [plural]: white bear"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Casa are un acoperiș roșu.",
+   "he": "לבית יש גג אדום.",
+   "en": "The house has a red roof.",
+   "tokens": [
+    {
+     "w": "Casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "acoperiș",
+     "he": "גג",
+     "en": "roof",
+     "base": "acoperiș",
+     "dict": [
+      "acoperiș (noun): roof"
+     ],
+     "teacher": "גג"
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două telefoane. (telefon)",
+   "he": "יש לי שני טלפונים.",
+   "en": "I have two phones.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "telefoane",
+     "he": "טלפונים",
+     "en": "phones",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [plural]: telephone",
+      "telefon mobil (noun) [plural]: mobile phone",
+      "telefon celular (noun) [plural]: cellphone"
+     ]
+    },
+    {
+     "w": "telefon",
+     "he": "טלפון (צורת המילון)",
+     "en": "phone (dictionary form)",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun): telephone",
+      "număr de telefon (noun) [plural]: telephone number",
+      "linie de telefon (noun) [plural]: telephone line",
+      "carte de telefon (noun) [plural]: telephone directory"
+     ],
+     "teacher": "טלפון"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe perete este un televizor.",
+   "he": "על הקיר יש טלוויזיה.",
+   "en": "There is a TV on the wall.",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "perete",
+     "he": "קיר",
+     "en": "wall",
+     "base": "perete",
+     "dict": [
+      "perete (noun): wall",
+      "perete (name): a surname",
+      "gazetă de perete (noun) [plural]: wall newspaper"
+     ],
+     "teacher": "קיר"
+    },
+    {
+     "w": "este",
+     "he": "יש / נמצא",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "televizor",
+     "he": "טלוויזיה",
+     "en": "TV set",
+     "base": "televizor",
+     "dict": [
+      "televizor (noun): a television set (the device)"
+     ],
+     "teacher": "טלוויזיה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Casa mea are trei camere și o baie.",
+   "he": "בבית שלי יש שלושה חדרים וחדר אמבטיה.",
+   "en": "My house has three rooms and a bathroom.",
+   "tokens": [
+    {
+     "w": "Casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלושה",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "baie",
+     "he": "חדר אמבטיה",
+     "en": "bathroom",
+     "base": "baie",
+     "dict": [
+      "baie (noun): bathroom; bath (act of bathing), bathtub; mine, quarry",
+      "costum de baie (noun) [plural]: swimsuit",
+      "halat de baie (noun) [plural]: bathrobe"
+     ],
+     "teacher": "חדר אמבטיה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde locuiți și câte camere are locuința dumneavoastră?",
+   "he": "איפה אתם גרים, וכמה חדרים יש בדירה / בבית שלכם? (בנימוס)",
+   "en": "Where do you live, and how many rooms does your home have? (formal)",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "locuiți",
+     "he": "אתם גרים (מנומס)",
+     "en": "you live (formal)",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [indicative plural present second-person]: to reside, to dwell",
+      "locuit (adj) [masculine plural]: inhabited"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "câte",
+     "he": "כמה",
+     "en": "how many (f.)",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [feminine neuter plural]: how much",
+      "cât (det) [feminine neuter plural]: how much",
+      "cât (adj) [feminine form-of plural]: how much",
+      "câte (adv): in groups of, in series of (used to indicate a collective or distributive numeral, and often used with a number)"
+     ],
+     "teacher": "כמה? (נקבה רבות)"
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "locuința",
+     "he": "הדירה / הבית",
+     "en": "the home",
+     "base": "locuință",
+     "dict": [
+      "locuință (noun) [accusative definite nominative singular]: house, dwelling, residence, abode, habitat"
+     ]
+    },
+    {
+     "w": "dumneavoastră",
+     "he": "שלכם (מנומס)",
+     "en": "your (formal)",
+     "base": "dumneavoastră",
+     "dict": [
+      "dumneavoastră (pron): you (singular and plural, polite)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc într-un apartament în Ashdod. Apartamentul are patru camere, o bucătărie și două băi.",
+   "he": "אני גר בדירה באשדוד. בדירה יש ארבעה חדרים, מטבח ושני חדרי אמבטיה.",
+   "en": "I live in an apartment in Ashdod. The apartment has four rooms, a kitchen and two bathrooms.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "într-un",
+     "he": "ב־ (+ סתמי)",
+     "en": "in a",
+     "base": "într-un",
+     "dict": [
+      "într-un (contraction): contraction of în + un: in a; into a"
+     ]
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Ashdod",
+     "he": "אשדוד",
+     "en": "Ashdod",
+     "base": "Ashdod"
+    },
+    {
+     "w": "Apartamentul",
+     "he": "הדירה",
+     "en": "the apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun) [accusative definite nominative singular]: apartment"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "patru",
+     "he": "ארבעה",
+     "en": "four",
+     "base": "patru",
+     "dict": [
+      "patru (num): four",
+      "despica firul în patru (verb) [canonical]: to split hairs",
+      "патру (num) [romanization]: Post-1930s Cyrillic spelling of patru. (four)"
+     ],
+     "teacher": "שש"
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "bucătărie",
+     "he": "מטבח",
+     "en": "kitchen",
+     "base": "bucătărie",
+     "dict": [
+      "bucătărie (noun): kitchen (room); cuisine",
+      "mănușă de bucătărie (noun) [plural]: oven glove"
+     ],
+     "teacher": "מטבח"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "băi",
+     "he": "חדרי אמבטיה",
+     "en": "bathrooms",
+     "base": "baie",
+     "dict": [
+      "baie (noun) [plural]: bathroom; bath (act of bathing), bathtub; mine, quarry",
+      "bă (intj) [alternative]: A term of address towards a male recipient",
+      "băi (intj): alternative form of bă",
+      "băi (name): a village in Vidra, Alba County, Romania",
+      "baie de soare (noun) [plural]: sun shower"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt acasă.",
+   "he": "אני בבית.",
+   "en": "I am at home.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc într-un apartament cu trei camere.",
+   "he": "אני גר בדירת שלושה חדרים.",
+   "en": "I live in a three-room apartment.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "într-un",
+     "he": "ב־ (+ סתמי)",
+     "en": "in a",
+     "base": "într-un",
+     "dict": [
+      "într-un (contraction): contraction of în + un: in a; into a"
+     ]
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "trei",
+     "he": "שלושה",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "camere",
+     "he": "חדרים",
+     "en": "rooms",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [form-of plural]: room; chamber; camera (device for taking still or moving pictures)",
+      "cameră de gazare (noun) [plural]: gas chamber",
+      "cameră de zi (noun) [plural]: living room",
+      "cameră obscură (noun) [plural]: darkroom",
+      "cameră de comandă (noun) [plural]: control room"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde este baia, vă rog?",
+   "he": "איפה השירותים, בבקשה?",
+   "en": "Where is the bathroom, please?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "baia",
+     "he": "חדר האמבטיה",
+     "en": "the bathroom",
+     "base": "baie",
+     "dict": [
+      "baie (noun) [accusative definite nominative singular]: bathroom; bath (act of bathing), bathtub; mine, quarry",
+      "baia (name): a village in Vărădia de Mureș, Arad County, Romania; a commune of Suceava County, Romania; a village in Baia, Suceava County, Romania"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "אתכם (מנומס)",
+     "en": "you (formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "Vorbesc la telefon.",
+   "he": "אני מדבר בטלפון.",
+   "en": "I'm talking on the phone.",
+   "tokens": [
+    {
+     "w": "Vorbesc",
+     "he": "אני מדבר/ת",
+     "en": "I speak",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [first-person indicative present singular]: to speak; to talk"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "on",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "telefon",
+     "he": "טלפון",
+     "en": "phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun): telephone",
+      "număr de telefon (noun) [plural]: telephone number",
+      "linie de telefon (noun) [plural]: telephone line",
+      "carte de telefon (noun) [plural]: telephone directory"
+     ],
+     "teacher": "טלפון"
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

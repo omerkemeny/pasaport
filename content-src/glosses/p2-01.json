@@ -1,0 +1,1853 @@
+{
+ "unit": "p2-01",
+ "lessons": {
+  "p2-01-l1": {
+   "words": [
+    {
+     "ro": "casier",
+     "he": "קופאי",
+     "en": "cashier"
+    },
+    {
+     "ro": "vânzător",
+     "he": "מוכר",
+     "en": "shop assistant"
+    },
+    {
+     "ro": "client",
+     "he": "לקוח",
+     "en": "customer"
+    },
+    {
+     "ro": "produs",
+     "he": "מוצר",
+     "en": "product"
+    },
+    {
+     "ro": "reducere",
+     "he": "הנחה",
+     "en": "discount"
+    },
+    {
+     "ro": "bonul fiscal",
+     "he": "הקבלה",
+     "en": "the receipt"
+    },
+    {
+     "ro": "o ofertă",
+     "he": "מבצע",
+     "en": "a special offer"
+    },
+    {
+     "ro": "coș de cumpărături",
+     "he": "סל קניות",
+     "en": "shopping basket"
+    },
+    {
+     "ro": "casa de marcat",
+     "he": "הקופה",
+     "en": "the till"
+    },
+    {
+     "ro": "o casieră",
+     "he": "קופאית",
+     "en": "a (female) cashier"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p2-01-l2": {
+   "words": [
+    {
+     "ro": "cu cardul",
+     "he": "בכרטיס",
+     "en": "by card"
+    },
+    {
+     "ro": "la casă",
+     "he": "בקופה",
+     "en": "at the till"
+    },
+    {
+     "ro": "la reducere",
+     "he": "בהנחה",
+     "en": "discounted"
+    },
+    {
+     "ro": "a plăti",
+     "he": "לשלם",
+     "en": "to pay"
+    },
+    {
+     "ro": "sucuri",
+     "he": "מיצים",
+     "en": "juices"
+    },
+    {
+     "ro": "plătesc",
+     "he": "אני משלם/ת",
+     "en": "I pay"
+    },
+    {
+     "ro": "Plătiți",
+     "he": "שלמו! / את/ה משלם/ת (מנומס)",
+     "en": "pay! / you pay (polite)"
+    },
+    {
+     "ro": "cash",
+     "he": "מזומן",
+     "en": "cash"
+    },
+    {
+     "ro": "Nu consumați",
+     "he": "אל תאכלו ואל תשתו",
+     "en": "don't eat or drink"
+    },
+    {
+     "ro": "îmi dă",
+     "he": "נותן לי",
+     "en": "gives me"
+    }
+   ],
+   "guide": [
+    1
+   ]
+  },
+  "p2-01-l3": {
+   "words": [
+    {
+     "ro": "vinde",
+     "he": "מוכר",
+     "en": "sells"
+    },
+    {
+     "ro": "Clienții",
+     "he": "הלקוחות",
+     "en": "the customers"
+    },
+    {
+     "ro": "caută",
+     "he": "מחפש",
+     "en": "looks for"
+    },
+    {
+     "ro": "intră",
+     "he": "נכנס",
+     "en": "comes in"
+    },
+    {
+     "ro": "plătim",
+     "he": "אנחנו משלמים",
+     "en": "we pay"
+    },
+    {
+     "ro": "Vânzătoarea",
+     "he": "המוכרת",
+     "en": "the (female) shop assistant"
+    },
+    {
+     "ro": "ieftine",
+     "he": "זולים",
+     "en": "cheap (pl.)"
+    },
+    {
+     "ro": "La final",
+     "he": "בסוף",
+     "en": "at the end"
+    },
+    {
+     "ro": "de obicei",
+     "he": "בדרך כלל",
+     "en": "usually"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "bonul fiscal",
+   "he": "הקבלה",
+   "en": "the receipt",
+   "tokens": [
+    {
+     "w": "bonul",
+     "he": "הקבלה",
+     "en": "the receipt",
+     "base": "bon",
+     "dict": [
+      "bon (noun) [accusative definite nominative singular]: voucher, ticket, coupon"
+     ]
+    },
+    {
+     "w": "fiscal",
+     "he": "של המס",
+     "en": "fiscal (tax)",
+     "base": "fiscal",
+     "dict": [
+      "fiscal (adj): fiscal"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הקבלה",
+     "en": "the receipt"
+    }
+   ]
+  },
+  {
+   "ro": "o ofertă",
+   "he": "מבצע",
+   "en": "a special offer",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "ofertă",
+     "he": "מבצע",
+     "en": "special offer",
+     "base": "ofertă",
+     "dict": [
+      "oferta (verb) [indicative perfect singular third-person]: to offer",
+      "ofertă (noun): offer"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Produsele sunt în coș.",
+   "he": "המוצרים בסל.",
+   "en": "The products are in the basket.",
+   "tokens": [
+    {
+     "w": "Produsele",
+     "he": "המוצרים",
+     "en": "the products",
+     "base": "produs",
+     "dict": [
+      "produs (noun) [accusative definite nominative plural]: product; produce"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "נמצאים",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "coș",
+     "he": "סל",
+     "en": "basket",
+     "base": "coș",
+     "dict": [
+      "coș (noun): pimple, zit; chimney; basket, wastebasket",
+      "coș (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Reducere 20%",
+   "he": "הנחה של 20%",
+   "en": "20% off",
+   "tokens": [
+    {
+     "w": "Reducere",
+     "he": "הנחה",
+     "en": "discount",
+     "base": "reducere",
+     "dict": [
+      "reducere (noun): reduction; discount"
+     ],
+     "teacher": "הנחה"
+    },
+    {
+     "w": "20%",
+     "he": "20%",
+     "en": "20%",
+     "base": "20%"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הנחה של 20%",
+     "en": "20% off"
+    }
+   ]
+  },
+  {
+   "ro": "Unde este casa de marcat?",
+   "he": "איפה הקופה?",
+   "en": "Where is the till?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "casa",
+     "he": "הקופה",
+     "en": "the till",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "marcat",
+     "he": "סימון (רישום)",
+     "en": "marking",
+     "base": "a marca",
+     "dict": [
+      "marca (verb) [participle past]: to mark (label, distinguish); to represent, mark, be; to mark (serve as a reminder of something)",
+      "marcat (noun): marked"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "הקופה",
+     "en": "the till"
+    }
+   ]
+  },
+  {
+   "ro": "Azi este reducere la înghețată.",
+   "he": "היום יש הנחה על גלידה.",
+   "en": "Today there's a discount on ice cream.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "reducere",
+     "he": "הנחה",
+     "en": "discount",
+     "base": "reducere",
+     "dict": [
+      "reducere (noun): reduction; discount"
+     ],
+     "teacher": "הנחה"
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "on",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "înghețată",
+     "he": "גלידה",
+     "en": "ice cream",
+     "base": "înghețată",
+     "dict": [
+      "îngheța (verb) [feminine form-of participle past]: to freeze (become solid); to freeze (make solid)",
+      "înghețată (noun): ice cream",
+      "înghețat (adj) [feminine singular]: frozen"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Clientul cumpără un produs ieftin.",
+   "he": "הלקוח קונה מוצר זול.",
+   "en": "The customer buys a cheap product.",
+   "tokens": [
+    {
+     "w": "Clientul",
+     "he": "הלקוח",
+     "en": "the customer",
+     "base": "client",
+     "dict": [
+      "client (noun) [accusative definite nominative singular]: client"
+     ]
+    },
+    {
+     "w": "cumpără",
+     "he": "קונה",
+     "en": "buys",
+     "base": "a cumpăra",
+     "dict": [
+      "cumpăra (verb) [present singular third-person]: to buy, purchase"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "produs",
+     "he": "מוצר",
+     "en": "product",
+     "base": "produs",
+     "dict": [
+      "produce (verb) [participle past]: to produce",
+      "produs (noun): product; produce"
+     ]
+    },
+    {
+     "w": "ieftin",
+     "he": "זול",
+     "en": "cheap",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj): cheap"
+     ],
+     "teacher": "זול"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aveți o ofertă la sucuri?",
+   "he": "יש לכם מבצע על מיצים?",
+   "en": "Do you have an offer on juices?",
+   "tokens": [
+    {
+     "w": "Aveți",
+     "he": "יש לכם",
+     "en": "you have (pl.)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "ofertă",
+     "he": "מבצע",
+     "en": "special offer",
+     "base": "ofertă",
+     "dict": [
+      "oferta (verb) [indicative perfect singular third-person]: to offer",
+      "ofertă (noun): offer"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "על",
+     "en": "on",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "sucuri",
+     "he": "מיצים",
+     "en": "juices",
+     "base": "suc",
+     "dict": [
+      "suc (noun) [plural]: juice; soda (sweet bottled drink)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vreau să plătesc cu cardul.",
+   "he": "אני רוצה לשלם בכרטיס.",
+   "en": "I want to pay by card.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "plătesc",
+     "he": "לשלם (אני)",
+     "en": "pay (I)",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative present singular]: to pay"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בכרטיס",
+     "en": "by card"
+    }
+   ]
+  },
+  {
+   "ro": "Plătiți cash sau cu cardul?",
+   "he": "משלמים במזומן או בכרטיס?",
+   "en": "Are you paying cash or by card?",
+   "tokens": [
+    {
+     "w": "Plătiți",
+     "he": "את/ה משלם/ת (מנומס)",
+     "en": "you pay (polite)",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [indicative plural present second-person]: to pay"
+     ]
+    },
+    {
+     "w": "cash",
+     "he": "מזומן",
+     "en": "cash",
+     "base": "cash",
+     "dict": [
+      "cash (noun): cash"
+     ]
+    },
+    {
+     "w": "sau",
+     "he": "או",
+     "en": "or",
+     "base": "sau",
+     "dict": [
+      "sau (conj): or",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "או"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בכרטיס",
+     "en": "by card"
+    }
+   ]
+  },
+  {
+   "ro": "Plătiți la casă!",
+   "he": "שלמו בקופה!",
+   "en": "Pay at the till!",
+   "tokens": [
+    {
+     "w": "Plătiți",
+     "he": "שלמו (ציווי)",
+     "en": "pay! (plural / polite)",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [indicative plural present second-person]: to pay"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "קופה",
+     "en": "till",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu consumați produse în magazin!",
+   "he": "אסור לאכול או לשתות מוצרים בחנות",
+   "en": "Don't eat or drink products in the shop",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "אל",
+     "en": "don't",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "consumați",
+     "he": "תצרכו (ציווי)",
+     "en": "consume! (plural / polite)",
+     "base": "a consuma",
+     "dict": [
+      "consuma (verb) [indicative plural present second-person]: to consume",
+      "consumat (adj) [masculine plural]: consumed"
+     ]
+    },
+    {
+     "w": "produse",
+     "he": "מוצרים",
+     "en": "products",
+     "base": "produs",
+     "dict": [
+      "produce (verb) [indicative perfect singular third-person]: to produce",
+      "produs (noun) [plural]: product; produce",
+      "produs cartezian (noun) [plural]: Cartesian product",
+      "produs tensorial (noun) [plural]: tensor product",
+      "produs vectorial (noun) [plural]: vector product"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אל תאכלו ואל תשתו",
+     "en": "don't eat or drink"
+    }
+   ]
+  },
+  {
+   "ro": "Casierul îmi dă bonul fiscal.",
+   "he": "הקופאי נותן לי את הקבלה.",
+   "en": "The cashier gives me the receipt.",
+   "tokens": [
+    {
+     "w": "Casierul",
+     "he": "הקופאי",
+     "en": "the cashier",
+     "base": "casier",
+     "dict": [
+      "casier (noun) [accusative definite nominative singular]: cashier"
+     ]
+    },
+    {
+     "w": "îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "dă",
+     "he": "נותן",
+     "en": "gives",
+     "base": "a da",
+     "dict": [
+      "de (conj) [alternative dialectal]: if; if only; that (to the effect that)",
+      "de (prep) [alternative dialectal]: of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron) [alternative dialectal]: Relative pronoun: who, whom, to whom.",
+      "da (verb) [present singular third-person]: to give; to hit; to jam",
+      "dă (intj): alternative form of de"
+     ]
+    },
+    {
+     "w": "bonul",
+     "he": "הקבלה",
+     "en": "the receipt",
+     "base": "bon",
+     "dict": [
+      "bon (noun) [accusative definite nominative singular]: voucher, ticket, coupon"
+     ]
+    },
+    {
+     "w": "fiscal",
+     "he": "של המס",
+     "en": "fiscal (tax)",
+     "base": "fiscal",
+     "dict": [
+      "fiscal (adj): fiscal"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "הקבלה",
+     "en": "the receipt"
+    }
+   ]
+  },
+  {
+   "ro": "Bonul, vă rog.",
+   "he": "את הקבלה, בבקשה.",
+   "en": "The receipt, please.",
+   "tokens": [
+    {
+     "w": "Bonul",
+     "he": "הקבלה",
+     "en": "the receipt",
+     "base": "bon",
+     "dict": [
+      "bon (noun) [accusative definite nominative singular]: voucher, ticket, coupon"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "אותך (מנומס)",
+     "en": "you (polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "בבקשה (מנומס)",
+     "en": "please (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Produsele sunt ieftine, pentru că este reducere.",
+   "he": "המוצרים זולים, כי יש הנחה.",
+   "en": "The products are cheap because there's a discount.",
+   "tokens": [
+    {
+     "w": "Produsele",
+     "he": "המוצרים",
+     "en": "the products",
+     "base": "produs",
+     "dict": [
+      "produs (noun) [accusative definite nominative plural]: product; produce"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "ieftine",
+     "he": "זולים",
+     "en": "cheap (pl.)",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj) [feminine neuter plural]: cheap"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "reducere",
+     "he": "הנחה",
+     "en": "discount",
+     "base": "reducere",
+     "dict": [
+      "reducere (noun): reduction; discount"
+     ],
+     "teacher": "הנחה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כי",
+     "en": "because"
+    }
+   ]
+  },
+  {
+   "ro": "Clientul plătește la casă.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Clientul",
+     "he": "הלקוח",
+     "en": "the customer",
+     "base": "client",
+     "dict": [
+      "client (noun) [accusative definite nominative singular]: client"
+     ]
+    },
+    {
+     "w": "plătește",
+     "he": "משלם",
+     "en": "pays",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [present singular third-person]: to pay",
+      "plăti nemțește (verb) [present singular third-person]: to go Dutch"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "קופה",
+     "en": "till",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Maria plătește la casă.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Maria",
+     "he": "מריה",
+     "en": "Maria",
+     "base": "Maria",
+     "dict": [
+      "maria (name): Mary (Biblical character); a female given name, equivalent to English Mary",
+      "maria (verb): to marry; to be fitting"
+     ]
+    },
+    {
+     "w": "plătește",
+     "he": "משלמת",
+     "en": "pays",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [present singular third-person]: to pay",
+      "plăti nemțește (verb) [present singular third-person]: to go Dutch"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "קופה",
+     "en": "till",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vânzătorul vinde produse.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Vânzătorul",
+     "he": "המוכר",
+     "en": "the shop assistant",
+     "base": "vânzător",
+     "dict": [
+      "vânzător (noun) [accusative definite nominative singular]: seller, vendor, salesman; traitor"
+     ]
+    },
+    {
+     "w": "vinde",
+     "he": "מוכר",
+     "en": "sells",
+     "base": "a vinde",
+     "dict": [
+      "vinde (verb): to sell",
+      "vinde castraveți grădinarului (verb) [canonical]: to teach grandma how to suck eggs",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes",
+      "își vinde sufletul (verb) [canonical]: to sell one's soul",
+      "vinde gogoși (verb) [canonical]: to sell someone a bill of goods"
+     ],
+     "teacher": "למכור"
+    },
+    {
+     "w": "produse",
+     "he": "מוצרים",
+     "en": "products",
+     "base": "produs",
+     "dict": [
+      "produce (verb) [indicative perfect singular third-person]: to produce",
+      "produs (noun) [plural]: product; produce",
+      "produs cartezian (noun) [plural]: Cartesian product",
+      "produs tensorial (noun) [plural]: tensor product",
+      "produs vectorial (noun) [plural]: vector product"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Clienții caută produse la reducere.",
+   "he": "הלקוחות מחפשים מוצרים בהנחה.",
+   "en": "The customers look for discounted products.",
+   "tokens": [
+    {
+     "w": "Clienții",
+     "he": "הלקוחות",
+     "en": "the customers",
+     "base": "client",
+     "dict": [
+      "client (noun) [accusative definite nominative plural]: client"
+     ]
+    },
+    {
+     "w": "caută",
+     "he": "מחפשים",
+     "en": "look for",
+     "base": "a căuta",
+     "dict": [
+      "căuta (verb) [present singular third-person]: to search (for), seek; to have any business",
+      "căuta cu lumânarea (verb) [present singular third-person]: to ask for trouble, to ask for it"
+     ]
+    },
+    {
+     "w": "produse",
+     "he": "מוצרים",
+     "en": "products",
+     "base": "produs",
+     "dict": [
+      "produce (verb) [indicative perfect singular third-person]: to produce",
+      "produs (noun) [plural]: product; produce",
+      "produs cartezian (noun) [plural]: Cartesian product",
+      "produs tensorial (noun) [plural]: tensor product",
+      "produs vectorial (noun) [plural]: vector product"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "reducere",
+     "he": "הנחה",
+     "en": "discount",
+     "base": "reducere",
+     "dict": [
+      "reducere (noun): reduction; discount"
+     ],
+     "teacher": "הנחה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בהנחה",
+     "en": "discounted"
+    }
+   ]
+  },
+  {
+   "ro": "În magazin intră un client.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ל־ / לתוך",
+     "en": "into",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    },
+    {
+     "w": "intră",
+     "he": "נכנס",
+     "en": "comes in",
+     "base": "a intra",
+     "dict": [
+      "intra (verb) [present singular third-person]: to enter, go in; to approach someone; to associate with, to join",
+      "intra în vigoare (verb) [present singular third-person]: to come into force",
+      "intra ca-n brânză (verb) [present singular third-person]: to meet no resistance",
+      "intra zilele în sac (verb) [present singular third-person]: for time to run out, to exist cause for great hurry, for there to be no tomorrow",
+      "intra la apă (verb) [present singular third-person]: to shrink"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "client",
+     "he": "לקוח",
+     "en": "customer",
+     "base": "client",
+     "dict": [
+      "client (noun): client"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Clienții plătesc la casă.",
+   "he": "הלקוחות משלמים בקופה.",
+   "en": "The customers pay at the till.",
+   "tokens": [
+    {
+     "w": "Clienții",
+     "he": "הלקוחות",
+     "en": "the customers",
+     "base": "client",
+     "dict": [
+      "client (noun) [accusative definite nominative plural]: client"
+     ]
+    },
+    {
+     "w": "plătesc",
+     "he": "משלמים",
+     "en": "pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative present singular]: to pay"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "קופה",
+     "en": "till",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cumpăr pâine și lapte.",
+   "he": "eu (אני) — נושא סמוי",
+   "en": "eu (I) — a hidden subject",
+   "tokens": [
+    {
+     "w": "Cumpăr",
+     "he": "אני קונה",
+     "en": "I buy",
+     "base": "a cumpăra",
+     "dict": [
+      "cumpăra (verb) [first-person indicative present singular]: to buy, purchase"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "lapte",
+     "he": "חלב",
+     "en": "milk",
+     "base": "lapte",
+     "dict": [
+      "lapte (noun): milk; type of milk",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth",
+      "lapte (name): a surname",
+      "soră de lapte (noun) [plural]: milk sister",
+      "frate de lapte (noun) [plural]: milk brother"
+     ],
+     "teacher": "חלב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi plătim cu cardul. (a plăti)",
+   "he": "אנחנו משלמים בכרטיס.",
+   "en": "We pay by card.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "plătim",
+     "he": "אנחנו משלמים",
+     "en": "we pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative plural present]: to pay"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "plăti",
+     "he": "לשלם",
+     "en": "pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb): to pay",
+      "plăti nemțește (verb) [canonical]: to go Dutch"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "בכרטיס",
+     "en": "by card"
+    }
+   ]
+  },
+  {
+   "ro": "Vânzătoarea vinde produse ieftine.",
+   "he": "המוכרת מוכרת מוצרים זולים.",
+   "en": "The (female) shop assistant sells cheap products.",
+   "tokens": [
+    {
+     "w": "Vânzătoarea",
+     "he": "המוכרת",
+     "en": "the shop assistant (f.)",
+     "base": "vânzătoare",
+     "dict": [
+      "vânzătoare (noun) [accusative definite nominative singular]: saleswoman, female seller or vendor; shopgirl, shopwoman"
+     ]
+    },
+    {
+     "w": "vinde",
+     "he": "מוכרת",
+     "en": "sells",
+     "base": "a vinde",
+     "dict": [
+      "vinde (verb): to sell",
+      "vinde castraveți grădinarului (verb) [canonical]: to teach grandma how to suck eggs",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes",
+      "își vinde sufletul (verb) [canonical]: to sell one's soul",
+      "vinde gogoși (verb) [canonical]: to sell someone a bill of goods"
+     ],
+     "teacher": "למכור"
+    },
+    {
+     "w": "produse",
+     "he": "מוצרים",
+     "en": "products",
+     "base": "produs",
+     "dict": [
+      "produce (verb) [indicative perfect singular third-person]: to produce",
+      "produs (noun) [plural]: product; produce",
+      "produs cartezian (noun) [plural]: Cartesian product",
+      "produs tensorial (noun) [plural]: tensor product",
+      "produs vectorial (noun) [plural]: vector product"
+     ]
+    },
+    {
+     "w": "ieftine",
+     "he": "זולים",
+     "en": "cheap (pl.)",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj) [feminine neuter plural]: cheap"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "vânzătorul",
+   "he": "המוכר",
+   "en": "the shop assistant",
+   "tokens": [
+    {
+     "w": "vânzătorul",
+     "he": "המוכר",
+     "en": "the shop assistant",
+     "base": "vânzător",
+     "dict": [
+      "vânzător (noun) [accusative definite nominative singular]: seller, vendor, salesman; traitor"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mihai intră în magazin.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Mihai",
+     "he": "מיהאי",
+     "en": "Mihai",
+     "base": "Mihai",
+     "dict": [
+      "mihai (name): a male given name comparable to Michael"
+     ]
+    },
+    {
+     "w": "intră",
+     "he": "נכנס",
+     "en": "goes in",
+     "base": "a intra",
+     "dict": [
+      "intra (verb) [present singular third-person]: to enter, go in; to approach someone; to associate with, to join",
+      "intra în vigoare (verb) [present singular third-person]: to come into force",
+      "intra ca-n brânză (verb) [present singular third-person]: to meet no resistance",
+      "intra zilele în sac (verb) [present singular third-person]: for time to run out, to exist cause for great hurry, for there to be no tomorrow",
+      "intra la apă (verb) [present singular third-person]: to shrink"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ל־ / לתוך",
+     "en": "into",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum plătiți de obicei la magazin?",
+   "he": "איך אתם משלמים בדרך כלל בחנות? (פנייה מנומסת)",
+   "en": "How do you usually pay at the shop? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "plătiți",
+     "he": "את/ה משלם/ת (מנומס)",
+     "en": "you pay (polite)",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [indicative plural present second-person]: to pay"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from / of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "obicei",
+     "he": "הרגל",
+     "en": "habit",
+     "base": "obicei",
+     "dict": [
+      "obicei (noun): habit"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "בדרך כלל",
+     "en": "usually"
+    }
+   ]
+  },
+  {
+   "ro": "De obicei plătesc cu cardul.",
+   "he": "בדרך כלל אני משלם/ת בכרטיס.",
+   "en": "I usually pay by card.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "from / of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "obicei",
+     "he": "הרגל",
+     "en": "habit",
+     "base": "obicei",
+     "dict": [
+      "obicei (noun): habit"
+     ]
+    },
+    {
+     "w": "plătesc",
+     "he": "אני משלם/ת",
+     "en": "I pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative present singular]: to pay"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בדרך כלל",
+     "en": "usually"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בכרטיס",
+     "en": "by card"
+    }
+   ]
+  },
+  {
+   "ro": "Plătim cu cardul.",
+   "he": "אנחנו משלמים בכרטיס. (נושא סמוי: noi)",
+   "en": "We pay by card. (hidden subject: noi)",
+   "tokens": [
+    {
+     "w": "Plătim",
+     "he": "אנחנו משלמים",
+     "en": "we pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative plural present]: to pay"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "בכרטיס",
+     "en": "by card"
+    }
+   ]
+  }
+ ]
+}

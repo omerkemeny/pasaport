@@ -1,0 +1,2931 @@
+{
+ "unit": "ro-02",
+ "lessons": {
+  "ro-02-l1": {
+   "words": [
+    {
+     "ro": "munte",
+     "he": "הר",
+     "en": "mountain"
+    },
+    {
+     "ro": "râu",
+     "he": "נהר",
+     "en": "river"
+    },
+    {
+     "ro": "vecin",
+     "he": "שכן",
+     "en": "neighbour"
+    },
+    {
+     "ro": "graniță",
+     "he": "גבול",
+     "en": "border"
+    },
+    {
+     "ro": "Marea Neagră",
+     "he": "הים השחור",
+     "en": "the Black Sea"
+    },
+    {
+     "ro": "Dunărea",
+     "he": "הדנובה",
+     "en": "the Danube"
+    },
+    {
+     "ro": "se varsă",
+     "he": "נשפך",
+     "en": "flows into"
+    },
+    {
+     "ro": "vârf",
+     "he": "פסגה",
+     "en": "peak"
+    },
+    {
+     "ro": "județ",
+     "he": "מחוז",
+     "en": "county"
+    },
+    {
+     "ro": "La sud de",
+     "he": "מדרום ל־",
+     "en": "south of"
+    },
+    {
+     "ro": "regiune",
+     "he": "אזור",
+     "en": "region"
+    },
+    {
+     "ro": "port",
+     "he": "נמל",
+     "en": "port"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "ro-02-l2": {
+   "words": [
+    {
+     "ro": "La vest de",
+     "he": "ממערב ל־",
+     "en": "west of"
+    },
+    {
+     "ro": "se află",
+     "he": "נמצא/ת",
+     "en": "is located"
+    },
+    {
+     "ro": "sud-estul",
+     "he": "הדרום-מזרח",
+     "en": "the south-east"
+    },
+    {
+     "ro": "Cel mai înalt",
+     "he": "הגבוה ביותר",
+     "en": "the highest"
+    },
+    {
+     "ro": "Delta Dunării",
+     "he": "דלתת הדנובה",
+     "en": "the Danube Delta"
+    },
+    {
+     "ro": "Munții",
+     "he": "הרי",
+     "en": "the mountains (of)"
+    },
+    {
+     "ro": "La nord de",
+     "he": "מצפון ל־",
+     "en": "north of"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "ro-02-l3": {
+   "words": [
+    {
+     "ro": "Castelul",
+     "he": "הטירה",
+     "en": "the castle"
+    },
+    {
+     "ro": "Republica Moldova",
+     "he": "הרפובליקה של מולדובה",
+     "en": "the Republic of Moldova"
+    },
+    {
+     "ro": "metri",
+     "he": "מטרים",
+     "en": "metres"
+    },
+    {
+     "ro": "fluviu",
+     "he": "נהר (גדול)",
+     "en": "(large) river"
+    },
+    {
+     "ro": "curge",
+     "he": "זורם",
+     "en": "flows"
+    },
+    {
+     "ro": "cel mai mare",
+     "he": "הגדול ביותר",
+     "en": "the biggest"
+    },
+    {
+     "ro": "munți înalți",
+     "he": "הרים גבוהים",
+     "en": "high mountains"
+    },
+    {
+     "ro": "Mănăstirea",
+     "he": "המנזר",
+     "en": "the monastery"
+    }
+   ],
+   "guide": [
+    0,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "graniță",
+   "he": "גבול",
+   "en": "border",
+   "tokens": [
+    {
+     "w": "graniță",
+     "he": "גבול",
+     "en": "border",
+     "base": "graniță",
+     "dict": [
+      "graniță (noun): boundary, border"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Câți vecini are România?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Câți",
+     "he": "כמה",
+     "en": "how many (m.)",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [masculine plural]: how much",
+      "cât (det) [masculine plural]: how much",
+      "cât (adj) [form-of masculine plural]: how much"
+     ],
+     "teacher": "כמה? (זכר רבים)"
+    },
+    {
+     "w": "vecini",
+     "he": "שכנות",
+     "en": "neighbours",
+     "base": "vecin",
+     "dict": [
+      "vecin (adj) [masculine plural]: neighboring; bovine",
+      "vecin (noun) [plural]: neighbour (a person living on adjacent or nearby land); in feudal medieval Moldova, name for a serf or peasant who worked the land"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La ce mare are ieșire România?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what, which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "mare",
+     "he": "ים",
+     "en": "sea",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "ieșire",
+     "he": "יציאה, מוצא",
+     "en": "exit, outlet",
+     "base": "ieșire",
+     "dict": [
+      "ieșire (noun): exit"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "יש לה מוצא (ל־)",
+     "en": "has access (to)"
+    }
+   ]
+  },
+  {
+   "ro": "Dunărea se varsă în Marea Neagră.",
+   "he": "הדנובה נשפכת לים השחור.",
+   "en": "The Danube flows into the Black Sea.",
+   "tokens": [
+    {
+     "w": "Dunărea",
+     "he": "הדנובה",
+     "en": "the Danube",
+     "base": "Dunăre",
+     "dict": [
+      "dunăre (name) [accusative definite nominative]: Danube (a river in Europe; flowing 2,850 kilometers from the confluence of the Breg and Brigach at Donaueschingen, Germany, through Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, and Ukraine, into the Black Sea)",
+      "dunărea (name): a village in Seimeni, Constanța County, Romania"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "varsă",
+     "he": "שופך",
+     "en": "pours",
+     "base": "a vărsa",
+     "dict": [
+      "vărsa (verb) [present singular third-person]: to spill (something); to spill (be spilled); to vomit",
+      "vărsa sânge (verb) [present singular third-person]: to spill blood"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "לתוך",
+     "en": "into",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Marea",
+     "he": "הים",
+     "en": "the sea",
+     "base": "mare",
+     "dict": [
+      "mare (noun) [accusative definite nominative singular]: sea",
+      "mare (adj) [accusative definite feminine form-of nominative singular]: big, large, great; great, mighty",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ]
+    },
+    {
+     "w": "Neagră",
+     "he": "השחור",
+     "en": "black (f.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine singular]: black; dirty, grimy",
+      "sfrâncioc cu frunte neagră (noun) [plural]: lesser grey shrike (Lanius minor)",
+      "negru ca tăciunele (adj) [feminine singular]: black as coal, black as night"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נשפך",
+     "en": "flows (into)"
+    }
+   ]
+  },
+  {
+   "ro": "Care este cel mai înalt vârf din România?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "מה / איזו",
+     "en": "what, which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "cel",
+     "he": "ה־ (ביותר)",
+     "en": "the (superlative)",
+     "base": "cel",
+     "dict": [
+      "cel (det): that",
+      "cel (article): the",
+      "cel (pron): the one (that is)"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה",
+     "en": "high",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    },
+    {
+     "w": "vârf",
+     "he": "פסגה",
+     "en": "peak",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun): pointed tip; top, upper extremity of something; peak, summit of a mountain",
+      "vârf (name): a village in Năeni, Buzău County, Romania",
+      "oră de vârf (noun) [plural]: rush hour, peak hour"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "ב־",
+     "en": "in",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "הגבוהה ביותר",
+     "en": "the highest"
+    }
+   ]
+  },
+  {
+   "ro": "La sud de România este Bulgaria.",
+   "he": "מדרום לרומניה נמצאת בולגריה.",
+   "en": "Bulgaria is south of Romania.",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־ / ל־",
+     "en": "at, to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "sud",
+     "he": "דרום",
+     "en": "south",
+     "base": "sud",
+     "dict": [
+      "sud (noun): south",
+      "europa de sud (name) [accusative definite nominative]: Southern Europe (a sociopolitical region of Europe including such countries as Spain, Portugal, Italy, and Greece)",
+      "africa de sud (name) [accusative definite nominative]: South Africa (a country in Southern Africa)",
+      "coreea de sud (name) [accusative definite nominative]: South Korea (a country in East Asia, comprising the southern part of the Korean Peninsula; official name: Republica Coreea)",
+      "america de sud (name) [accusative definite nominative]: South America (the continent forming the southern part of the Americas)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Bulgaria",
+     "he": "בולגריה",
+     "en": "Bulgaria",
+     "base": "Bulgaria",
+     "dict": [
+      "bulgaria (name): Bulgaria (a country in Southeastern Europe); a neighbourhood of Cluj-Napoca, Cluj County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מדרום ל־",
+     "en": "south of"
+    }
+   ]
+  },
+  {
+   "ro": "În ce regiune este orașul Cluj-Napoca?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "ce",
+     "he": "איזה",
+     "en": "what, which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "regiune",
+     "he": "אזור",
+     "en": "region",
+     "base": "regiune",
+     "dict": [
+      "regiune (noun): region, part"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "orașul",
+     "he": "העיר",
+     "en": "the city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun) [accusative definite nominative singular]: city, town"
+     ]
+    },
+    {
+     "w": "Cluj-Napoca",
+     "he": "קלוז׳-נאפוקה",
+     "en": "Cluj-Napoca",
+     "base": "Cluj-Napoca",
+     "dict": [
+      "cluj-napoca (name): a city in Cluj County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Care este principalul port al României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "מה / איזה",
+     "en": "what, which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "principalul",
+     "he": "הראשי",
+     "en": "the main",
+     "base": "principal",
+     "dict": [
+      "principal (adj) [definite error-unrecognized-form masculine neuter singular]: principal, primary, chief, foremost"
+     ]
+    },
+    {
+     "w": "port",
+     "he": "נמל",
+     "en": "port",
+     "base": "port",
+     "dict": [
+      "port (noun): port (town with port)",
+      "purta (verb) [first-person form-of indicative present singular subjunctive]: to carry, bear; to wear; to behave, comport or conduct oneself",
+      "căpitan de port (noun) [plural]: harbor master"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "של",
+     "en": "of (m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "România are 41 de județe și municipiul București.",
+   "he": "לרומניה יש 41 מחוזות ועוד עיריית בוקרשט.",
+   "en": "Romania has 41 counties plus the city of Bucharest.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "41",
+     "he": "41",
+     "en": "41",
+     "base": "41"
+    },
+    {
+     "w": "de",
+     "he": "(מילת קישור אחרי מספר)",
+     "en": "(link word after a number)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "județe",
+     "he": "מחוזות",
+     "en": "counties",
+     "base": "județ",
+     "dict": [
+      "județ (noun) [plural]: county (administrative division in Romania); jurisdiction"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־ / ועוד",
+     "en": "and, plus",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "municipiul",
+     "he": "העירייה",
+     "en": "the municipality",
+     "base": "municipiu",
+     "dict": [
+      "municipiu (noun) [accusative definite nominative singular]: municipality, large town; title of ancient Roman towns that had autonomy over their own affairs under the empire"
+     ]
+    },
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "România are cinci vecini.",
+   "he": "לרומניה יש חמש שכנות.",
+   "en": "Romania has five neighbours.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "vecini",
+     "he": "שכנות",
+     "en": "neighbours",
+     "base": "vecin",
+     "dict": [
+      "vecin (adj) [masculine plural]: neighboring; bovine",
+      "vecin (noun) [plural]: neighbour (a person living on adjacent or nearby land); in feudal medieval Moldova, name for a serf or peasant who worked the land"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La vest de România este Ungaria.",
+   "he": "ממערב לרומניה נמצאת הונגריה.",
+   "en": "Hungary is west of Romania.",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־ / ל־",
+     "en": "at, to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "vest",
+     "he": "מערב",
+     "en": "west",
+     "base": "vest",
+     "dict": [
+      "vest (noun): west",
+      "europa de vest (name) [accusative definite nominative]: Western Europe (a sociopolitical region in the west of Europe)",
+      "asia de vest (name) [accusative definite nominative]: West Asia (the westernmost geographic region of Asia, which includes Anatolia, the Arabian Peninsula, Iran, the Levant, Mesopotamia, the Sinai Peninsula, and Transcaucasia)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Ungaria",
+     "he": "הונגריה",
+     "en": "Hungary",
+     "base": "Ungaria",
+     "dict": [
+      "ungaria (name): Hungary (a country in Central Europe; official name: Republica Ungară)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "ממערב ל־",
+     "en": "west of"
+    }
+   ]
+  },
+  {
+   "ro": "România se află în sud-estul Europei.",
+   "he": "רומניה נמצאת בדרום-מזרח אירופה.",
+   "en": "Romania is in south-eastern Europe.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "află",
+     "he": "מוצא",
+     "en": "finds",
+     "base": "a afla",
+     "dict": [
+      "afla (verb) [present singular third-person]: to find out, get wind of; to recognize; to be placed or situated"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "sud-estul",
+     "he": "הדרום-מזרח",
+     "en": "the south-east",
+     "base": "sud-est",
+     "dict": [
+      "sud-est (noun) [accusative definite nominative]: southeast"
+     ]
+    },
+    {
+     "w": "Europei",
+     "he": "של אירופה",
+     "en": "of Europe",
+     "base": "Europa",
+     "dict": [
+      "europa (name) [dative definite genitive]: Europe (a continent located west of Asia and north of Africa); Europa (several characters, most notably a Phoenician princess abducted to Crete by Zeus); Europa (a moon in Jupiter)",
+      "europeu (adj) [masculine plural]: European",
+      "europa centrală (name) [dative definite genitive]: Central Europe (a geographic region in the center of Europe, usually including Austria, Switzerland, the Czech Republic, Hungary, Poland, Slovakia, Slovenia, Croatia and Germany)",
+      "europa de nord (name) [dative definite genitive]: Northern Europe (a sociopolitical region of Europe including such countries as Denmark, Finland, Iceland, Norway, Sweden, Estonia, Latvia and Lithuania)",
+      "europa de sud (name) [dative definite genitive]: Southern Europe (a sociopolitical region of Europe including such countries as Spain, Portugal, Italy, and Greece)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נמצאת",
+     "en": "is located"
+    }
+   ]
+  },
+  {
+   "ro": "Cel mai înalt vârf este Vârful Moldoveanu.",
+   "he": "הפסגה הגבוהה ביותר היא פסגת מולדובאנו.",
+   "en": "The highest peak is Moldoveanu Peak.",
+   "tokens": [
+    {
+     "w": "Cel",
+     "he": "ה־ (ביותר)",
+     "en": "the (superlative)",
+     "base": "cel",
+     "dict": [
+      "cel (det): that",
+      "cel (article): the",
+      "cel (pron): the one (that is)"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה",
+     "en": "high",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    },
+    {
+     "w": "vârf",
+     "he": "פסגה",
+     "en": "peak",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun): pointed tip; top, upper extremity of something; peak, summit of a mountain",
+      "vârf (name): a village in Năeni, Buzău County, Romania",
+      "oră de vârf (noun) [plural]: rush hour, peak hour"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Vârful",
+     "he": "פסגת",
+     "en": "the peak (of)",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun) [accusative definite nominative singular]: pointed tip; top, upper extremity of something; peak, summit of a mountain"
+     ]
+    },
+    {
+     "w": "Moldoveanu",
+     "he": "מולדובאנו",
+     "en": "Moldoveanu",
+     "base": "Moldoveanu",
+     "dict": [
+      "moldoveanu (name): a surname transferred from the place name; a peak in the Carpathian Mountains; it is the highest peak in Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "הגבוהה ביותר",
+     "en": "the highest"
+    }
+   ]
+  },
+  {
+   "ro": "Delta Dunării este la Marea Neagră.",
+   "he": "דלתת הדנובה נמצאת לחוף הים השחור.",
+   "en": "The Danube Delta is on the Black Sea.",
+   "tokens": [
+    {
+     "w": "Delta",
+     "he": "דלתת",
+     "en": "the delta (of)",
+     "base": "deltă",
+     "dict": [
+      "deltă (noun) [accusative definite nominative singular]: delta"
+     ]
+    },
+    {
+     "w": "Dunării",
+     "he": "הדנובה",
+     "en": "of the Danube",
+     "base": "Dunăre",
+     "dict": [
+      "dunăre (name) [dative definite genitive]: Danube (a river in Europe; flowing 2,850 kilometers from the confluence of the Breg and Brigach at Donaueschingen, Germany, through Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, and Ukraine, into the Black Sea)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ליד / על חוף",
+     "en": "at, on",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Marea",
+     "he": "הים",
+     "en": "the sea",
+     "base": "mare",
+     "dict": [
+      "mare (noun) [accusative definite nominative singular]: sea",
+      "mare (adj) [accusative definite feminine form-of nominative singular]: big, large, great; great, mighty",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ]
+    },
+    {
+     "w": "Neagră",
+     "he": "השחור",
+     "en": "black (f.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine singular]: black; dirty, grimy",
+      "sfrâncioc cu frunte neagră (noun) [plural]: lesser grey shrike (Lanius minor)",
+      "negru ca tăciunele (adj) [feminine singular]: black as coal, black as night"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Timișoara este în Banat.",
+   "he": "טימישוארה נמצאת בבנאט.",
+   "en": "Timișoara is in Banat.",
+   "tokens": [
+    {
+     "w": "Timișoara",
+     "he": "טימישוארה",
+     "en": "Timișoara",
+     "base": "Timișoara",
+     "dict": [
+      "timișoara (name): Timișoara (the capital and largest city of Timiș County, Romania)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Banat",
+     "he": "בנאט",
+     "en": "Banat",
+     "base": "Banat",
+     "dict": [
+      "banat (noun): banat"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Constanța este la Marea Neagră.",
+   "he": "קונסטנצה נמצאת על חוף הים השחור.",
+   "en": "Constanța is on the Black Sea.",
+   "tokens": [
+    {
+     "w": "Constanța",
+     "he": "קונסטנצה",
+     "en": "Constanța",
+     "base": "Constanța",
+     "dict": [
+      "constanța (name): Constanța (the capital city of Constanța County, Romania); a county of Romania; a female given name, equivalent to English Constance",
+      "constanță (noun) [accusative definite nominative singular]: constancy"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ליד / על חוף",
+     "en": "at, on",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Marea",
+     "he": "הים",
+     "en": "the sea",
+     "base": "mare",
+     "dict": [
+      "mare (noun) [accusative definite nominative singular]: sea",
+      "mare (adj) [accusative definite feminine form-of nominative singular]: big, large, great; great, mighty",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ]
+    },
+    {
+     "w": "Neagră",
+     "he": "השחור",
+     "en": "black (f.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine singular]: black; dirty, grimy",
+      "sfrâncioc cu frunte neagră (noun) [plural]: lesser grey shrike (Lanius minor)",
+      "negru ca tăciunele (adj) [feminine singular]: black as coal, black as night"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vârful Moldoveanu este în Munții Făgăraș.",
+   "he": "פסגת מולדובאנו נמצאת בהרי פגרש.",
+   "en": "Moldoveanu Peak is in the Făgăraș Mountains.",
+   "tokens": [
+    {
+     "w": "Vârful",
+     "he": "פסגת",
+     "en": "the peak (of)",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun) [accusative definite nominative singular]: pointed tip; top, upper extremity of something; peak, summit of a mountain"
+     ]
+    },
+    {
+     "w": "Moldoveanu",
+     "he": "מולדובאנו",
+     "en": "Moldoveanu",
+     "base": "Moldoveanu",
+     "dict": [
+      "moldoveanu (name): a surname transferred from the place name; a peak in the Carpathian Mountains; it is the highest peak in Romania"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Munții",
+     "he": "הרי",
+     "en": "the mountains (of)",
+     "base": "munte",
+     "dict": [
+      "munte (noun) [accusative definite nominative plural]: mountain"
+     ]
+    },
+    {
+     "w": "Făgăraș",
+     "he": "פגרש",
+     "en": "Făgăraș",
+     "base": "Făgăraș",
+     "dict": [
+      "făgăraș (name): a city in Brașov County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Iași este un oraș mare din Moldova.",
+   "he": "יאשי היא עיר גדולה במולדובה.",
+   "en": "Iași is a big city in Moldova.",
+   "tokens": [
+    {
+     "w": "Iași",
+     "he": "יאשי",
+     "en": "Iași",
+     "base": "Iași",
+     "dict": [
+      "iași (name): Iasi (the capital and largest city of Iași County, Moldavia, in northeastern Romania); a county of Romania"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית)",
+     "en": "a",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    },
+    {
+     "w": "mare",
+     "he": "גדולה",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "din",
+     "he": "ב־ / מ־",
+     "en": "in, from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Moldova",
+     "he": "מולדובה",
+     "en": "Moldova",
+     "base": "Moldova",
+     "dict": [
+      "moldova (name): Moldova (a country in Eastern Europe; official name: Republica Moldova); Moldova (a river in Romania); Moldova, Western Moldavia (a region in eastern Romania adjacent to the country of Moldova, once part of the principality of Moldova)",
+      "молдова (name) [romanization]: Post-1930s Cyrillic spelling of Moldova. Moldova (a country in Eastern Europe)",
+      "republica moldova (name) [accusative definite nominative]: Republic of Moldova (official name of Moldova: a country in Eastern Europe)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "La nord de România este Ucraina.",
+   "he": "מצפון לרומניה נמצאת אוקראינה.",
+   "en": "Ukraine is north of Romania.",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־ / ל־",
+     "en": "at, to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "nord",
+     "he": "צפון",
+     "en": "north",
+     "base": "nord",
+     "dict": [
+      "nord (noun): north",
+      "europa de nord (name) [accusative definite nominative]: Northern Europe (a sociopolitical region of Europe including such countries as Denmark, Finland, Iceland, Norway, Sweden, Estonia, Latvia and Lithuania)",
+      "coreea de nord (name) [accusative definite nominative]: North Korea (a country in East Asia, whose territory consists of the northern part of Korea; official name: Republica Populară Democratică a Coreei)",
+      "america de nord (name) [accusative definite nominative]: North America (the continent forming the northern part of the Americas)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Ucraina",
+     "he": "אוקראינה",
+     "en": "Ukraine",
+     "base": "Ucraina",
+     "dict": [
+      "ucraina (name): Ukraine (a country in Eastern Europe, bordering on the north shore of the Black Sea)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מצפון ל־",
+     "en": "north of"
+    }
+   ]
+  },
+  {
+   "ro": "România are 41 de județe.",
+   "he": "לרומניה יש 41 מחוזות.",
+   "en": "Romania has 41 counties.",
+   "tokens": [
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "41",
+     "he": "41",
+     "en": "41",
+     "base": "41"
+    },
+    {
+     "w": "de",
+     "he": "(מילת קישור אחרי מספר)",
+     "en": "(link word after a number)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "județe",
+     "he": "מחוזות",
+     "en": "counties",
+     "base": "județ",
+     "dict": [
+      "județ (noun) [plural]: county (administrative division in Romania); jurisdiction"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Care țară NU este vecină cu România?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "איזו",
+     "en": "which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "țară",
+     "he": "מדינה",
+     "en": "country",
+     "base": "țară",
+     "dict": [
+      "țară (noun): country; land"
+     ],
+     "teacher": "מדינה"
+    },
+    {
+     "w": "NU",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "vecină",
+     "he": "שכנה",
+     "en": "neighbouring (f.)",
+     "base": "vecin",
+     "dict": [
+      "vecin (adj) [feminine singular]: neighboring; bovine",
+      "vecin (noun) [feminine]: neighbour (a person living on adjacent or nearby land); in feudal medieval Moldova, name for a serf or peasant who worked the land"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם / של",
+     "en": "with, to",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Castelul Bran este în Transilvania.",
+   "he": "טירת בראן נמצאת בטרנסילבניה.",
+   "en": "Bran Castle is in Transylvania.",
+   "tokens": [
+    {
+     "w": "Castelul",
+     "he": "טירת",
+     "en": "the castle (of)",
+     "base": "castel",
+     "dict": [
+      "castel (noun) [accusative definite nominative singular]: castle (fortified building)"
+     ]
+    },
+    {
+     "w": "Bran",
+     "he": "בראן",
+     "en": "Bran",
+     "base": "Bran",
+     "dict": [
+      "bran (name): a commune of Brașov County, Romania; a village in Bran, Brașov County, Romania; a village in Golăiești, Iași County, Romania"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Transilvania",
+     "he": "טרנסילבניה",
+     "en": "Transylvania",
+     "base": "Transilvania",
+     "dict": [
+      "transilvania (name): Transylvania (a historical region in western Romania)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde este Castelul Peleș?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Castelul",
+     "he": "טירת",
+     "en": "the castle (of)",
+     "base": "castel",
+     "dict": [
+      "castel (noun) [accusative definite nominative singular]: castle (fortified building)"
+     ]
+    },
+    {
+     "w": "Peleș",
+     "he": "פלש",
+     "en": "Peleș",
+     "base": "Peleș",
+     "dict": [
+      "peleș (name): a river in Prahova, Romania, tributary to the Prahova; a village in Sohodol, Alba County, Romania; a village in Lazuri, Satu Mare County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Care sunt vecinii României?",
+   "he": "מי השכנות של רומניה?",
+   "en": "Who are Romania's neighbours?",
+   "tokens": [
+    {
+     "w": "Care",
+     "he": "מי / אילו",
+     "en": "who, which",
+     "base": "care",
+     "dict": [
+      "car (noun) [plural]: cart; chariot; tank (military vehicle)",
+      "care (det): which",
+      "care (pron): which, that, who",
+      "căra (verb) [form-of plural present singular subjunctive third-person]: to carry, bear, transport; to buzz off, bounce (go away)",
+      "car de luptă (noun) [plural]: chariot"
+     ],
+     "teacher": "איזה?"
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "vecinii",
+     "he": "השכנות",
+     "en": "the neighbours",
+     "base": "vecin",
+     "dict": [
+      "vecin (adj) [definite error-unrecognized-form masculine plural]: neighboring; bovine",
+      "vecin (noun) [accusative definite nominative plural]: neighbour (a person living on adjacent or nearby land); in feudal medieval Moldova, name for a serf or peasant who worked the land",
+      "vecinie (noun) [dative genitive indefinite]: neighborhood"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vecinii României sunt Ucraina, Republica Moldova, Bulgaria, Serbia și Ungaria.",
+   "he": "השכנות של רומניה הן אוקראינה, הרפובליקה של מולדובה, בולגריה, סרביה והונגריה.",
+   "en": "Romania's neighbours are Ukraine, the Republic of Moldova, Bulgaria, Serbia and Hungary.",
+   "tokens": [
+    {
+     "w": "Vecinii",
+     "he": "השכנות",
+     "en": "the neighbours",
+     "base": "vecin",
+     "dict": [
+      "vecin (adj) [definite error-unrecognized-form masculine plural]: neighboring; bovine",
+      "vecin (noun) [accusative definite nominative plural]: neighbour (a person living on adjacent or nearby land); in feudal medieval Moldova, name for a serf or peasant who worked the land",
+      "vecinie (noun) [dative genitive indefinite]: neighborhood"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "של רומניה",
+     "en": "of Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "Ucraina",
+     "he": "אוקראינה",
+     "en": "Ukraine",
+     "base": "Ucraina",
+     "dict": [
+      "ucraina (name): Ukraine (a country in Eastern Europe, bordering on the north shore of the Black Sea)"
+     ]
+    },
+    {
+     "w": "Republica",
+     "he": "הרפובליקה",
+     "en": "the Republic",
+     "base": "republică",
+     "dict": [
+      "republica cehă (name) [accusative definite nominative]: Czech Republic (a country in Central Europe)",
+      "republică (noun) [accusative definite nominative singular]: republic",
+      "republica (verb): to republish",
+      "republica populară democratică a coreei (name) [accusative definite nominative]: Democratic People's Republic of Korea (official name of North Korea: a country in East Asia)",
+      "republica moldova (name) [accusative definite nominative]: Republic of Moldova (official name of Moldova: a country in Eastern Europe)"
+     ]
+    },
+    {
+     "w": "Moldova",
+     "he": "מולדובה",
+     "en": "Moldova",
+     "base": "Moldova",
+     "dict": [
+      "moldova (name): Moldova (a country in Eastern Europe; official name: Republica Moldova); Moldova (a river in Romania); Moldova, Western Moldavia (a region in eastern Romania adjacent to the country of Moldova, once part of the principality of Moldova)",
+      "молдова (name) [romanization]: Post-1930s Cyrillic spelling of Moldova. Moldova (a country in Eastern Europe)",
+      "republica moldova (name) [accusative definite nominative]: Republic of Moldova (official name of Moldova: a country in Eastern Europe)"
+     ]
+    },
+    {
+     "w": "Bulgaria",
+     "he": "בולגריה",
+     "en": "Bulgaria",
+     "base": "Bulgaria",
+     "dict": [
+      "bulgaria (name): Bulgaria (a country in Southeastern Europe); a neighbourhood of Cluj-Napoca, Cluj County, Romania"
+     ]
+    },
+    {
+     "w": "Serbia",
+     "he": "סרביה",
+     "en": "Serbia",
+     "base": "Serbia",
+     "dict": [
+      "serbia (name): Serbia (a country on the Balkan Peninsula in Southeastern Europe)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "Ungaria",
+     "he": "הונגריה",
+     "en": "Hungary",
+     "base": "Ungaria",
+     "dict": [
+      "ungaria (name): Hungary (a country in Central Europe; official name: Republica Ungară)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vârful Moldoveanu are 2544 de metri.",
+   "he": "פסגת מולדובאנו גבוהה 2544 מטרים.",
+   "en": "Moldoveanu Peak is 2,544 metres high.",
+   "tokens": [
+    {
+     "w": "Vârful",
+     "he": "פסגת",
+     "en": "the peak (of)",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun) [accusative definite nominative singular]: pointed tip; top, upper extremity of something; peak, summit of a mountain"
+     ]
+    },
+    {
+     "w": "Moldoveanu",
+     "he": "מולדובאנו",
+     "en": "Moldoveanu",
+     "base": "Moldoveanu",
+     "dict": [
+      "moldoveanu (name): a surname transferred from the place name; a peak in the Carpathian Mountains; it is the highest peak in Romania"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה (גובה)",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "2544",
+     "he": "2544",
+     "en": "2544",
+     "base": "2544"
+    },
+    {
+     "w": "de",
+     "he": "(מילת קישור אחרי מספר)",
+     "en": "(link word after a number)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "metri",
+     "he": "מטרים",
+     "en": "metres",
+     "base": "metru",
+     "dict": [
+      "metru (noun) [form-of masculine plural]: metre",
+      "lovitură de la 11 metri (noun) [plural]: penalty kick",
+      "metru cub (noun) [plural]: cubic meter",
+      "metru pătrat (noun) [plural]: square meter"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce fluviu curge la granița de sud a României?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what, which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "fluviu",
+     "he": "נהר (גדול)",
+     "en": "(large) river",
+     "base": "fluviu",
+     "dict": [
+      "fluviu (noun): a (large) river (large stream which drains a landmass)"
+     ]
+    },
+    {
+     "w": "curge",
+     "he": "זורם",
+     "en": "flows",
+     "base": "a curge",
+     "dict": [
+      "curge (verb): to flow, run (liquid), drip"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־ / לאורך",
+     "en": "at, along",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "granița",
+     "he": "הגבול",
+     "en": "the border",
+     "base": "graniță",
+     "dict": [
+      "graniță (noun) [accusative definite nominative singular]: boundary, border",
+      "granița (name): a river in Suceava County, Romania, tributary to the Neagra Șarului"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "sud",
+     "he": "דרום",
+     "en": "south",
+     "base": "sud",
+     "dict": [
+      "sud (noun): south",
+      "europa de sud (name) [accusative definite nominative]: Southern Europe (a sociopolitical region of Europe including such countries as Spain, Portugal, Italy, and Greece)",
+      "africa de sud (name) [accusative definite nominative]: South Africa (a country in Southern Africa)",
+      "coreea de sud (name) [accusative definite nominative]: South Korea (a country in East Asia, comprising the southern part of the Korean Peninsula; official name: Republica Coreea)",
+      "america de sud (name) [accusative definite nominative]: South America (the continent forming the southern part of the Americas)"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "של",
+     "en": "of (f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 6,
+     "he": "דרומי",
+     "en": "southern"
+    }
+   ]
+  },
+  {
+   "ro": "București este cel mai mare oraș.",
+   "he": "בוקרשט היא העיר הגדולה ביותר.",
+   "en": "Bucharest is the biggest city.",
+   "tokens": [
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "cel",
+     "he": "ה־ (ביותר)",
+     "en": "the (superlative)",
+     "base": "cel",
+     "dict": [
+      "cel (det): that",
+      "cel (article): the",
+      "cel (pron): the one (that is)"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "mare",
+     "he": "גדולה",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "city",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "הגדולה ביותר",
+     "en": "the biggest"
+    }
+   ]
+  },
+  {
+   "ro": "munți înalți",
+   "he": "הרים גבוהים",
+   "en": "high mountains",
+   "tokens": [
+    {
+     "w": "munți",
+     "he": "הרים",
+     "en": "mountains",
+     "base": "munte",
+     "dict": [
+      "munte (noun) [plural]: mountain"
+     ]
+    },
+    {
+     "w": "înalți",
+     "he": "גבוהים",
+     "en": "high",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj) [masculine plural]: tall; high",
+      "înălța (verb) [indicative present second-person singular]: to raise, hoist; to fly"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cel mai înalt vârf este Moldoveanu, în Munții Făgăraș.",
+   "he": "הפסגה הגבוהה ביותר היא מולדובאנו, בהרי פגרש.",
+   "en": "The highest peak is Moldoveanu, in the Făgăraș Mountains.",
+   "tokens": [
+    {
+     "w": "Cel",
+     "he": "ה־ (ביותר)",
+     "en": "the (superlative)",
+     "base": "cel",
+     "dict": [
+      "cel (det): that",
+      "cel (article): the",
+      "cel (pron): the one (that is)"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה",
+     "en": "high",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    },
+    {
+     "w": "vârf",
+     "he": "פסגה",
+     "en": "peak",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun): pointed tip; top, upper extremity of something; peak, summit of a mountain",
+      "vârf (name): a village in Năeni, Buzău County, Romania",
+      "oră de vârf (noun) [plural]: rush hour, peak hour"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Moldoveanu",
+     "he": "מולדובאנו",
+     "en": "Moldoveanu",
+     "base": "Moldoveanu",
+     "dict": [
+      "moldoveanu (name): a surname transferred from the place name; a peak in the Carpathian Mountains; it is the highest peak in Romania"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Munții",
+     "he": "הרי",
+     "en": "the mountains (of)",
+     "base": "munte",
+     "dict": [
+      "munte (noun) [accusative definite nominative plural]: mountain"
+     ]
+    },
+    {
+     "w": "Făgăraș",
+     "he": "פגרש",
+     "en": "Făgăraș",
+     "base": "Făgăraș",
+     "dict": [
+      "făgăraș (name): a city in Brașov County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "הגבוהה ביותר",
+     "en": "the highest"
+    }
+   ]
+  },
+  {
+   "ro": "Mănăstirea Voroneț este în Bucovina.",
+   "he": "מנזר וורונץ נמצא בבוקובינה.",
+   "en": "Voroneț Monastery is in Bucovina.",
+   "tokens": [
+    {
+     "w": "Mănăstirea",
+     "he": "מנזר",
+     "en": "the monastery (of)",
+     "base": "mănăstire",
+     "dict": [
+      "mănăstire (noun) [accusative definite nominative singular]: monastery",
+      "mănăstirea (name): a village in Pătârlagele, Buzău County, Romania; a village in Mica, Cluj County, Romania; a village in Cobia, Dâmbovița County, Romania"
+     ]
+    },
+    {
+     "w": "Voroneț",
+     "he": "וורונץ",
+     "en": "Voroneț",
+     "base": "Voroneț",
+     "dict": [
+      "voroneț (name): a locality in Gura Humorului, Suceava County, Romania"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Bucovina",
+     "he": "בוקובינה",
+     "en": "Bucovina",
+     "base": "Bucovina",
+     "dict": [
+      "bucovina (name): Bukovina (a historical region of Eastern Europe on the northern slopes of the northeastern Carpathian Mountains and adjoining plains, currently split between Romania and Ukraine)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Constanța este un port mare.",
+   "he": "קונסטנצה היא נמל גדול.",
+   "en": "Constanța is a big port.",
+   "tokens": [
+    {
+     "w": "Constanța",
+     "he": "קונסטנצה",
+     "en": "Constanța",
+     "base": "Constanța",
+     "dict": [
+      "constanța (name): Constanța (the capital city of Constanța County, Romania); a county of Romania; a female given name, equivalent to English Constance",
+      "constanță (noun) [accusative definite nominative singular]: constancy"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית)",
+     "en": "a",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "port",
+     "he": "נמל",
+     "en": "port",
+     "base": "port",
+     "dict": [
+      "port (noun): port (town with port)",
+      "purta (verb) [first-person form-of indicative present singular subjunctive]: to carry, bear; to wear; to behave, comport or conduct oneself",
+      "căpitan de port (noun) [plural]: harbor master"
+     ]
+    },
+    {
+     "w": "mare",
+     "he": "גדול",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde se varsă Dunărea?",
+   "he": "לאן נשפכת הדנובה?",
+   "en": "Where does the Danube flow into?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "לאן / איפה",
+     "en": "where (to)",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "varsă",
+     "he": "שופך",
+     "en": "pours",
+     "base": "a vărsa",
+     "dict": [
+      "vărsa (verb) [present singular third-person]: to spill (something); to spill (be spilled); to vomit",
+      "vărsa sânge (verb) [present singular third-person]: to spill blood"
+     ]
+    },
+    {
+     "w": "Dunărea",
+     "he": "הדנובה",
+     "en": "the Danube",
+     "base": "Dunăre",
+     "dict": [
+      "dunăre (name) [accusative definite nominative]: Danube (a river in Europe; flowing 2,850 kilometers from the confluence of the Breg and Brigach at Donaueschingen, Germany, through Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, and Ukraine, into the Black Sea)",
+      "dunărea (name): a village in Seimeni, Constanța County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "נשפך",
+     "en": "flows (into)"
+    }
+   ]
+  },
+  {
+   "ro": "Cel mai înalt vârf este Moldoveanu.",
+   "he": "הפסגה הגבוהה ביותר היא מולדובאנו.",
+   "en": "The highest peak is Moldoveanu.",
+   "tokens": [
+    {
+     "w": "Cel",
+     "he": "ה־ (ביותר)",
+     "en": "the (superlative)",
+     "base": "cel",
+     "dict": [
+      "cel (det): that",
+      "cel (article): the",
+      "cel (pron): the one (that is)"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה",
+     "en": "high",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    },
+    {
+     "w": "vârf",
+     "he": "פסגה",
+     "en": "peak",
+     "base": "vârf",
+     "dict": [
+      "vârf (noun): pointed tip; top, upper extremity of something; peak, summit of a mountain",
+      "vârf (name): a village in Năeni, Buzău County, Romania",
+      "oră de vârf (noun) [plural]: rush hour, peak hour"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Moldoveanu",
+     "he": "מולדובאנו",
+     "en": "Moldoveanu",
+     "base": "Moldoveanu",
+     "dict": [
+      "moldoveanu (name): a surname transferred from the place name; a peak in the Carpathian Mountains; it is the highest peak in Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "הגבוהה ביותר",
+     "en": "the highest"
+    }
+   ]
+  },
+  {
+   "ro": "Castelul Peleș este în Sinaia.",
+   "he": "טירת פלש נמצאת בסינאיה.",
+   "en": "Peleș Castle is in Sinaia.",
+   "tokens": [
+    {
+     "w": "Castelul",
+     "he": "טירת",
+     "en": "the castle (of)",
+     "base": "castel",
+     "dict": [
+      "castel (noun) [accusative definite nominative singular]: castle (fortified building)"
+     ]
+    },
+    {
+     "w": "Peleș",
+     "he": "פלש",
+     "en": "Peleș",
+     "base": "Peleș",
+     "dict": [
+      "peleș (name): a river in Prahova, Romania, tributary to the Prahova; a village in Sohodol, Alba County, Romania; a village in Lazuri, Satu Mare County, Romania"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Sinaia",
+     "he": "סינאיה",
+     "en": "Sinaia",
+     "base": "Sinaia",
+     "dict": [
+      "sinaia (name): a town in Prahova County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Palatul Parlamentului este în București.",
+   "he": "ארמון הפרלמנט נמצא בבוקרשט.",
+   "en": "The Palace of Parliament is in Bucharest.",
+   "tokens": [
+    {
+     "w": "Palatul",
+     "he": "ארמון",
+     "en": "the palace (of)",
+     "base": "palat",
+     "dict": [
+      "palat (noun) [accusative definite nominative singular]: palace; palate"
+     ]
+    },
+    {
+     "w": "Parlamentului",
+     "he": "הפרלמנט",
+     "en": "of the Parliament",
+     "base": "parlament",
+     "dict": [
+      "parlament (noun) [dative definite genitive singular]: parliament (elected political institution)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "București",
+     "he": "בוקרשט",
+     "en": "Bucharest",
+     "base": "București",
+     "dict": [
+      "bucurești (name): Bucharest (the capital city of Romania)",
+      "букурешть (name) [romanization]: Post-1930s Cyrillic spelling of București."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cimitirul Vesel este în Săpânța.",
+   "he": "„בית הקברות העליז” נמצא בסאפנצה.",
+   "en": "The Merry Cemetery is in Săpânța.",
+   "tokens": [
+    {
+     "w": "Cimitirul",
+     "he": "בית הקברות",
+     "en": "the cemetery",
+     "base": "cimitir",
+     "dict": [
+      "cimitir (noun) [accusative definite nominative singular]: cemetery"
+     ]
+    },
+    {
+     "w": "Vesel",
+     "he": "העליז",
+     "en": "merry",
+     "base": "vesel",
+     "dict": [
+      "vesel (adj): glad, cheerful, joyful, happy",
+      "vesel (name): a surname"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Săpânța",
+     "he": "סאפנצה",
+     "en": "Săpânța",
+     "base": "Săpânța",
+     "dict": [
+      "săpânța (name): a commune of Maramureș County, Romania; a village in Săpânța, Maramureș County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

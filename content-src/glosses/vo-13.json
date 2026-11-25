@@ -1,0 +1,3089 @@
+{
+ "unit": "vo-13",
+ "lessons": {
+  "vo-13-l1": {
+   "words": [
+    {
+     "ro": "rezervare",
+     "he": "הזמנה (במלון)",
+     "en": "booking"
+    },
+    {
+     "ro": "etaj",
+     "he": "קומה",
+     "en": "floor"
+    },
+    {
+     "ro": "recepție",
+     "he": "דלפק הקבלה",
+     "en": "reception"
+    },
+    {
+     "ro": "cartelă de acces",
+     "he": "כרטיס מגנטי לחדר",
+     "en": "key card"
+    },
+    {
+     "ro": "act de identitate",
+     "he": "תעודה מזהה",
+     "en": "ID document"
+    },
+    {
+     "ro": "Bine ați venit!",
+     "he": "ברוכים הבאים!",
+     "en": "welcome!"
+    },
+    {
+     "ro": "mic dejun",
+     "he": "ארוחת בוקר",
+     "en": "breakfast"
+    },
+    {
+     "ro": "inclus",
+     "he": "כלול",
+     "en": "included"
+    },
+    {
+     "ro": "cazare",
+     "he": "לינה",
+     "en": "accommodation"
+    },
+    {
+     "ro": "Poftiți!",
+     "he": "בבקשה, קחו!",
+     "en": "here you are!"
+    },
+    {
+     "ro": "Ședere plăcută!",
+     "he": "שהייה נעימה!",
+     "en": "have a pleasant stay!"
+    },
+    {
+     "ro": "pe numele",
+     "he": "על השם",
+     "en": "under the name"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "vo-13-l2": {
+   "words": [
+    {
+     "ro": "culoar",
+     "he": "מסדרון",
+     "en": "corridor"
+    },
+    {
+     "ro": "în dreapta",
+     "he": "בצד ימין",
+     "en": "on the right"
+    },
+    {
+     "ro": "în stânga",
+     "he": "בצד שמאל",
+     "en": "on the left"
+    },
+    {
+     "ro": "a achita",
+     "he": "לשלם (חשבון)",
+     "en": "to pay (a bill)"
+    },
+    {
+     "ro": "a elibera camera",
+     "he": "לפנות את החדר",
+     "en": "to vacate the room"
+    },
+    {
+     "ro": "nopți",
+     "he": "לילות",
+     "en": "nights"
+    },
+    {
+     "ro": "La ce oră",
+     "he": "באיזו שעה",
+     "en": "at what time"
+    },
+    {
+     "ro": "Mergeți",
+     "he": "לך / לכי (מנומס)",
+     "en": "go (polite)"
+    },
+    {
+     "ro": "Trebuie să",
+     "he": "צריך ל־",
+     "en": "must / have to"
+    },
+    {
+     "ro": "la plecare",
+     "he": "בעת העזיבה",
+     "en": "when leaving"
+    },
+    {
+     "ro": "până la",
+     "he": "עד",
+     "en": "until / by"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "vo-13-l3": {
+   "words": [
+    {
+     "ro": "munte",
+     "he": "הר",
+     "en": "mountain"
+    },
+    {
+     "ro": "pârtie",
+     "he": "מסלול סקי",
+     "en": "ski slope"
+    },
+    {
+     "ro": "sanie",
+     "he": "מזחלת",
+     "en": "sled"
+    },
+    {
+     "ro": "plajă",
+     "he": "חוף ים",
+     "en": "beach"
+    },
+    {
+     "ro": "Este ceață",
+     "he": "יש ערפל",
+     "en": "it's foggy"
+    },
+    {
+     "ro": "grade",
+     "he": "מעלות",
+     "en": "degrees"
+    },
+    {
+     "ro": "bate vântul",
+     "he": "נושבת רוח",
+     "en": "it's windy"
+    },
+    {
+     "ro": "se dau cu sania",
+     "he": "גולשים במזחלת",
+     "en": "go sledding"
+    },
+    {
+     "ro": "Am rezervat",
+     "he": "הזמנתי",
+     "en": "I booked"
+    },
+    {
+     "ro": "Au plecat",
+     "he": "הם יצאו לדרך",
+     "en": "they left"
+    },
+    {
+     "ro": "Prefer să",
+     "he": "אני מעדיף/ה ל־",
+     "en": "I prefer to"
+    },
+    {
+     "ro": "pentru că",
+     "he": "כי",
+     "en": "because"
+    }
+   ],
+   "guide": [
+    3,
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "cartelă de acces",
+   "he": "כרטיס מגנטי לחדר",
+   "en": "a key card",
+   "tokens": [
+    {
+     "w": "cartelă",
+     "he": "כרטיס (מגנטי)",
+     "en": "card",
+     "base": "cartelă",
+     "dict": [
+      "cartela (verb) [indicative perfect singular third-person]: to create a cartel",
+      "cartelă (noun): card (typically a telephone, travel or access card)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "acces",
+     "he": "גישה / כניסה",
+     "en": "access",
+     "base": "acces",
+     "dict": [
+      "accede (verb) [participle past]: to accede, to reach (a place)",
+      "acces (noun): access; fit, attack, access",
+      "drum de acces (noun) [plural]: access road",
+      "punct de acces (noun) [plural]: access point",
+      "șosea de acces (noun) [plural]: access road"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "כרטיס מגנטי לחדר",
+     "en": "key card"
+    }
+   ]
+  },
+  {
+   "ro": "act de identitate",
+   "he": "תעודה מזהה",
+   "en": "an ID document",
+   "tokens": [
+    {
+     "w": "act",
+     "he": "מסמך / תעודה",
+     "en": "document",
+     "base": "act",
+     "dict": [
+      "act (noun): act, deed, action"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "identitate",
+     "he": "זהות",
+     "en": "identity",
+     "base": "identitate",
+     "dict": [
+      "identitate (noun): identity",
+      "card de identitate (noun) [plural]: ID card",
+      "carte de identitate (noun) [plural]: ID card",
+      "document de identitate (noun) [plural]: identity document, ID card",
+      "bilet de identitate (noun) [plural]: identity card"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "תעודה מזהה",
+     "en": "ID document"
+    }
+   ]
+  },
+  {
+   "ro": "Bine ați venit!",
+   "he": "ברוכים הבאים!",
+   "en": "Welcome!",
+   "tokens": [
+    {
+     "w": "Bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "ați",
+     "he": "את/ה (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "venit",
+     "he": "בא (צורת עבר)",
+     "en": "come",
+     "base": "a veni",
+     "dict": [
+      "veni (verb) [participle past]: to come",
+      "venit (noun): coming, arrival; income, revenue",
+      "impozit pe venit (noun) [plural]: income tax",
+      "veni pe nepusă masă (verb) [participle past]: to come unexpectedly",
+      "veni de hac (verb) [participle past]: to overcome, to defeat"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "ברוכים הבאים!",
+     "en": "welcome!"
+    }
+   ]
+  },
+  {
+   "ro": "Camera dumneavoastră este la etajul trei.",
+   "he": "החדר שלכם בקומה השלישית.",
+   "en": "Your room is on the third floor.",
+   "tokens": [
+    {
+     "w": "Camera",
+     "he": "החדר",
+     "en": "the room",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [accusative definite feminine form-of nominative singular]: room; chamber; camera (device for taking still or moving pictures)"
+     ]
+    },
+    {
+     "w": "dumneavoastră",
+     "he": "שלך (מנומס)",
+     "en": "your (polite)",
+     "base": "dumneavoastră",
+     "dict": [
+      "dumneavoastră (pron): you (singular and plural, polite)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "on / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "etajul",
+     "he": "הקומה",
+     "en": "the floor",
+     "base": "etaj",
+     "dict": [
+      "etaj (noun) [accusative definite nominative singular]: floor (a storey/story of a building)"
+     ]
+    },
+    {
+     "w": "trei",
+     "he": "שלוש",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "בקומה השלישית",
+     "en": "on the third floor"
+    }
+   ]
+  },
+  {
+   "ro": "Ședere plăcută!",
+   "he": "שהייה נעימה!",
+   "en": "Have a pleasant stay!",
+   "tokens": [
+    {
+     "w": "Ședere",
+     "he": "שהייה",
+     "en": "stay",
+     "base": "ședere",
+     "dict": [
+      "ședere (noun): stay (in a city, a place)"
+     ]
+    },
+    {
+     "w": "plăcută",
+     "he": "נעימה",
+     "en": "pleasant",
+     "base": "plăcut",
+     "dict": [
+      "plăcut (adj) [feminine singular]: pleasant, nice, agreeable, pleasing, enjoyable"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שהייה נעימה!",
+     "en": "have a pleasant stay!"
+    }
+   ]
+  },
+  {
+   "ro": "Avem o cameră cu mic dejun inclus.",
+   "he": "יש לנו חדר עם ארוחת בוקר כלולה.",
+   "en": "We have a room with breakfast included.",
+   "tokens": [
+    {
+     "w": "Avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cameră",
+     "he": "חדר",
+     "en": "room",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun): room; chamber; camera (device for taking still or moving pictures)",
+      "antenă de cameră (noun) [plural]: rabbit ears"
+     ],
+     "teacher": "חדר"
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "mic",
+     "he": "קטן",
+     "en": "small",
+     "base": "mic",
+     "dict": [
+      "mic (adj): little, small",
+      "mic (noun): little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "nimic (adv) [alternative regional syncope]: synonym of deloc (“not at all”)",
+      "nimic (noun) [alternative regional syncope]: nothingness; trifle, nothing, bagatelle",
+      "nimic (pron) [alternative regional syncope]: nothing"
+     ]
+    },
+    {
+     "w": "dejun",
+     "he": "ארוחה",
+     "en": "meal",
+     "base": "dejun",
+     "dict": [
+      "dejun (noun): lunch"
+     ]
+    },
+    {
+     "w": "inclus",
+     "he": "כלול",
+     "en": "included",
+     "base": "inclus",
+     "dict": [
+      "include (verb) [participle past]: to include",
+      "inclus (adj): included"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "ארוחת בוקר",
+     "en": "breakfast"
+    }
+   ]
+  },
+  {
+   "ro": "Am o rezervare pe numele Levi.",
+   "he": "יש לי הזמנה על השם לוי.",
+   "en": "I have a booking under the name Levi.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rezervare",
+     "he": "הזמנה",
+     "en": "booking",
+     "base": "rezervare",
+     "dict": [
+      "rezervare (noun): reservation"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on / under",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "numele",
+     "he": "השם",
+     "en": "the name",
+     "base": "nume",
+     "dict": [
+      "nume (noun) [accusative definite nominative singular]: name"
+     ]
+    },
+    {
+     "w": "Levi",
+     "he": "לוי",
+     "en": "Levi",
+     "base": "Levi"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "על השם",
+     "en": "under the name"
+    }
+   ]
+  },
+  {
+   "ro": "Vă rog să completați acest formular.",
+   "he": "בבקשה מלאו את הטופס הזה.",
+   "en": "Please fill in this form.",
+   "tokens": [
+    {
+     "w": "Vă",
+     "he": "אותך (מנומס)",
+     "en": "you (polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "completați",
+     "he": "למלא (את/ה, מנומס)",
+     "en": "fill in (you, polite)",
+     "base": "a completa",
+     "dict": [
+      "completa (verb) [indicative plural present second-person]: to complete (to make whole); to fill in",
+      "completat (adj) [masculine plural]: completed"
+     ]
+    },
+    {
+     "w": "acest",
+     "he": "הזה",
+     "en": "this",
+     "base": "acest",
+     "dict": [
+      "acest (det): this"
+     ]
+    },
+    {
+     "w": "formular",
+     "he": "טופס",
+     "en": "form",
+     "base": "formular",
+     "dict": [
+      "formular (noun): form"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בבקשה (מנומס)",
+     "en": "please (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Avem o rezervare pentru trei nopți.",
+   "he": "יש לנו הזמנה לשלושה לילות.",
+   "en": "We have a booking for three nights.",
+   "tokens": [
+    {
+     "w": "Avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rezervare",
+     "he": "הזמנה",
+     "en": "booking",
+     "base": "rezervare",
+     "dict": [
+      "rezervare (noun): reservation"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "ל־ / עבור",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "trei",
+     "he": "שלושה",
+     "en": "three",
+     "base": "trei",
+     "dict": [
+      "trei (num): three",
+      "șosetă trei sferturi (noun) [plural]: knee sock",
+      "pescăruș cu trei degete (noun) [plural]: black-legged kittiwake (Rissa tridactyla)"
+     ]
+    },
+    {
+     "w": "nopți",
+     "he": "לילות",
+     "en": "nights",
+     "base": "noapte",
+     "dict": [
+      "noapte (noun) [plural]: night",
+      "noapte polară (noun) [plural]: polar night",
+      "noapte albă (noun) [plural]: white night, a sleepless night"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Micul dejun este de la ora șapte la ora zece.",
+   "he": "ארוחת הבוקר משבע עד עשר.",
+   "en": "Breakfast is from seven to ten.",
+   "tokens": [
+    {
+     "w": "Micul",
+     "he": "הקטן",
+     "en": "the small",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [definite error-unrecognized-form masculine neuter singular]: little, small",
+      "mic (noun) [accusative definite nominative singular]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "papagal micul alexander (noun) [plural]: ring-necked parakeet (Psittacula krameri)"
+     ]
+    },
+    {
+     "w": "dejun",
+     "he": "ארוחה",
+     "en": "meal",
+     "base": "dejun",
+     "dict": [
+      "dejun (noun): lunch"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "עד",
+     "en": "to (until)",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "ארוחת הבוקר",
+     "en": "breakfast"
+    },
+    {
+     "from": 3,
+     "to": 9,
+     "he": "משבע עד עשר",
+     "en": "from seven to ten o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Mergeți pe culoar, restaurantul este în dreapta.",
+   "he": "לכו לאורך המסדרון, המסעדה בצד ימין.",
+   "en": "Go down the corridor, the restaurant is on the right.",
+   "tokens": [
+    {
+     "w": "Mergeți",
+     "he": "לך / לכי (מנומס)",
+     "en": "go (polite)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative plural present second-person]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "לאורך",
+     "en": "along",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "culoar",
+     "he": "מסדרון",
+     "en": "corridor",
+     "base": "culoar",
+     "dict": [
+      "culoar (noun): corridor"
+     ]
+    },
+    {
+     "w": "restaurantul",
+     "he": "המסעדה",
+     "en": "the restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun) [accusative definite nominative singular]: restaurant"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "on / in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "dreapta",
+     "he": "ימין",
+     "en": "right",
+     "base": "dreapta",
+     "dict": [
+      "drept (adj) [definite error-unrecognized-form feminine singular]: right (referring to the direction or side); right, just, moral; straight",
+      "dreapta (noun): right (direction; right hand side); the right; right-wing",
+      "trage pe dreapta (verb) [canonical]: to pull over; to pull someone over; to hit the sack, go to bed"
+     ],
+     "teacher": "ימינה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "לאורך המסדרון",
+     "en": "along the corridor"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "בצד ימין",
+     "en": "on the right"
+    }
+   ]
+  },
+  {
+   "ro": "Restaurantul nu este în dreapta, este în stânga.",
+   "he": "המסעדה לא בצד ימין, היא בצד שמאל.",
+   "en": "The restaurant isn't on the right, it's on the left.",
+   "tokens": [
+    {
+     "w": "Restaurantul",
+     "he": "המסעדה",
+     "en": "the restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun) [accusative definite nominative singular]: restaurant"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "on / in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "dreapta",
+     "he": "ימין",
+     "en": "right",
+     "base": "dreapta",
+     "dict": [
+      "drept (adj) [definite error-unrecognized-form feminine singular]: right (referring to the direction or side); right, just, moral; straight",
+      "dreapta (noun): right (direction; right hand side); the right; right-wing",
+      "trage pe dreapta (verb) [canonical]: to pull over; to pull someone over; to hit the sack, go to bed"
+     ],
+     "teacher": "ימינה"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "on / in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "stânga",
+     "he": "שמאל",
+     "en": "left",
+     "base": "stânga",
+     "dict": [
+      "stâng (adj) [definite error-unrecognized-form feminine singular]: left (direction)",
+      "stânga (noun): left (direction; left hand side); the left; left-wing",
+      "stângă (noun) [accusative definite nominative singular]: obsolete form of stâncă"
+     ],
+     "teacher": "שמאלה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בצד ימין",
+     "en": "on the right"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "בצד שמאל",
+     "en": "on the left"
+    }
+   ]
+  },
+  {
+   "ro": "— Trebuie să achit acum? — Nu, puteți achita la plecare.",
+   "he": "— צריך לשלם עכשיו? — לא, אפשר לשלם בעת העזיבה.",
+   "en": "— Do I have to pay now? — No, you can pay when you leave.",
+   "tokens": [
+    {
+     "w": "Trebuie",
+     "he": "צריך",
+     "en": "must / have to",
+     "base": "a trebui",
+     "dict": [
+      "trebui (verb) [present singular third-person]: to be necessary, to need to, to have to; to need, to be in need of"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "achit",
+     "he": "לשלם (אני)",
+     "en": "pay (I)",
+     "base": "a achita",
+     "dict": [
+      "achita (verb) [first-person indicative present singular]: to pay off (fulfil a financial obligation); to acquit; to relieve oneself of a duty"
+     ]
+    },
+    {
+     "w": "acum",
+     "he": "עכשיו",
+     "en": "now",
+     "base": "acum",
+     "dict": [
+      "acum (adv): now; right now; at present.; ago"
+     ],
+     "teacher": "עכשיו"
+    },
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "no",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "puteți",
+     "he": "את/ה יכול/ה (מנומס)",
+     "en": "you can (polite)",
+     "base": "a putea",
+     "dict": [
+      "putea (verb) [indicative plural present second-person]: to be able to; can, could, may; to be possible, to be conceivable, to be a possibility"
+     ]
+    },
+    {
+     "w": "achita",
+     "he": "לשלם",
+     "en": "pay",
+     "base": "a achita",
+     "dict": [
+      "achita (verb): to pay off (fulfil a financial obligation); to acquit; to relieve oneself of a duty"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "plecare",
+     "he": "עזיבה",
+     "en": "departure",
+     "base": "plecare",
+     "dict": [
+      "plecare (noun): departure, parting, leaving; sailing",
+      "punct de plecare (noun) [plural]: starting point"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני צריך/ה לשלם?",
+     "en": "do I have to pay?"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "בעת העזיבה",
+     "en": "when you leave"
+    }
+   ]
+  },
+  {
+   "ro": "Vă rog să eliberați camera până la ora douăsprezece.",
+   "he": "בבקשה פנו את החדר עד השעה שתים־עשרה.",
+   "en": "Please vacate the room by twelve o'clock.",
+   "tokens": [
+    {
+     "w": "Vă",
+     "he": "אותך (מנומס)",
+     "en": "you (polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "eliberați",
+     "he": "לפנות (את/ה, מנומס)",
+     "en": "vacate (you, polite)",
+     "base": "a elibera",
+     "dict": [
+      "elibera (verb) [indicative plural present second-person]: to free, set free, release; to liberate; to honourably discharge",
+      "eliberat (adj) [masculine plural]: freed, emancipated"
+     ]
+    },
+    {
+     "w": "camera",
+     "he": "החדר",
+     "en": "the room",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun) [accusative definite feminine form-of nominative singular]: room; chamber; camera (device for taking still or moving pictures)"
+     ]
+    },
+    {
+     "w": "până",
+     "he": "עד",
+     "en": "until",
+     "base": "până",
+     "dict": [
+      "până (adv): Optionally preceding și (“even”, adverb) for emphasis or clarification.",
+      "până (conj): until, till, up to",
+      "până (prep): until, till, up to; over to"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ]
+    },
+    {
+     "w": "douăsprezece",
+     "he": "שתים־עשרה",
+     "en": "twelve",
+     "base": "doisprezece",
+     "dict": [
+      "doisprezece (num) [feminine]: twelve"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בבקשה (מנומס)",
+     "en": "please (polite)"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "עד",
+     "en": "until / by"
+    }
+   ]
+  },
+  {
+   "ro": "Am o rezervare pentru două nopți.",
+   "he": "יש לי הזמנה לשני לילות.",
+   "en": "I have a booking for two nights.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rezervare",
+     "he": "הזמנה",
+     "en": "booking",
+     "base": "rezervare",
+     "dict": [
+      "rezervare (noun): reservation"
+     ]
+    },
+    {
+     "w": "pentru",
+     "he": "ל־ / עבור",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "două",
+     "he": "שני",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "nopți",
+     "he": "לילות",
+     "en": "nights",
+     "base": "noapte",
+     "dict": [
+      "noapte (noun) [plural]: night",
+      "noapte polară (noun) [plural]: polar night",
+      "noapte albă (noun) [plural]: white night, a sleepless night"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pot să plătesc la plecare?",
+   "he": "אפשר לשלם בעת העזיבה?",
+   "en": "Can I pay when I leave?",
+   "tokens": [
+    {
+     "w": "Pot",
+     "he": "אני יכול/ה",
+     "en": "I can",
+     "base": "a putea",
+     "dict": [
+      "pot (noun): pot",
+      "putea (verb) [first-person form-of indicative present singular]: to be able to; can, could, may; to be possible, to be conceivable, to be a possibility"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "plătesc",
+     "he": "לשלם (אני)",
+     "en": "pay (I)",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative present singular]: to pay"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "plecare",
+     "he": "עזיבה",
+     "en": "departure",
+     "base": "plecare",
+     "dict": [
+      "plecare (noun): departure, parting, leaving; sailing",
+      "punct de plecare (noun) [plural]: starting point"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בעת העזיבה",
+     "en": "when leaving"
+    }
+   ]
+  },
+  {
+   "ro": "Restaurantul este la etajul doi.",
+   "he": "המסעדה בקומה השנייה.",
+   "en": "The restaurant is on the second floor.",
+   "tokens": [
+    {
+     "w": "Restaurantul",
+     "he": "המסעדה",
+     "en": "the restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun) [accusative definite nominative singular]: restaurant"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "on / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "etajul",
+     "he": "הקומה",
+     "en": "the floor",
+     "base": "etaj",
+     "dict": [
+      "etaj (noun) [accusative definite nominative singular]: floor (a storey/story of a building)"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שתיים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "בקומה השנייה",
+     "en": "on the second floor"
+    }
+   ]
+  },
+  {
+   "ro": "Este ceață.",
+   "he": "יש ערפל.",
+   "en": "It's foggy.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ceață",
+     "he": "ערפל",
+     "en": "fog",
+     "base": "ceață",
+     "dict": [
+      "ceață (noun): fog, mist",
+      "băga în ceață (verb) [canonical]: to confuse (someone), to alienate (someone), to leave (someone) at a loss for words"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "יש ערפל",
+     "en": "it's foggy"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt minus două grade și bate vântul.",
+   "he": "מינוס שתי מעלות ונושבת רוח.",
+   "en": "It's minus two degrees and windy.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "יש (להיות)",
+     "en": "there are (it is)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "minus",
+     "he": "מינוס",
+     "en": "minus",
+     "base": "minus",
+     "dict": [
+      "minus (adv): minus",
+      "minus (noun): minus",
+      "semn minus (noun) [plural]: minus sign"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתי",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "grade",
+     "he": "מעלות",
+     "en": "degrees",
+     "base": "grad",
+     "dict": [
+      "grad (noun) [form-of indefinite neuter plural]: degree (unit of measurement for temperature)",
+      "grad celsius (noun) [plural]: degree Celsius",
+      "grad de comparație (noun) [plural]: degree of comparison",
+      "grad de libertate (noun) [plural]: degree of freedom"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "bate",
+     "he": "נושבת (מכה)",
+     "en": "blows (beats)",
+     "base": "a bate",
+     "dict": [
+      "bate (verb): to beat (repeatedly hit for various purposes); to beat (give a beating); to have a fight",
+      "dumnezeu nu bate cu parul (proverb) [alternative]: what goes around comes around, sow the wind, reap the whirlwind, the chickens come home to roost",
+      "bate apa-n piuă (verb) [canonical]: to talk pointlessly",
+      "bate la ochi (verb) [canonical]: to be very obvious",
+      "se bate ca chiorii (verb) [canonical]: to fight like cat and dog"
+     ]
+    },
+    {
+     "w": "vântul",
+     "he": "הרוח",
+     "en": "the wind",
+     "base": "vânt",
+     "dict": [
+      "vânt (noun) [accusative definite nominative singular]: wind (movement of air)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 6,
+     "he": "נושבת רוח",
+     "en": "it's windy"
+    }
+   ]
+  },
+  {
+   "ro": "Iarna schiem. Hotelul este aproape de pârtie.",
+   "he": "בחורף אנחנו עושים סקי. המלון קרוב למסלול הסקי.",
+   "en": "In winter we ski. The hotel is close to the ski slope.",
+   "tokens": [
+    {
+     "w": "Iarna",
+     "he": "בחורף",
+     "en": "in winter",
+     "base": "iarnă",
+     "dict": [
+      "iarnă (noun) [accusative definite nominative singular]: winter"
+     ]
+    },
+    {
+     "w": "schiem",
+     "he": "אנחנו עושים סקי",
+     "en": "we ski",
+     "base": "a schia",
+     "dict": [
+      "schia (verb) [first-person indicative plural present]: to ski"
+     ]
+    },
+    {
+     "w": "Hotelul",
+     "he": "המלון",
+     "en": "the hotel",
+     "base": "hotel",
+     "dict": [
+      "hotel (noun) [accusative definite nominative singular]: hotel"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "aproape",
+     "he": "קרוב",
+     "en": "near",
+     "base": "aproape",
+     "dict": [
+      "aproape (adv): near, close, nearby; almost (very close to), nearly"
+     ],
+     "teacher": "קרוב"
+    },
+    {
+     "w": "de",
+     "he": "ל־",
+     "en": "to",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "pârtie",
+     "he": "מסלול סקי",
+     "en": "ski slope",
+     "base": "pârtie",
+     "dict": [
+      "pârtie (noun): path through the snow; path through a forest or a cultivated field; slope for winter sports"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "קרוב ל־",
+     "en": "close to"
+    }
+   ]
+  },
+  {
+   "ro": "Copiii se dau cu sania.",
+   "he": "הילדים גולשים במזחלת.",
+   "en": "The children are sledding.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "dau",
+     "he": "הם נותנים",
+     "en": "they give",
+     "base": "a da",
+     "dict": [
+      "da (verb) [first-person indicative present singular]: to give; to hit; to jam",
+      "da la muie (verb) [first-person indicative present singular]: to receive a blowjob (fellatio)",
+      "da muie (verb) [first-person indicative present singular]: to receive a blowjob (fellatio) from, get head from",
+      "da jos (verb) [first-person indicative present singular]: to take down; to take off, remove an article of clothing; to shed body weight, lose weight"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם / ב־",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "sania",
+     "he": "המזחלת",
+     "en": "the sled",
+     "base": "sanie",
+     "dict": [
+      "sanie (noun) [accusative definite nominative singular]: sled, sleigh, sledge"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "גולשים במזחלת",
+     "en": "go sledding"
+    }
+   ]
+  },
+  {
+   "ro": "Mergeți mai încet, este ceață!",
+   "he": "סעו לאט יותר, יש ערפל!",
+   "en": "Drive more slowly, it's foggy!",
+   "tokens": [
+    {
+     "w": "Mergeți",
+     "he": "סעו (ציווי)",
+     "en": "go / drive! (plural / polite)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative plural present second-person]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "încet",
+     "he": "לאט",
+     "en": "slowly",
+     "base": "încet",
+     "dict": [
+      "încet (adj): slow; dull; sluggish",
+      "încet (adv): slowly",
+      "înceta (verb) [first-person indicative present singular]: to stop, cease, end; to suspend, put an end to, break off, discontinue; to stop an activity of oneself"
+     ],
+     "teacher": "לאט"
+    },
+    {
+     "w": "este",
+     "he": "יש",
+     "en": "there is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ceață",
+     "he": "ערפל",
+     "en": "fog",
+     "base": "ceață",
+     "dict": [
+      "ceață (noun): fog, mist",
+      "băga în ceață (verb) [canonical]: to confuse (someone), to alienate (someone), to leave (someone) at a loss for words"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "לאט יותר",
+     "en": "more slowly"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "יש ערפל",
+     "en": "it's foggy"
+    }
+   ]
+  },
+  {
+   "ro": "Am rezervat o cameră cu vedere la munte.",
+   "he": "הזמנתי חדר עם נוף להרים.",
+   "en": "I booked a room with a mountain view.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "rezervat",
+     "he": "הזמין (צורת עבר)",
+     "en": "booked",
+     "base": "a rezerva",
+     "dict": [
+      "rezerva (verb) [participle past]: to reserve",
+      "rezervat (adj): reserved"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cameră",
+     "he": "חדר",
+     "en": "room",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun): room; chamber; camera (device for taking still or moving pictures)",
+      "antenă de cameră (noun) [plural]: rabbit ears"
+     ],
+     "teacher": "חדר"
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "vedere",
+     "he": "נוף",
+     "en": "view",
+     "base": "vedere",
+     "dict": [
+      "vedere (noun): sight (the act of seeing); sight (ability to see); view (scenery, vista)",
+      "punct de vedere (noun) [plural]: point of view",
+      "dragoste la prima vedere (noun) [plural]: love at first sight"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "אל / ל־",
+     "en": "to / onto",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הזמנתי",
+     "en": "I booked"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "נוף להרים",
+     "en": "a mountain view"
+    }
+   ]
+  },
+  {
+   "ro": "Au plecat vineri și au ajuns seara.",
+   "he": "הם יצאו ביום שישי והגיעו בערב.",
+   "en": "They left on Friday and arrived in the evening.",
+   "tokens": [
+    {
+     "w": "Au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "plecat",
+     "he": "יצא (צורת עבר)",
+     "en": "left",
+     "base": "a pleca",
+     "dict": [
+      "pleca (verb) [participle past]: to leave, depart; to bow",
+      "plecat (noun): gone, left"
+     ]
+    },
+    {
+     "w": "vineri",
+     "he": "ביום שישי",
+     "en": "on Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ],
+     "teacher": "יום שני"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "ajuns",
+     "he": "הגיע (צורת עבר)",
+     "en": "arrived",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb) [participle past]: to overtake, to catch up; to arrive; to reach",
+      "ajuns (noun): upstart; nouveau riche",
+      "ajunge cuțitul la os (verb) [participle past]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [participle past]: to become very poor"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "בערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הם יצאו לדרך",
+     "en": "they left"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "הם הגיעו",
+     "en": "they arrived"
+    }
+   ]
+  },
+  {
+   "ro": "Iarna prefer să merg la munte.",
+   "he": "בחורף אני מעדיף/ה לנסוע להרים.",
+   "en": "In winter I prefer to go to the mountains.",
+   "tokens": [
+    {
+     "w": "Iarna",
+     "he": "בחורף",
+     "en": "in winter",
+     "base": "iarnă",
+     "dict": [
+      "iarnă (noun) [accusative definite nominative singular]: winter"
+     ]
+    },
+    {
+     "w": "prefer",
+     "he": "אני מעדיף/ה",
+     "en": "I prefer",
+     "base": "a prefera",
+     "dict": [
+      "prefera (verb) [first-person form-of indicative present singular subjunctive]: to prefer",
+      "preferi (verb) [first-person indicative present singular]: dated form of prefera (“to prefer”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "לנסוע (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "להרים",
+     "en": "to the mountains"
+    }
+   ]
+  },
+  {
+   "ro": "Unde ați fost în România? Unde vreți să mergeți?",
+   "he": "איפה הייתם ברומניה? לאן אתם רוצים לנסוע? (פנייה מנומסת)",
+   "en": "Where have you been in Romania? Where do you want to go? (formal)",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "ați",
+     "he": "את/ה (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה (צורת עבר)",
+     "en": "been",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "Unde",
+     "he": "לאן",
+     "en": "where (to)",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "vreți",
+     "he": "את/ה רוצה (מנומס)",
+     "en": "you want (polite)",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [indicative plural present second-person]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "mergeți",
+     "he": "לנסוע (את/ה, מנומס)",
+     "en": "go (you, polite)",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [indicative plural present second-person]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "היית (מנומס)",
+     "en": "you have been (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Am fost la Brașov și la Sinaia. Vreau să merg la Băile Herculane.",
+   "he": "הייתי בבראשוב ובסינאיה. אני רוצה לנסוע לבאילה הרקולאנה.",
+   "en": "I have been to Brașov and Sinaia. I want to go to Băile Herculane.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה (צורת עבר)",
+     "en": "been",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Brașov",
+     "he": "בראשוב",
+     "en": "Brașov",
+     "base": "Brașov",
+     "dict": [
+      "brașov (name): Brașov (the capital city of Brașov County in Transylvania, in central Romania); Brașov (a county in Transylvania, in central Romania)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "in / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Sinaia",
+     "he": "סינאיה",
+     "en": "Sinaia",
+     "base": "Sinaia",
+     "dict": [
+      "sinaia (name): a town in Prahova County, Romania"
+     ]
+    },
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "לנסוע (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Băile",
+     "he": "באילה",
+     "en": "Băile",
+     "base": "Băile Herculane",
+     "dict": [
+      "baie (noun) [accusative definite nominative plural]: bathroom; bath (act of bathing), bathtub; mine, quarry",
+      "băile (name): a village in Balta Albă, Buzău County, Romania",
+      "băile drânceni (name) [alternative]: a village in Drânceni, Vaslui County, Romania"
+     ]
+    },
+    {
+     "w": "Herculane",
+     "he": "הרקולאנה",
+     "en": "Herculane",
+     "base": "Băile Herculane"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הייתי",
+     "en": "I have been"
+    },
+    {
+     "from": 11,
+     "to": 12,
+     "he": "באילה הרקולאנה (עיירת מרחצאות)",
+     "en": "Băile Herculane (spa town)"
+    }
+   ]
+  },
+  {
+   "ro": "Bună ziua! Am o rezervare pe numele Levi.",
+   "he": "שלום! יש לי הזמנה על השם לוי.",
+   "en": "Hello! I have a booking under the name Levi.",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ]
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rezervare",
+     "he": "הזמנה",
+     "en": "booking",
+     "base": "rezervare",
+     "dict": [
+      "rezervare (noun): reservation"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on / under",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "numele",
+     "he": "השם",
+     "en": "the name",
+     "base": "nume",
+     "dict": [
+      "nume (noun) [accusative definite nominative singular]: name"
+     ]
+    },
+    {
+     "w": "Levi",
+     "he": "לוי",
+     "en": "Levi",
+     "base": "Levi"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום (רשמי)",
+     "en": "hello (formal)"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "על השם",
+     "en": "under the name"
+    }
+   ]
+  },
+  {
+   "ro": "Am plătit cazarea când am făcut rezervarea.",
+   "he": "שילמתי על הלינה כשהזמנתי.",
+   "en": "I paid for the room when I booked.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "plătit",
+     "he": "שילם (צורת עבר)",
+     "en": "paid",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [participle past]: to pay",
+      "plăti nemțește (verb) [participle past]: to go Dutch"
+     ]
+    },
+    {
+     "w": "cazarea",
+     "he": "הלינה",
+     "en": "the accommodation",
+     "base": "cazare",
+     "dict": [
+      "cazare (noun) [accusative definite nominative singular]: accommodation"
+     ]
+    },
+    {
+     "w": "când",
+     "he": "כש־ / כאשר",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "כש־ / כאשר"
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "făcut",
+     "he": "עשה (צורת עבר)",
+     "en": "made / did",
+     "base": "a face",
+     "dict": [
+      "face (verb) [participle past]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [participle past]: to make love, to have sex",
+      "făcut (adj): done; made",
+      "face labă (verb) [participle past]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [participle past]: to have sex"
+     ]
+    },
+    {
+     "w": "rezervarea",
+     "he": "ההזמנה",
+     "en": "the booking",
+     "base": "rezervare",
+     "dict": [
+      "rezervare (noun) [accusative definite nominative singular]: reservation"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שילמתי",
+     "en": "I paid"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "he": "הזמנתי",
+     "en": "I made the booking"
+    }
+   ]
+  },
+  {
+   "ro": "Iarna mergem la munte, la schi.",
+   "he": "בחורף אנחנו נוסעים להרים, לעשות סקי.",
+   "en": "In winter we go to the mountains, skiing.",
+   "tokens": [
+    {
+     "w": "Iarna",
+     "he": "בחורף",
+     "en": "in winter",
+     "base": "iarnă",
+     "dict": [
+      "iarnă (noun) [accusative definite nominative singular]: winter"
+     ]
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו נוסעים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "munte",
+     "he": "הר",
+     "en": "mountain",
+     "base": "munte",
+     "dict": [
+      "munte (noun): mountain",
+      "munte (name): a surname",
+      "acvilă de munte (noun) [plural]: golden eagle (Aquila chrysaetos)",
+      "cocoș de munte (noun) [plural]: western capercaillie (Tetrao urogallus)",
+      "gaiță de munte (noun) [plural]: spotted nutcracker (Nucifraga caryocatactes)"
+     ],
+     "teacher": "הר"
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to / for",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "schi",
+     "he": "סקי",
+     "en": "skiing",
+     "base": "schi",
+     "dict": [
+      "schi (noun): ski"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "להרים",
+     "en": "to the mountains"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "לעשות סקי",
+     "en": "skiing"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt minus cinci grade și ninge.",
+   "he": "מינוס חמש מעלות ויורד שלג.",
+   "en": "It's minus five degrees and snowing.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "יש (להיות)",
+     "en": "there are (it is)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "minus",
+     "he": "מינוס",
+     "en": "minus",
+     "base": "minus",
+     "dict": [
+      "minus (adv): minus",
+      "minus (noun): minus",
+      "semn minus (noun) [plural]: minus sign"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "grade",
+     "he": "מעלות",
+     "en": "degrees",
+     "base": "grad",
+     "dict": [
+      "grad (noun) [form-of indefinite neuter plural]: degree (unit of measurement for temperature)",
+      "grad celsius (noun) [plural]: degree Celsius",
+      "grad de comparație (noun) [plural]: degree of comparison",
+      "grad de libertate (noun) [plural]: degree of freedom"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "ninge",
+     "he": "יורד שלג",
+     "en": "it snows",
+     "base": "a ninge",
+     "dict": [
+      "ninge (verb): to snow"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Prefer să merg la mare, pentru că îmi place soarele.",
+   "he": "אני מעדיף/ה לנסוע לים, כי אני אוהב/ת שמש.",
+   "en": "I prefer going to the seaside, because I like the sun.",
+   "tokens": [
+    {
+     "w": "Prefer",
+     "he": "אני מעדיף/ה",
+     "en": "I prefer",
+     "base": "a prefera",
+     "dict": [
+      "prefera (verb) [first-person form-of indicative present singular subjunctive]: to prefer",
+      "preferi (verb) [first-person indicative present singular]: dated form of prefera (“to prefer”)"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "לנסוע (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "mare",
+     "he": "ים",
+     "en": "sea",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "că",
+     "he": "ש־",
+     "en": "that",
+     "base": "că",
+     "dict": [
+      "că (conj): that; for, because; or else",
+      "se face că plouă (verb) [canonical]: to turn a blind eye, to look the other way",
+      "faza e că (phrase) [alternative]: the thing is",
+      "chestia e că (phrase) [alternative]: the thing is",
+      "ideea e că (phrase) [alternative]: the thing is"
+     ]
+    },
+    {
+     "w": "îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "soarele",
+     "he": "השמש",
+     "en": "the sun",
+     "base": "soare",
+     "dict": [
+      "soare (noun) [accusative definite nominative singular]: sun",
+      "soarea (noun) [plural]: party"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 6,
+     "he": "כי",
+     "en": "because"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  }
+ ]
+}

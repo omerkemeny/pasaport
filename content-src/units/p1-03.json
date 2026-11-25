@@ -1,0 +1,1100 @@
+{
+ "id": "p1-03",
+ "titleRo": "Familia",
+ "title": {
+  "he": "המשפחה",
+  "en": "The family"
+ },
+ "subtitle": {
+  "he": "בני משפחה, a avea ו-un/o",
+  "en": "Family members, a avea and un/o"
+ },
+ "icon": "👨‍👩‍👧",
+ "stamp": "Oradea",
+ "skills": [
+  {
+   "id": "vocab.family",
+   "area": "vocab",
+   "title": {
+    "he": "בני משפחה",
+    "en": "Family members"
+   }
+  },
+  {
+   "id": "verbs.a-avea",
+   "area": "verbs",
+   "title": {
+    "he": "הפועל a avea (יש לי)",
+    "en": "Verb a avea (to have)"
+   }
+  },
+  {
+   "id": "articles.indefinite",
+   "area": "articles",
+   "title": {
+    "he": "תווית מסתמת (un, o, niște)",
+    "en": "Indefinite article (un, o, niște)"
+   }
+  },
+  {
+   "id": "nouns.gender",
+   "area": "nouns",
+   "title": {
+    "he": "מין שם העצם",
+    "en": "Noun gender"
+   }
+  },
+  {
+   "id": "interview.family",
+   "area": "interview",
+   "title": {
+    "he": "ראיון: המשפחה שלי",
+    "en": "Interview: my family"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "בני המשפחה — זוגות",
+    "en": "Family members — pairs"
+   },
+   "body": {
+    "he": "רוב מילות המשפחה באות בזוגות. לעיתים קרובות הנקבה נוצרת מהזכר בתוספת ‎-ă או ‎-oară: bunic → bunică, verișor → verișoară. יש גם זוגות שונים לגמרי, כמו tată / mamă ו-frate / soră. nepot פירושו גם נכד וגם אחיין.",
+    "en": "Most family words come in pairs. Often the feminine is the masculine plus -ă or -oară: bunic → bunică, verișor → verișoară. Some pairs are completely different, like tată / mamă and frate / soră. nepot means both grandson and nephew."
+   },
+   "table": [
+    [
+     "עברית / English",
+     "m.",
+     "f."
+    ],
+    [
+     "הורים / parents",
+     "tată",
+     "mamă"
+    ],
+    [
+     "אחים / siblings",
+     "frate",
+     "soră"
+    ],
+    [
+     "סבים / grandparents",
+     "bunic",
+     "bunică"
+    ],
+    [
+     "בני זוג / spouses",
+     "soț",
+     "soție"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "הפועל a avea — יש לי",
+    "en": "The verb a avea — to have"
+   },
+   "body": {
+    "he": "בעברית אומרים \"יש לי\", וברומנית משתמשים בפועל a avea: Am un frate (יש לי אח). הפועל לא סדיר — לומדים בעל פה. אותו פועל משמש לגיל: Am 40 de ani. זהירות: לא Sunt un frate — זה \"אני אח\".",
+    "en": "Hebrew says \"there is to me\"; Romanian uses the verb a avea: Am un frate (I have a brother). It is irregular — learn it by heart. The same verb gives your age: Am 40 de ani. Careful: not Sunt un frate — that means \"I am a brother\"."
+   },
+   "table": [
+    [
+     "",
+     "יחיד / singular",
+     "רבים / plural"
+    ],
+    [
+     "1",
+     "eu am",
+     "noi avem"
+    ],
+    [
+     "2",
+     "tu ai",
+     "voi aveți"
+    ],
+    [
+     "3",
+     "el, ea are",
+     "ei, ele au"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "un או o לפני בן משפחה",
+    "en": "un or o before a family member"
+   },
+   "body": {
+    "he": "un (זכר) ו-o (נקבה) הם התווית הבלתי מיודעת — כמו a באנגלית. בדרך כלל ‎-ă מסמנת נקבה: o soră, o bunică. אבל מגדר אמיתי קובע: tată (אבא) מסתיים ב-ă ובכל זאת un tată, ו-frate הוא un frate.",
+    "en": "un (masculine) and o (feminine) are the indefinite article — like English a. Usually -ă signals feminine: o soră, o bunică. But real-life gender wins: tată (father) ends in ă yet it is un tată, and frate is un frate."
+   },
+   "examples": [
+    {
+     "ro": "Am un frate și o soră.",
+     "tr": {
+      "he": "יש לי אח ואחות.",
+      "en": "I have a brother and a sister."
+     }
+    },
+    {
+     "ro": "Dan este un tată bun.",
+     "tr": {
+      "he": "דן הוא אבא טוב.",
+      "en": "Dan is a good father."
+     }
+    },
+    {
+     "ro": "Avem o familie mare.",
+     "tr": {
+      "he": "יש לנו משפחה גדולה.",
+      "en": "We have a big family."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "בראיון: שאלות על המשפחה",
+    "en": "At the interview: family questions"
+   },
+   "body": {
+    "he": "הפקיד ישאל בנימוס, עם aveți: Aveți copii? (יש לך ילדים?). עונים ב-Da (כן) או Nu (לא) ובמשפט קצר עם am. copil = ילד, ברבים copii; frați = אחים, surori = אחיות.",
+    "en": "The official asks politely, with aveți: Aveți copii? (Do you have children?). Answer Da (yes) or Nu (no) plus a short sentence with am. copil = child, plural copii; frați = brothers, surori = sisters."
+   },
+   "examples": [
+    {
+     "ro": "Aveți copii?",
+     "tr": {
+      "he": "יש לך ילדים? (בנימוס)",
+      "en": "Do you have children? (polite)"
+     }
+    },
+    {
+     "ro": "Da, am un fiu și o fiică.",
+     "tr": {
+      "he": "כן, יש לי בן ובת.",
+      "en": "Yes, I have a son and a daughter."
+     }
+    },
+    {
+     "ro": "Aveți frați sau surori?",
+     "tr": {
+      "he": "יש לך אחים או אחיות?",
+      "en": "Do you have brothers or sisters?"
+     }
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-03-l1",
+   "title": {
+    "he": "אמא, אבא, אח ואחות",
+    "en": "Mom, dad, brother, sister"
+   },
+   "exercises": [
+    {
+     "id": "p1-03-l1-e01",
+     "type": "choice",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "mamă",
+     "options": [
+      {
+       "he": "אמא",
+       "en": "mother"
+      },
+      {
+       "he": "אבא",
+       "en": "father"
+      },
+      {
+       "he": "אחות",
+       "en": "sister"
+      }
+     ],
+     "answer": "mother",
+     "explain": {
+      "he": "mamă = אמא, כמעט כמו בעברית. אבא זה tată ואחות זו soră.",
+      "en": "mamă = mother, almost like \"mama\". Father is tată and sister is soră."
+     }
+    },
+    {
+     "id": "p1-03-l1-e02",
+     "type": "choice",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "frate",
+     "options": [
+      {
+       "he": "אח",
+       "en": "brother"
+      },
+      {
+       "he": "אחות",
+       "en": "sister"
+      },
+      {
+       "he": "בעל",
+       "en": "husband"
+      }
+     ],
+     "answer": "brother",
+     "explain": {
+      "he": "frate = אח (כמו fraternity באנגלית). אחות היא מילה אחרת לגמרי: soră.",
+      "en": "frate = brother (think \"fraternity\"). Sister is a different word: soră."
+     }
+    },
+    {
+     "id": "p1-03-l1-e03",
+     "type": "match",
+     "skill": "vocab.family",
+     "pairs": [
+      {
+       "ro": "mamă",
+       "tr": {
+        "he": "אמא",
+        "en": "mother"
+       }
+      },
+      {
+       "ro": "tată",
+       "tr": {
+        "he": "אבא",
+        "en": "father"
+       }
+      },
+      {
+       "ro": "frate",
+       "tr": {
+        "he": "אח",
+        "en": "brother"
+       }
+      },
+      {
+       "ro": "soră",
+       "tr": {
+        "he": "אחות",
+        "en": "sister"
+       }
+      },
+      {
+       "ro": "familie",
+       "tr": {
+        "he": "משפחה",
+        "en": "family"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-03-l1-e04",
+     "type": "listen",
+     "skill": "vocab.family",
+     "ro": "bunică",
+     "options": [
+      {
+       "he": "סבתא",
+       "en": "grandmother"
+      },
+      {
+       "he": "סבא",
+       "en": "grandfather"
+      },
+      {
+       "he": "אמא",
+       "en": "mother"
+      }
+     ],
+     "answer": "grandmother",
+     "explain": {
+      "he": "שמעתם ‎-ă בסוף: bunică = סבתא. בלי ה-ă — bunic = סבא.",
+      "en": "You heard -ă at the end: bunică = grandmother. Without it, bunic = grandfather."
+     }
+    },
+    {
+     "id": "p1-03-l1-e05",
+     "type": "choice",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "soț",
+     "options": [
+      {
+       "he": "בעל",
+       "en": "husband"
+      },
+      {
+       "he": "אישה (רעיה)",
+       "en": "wife"
+      },
+      {
+       "he": "בן",
+       "en": "son"
+      }
+     ],
+     "answer": "husband",
+     "explain": {
+      "he": "soț = בעל; מוסיפים ‎-ie ומקבלים soție = אישה (רעיה). בן זה fiu.",
+      "en": "soț = husband; add -ie to get soție = wife. Son is fiu."
+     }
+    },
+    {
+     "id": "p1-03-l1-e06",
+     "type": "choice",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "fiică",
+     "options": [
+      {
+       "he": "בת",
+       "en": "daughter"
+      },
+      {
+       "he": "בן",
+       "en": "son"
+      },
+      {
+       "he": "סבתא",
+       "en": "grandmother"
+      }
+     ],
+     "answer": "daughter",
+     "explain": {
+      "he": "fiu = בן, fiică = בת: שוב ה-ă בסוף מסמנת נקבה.",
+      "en": "fiu = son, fiică = daughter: again the final ă marks the feminine."
+     }
+    },
+    {
+     "id": "p1-03-l1-e07",
+     "type": "listen",
+     "skill": "vocab.family",
+     "ro": "soție",
+     "options": [
+      "soție",
+      "soră",
+      "soț"
+     ],
+     "answer": "soție",
+     "explain": {
+      "he": "soție (\"סוציה\") = אישה (רעיה). soră = אחות, ו-soț = בעל נגמר ב\"ץ\".",
+      "en": "soție (\"so-tsee-eh\") = wife. soră = sister, and soț = husband ends in \"ts\"."
+     }
+    },
+    {
+     "id": "p1-03-l1-e08",
+     "type": "choice",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "איך אומרים \"סבא\"?",
+      "en": "How do you say \"grandfather\"?"
+     },
+     "options": [
+      "bunic",
+      "bunică",
+      "tată"
+     ],
+     "answer": "bunic",
+     "explain": {
+      "he": "bunic = סבא, ו-bunică (עם ‎-ă) = סבתא. tată זה אבא.",
+      "en": "bunic = grandfather, and bunică (with -ă) = grandmother. tată is father."
+     }
+    },
+    {
+     "id": "p1-03-l1-e09",
+     "type": "cloze",
+     "skill": "vocab.family",
+     "ro": "Am o ___.",
+     "options": [
+      "soră",
+      "frate",
+      "tată"
+     ],
+     "answer": "soră",
+     "tr": {
+      "he": "יש לי אחות.",
+      "en": "I have a sister."
+     },
+     "explain": {
+      "he": "אחות = soră. גם o רומז על נקבה; frate ו-tată הם זכר ומקבלים un.",
+      "en": "Sister = soră. The o also points to a feminine noun; frate and tată are masculine and take un."
+     }
+    },
+    {
+     "id": "p1-03-l1-e10",
+     "type": "choice",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "verișor = בן דוד. איך אומרים \"בת דודה\"?",
+      "en": "verișor = male cousin. How do you say \"female cousin\"?"
+     },
+     "options": [
+      "verișoară",
+      "nepot",
+      "bunic"
+     ],
+     "answer": "verișoară",
+     "explain": {
+      "he": "verișor → verișoară: לנקבה מוסיפים ‎-oară. nepot זה נכד ו-bunic זה סבא.",
+      "en": "verișor → verișoară: the feminine adds -oară. nepot is grandson and bunic is grandfather."
+     }
+    },
+    {
+     "id": "p1-03-l1-e11",
+     "type": "type",
+     "skill": "vocab.family",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "אבא",
+      "en": "father"
+     },
+     "answer": "tată",
+     "accept": [
+      "tata"
+     ],
+     "explain": {
+      "he": "tată = אבא. למרות הסיומת ă זו מילה בזכר: un tată.",
+      "en": "tată = father. Despite the ă ending it is masculine: un tată."
+     }
+    },
+    {
+     "id": "p1-03-l1-e12",
+     "type": "build",
+     "skill": "vocab.family",
+     "tr": {
+      "he": "יש לי אח ואחות.",
+      "en": "I have a brother and a sister."
+     },
+     "answer": "Am un frate și o soră.",
+     "accept": [
+      "Am o soră și un frate."
+     ],
+     "distractors": [
+      "ai",
+      "bunic"
+     ],
+     "explain": {
+      "he": "și = ו-. un frate (זכר) ו-o soră (נקבה). ai פירושו \"יש לך\", לא \"יש לי\".",
+      "en": "și = and. un frate (masculine) and o soră (feminine). ai means \"you have\", not \"I have\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-03-l2",
+   "title": {
+    "he": "יש לי… — הפועל a avea",
+    "en": "I have… — the verb a avea"
+   },
+   "exercises": [
+    {
+     "id": "p1-03-l2-e01",
+     "type": "choice",
+     "skill": "verbs.a-avea",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does this question mean?"
+     },
+     "ro": "Ai o soră?",
+     "options": [
+      {
+       "he": "יש לך אחות?",
+       "en": "Do you have a sister?"
+      },
+      {
+       "he": "יש לי אחות.",
+       "en": "I have a sister."
+      },
+      {
+       "he": "היא אחות שלך?",
+       "en": "Is she your sister?"
+      }
+     ],
+     "answer": "Do you have a sister?",
+     "explain": {
+      "he": "ai = יש לך (tu). \"יש לי\" היה am. השאלה נוצרת רק מהטון וסימן השאלה.",
+      "en": "ai = you have (tu). \"I have\" would be am. The question comes only from intonation and the question mark."
+     }
+    },
+    {
+     "id": "p1-03-l2-e02",
+     "type": "match",
+     "skill": "verbs.a-avea",
+     "pairs": [
+      {
+       "ro": "eu am",
+       "tr": {
+        "he": "יש לי",
+        "en": "I have"
+       }
+      },
+      {
+       "ro": "tu ai",
+       "tr": {
+        "he": "יש לך",
+        "en": "you have"
+       }
+      },
+      {
+       "ro": "el are",
+       "tr": {
+        "he": "יש לו",
+        "en": "he has"
+       }
+      },
+      {
+       "ro": "noi avem",
+       "tr": {
+        "he": "יש לנו",
+        "en": "we have"
+       }
+      },
+      {
+       "ro": "ei au",
+       "tr": {
+        "he": "יש להם",
+        "en": "they have"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-03-l2-e03",
+     "type": "cloze",
+     "skill": "verbs.a-avea",
+     "ro": "Ea ___ un fiu.",
+     "options": [
+      "are",
+      "am",
+      "au"
+     ],
+     "answer": "are",
+     "tr": {
+      "he": "יש לה בן.",
+      "en": "She has a son."
+     },
+     "explain": {
+      "he": "el/ea + are. am הוא אני ו-au הוא הם.",
+      "en": "el/ea + are. am is I and au is they."
+     }
+    },
+    {
+     "id": "p1-03-l2-e04",
+     "type": "match",
+     "skill": "vocab.family",
+     "pairs": [
+      {
+       "ro": "unchi",
+       "tr": {
+        "he": "דוד",
+        "en": "uncle"
+       }
+      },
+      {
+       "ro": "mătușă",
+       "tr": {
+        "he": "דודה",
+        "en": "aunt"
+       }
+      },
+      {
+       "ro": "nepot",
+       "tr": {
+        "he": "נכד / אחיין",
+        "en": "grandson / nephew"
+       }
+      },
+      {
+       "ro": "nepoată",
+       "tr": {
+        "he": "נכדה / אחיינית",
+        "en": "granddaughter / niece"
+       }
+      },
+      {
+       "ro": "verișor",
+       "tr": {
+        "he": "בן דוד",
+        "en": "male cousin"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-03-l2-e05",
+     "type": "listen",
+     "skill": "verbs.a-avea",
+     "ro": "Noi avem o bunică.",
+     "options": [
+      {
+       "he": "יש לנו סבתא.",
+       "en": "We have a grandmother."
+      },
+      {
+       "he": "יש לי סבתא.",
+       "en": "I have a grandmother."
+      },
+      {
+       "he": "יש להם סבתא.",
+       "en": "They have a grandmother."
+      }
+     ],
+     "answer": "We have a grandmother.",
+     "explain": {
+      "he": "noi avem = יש לנו. \"יש לי\" היה am ו\"יש להם\" — au.",
+      "en": "noi avem = we have. \"I have\" would be am and \"they have\" au."
+     }
+    },
+    {
+     "id": "p1-03-l2-e06",
+     "type": "cloze",
+     "skill": "verbs.a-avea",
+     "ro": "Ei ___ un nepot.",
+     "options": [
+      "au",
+      "are",
+      "avem"
+     ],
+     "answer": "au",
+     "tr": {
+      "he": "יש להם נכד.",
+      "en": "They have a grandson."
+     },
+     "explain": {
+      "he": "ei/ele + au — הצורה הקצרה ביותר. are שייך ליחיד (הוא/היא).",
+      "en": "ei/ele + au — the shortest form. are is singular (he/she)."
+     }
+    },
+    {
+     "id": "p1-03-l2-e07",
+     "type": "choice",
+     "skill": "verbs.a-avea",
+     "prompt": {
+      "he": "איך אומרים: \"יש לי דודה בקלוז'\"?",
+      "en": "How do you say: \"I have an aunt in Cluj\"?"
+     },
+     "options": [
+      "Am o mătușă în Cluj.",
+      "Sunt o mătușă în Cluj.",
+      "Are o mătușă în Cluj."
+     ],
+     "answer": "Am o mătușă în Cluj.",
+     "explain": {
+      "he": "\"יש לי\" = am (a avea). Sunt o mătușă פירושו \"אני דודה\", ו-Are פירושו \"יש לו/לה\".",
+      "en": "\"I have\" = am (a avea). Sunt o mătușă means \"I am an aunt\", and Are means \"he/she has\"."
+     }
+    },
+    {
+     "id": "p1-03-l2-e08",
+     "type": "listen",
+     "skill": "vocab.family",
+     "ro": "Am un unchi.",
+     "answer": "Am un unchi.",
+     "tr": {
+      "he": "יש לי דוד.",
+      "en": "I have an uncle."
+     },
+     "explain": {
+      "he": "unchi נשמע \"אונקי\": ch לפני i נשמע כמו ק.",
+      "en": "unchi sounds like \"oon-kee\": ch before i is a hard k."
+     }
+    },
+    {
+     "id": "p1-03-l2-e09",
+     "type": "build",
+     "skill": "verbs.a-avea",
+     "tr": {
+      "he": "יש לך אח?",
+      "en": "Do you have a brother?"
+     },
+     "answer": "Tu ai un frate?",
+     "accept": [
+      "Ai tu un frate?",
+      "Ai un frate?"
+     ],
+     "distractors": [
+      "are",
+      "o"
+     ],
+     "explain": {
+      "he": "tu + ai. frate הוא זכר, ולכן un ולא o.",
+      "en": "tu + ai. frate is masculine, so un, not o."
+     }
+    },
+    {
+     "id": "p1-03-l2-e10",
+     "type": "type",
+     "skill": "verbs.a-avea",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Voi ___ o bunică în Israel? (a avea)",
+     "tr": {
+      "he": "יש לכם סבתא בישראל?",
+      "en": "Do you (pl.) have a grandmother in Israel?"
+     },
+     "answer": "aveți",
+     "explain": {
+      "he": "voi + aveți — שוב ‎-ți, כמו sunteți ו-locuiți. זו גם הצורה המנומסת: Aveți copii?",
+      "en": "voi + aveți — again -ți, like sunteți and locuiți. It is also the polite form: Aveți copii?"
+     }
+    },
+    {
+     "id": "p1-03-l2-e11",
+     "type": "build",
+     "skill": "verbs.a-avea",
+     "tr": {
+      "he": "יש לו אישה ובן.",
+      "en": "He has a wife and a son."
+     },
+     "answer": "El are o soție și un fiu.",
+     "accept": [
+      "El are un fiu și o soție."
+     ],
+     "distractors": [
+      "am",
+      "soț"
+     ],
+     "explain": {
+      "he": "el + are. soție (רעיה) היא נקבה → o; fiu (בן) הוא זכר → un.",
+      "en": "el + are. soție (wife) is feminine → o; fiu (son) is masculine → un."
+     }
+    },
+    {
+     "id": "p1-03-l2-e12",
+     "type": "type",
+     "skill": "verbs.a-avea",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "יש לי בת.",
+      "en": "I have a daughter."
+     },
+     "answer": "Am o fiică.",
+     "accept": [
+      "Eu am o fiică."
+     ],
+     "explain": {
+      "he": "am = יש לי, ו-fiică היא נקבה → o fiică. אין צורך ב-eu: am כבר אומר \"אני\".",
+      "en": "am = I have, and fiică is feminine → o fiică. No need for eu: am already means \"I\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-03-l3",
+   "title": {
+    "he": "un/o ושאלות על המשפחה",
+    "en": "un/o and family questions"
+   },
+   "exercises": [
+    {
+     "id": "p1-03-l3-e01",
+     "type": "cloze",
+     "skill": "articles.indefinite",
+     "ro": "Am ___ familie mare.",
+     "options": [
+      "o",
+      "un",
+      "una"
+     ],
+     "answer": "o",
+     "tr": {
+      "he": "יש לי משפחה גדולה.",
+      "en": "I have a big family."
+     },
+     "explain": {
+      "he": "familie היא נקבה (סיומת ‎-ie, כמו soție), ולכן o. una פירושו \"אחת\" כמספר עצמאי, לא לפני שם עצם.",
+      "en": "familie is feminine (ending -ie, like soție), so o. una means \"one\" standing alone, not before a noun."
+     }
+    },
+    {
+     "id": "p1-03-l3-e02",
+     "type": "cloze",
+     "skill": "articles.indefinite",
+     "ro": "Dan este ___ tată bun.",
+     "options": [
+      "un",
+      "o",
+      "una"
+     ],
+     "answer": "un",
+     "tr": {
+      "he": "דן הוא אבא טוב.",
+      "en": "Dan is a good father."
+     },
+     "explain": {
+      "he": "מלכודת: tată מסתיים ב-ă, אבל אבא הוא גבר — un tată. המין האמיתי קובע.",
+      "en": "Trap: tată ends in ă, but a father is male — un tată. Real-life gender wins."
+     }
+    },
+    {
+     "id": "p1-03-l3-e03",
+     "type": "match",
+     "skill": "vocab.family",
+     "pairs": [
+      {
+       "ro": "un fiu",
+       "tr": {
+        "he": "בן",
+        "en": "a son"
+       }
+      },
+      {
+       "ro": "o fiică",
+       "tr": {
+        "he": "בת",
+        "en": "a daughter"
+       }
+      },
+      {
+       "ro": "un soț",
+       "tr": {
+        "he": "בעל",
+        "en": "a husband"
+       }
+      },
+      {
+       "ro": "o soție",
+       "tr": {
+        "he": "אישה (רעיה)",
+        "en": "a wife"
+       }
+      },
+      {
+       "ro": "o nepoată",
+       "tr": {
+        "he": "נכדה",
+        "en": "a granddaughter"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-03-l3-e04",
+     "type": "choice",
+     "skill": "articles.indefinite",
+     "prompt": {
+      "he": "איזו צורה נכונה?",
+      "en": "Which form is correct?"
+     },
+     "options": [
+      "un frate",
+      "o frate",
+      "o soț"
+     ],
+     "answer": "un frate",
+     "explain": {
+      "he": "frate מסתיים ב-e אבל הוא זכר → un frate. גם soț (בעל) הוא זכר, ולכן o soț שגוי.",
+      "en": "frate ends in e but is masculine → un frate. soț (husband) is masculine too, so o soț is wrong."
+     }
+    },
+    {
+     "id": "p1-03-l3-e05",
+     "type": "choice",
+     "skill": "nouns.gender",
+     "prompt": {
+      "he": "מה המין של mătușă (דודה)?",
+      "en": "What gender is mătușă (aunt)?"
+     },
+     "options": [
+      {
+       "he": "נקבה",
+       "en": "Feminine"
+      },
+      {
+       "he": "זכר",
+       "en": "Masculine"
+      },
+      {
+       "he": "ניטרלי",
+       "en": "Neuter"
+      }
+     ],
+     "answer": "Feminine",
+     "explain": {
+      "he": "דודה היא אישה, והמילה מסתיימת ב-ă — שני סימנים לנקבה: o mătușă.",
+      "en": "An aunt is a woman and the word ends in ă — two feminine signs: o mătușă."
+     }
+    },
+    {
+     "id": "p1-03-l3-e06",
+     "type": "listen",
+     "skill": "articles.indefinite",
+     "ro": "Am o nepoată.",
+     "options": [
+      "Am o nepoată.",
+      "Am un nepot.",
+      "Are o nepoată."
+     ],
+     "answer": "Am o nepoată.",
+     "explain": {
+      "he": "שמעתם o ואת הסיומת ‎-oată: נכדה. un nepot הוא נכד, ו-Are הוא \"יש לו/לה\".",
+      "en": "You heard o and the ending -oată: granddaughter. un nepot is a grandson, and Are is \"he/she has\"."
+     }
+    },
+    {
+     "id": "p1-03-l3-e07",
+     "type": "type",
+     "skill": "articles.indefinite",
+     "prompt": {
+      "he": "השלימו un או o",
+      "en": "Fill in un or o"
+     },
+     "ro": "Am ___ unchi în România.",
+     "tr": {
+      "he": "יש לי דוד ברומניה.",
+      "en": "I have an uncle in Romania."
+     },
+     "answer": "un",
+     "explain": {
+      "he": "unchi (דוד) הוא גבר → un unchi, למרות הסיומת i. דודה הייתה o mătușă.",
+      "en": "unchi (uncle) is male → un unchi, despite the i ending. An aunt would be o mătușă."
+     }
+    },
+    {
+     "id": "p1-03-l3-e08",
+     "type": "choice",
+     "skill": "interview.family",
+     "prompt": {
+      "he": "הפקיד שואל אתכם. מה פירוש השאלה?",
+      "en": "The official asks you. What does it mean?"
+     },
+     "ro": "Aveți copii?",
+     "options": [
+      {
+       "he": "יש לך ילדים?",
+       "en": "Do you have children?"
+      },
+      {
+       "he": "יש לך אחים?",
+       "en": "Do you have siblings?"
+      },
+      {
+       "he": "איפה הילדים שלך?",
+       "en": "Where are your children?"
+      }
+     ],
+     "answer": "Do you have children?",
+     "explain": {
+      "he": "aveți = יש לך (בנימוס). copii הוא הרבים של copil (ילד). אחים היו frați.",
+      "en": "aveți = you have (polite). copii is the plural of copil (child). Siblings would be frați."
+     }
+    },
+    {
+     "id": "p1-03-l3-e09",
+     "type": "choice",
+     "skill": "interview.family",
+     "prompt": {
+      "he": "חבר שואל: Ai o soră? מה עונים?",
+      "en": "A friend asks: Ai o soră? What do you answer?"
+     },
+     "options": [
+      "Da, am o soră.",
+      "Da, ai o soră.",
+      "Da, sunt o soră."
+     ],
+     "answer": "Da, am o soră.",
+     "explain": {
+      "he": "שואלים ב-ai (יש לך) ועונים ב-am (יש לי). Da = כן. sunt o soră פירושו \"אני אחות\".",
+      "en": "The question uses ai (you have); you answer with am (I have). Da = yes. sunt o soră means \"I am a sister\"."
+     }
+    },
+    {
+     "id": "p1-03-l3-e10",
+     "type": "build",
+     "skill": "interview.family",
+     "tr": {
+      "he": "כן, יש לי בן ובת.",
+      "en": "Yes, I have a son and a daughter."
+     },
+     "answer": "Da, am un fiu și o fiică.",
+     "accept": [
+      "Da, am o fiică și un fiu."
+     ],
+     "distractors": [
+      "sunt",
+      "are"
+     ],
+     "explain": {
+      "he": "Da + am (יש לי) + un fiu (זכר) + și + o fiică (נקבה). sunt היה הופך את זה ל\"אני בן\".",
+      "en": "Da + am (I have) + un fiu (m.) + și + o fiică (f.). sunt would turn it into \"I am a son\"."
+     }
+    },
+    {
+     "id": "p1-03-l3-e11",
+     "type": "type",
+     "skill": "verbs.a-avea",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "יש לנו סבא.",
+      "en": "We have a grandfather."
+     },
+     "answer": "Avem un bunic.",
+     "accept": [
+      "Noi avem un bunic."
+     ],
+     "explain": {
+      "he": "noi + avem, ו-bunic (סבא) הוא זכר → un bunic. סבתא הייתה o bunică.",
+      "en": "noi + avem, and bunic (grandfather) is masculine → un bunic. Grandmother would be o bunică."
+     }
+    },
+    {
+     "id": "p1-03-l3-e12",
+     "type": "speak",
+     "skill": "interview.family",
+     "ro": "Aveți frați sau surori?",
+     "tr": {
+      "he": "יש לך אחים או אחיות? (בפנייה מנומסת)",
+      "en": "Do you have brothers or sisters? (polite)"
+     },
+     "model": "Da, am un frate și o soră.",
+     "modelTr": {
+      "he": "כן, יש לי אח ואחות.",
+      "en": "Yes, I have a brother and a sister."
+     },
+     "keywords": [
+      [
+       "am",
+       "avem",
+       "n-am"
+      ]
+     ],
+     "hint": {
+      "he": "frați = אחים, surori = אחיות. התחילו ב-Da, am… או Nu, nu am…",
+      "en": "frați = brothers, surori = sisters. Start with Da, am… or Nu, nu am…"
+     },
+     "explain": {
+      "he": "לשאלה עם aveți עונים ב-am (יש לי). אם אין לכם — Nu, nu am frați.",
+      "en": "A question with aveți is answered with am (I have). If you have none — Nu, nu am frați."
+     }
+    }
+   ]
+  }
+ ]
+}

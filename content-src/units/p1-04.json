@@ -1,0 +1,1225 @@
+{
+ "id": "p1-04",
+ "titleRo": "Numere",
+ "title": {
+  "he": "מספרים",
+  "en": "Numbers"
+ },
+ "subtitle": {
+  "he": "1–30, גיל, מחירים וכמה?",
+  "en": "1–30, age, prices and how many?"
+ },
+ "icon": "🔢",
+ "stamp": "Cluj-Napoca",
+ "skills": [
+  {
+   "id": "numerals.cardinal",
+   "area": "numerals",
+   "title": {
+    "he": "מספרים",
+    "en": "Numbers"
+   }
+  },
+  {
+   "id": "phrases.age-prices",
+   "area": "phrases",
+   "title": {
+    "he": "גיל ומחירים",
+    "en": "Age and prices"
+   }
+  },
+  {
+   "id": "questions.quantity",
+   "area": "questions",
+   "title": "cât, câtă, câți, câte"
+  },
+  {
+   "id": "verbs.group1",
+   "area": "verbs",
+   "title": {
+    "he": "פעלים בקבוצה 1 (‎-a)",
+    "en": "Group 1 verbs (-a)"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "המספרים 1–20",
+    "en": "Numbers 1–20"
+   },
+   "body": {
+    "he": "את 1–10 לומדים בעל פה. 11–19 בנויים כמו 'אחד על עשר': un + spre + zece = unsprezece. שימו לב לקיצורים: paisprezece (14), șaisprezece (16). לפני שם עצם: unu הופך ל-un / o, ו-doi הופך ל-două בנקבה: un frate, o soră, două surori. גם 12 משתנה: doisprezece (ז׳), douăsprezece (נ׳).",
+    "en": "Learn 1–10 by heart. 11–19 are built like 'one on ten': un + spre + zece = unsprezece. Note the short forms paisprezece (14) and șaisprezece (16). Before a noun, unu becomes un / o, and doi becomes două for feminine: un frate, o soră, două surori. 12 also changes: doisprezece (m.), douăsprezece (f.)."
+   },
+   "table": [
+    [
+     "#",
+     "română",
+     "#",
+     "română"
+    ],
+    [
+     "1",
+     "unu",
+     "11",
+     "unsprezece"
+    ],
+    [
+     "2",
+     "doi",
+     "12",
+     "doisprezece"
+    ],
+    [
+     "3",
+     "trei",
+     "13",
+     "treisprezece"
+    ],
+    [
+     "4",
+     "patru",
+     "14",
+     "paisprezece"
+    ],
+    [
+     "5",
+     "cinci",
+     "15",
+     "cincisprezece"
+    ],
+    [
+     "6",
+     "șase",
+     "16",
+     "șaisprezece"
+    ],
+    [
+     "7",
+     "șapte",
+     "17",
+     "șaptesprezece"
+    ],
+    [
+     "8",
+     "opt",
+     "18",
+     "optsprezece"
+    ],
+    [
+     "9",
+     "nouă",
+     "19",
+     "nouăsprezece"
+    ],
+    [
+     "10",
+     "zece",
+     "20",
+     "douăzeci"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "20–30 והמילה de",
+    "en": "20–30 and the word de"
+   },
+   "body": {
+    "he": "douăzeci = 'שתי עשרות'. 21–29: douăzeci și unu, douăzeci și doi… (și = ו, כמו 'עשרים ואחת'). 30 = treizeci. כלל חשוב: מ-20 ומעלה שמים de לפני שם העצם: douăzeci de ani, treizeci de lei. עד 19 – בלי de: cinci ani, zece lei. הגיל נאמר עם a avea: Am 30 de ani = 'יש לי 30 שנים'.",
+    "en": "douăzeci = 'two tens'. 21–29: douăzeci și unu, douăzeci și doi… (și = and). 30 = treizeci. Key rule: from 20 up, put de before the noun: douăzeci de ani, treizeci de lei. Up to 19, no de: cinci ani, zece lei. Age uses a avea: Am 30 de ani = 'I have 30 years'."
+   },
+   "examples": [
+    {
+     "ro": "Am treizeci de ani.",
+     "tr": {
+      "he": "אני בן/בת 30.",
+      "en": "I am 30 years old."
+     }
+    },
+    {
+     "ro": "Câți ani ai?",
+     "tr": {
+      "he": "בן/בת כמה את/ה?",
+      "en": "How old are you?"
+     }
+    },
+    {
+     "ro": "Cât costă? Costă cincisprezece lei.",
+     "tr": {
+      "he": "כמה זה עולה? זה עולה 15 לאי.",
+      "en": "How much is it? It costs 15 lei."
+     }
+    },
+    {
+     "ro": "E prea scump.",
+     "tr": {
+      "he": "זה יקר מדי.",
+      "en": "It's too expensive."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "כמה? – cât, câtă, câți, câte",
+    "en": "How much / many? – cât, câtă, câți, câte"
+   },
+   "body": {
+    "he": "'כמה' ברומנית מתאים את עצמו לשם העצם שאחריו, לפי מין ומספר. הטריק: שם עצם ניטרלי מתנהג כמו זכר ביחיד וכמו נקבה ברבים – un telefon, două telefoane, ולכן câte telefoane. עם פועל לבד אומרים cât: Cât costă?",
+    "en": "'How much / many' agrees with the noun after it, in gender and number. The trick: a neuter noun acts masculine in the singular and feminine in the plural – un telefon, două telefoane, so câte telefoane. With a verb alone, say cât: Cât costă?"
+   },
+   "table": [
+    [
+     "",
+     "singular",
+     "plural"
+    ],
+    [
+     "m.",
+     "cât lapte?",
+     "câți copii?"
+    ],
+    [
+     "f.",
+     "câtă apă?",
+     "câte fete?"
+    ],
+    [
+     "n.",
+     "cât (= m.)",
+     "câte (= f.)"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "הפועל a număra (לספור) – קבוצה 1",
+    "en": "The verb a număra (to count) – group 1"
+   },
+   "body": {
+    "he": "פעלים שמסתיימים ב-a שייכים לקבוצה 1. מורידים את ה-a ומוסיפים סיומות: –, -i, -ă, -ăm, -ați, -ă. ב-tu ה-ă שבאמצע הופכת ל-e: numeri. el/ea ו-ei/ele זהים: numără. המילה קשורה ל-număr (מספר): Numărul meu este… = המספר שלי הוא…",
+    "en": "Verbs ending in -a are group 1. Drop the -a and add: –, -i, -ă, -ăm, -ați, -ă. With tu the inner ă becomes e: numeri. el/ea and ei/ele are the same: numără. It is related to număr (number): Numărul meu este… = My number is…"
+   },
+   "table": [
+    [
+     "",
+     "a număra",
+     "עברית / English"
+    ],
+    [
+     "eu",
+     "număr",
+     "אני סופר/ת · I count"
+    ],
+    [
+     "tu",
+     "numeri",
+     "את/ה סופר/ת · you count"
+    ],
+    [
+     "el / ea",
+     "numără",
+     "הוא/היא סופר/ת · he/she counts"
+    ],
+    [
+     "noi",
+     "numărăm",
+     "אנחנו סופרים · we count"
+    ],
+    [
+     "voi",
+     "numărați",
+     "אתם סופרים · you count"
+    ],
+    [
+     "ei / ele",
+     "numără",
+     "הם/הן סופרים · they count"
+    ]
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-04-l1",
+   "title": {
+    "he": "המספרים 1–20",
+    "en": "Numbers 1–20"
+   },
+   "exercises": [
+    {
+     "id": "p1-04-l1-e01",
+     "type": "match",
+     "skill": "numerals.cardinal",
+     "pairs": [
+      {
+       "ro": "unu",
+       "tr": {
+        "he": "אחת (1)",
+        "en": "one (1)"
+       }
+      },
+      {
+       "ro": "doi",
+       "tr": {
+        "he": "שתיים (2)",
+        "en": "two (2)"
+       }
+      },
+      {
+       "ro": "trei",
+       "tr": {
+        "he": "שלוש (3)",
+        "en": "three (3)"
+       }
+      },
+      {
+       "ro": "patru",
+       "tr": {
+        "he": "ארבע (4)",
+        "en": "four (4)"
+       }
+      },
+      {
+       "ro": "cinci",
+       "tr": {
+        "he": "חמש (5)",
+        "en": "five (5)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-04-l1-e02",
+     "type": "choice",
+     "skill": "numerals.cardinal",
+     "prompt": {
+      "he": "איזה מספר זה?",
+      "en": "Which number is this?"
+     },
+     "ro": "șase",
+     "options": [
+      {
+       "he": "6",
+       "en": "6"
+      },
+      {
+       "he": "7",
+       "en": "7"
+      },
+      {
+       "he": "16",
+       "en": "16"
+      }
+     ],
+     "answer": "6",
+     "explain": {
+      "he": "șase = 6. אל תתבלבלו עם șapte (7): ב-șapte יש p, כמו ה-ב׳ ב'שבע'.",
+      "en": "șase = 6. Don't mix it up with șapte (7): șapte has the p, like the v in 'seven'."
+     }
+    },
+    {
+     "id": "p1-04-l1-e03",
+     "type": "listen",
+     "skill": "numerals.cardinal",
+     "ro": "opt",
+     "options": [
+      {
+       "he": "8",
+       "en": "8"
+      },
+      {
+       "he": "9",
+       "en": "9"
+      },
+      {
+       "he": "3",
+       "en": "3"
+      }
+     ],
+     "answer": "8",
+     "explain": {
+      "he": "opt = 8 (קרוב ל-'אוקטו' של אוקטובר, החודש השמיני ברומא העתיקה). 9 = nouă, 3 = trei.",
+      "en": "opt = 8 (think 'octo-', as in octopus). 9 = nouă, 3 = trei."
+     }
+    },
+    {
+     "id": "p1-04-l1-e04",
+     "type": "match",
+     "skill": "numerals.cardinal",
+     "pairs": [
+      {
+       "ro": "șase",
+       "tr": {
+        "he": "שש (6)",
+        "en": "six (6)"
+       }
+      },
+      {
+       "ro": "șapte",
+       "tr": {
+        "he": "שבע (7)",
+        "en": "seven (7)"
+       }
+      },
+      {
+       "ro": "opt",
+       "tr": {
+        "he": "שמונה (8)",
+        "en": "eight (8)"
+       }
+      },
+      {
+       "ro": "nouă",
+       "tr": {
+        "he": "תשע (9)",
+        "en": "nine (9)"
+       }
+      },
+      {
+       "ro": "zece",
+       "tr": {
+        "he": "עשר (10)",
+        "en": "ten (10)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-04-l1-e05",
+     "type": "cloze",
+     "skill": "numerals.cardinal",
+     "ro": "Zece, nouă, opt, ___, șase.",
+     "options": [
+      "șapte",
+      "cinci",
+      "trei"
+     ],
+     "answer": "șapte",
+     "tr": {
+      "he": "עשר, תשע, שמונה, שבע, שש.",
+      "en": "Ten, nine, eight, seven, six."
+     },
+     "explain": {
+      "he": "סופרים אחורה: אחרי opt (8) בא șapte (7), ואז șase (6). cinci = 5, מוקדם מדי.",
+      "en": "Counting down: after opt (8) comes șapte (7), then șase (6). cinci = 5, too early."
+     }
+    },
+    {
+     "id": "p1-04-l1-e06",
+     "type": "choice",
+     "skill": "numerals.cardinal",
+     "prompt": {
+      "he": "איך אומרים 11?",
+      "en": "How do you say 11?"
+     },
+     "options": [
+      "unsprezece",
+      "doisprezece",
+      "unu"
+     ],
+     "answer": "unsprezece",
+     "explain": {
+      "he": "unsprezece = un + spre + zece, 'אחד על עשר'. doisprezece = 12, ו-unu הוא סתם 1.",
+      "en": "unsprezece = un + spre + zece, 'one on ten'. doisprezece = 12, and unu is just 1."
+     }
+    },
+    {
+     "id": "p1-04-l1-e07",
+     "type": "choice",
+     "skill": "numerals.cardinal",
+     "prompt": {
+      "he": "איזה מספר זה?",
+      "en": "Which number is this?"
+     },
+     "ro": "paisprezece",
+     "options": [
+      {
+       "he": "14",
+       "en": "14"
+      },
+      {
+       "he": "4",
+       "en": "4"
+      },
+      {
+       "he": "15",
+       "en": "15"
+      }
+     ],
+     "answer": "14",
+     "explain": {
+      "he": "patru מתקצר ל-pai, ומוסיפים sprezece: paisprezece = 14. כך גם șase → șaisprezece (16).",
+      "en": "patru shortens to pai, plus sprezece: paisprezece = 14. Likewise șase → șaisprezece (16)."
+     }
+    },
+    {
+     "id": "p1-04-l1-e08",
+     "type": "match",
+     "skill": "numerals.cardinal",
+     "pairs": [
+      {
+       "ro": "unsprezece",
+       "tr": {
+        "he": "אחת עשרה (11)",
+        "en": "eleven (11)"
+       }
+      },
+      {
+       "ro": "doisprezece",
+       "tr": {
+        "he": "שתים עשרה (12)",
+        "en": "twelve (12)"
+       }
+      },
+      {
+       "ro": "treisprezece",
+       "tr": {
+        "he": "שלוש עשרה (13)",
+        "en": "thirteen (13)"
+       }
+      },
+      {
+       "ro": "cincisprezece",
+       "tr": {
+        "he": "חמש עשרה (15)",
+        "en": "fifteen (15)"
+       }
+      },
+      {
+       "ro": "optsprezece",
+       "tr": {
+        "he": "שמונה עשרה (18)",
+        "en": "eighteen (18)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-04-l1-e09",
+     "type": "listen",
+     "skill": "numerals.cardinal",
+     "ro": "nouăsprezece",
+     "options": [
+      {
+       "he": "19",
+       "en": "19"
+      },
+      {
+       "he": "9",
+       "en": "9"
+      },
+      {
+       "he": "17",
+       "en": "17"
+      }
+     ],
+     "answer": "19",
+     "explain": {
+      "he": "nouă (9) + sprezece = 19. כששומעים ‎-sprezece בסוף, המספר בין 11 ל-19.",
+      "en": "nouă (9) + sprezece = 19. When you hear -sprezece at the end, the number is between 11 and 19."
+     }
+    },
+    {
+     "id": "p1-04-l1-e10",
+     "type": "cloze",
+     "skill": "numerals.cardinal",
+     "ro": "Am ___ frate și două surori.",
+     "options": [
+      "un",
+      "unu",
+      "o"
+     ],
+     "answer": "un",
+     "tr": {
+      "he": "יש לי אח אחד ושתי אחיות.",
+      "en": "I have one brother and two sisters."
+     },
+     "explain": {
+      "he": "כשסופרים אומרים unu, אבל לפני שם עצם בזכר – un: un frate. o מתאים לנקבה: o soră.",
+      "en": "You count with unu, but before a masculine noun it's un: un frate. o is for feminine: o soră."
+     }
+    },
+    {
+     "id": "p1-04-l1-e11",
+     "type": "type",
+     "skill": "numerals.cardinal",
+     "prompt": {
+      "he": "כתבו ברומנית במילים",
+      "en": "Write it in Romanian words"
+     },
+     "tr": {
+      "he": "שלוש עשרה (13)",
+      "en": "thirteen (13)"
+     },
+     "answer": "treisprezece",
+     "explain": {
+      "he": "trei + sprezece = treisprezece. כאן trei נשאר שלם – רק 14 ו-16 מתקצרים.",
+      "en": "trei + sprezece = treisprezece. trei stays whole here – only 14 and 16 get shortened."
+     }
+    },
+    {
+     "id": "p1-04-l1-e12",
+     "type": "build",
+     "skill": "numerals.cardinal",
+     "tr": {
+      "he": "יש לנו שלושה ילדים.",
+      "en": "We have three children."
+     },
+     "answer": "Noi avem trei copii.",
+     "accept": [
+      "Avem trei copii."
+     ],
+     "distractors": [
+      "patru",
+      "are",
+      "copil"
+     ],
+     "explain": {
+      "he": "noi הולך עם avem (are שייך ל-el/ea). אחרי trei שם העצם ברבים: copii, לא copil.",
+      "en": "noi goes with avem (are is for el/ea). After trei the noun is plural: copii, not copil."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-04-l2",
+   "title": {
+    "he": "20–30, גיל ומחירים",
+    "en": "20–30, age and prices"
+   },
+   "exercises": [
+    {
+     "id": "p1-04-l2-e01",
+     "type": "match",
+     "skill": "numerals.cardinal",
+     "pairs": [
+      {
+       "ro": "douăzeci",
+       "tr": {
+        "he": "עשרים (20)",
+        "en": "twenty (20)"
+       }
+      },
+      {
+       "ro": "douăzeci și unu",
+       "tr": {
+        "he": "עשרים ואחת (21)",
+        "en": "twenty-one (21)"
+       }
+      },
+      {
+       "ro": "douăzeci și cinci",
+       "tr": {
+        "he": "עשרים וחמש (25)",
+        "en": "twenty-five (25)"
+       }
+      },
+      {
+       "ro": "douăzeci și opt",
+       "tr": {
+        "he": "עשרים ושמונה (28)",
+        "en": "twenty-eight (28)"
+       }
+      },
+      {
+       "ro": "treizeci",
+       "tr": {
+        "he": "שלושים (30)",
+        "en": "thirty (30)"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-04-l2-e02",
+     "type": "choice",
+     "skill": "numerals.cardinal",
+     "prompt": {
+      "he": "איזה מספר זה?",
+      "en": "Which number is this?"
+     },
+     "ro": "douăzeci și patru",
+     "options": [
+      {
+       "he": "24",
+       "en": "24"
+      },
+      {
+       "he": "14",
+       "en": "14"
+      },
+      {
+       "he": "20",
+       "en": "20"
+      }
+     ],
+     "answer": "24",
+     "explain": {
+      "he": "douăzeci (20) + și (ו) + patru (4) = 24 – בדיוק כמו 'עשרים וארבע'. 14 היה paisprezece.",
+      "en": "douăzeci (20) + și (and) + patru (4) = 24. 14 would be paisprezece."
+     }
+    },
+    {
+     "id": "p1-04-l2-e03",
+     "type": "choice",
+     "skill": "phrases.age-prices",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does the question mean?"
+     },
+     "ro": "Câți ani ai?",
+     "options": [
+      {
+       "he": "בן/בת כמה את/ה?",
+       "en": "How old are you?"
+      },
+      {
+       "he": "כמה ילדים יש לך?",
+       "en": "How many children do you have?"
+      },
+      {
+       "he": "כמה זה עולה?",
+       "en": "How much is it?"
+      }
+     ],
+     "answer": "How old are you?",
+     "explain": {
+      "he": "מילולית: 'כמה שנים יש לך?' – ani = שנים, ai = יש לך. ילדים היו copii.",
+      "en": "Literally 'how many years do you have?' – ani = years, ai = you have. Children would be copii."
+     }
+    },
+    {
+     "id": "p1-04-l2-e04",
+     "type": "listen",
+     "skill": "phrases.age-prices",
+     "ro": "Cât costă?",
+     "options": [
+      {
+       "he": "כמה זה עולה?",
+       "en": "How much does it cost?"
+      },
+      {
+       "he": "בן כמה אתה?",
+       "en": "How old are you?"
+      },
+      {
+       "he": "מה שלומך?",
+       "en": "How are you?"
+      }
+     ],
+     "answer": "How much does it cost?",
+     "explain": {
+      "he": "costă = עולה (במחיר). Cât costă? היא השאלה החשובה בכל חנות. הגיל נשאל עם ani.",
+      "en": "costă = costs. Cât costă? is the key question in any shop. Age is asked with ani."
+     }
+    },
+    {
+     "id": "p1-04-l2-e05",
+     "type": "choice",
+     "skill": "phrases.age-prices",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does the sentence mean?"
+     },
+     "ro": "Costă zece lei.",
+     "options": [
+      {
+       "he": "זה עולה 10 לאי.",
+       "en": "It costs 10 lei."
+      },
+      {
+       "he": "זה עולה 12 לאי.",
+       "en": "It costs 12 lei."
+      },
+      {
+       "he": "זה יקר מדי.",
+       "en": "It's too expensive."
+      }
+     ],
+     "answer": "It costs 10 lei.",
+     "explain": {
+      "he": "zece = 10 (12 = doisprezece). leu הוא המטבע הרומני, וברבים lei: un leu, doi lei, zece lei.",
+      "en": "zece = 10 (12 = doisprezece). The leu is Romania's currency; plural lei: un leu, doi lei, zece lei."
+     }
+    },
+    {
+     "id": "p1-04-l2-e06",
+     "type": "choice",
+     "skill": "phrases.age-prices",
+     "prompt": {
+      "he": "איך אומרים 'אני בן 30'?",
+      "en": "How do you say 'I am 30'?"
+     },
+     "options": [
+      "Am treizeci de ani.",
+      "Am treizeci ani.",
+      "Sunt treizeci de ani."
+     ],
+     "answer": "Am treizeci de ani.",
+     "explain": {
+      "he": "ברומנית 'יש לי' שנים: Am, לא Sunt. ומ-20 ומעלה חובה de: treizeci de ani.",
+      "en": "In Romanian you 'have' years: Am, not Sunt. And from 20 up, de is required: treizeci de ani."
+     }
+    },
+    {
+     "id": "p1-04-l2-e07",
+     "type": "cloze",
+     "skill": "phrases.age-prices",
+     "ro": "Fratele meu are douăzeci și doi ___ ani.",
+     "options": [
+      "de",
+      "și",
+      "la"
+     ],
+     "answer": "de",
+     "tr": {
+      "he": "אחי בן 22.",
+      "en": "My brother is 22."
+     },
+     "explain": {
+      "he": "מספר מ-20 ומעלה + de + שם עצם: douăzeci și doi de ani. și כבר נמצא בתוך המספר.",
+      "en": "A number from 20 up + de + noun: douăzeci și doi de ani. și is already inside the number."
+     }
+    },
+    {
+     "id": "p1-04-l2-e08",
+     "type": "choice",
+     "skill": "phrases.age-prices",
+     "prompt": {
+      "he": "איזה משפט נכון?",
+      "en": "Which sentence is correct?"
+     },
+     "options": [
+      "Costă douăzeci de lei.",
+      "Costă douăzeci lei.",
+      "Costă zece de lei."
+     ],
+     "answer": "Costă douăzeci de lei.",
+     "explain": {
+      "he": "20 ומעלה – עם de: douăzeci de lei. מתחת ל-20 – בלי de: zece lei.",
+      "en": "20 and up take de: douăzeci de lei. Below 20, no de: zece lei."
+     }
+    },
+    {
+     "id": "p1-04-l2-e09",
+     "type": "listen",
+     "skill": "numerals.cardinal",
+     "ro": "Am douăzeci și cinci de ani.",
+     "answer": "Am douăzeci și cinci de ani.",
+     "tr": {
+      "he": "אני בן/בת 25.",
+      "en": "I am 25 years old."
+     },
+     "explain": {
+      "he": "douăzeci și cinci = 25, ואחריו de כי המספר גדול מ-19. Am = יש לי.",
+      "en": "douăzeci și cinci = 25, followed by de because the number is above 19. Am = I have."
+     }
+    },
+    {
+     "id": "p1-04-l2-e10",
+     "type": "build",
+     "skill": "phrases.age-prices",
+     "tr": {
+      "he": "אחותי בת 20.",
+      "en": "My sister is 20."
+     },
+     "answer": "Sora mea are douăzeci de ani.",
+     "distractors": [
+      "am",
+      "ai",
+      "și"
+     ],
+     "explain": {
+      "he": "על אדם שלישי: are (יש לה). ואחרי douăzeci באה de: douăzeci de ani.",
+      "en": "For a third person: are (she has). After douăzeci comes de: douăzeci de ani."
+     }
+    },
+    {
+     "id": "p1-04-l2-e11",
+     "type": "type",
+     "skill": "phrases.age-prices",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "כמה זה עולה?",
+      "en": "How much does it cost?"
+     },
+     "answer": "Cât costă?",
+     "explain": {
+      "he": "עם הפועל costă משתמשים ב-cât הבסיסי, בלי סיומת – אין שם עצם שצריך להתאים אליו.",
+      "en": "With the verb costă use plain cât – there is no noun to agree with."
+     },
+     "accept": [
+      "Cât costă asta?"
+     ]
+    },
+    {
+     "id": "p1-04-l2-e12",
+     "type": "speak",
+     "skill": "phrases.age-prices",
+     "ro": "Câți ani aveți?",
+     "tr": {
+      "he": "בן/בת כמה אתה/את? (בפנייה מנומסת)",
+      "en": "How old are you? (formal)"
+     },
+     "model": "Am treizeci și doi de ani.",
+     "modelTr": {
+      "he": "אני בן/בת 32.",
+      "en": "I am 32 years old."
+     },
+     "keywords": [
+      [
+       "am"
+      ],
+      [
+       "ani"
+      ]
+     ],
+     "hint": {
+      "he": "התחילו ב-Am … de ani.",
+      "en": "Start with: Am … de ani."
+     },
+     "explain": {
+      "he": "השואל פונה בנימוס (aveți), אבל עונים בגוף ראשון: Am … de ani. אל תשכחו את de אחרי 20.",
+      "en": "The interviewer uses the polite aveți, but you answer in the first person: Am … de ani. Don't forget de after 20."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-04-l3",
+   "title": {
+    "he": "כמה? והפועל a număra",
+    "en": "How many? and the verb a număra"
+   },
+   "exercises": [
+    {
+     "id": "p1-04-l3-e01",
+     "type": "match",
+     "skill": "questions.quantity",
+     "pairs": [
+      {
+       "ro": "câți copii?",
+       "tr": {
+        "he": "כמה ילדים?",
+        "en": "how many children?"
+       }
+      },
+      {
+       "ro": "câte fete?",
+       "tr": {
+        "he": "כמה בנות?",
+        "en": "how many girls?"
+       }
+      },
+      {
+       "ro": "câtă apă?",
+       "tr": {
+        "he": "כמה מים?",
+        "en": "how much water?"
+       }
+      },
+      {
+       "ro": "cât lapte?",
+       "tr": {
+        "he": "כמה חלב?",
+        "en": "how much milk?"
+       }
+      },
+      {
+       "ro": "câte persoane?",
+       "tr": {
+        "he": "כמה אנשים?",
+        "en": "how many people?"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-04-l3-e02",
+     "type": "cloze",
+     "skill": "questions.quantity",
+     "ro": "___ frați ai?",
+     "options": [
+      "Câți",
+      "Câte",
+      "Câtă"
+     ],
+     "answer": "Câți",
+     "tr": {
+      "he": "כמה אחים יש לך?",
+      "en": "How many brothers do you have?"
+     },
+     "explain": {
+      "he": "frați = זכר רבים, ולכן câți. câte הולך עם נקבה ברבים (câte surori).",
+      "en": "frați is masculine plural, so câți. câte goes with feminine plural (câte surori)."
+     }
+    },
+    {
+     "id": "p1-04-l3-e03",
+     "type": "choice",
+     "skill": "questions.quantity",
+     "prompt": {
+      "he": "במסעדה שואלים אתכם:",
+      "en": "At a restaurant you are asked:"
+     },
+     "ro": "Câte persoane sunteți?",
+     "options": [
+      {
+       "he": "כמה אנשים אתם?",
+       "en": "How many people are you?"
+      },
+      {
+       "he": "בני כמה אתם?",
+       "en": "How old are you?"
+      },
+      {
+       "he": "כמה זה עולה?",
+       "en": "How much is it?"
+      }
+     ],
+     "answer": "How many people are you?",
+     "explain": {
+      "he": "persoană היא נקבה (ברבים persoane), לכן câte. sunteți = אתם (מ-a fi). עונים: Suntem patru.",
+      "en": "persoană is feminine (plural persoane), hence câte. sunteți = you are (a fi). Answer: Suntem patru."
+     }
+    },
+    {
+     "id": "p1-04-l3-e04",
+     "type": "cloze",
+     "skill": "questions.quantity",
+     "ro": "___ telefoane aveți?",
+     "options": [
+      "Câte",
+      "Câți",
+      "Cât"
+     ],
+     "answer": "Câte",
+     "tr": {
+      "he": "כמה טלפונים יש לכם?",
+      "en": "How many phones do you have?"
+     },
+     "explain": {
+      "he": "telefon ניטרלי: ביחיד כמו זכר (un telefon), ברבים כמו נקבה (două telefoane) – לכן câte.",
+      "en": "telefon is neuter: masculine in the singular (un telefon), feminine in the plural (două telefoane) – so câte."
+     }
+    },
+    {
+     "id": "p1-04-l3-e05",
+     "type": "choice",
+     "skill": "numerals.cardinal",
+     "prompt": {
+      "he": "בחרו את התשובה הנכונה",
+      "en": "Choose the correct answer"
+     },
+     "ro": "Câte surori ai?",
+     "options": [
+      "Am două surori.",
+      "Am doi surori.",
+      "Am două frați."
+     ],
+     "answer": "Am două surori.",
+     "explain": {
+      "he": "soră היא נקבה, ולכן două surori. doi בא רק עם זכר: doi frați.",
+      "en": "soră is feminine, so două surori. doi only goes with masculine: doi frați."
+     }
+    },
+    {
+     "id": "p1-04-l3-e06",
+     "type": "choice",
+     "skill": "verbs.group1",
+     "prompt": {
+      "he": "מה פירוש הפועל?",
+      "en": "What does the verb mean?"
+     },
+     "ro": "a număra",
+     "options": [
+      {
+       "he": "לספור",
+       "en": "to count"
+      },
+      {
+       "he": "לגור",
+       "en": "to live"
+      },
+      {
+       "he": "לעלות (מחיר)",
+       "en": "to cost"
+      }
+     ],
+     "answer": "to count",
+     "explain": {
+      "he": "a număra בא מ-număr (מספר) – 'למספר', כלומר לספור. לגור = a locui, לעלות = a costa.",
+      "en": "a număra comes from număr (number) – to count. To live = a locui, to cost = a costa."
+     }
+    },
+    {
+     "id": "p1-04-l3-e07",
+     "type": "cloze",
+     "skill": "verbs.group1",
+     "ro": "Voi ___ în română.",
+     "options": [
+      "numărați",
+      "numărăm",
+      "numeri"
+     ],
+     "answer": "numărați",
+     "tr": {
+      "he": "אתם סופרים ברומנית.",
+      "en": "You (pl.) count in Romanian."
+     },
+     "explain": {
+      "he": "voi מקבל ‎-ați: numărați. ‎-ăm שייך ל-noi, ו-numeri ל-tu.",
+      "en": "voi takes -ați: numărați. -ăm belongs to noi, numeri to tu."
+     }
+    },
+    {
+     "id": "p1-04-l3-e08",
+     "type": "type",
+     "skill": "verbs.group1",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Noi ___ până la treizeci. (a număra)",
+     "tr": {
+      "he": "אנחנו סופרים עד שלושים.",
+      "en": "We count to thirty."
+     },
+     "answer": "numărăm",
+     "explain": {
+      "he": "noi בקבוצה 1 כמעט תמיד ב-‎-ăm: număr + ăm = numărăm.",
+      "en": "noi in group 1 almost always ends in -ăm: număr + ăm = numărăm."
+     }
+    },
+    {
+     "id": "p1-04-l3-e09",
+     "type": "type",
+     "skill": "verbs.group1",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Tu ___ foarte bine! (a număra)",
+     "tr": {
+      "he": "את/ה סופר/ת טוב מאוד!",
+      "en": "You count very well!"
+     },
+     "answer": "numeri",
+     "explain": {
+      "he": "tu מקבל ‎-i, וה-ă שבאמצע הופכת ל-e: numeri (לא numări).",
+      "en": "tu takes -i, and the inner ă turns into e: numeri (not numări)."
+     }
+    },
+    {
+     "id": "p1-04-l3-e10",
+     "type": "listen",
+     "skill": "phrases.age-prices",
+     "ro": "La mulți ani!",
+     "options": [
+      {
+       "he": "מזל טוב! (ליום הולדת)",
+       "en": "Happy birthday!"
+      },
+      {
+       "he": "נסיעה טובה!",
+       "en": "Have a good trip!"
+      },
+      {
+       "he": "לחיים!",
+       "en": "Cheers!"
+      }
+     ],
+     "answer": "Happy birthday!",
+     "explain": {
+      "he": "מילולית 'לשנים רבות' – ani = שנים, כמו ב-Am 30 de ani. נסיעה טובה = Drum bun, לחיים = Noroc.",
+      "en": "Literally 'to many years' – ani = years, as in Am 30 de ani. Good trip = Drum bun, cheers = Noroc."
+     }
+    },
+    {
+     "id": "p1-04-l3-e11",
+     "type": "type",
+     "skill": "questions.quantity",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "כמה בנות יש לך?",
+      "en": "How many daughters do you have?"
+     },
+     "answer": "Câte fete ai?",
+     "accept": [
+      "Câte fiice ai?",
+      "Câte fete aveți?",
+      "Câte fiice aveți?"
+     ],
+     "explain": {
+      "he": "fete / fiice = נקבה רבים, ולכן câte. 'יש לך' = ai (או aveți בנימוס).",
+      "en": "fete / fiice are feminine plural, so câte. 'You have' = ai (or polite aveți)."
+     }
+    },
+    {
+     "id": "p1-04-l3-e12",
+     "type": "build",
+     "skill": "numerals.cardinal",
+     "tr": {
+      "he": "יש לי שני ילדים ושלושה נכדים.",
+      "en": "I have two children and three grandchildren."
+     },
+     "answer": "Am doi copii și trei nepoți.",
+     "accept": [
+      "Am trei nepoți și doi copii."
+     ],
+     "distractors": [
+      "două",
+      "nepoată",
+      "are"
+     ],
+     "explain": {
+      "he": "copii ו-nepoți הם זכר רבים, לכן doi ולא două. două בא עם נקבה או ניטרלי ברבים.",
+      "en": "copii and nepoți are masculine plural, so doi, not două. două goes with feminine or neuter plurals."
+     }
+    },
+    {
+     "id": "p1-04-l3-e13",
+     "type": "speak",
+     "skill": "questions.quantity",
+     "ro": "Câți copii aveți?",
+     "tr": {
+      "he": "כמה ילדים יש לכם? (פנייה מנומסת)",
+      "en": "How many children do you have? (formal)"
+     },
+     "model": "Am doi copii, un fiu și o fiică.",
+     "modelTr": {
+      "he": "יש לי שני ילדים, בן ובת.",
+      "en": "I have two children, a son and a daughter."
+     },
+     "keywords": [
+      [
+       "am",
+       "avem"
+      ],
+      [
+       "copii",
+       "copil"
+      ]
+     ],
+     "hint": {
+      "he": "התחילו ב-Am … copii, או Nu am copii.",
+      "en": "Start with: Am … copii, or Nu am copii."
+     },
+     "explain": {
+      "he": "עונים עם am (או avem על בני הזוג יחד). ילד אחד: un copil; כמה: doi / trei copii.",
+      "en": "Answer with am (or avem for you as a couple). One child: un copil; more: doi / trei copii."
+     }
+    }
+   ]
+  }
+ ]
+}

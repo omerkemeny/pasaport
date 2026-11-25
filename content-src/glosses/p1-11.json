@@ -1,0 +1,2469 @@
+{
+ "unit": "p1-11",
+ "lessons": {
+  "p1-11-l1": {
+   "words": [
+    {
+     "ro": "Mă numesc",
+     "he": "קוראים לי",
+     "en": "my name is"
+    },
+    {
+     "ro": "din",
+     "he": "מ־",
+     "en": "from"
+    },
+    {
+     "ro": "ani",
+     "he": "שנים",
+     "en": "years"
+    },
+    {
+     "ro": "soț",
+     "he": "בעל",
+     "en": "husband"
+    },
+    {
+     "ro": "fiu",
+     "he": "בן",
+     "en": "son"
+    },
+    {
+     "ro": "fiică",
+     "he": "בת",
+     "en": "daughter"
+    },
+    {
+     "ro": "bunică",
+     "he": "סבתא",
+     "en": "grandmother"
+    },
+    {
+     "ro": "frate",
+     "he": "אח",
+     "en": "brother"
+    },
+    {
+     "ro": "surori",
+     "he": "אחיות",
+     "en": "sisters"
+    },
+    {
+     "ro": "Cum te cheamă",
+     "he": "איך קוראים לך?",
+     "en": "what's your name?"
+    },
+    {
+     "ro": "câți ani aveți",
+     "he": "בן/בת כמה את/ה? (מנומס)",
+     "en": "how old are you? (formal)"
+    }
+   ],
+   "guide": [
+    1,
+    0
+   ]
+  },
+  "p1-11-l2": {
+   "words": [
+    {
+     "ro": "luni",
+     "he": "יום שני",
+     "en": "Monday"
+    },
+    {
+     "ro": "miercuri",
+     "he": "יום רביעי",
+     "en": "Wednesday"
+    },
+    {
+     "ro": "vineri",
+     "he": "יום שישי",
+     "en": "Friday"
+    },
+    {
+     "ro": "sâmbătă",
+     "he": "שבת",
+     "en": "Saturday"
+    },
+    {
+     "ro": "duminică",
+     "he": "יום ראשון",
+     "en": "Sunday"
+    },
+    {
+     "ro": "marți",
+     "he": "יום שלישי",
+     "en": "Tuesday"
+    },
+    {
+     "ro": "și jumătate",
+     "he": "וחצי",
+     "en": "half past"
+    },
+    {
+     "ro": "se trezește",
+     "he": "היא קמה",
+     "en": "she gets up"
+    },
+    {
+     "ro": "august",
+     "he": "אוגוסט",
+     "en": "August"
+    },
+    {
+     "ro": "vacanță",
+     "he": "חופשה",
+     "en": "holiday"
+    },
+    {
+     "ro": "sufragerie",
+     "he": "סלון",
+     "en": "living room"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  },
+  "p1-11-l3": {
+   "words": [
+    {
+     "ro": "cu autobuzul",
+     "he": "באוטובוס",
+     "en": "by bus"
+    },
+    {
+     "ro": "bunici",
+     "he": "סבא וסבתא",
+     "en": "grandparents"
+    },
+    {
+     "ro": "copiii",
+     "he": "הילדים",
+     "en": "the children"
+    },
+    {
+     "ro": "acasă",
+     "he": "בבית",
+     "en": "at home"
+    },
+    {
+     "ro": "avem",
+     "he": "יש לנו",
+     "en": "we have"
+    },
+    {
+     "ro": "vă rog",
+     "he": "בבקשה (מנומס)",
+     "en": "please (formal)"
+    },
+    {
+     "ro": "se culcă",
+     "he": "היא הולכת לישון",
+     "en": "she goes to bed"
+    },
+    {
+     "ro": "unsprezece",
+     "he": "אחת־עשרה",
+     "en": "eleven"
+    },
+    {
+     "ro": "scumpă",
+     "he": "יקרה",
+     "en": "expensive (f.)"
+    },
+    {
+     "ro": "sunteți",
+     "he": "אתם (להיות)",
+     "en": "you are (pl.)"
+    }
+   ],
+   "guide": [
+    3,
+    0
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Mă numesc Ioana Marin.",
+   "he": "קוראים לי יואנה מרין.",
+   "en": "My name is Ioana Marin.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "numesc",
+     "he": "אני קורא/ת (בשם)",
+     "en": "I call",
+     "base": "a numi",
+     "dict": [
+      "numi (verb) [first-person indicative present singular]: to name; to be called"
+     ]
+    },
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "Marin",
+     "he": "מרין",
+     "en": "Marin",
+     "base": "Marin",
+     "dict": [
+      "marin (adj): marine"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קוראים לי",
+     "en": "my name is"
+    }
+   ]
+  },
+  {
+   "ro": "Ioana este din Iași.",
+   "he": "יואנה מיאשי.",
+   "en": "Ioana is from Iași.",
+   "tokens": [
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Iași",
+     "he": "יאשי",
+     "en": "Iași",
+     "base": "Iași",
+     "dict": [
+      "iași (name): Iasi (the capital and largest city of Iași County, Moldavia, in northeastern Romania); a county of Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ioana are douăzeci și nouă de ani.",
+   "he": "יואנה בת עשרים ותשע.",
+   "en": "Ioana is twenty-nine.",
+   "tokens": [
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "douăzeci",
+     "he": "עשרים",
+     "en": "twenty",
+     "base": "douăzeci",
+     "dict": [
+      "douăzeci (num): twenty",
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "douăzeci și unulea (adj) [canonical masculine neuter]: twenty-first"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מילת קישור אחרי 20+)",
+     "en": "(link word after 20+)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 6,
+     "he": "היא בת עשרים ותשע",
+     "en": "she is twenty-nine"
+    }
+   ]
+  },
+  {
+   "ro": "Fiica ei are nouă ani.",
+   "he": "הבת שלה בת תשע.",
+   "en": "Her daughter is nine.",
+   "tokens": [
+    {
+     "w": "Fiica",
+     "he": "הבת",
+     "en": "the daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun) [accusative definite nominative singular]: daughter"
+     ]
+    },
+    {
+     "w": "ei",
+     "he": "שלה",
+     "en": "her",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "היא בת תשע",
+     "en": "she is nine"
+    }
+   ]
+  },
+  {
+   "ro": "douăzeci și cinci",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "douăzeci",
+     "he": "עשרים",
+     "en": "twenty",
+     "base": "douăzeci",
+     "dict": [
+      "douăzeci (num): twenty",
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "douăzeci și unulea (adj) [canonical masculine neuter]: twenty-first"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ioana are un fiu și o fiică.",
+   "he": "ליואנה יש בן ובת.",
+   "en": "Ioana has a son and a daughter.",
+   "tokens": [
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "בן",
+     "en": "son",
+     "base": "fiu",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fiică",
+     "he": "בת",
+     "en": "daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun): daughter"
+     ],
+     "teacher": "בת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum vă numiți și câți ani aveți?",
+   "he": "איך קוראים לך ובן/בת כמה את/ה? (פנייה מנומסת)",
+   "en": "What is your name and how old are you? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "vă",
+     "he": "את עצמכם / את עצמך",
+     "en": "yourself (pl./formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "numiți",
+     "he": "אתם קוראים (בשם)",
+     "en": "you call (pl./formal)",
+     "base": "a numi",
+     "dict": [
+      "numi (verb) [indicative plural present second-person]: to name; to be called",
+      "numit (adj) [masculine plural]: known as"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "câți",
+     "he": "כמה (ז״ר)",
+     "en": "how many",
+     "base": "cât",
+     "dict": [
+      "cât (pron) [masculine plural]: how much",
+      "cât (det) [masculine plural]: how much",
+      "cât (adj) [form-of masculine plural]: how much"
+     ],
+     "teacher": "כמה? (זכר רבים)"
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לכם / לך (מנומס)",
+     "en": "you have (pl./formal)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "איך קוראים לך? (מנומס)",
+     "en": "what is your name? (formal)"
+    },
+    {
+     "from": 4,
+     "to": 6,
+     "he": "בן/בת כמה את/ה? (מנומס)",
+     "en": "how old are you? (formal)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă numesc Ioana Marin și am douăzeci și nouă de ani.",
+   "he": "קוראים לי יואנה מרין ואני בת עשרים ותשע.",
+   "en": "My name is Ioana Marin and I am twenty-nine.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "numesc",
+     "he": "אני קורא/ת (בשם)",
+     "en": "I call",
+     "base": "a numi",
+     "dict": [
+      "numi (verb) [first-person indicative present singular]: to name; to be called"
+     ]
+    },
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "Marin",
+     "he": "מרין",
+     "en": "Marin",
+     "base": "Marin",
+     "dict": [
+      "marin (adj): marine"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "douăzeci",
+     "he": "עשרים",
+     "en": "twenty",
+     "base": "douăzeci",
+     "dict": [
+      "douăzeci (num): twenty",
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "douăzeci și unulea (adj) [canonical masculine neuter]: twenty-first"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "nouă",
+     "he": "תשע",
+     "en": "nine",
+     "base": "nouă",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "(מילת קישור אחרי 20+)",
+     "en": "(link word after 20+)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קוראים לי",
+     "en": "my name is"
+    },
+    {
+     "from": 5,
+     "to": 10,
+     "he": "אני בת עשרים ותשע",
+     "en": "I am twenty-nine"
+    }
+   ]
+  },
+  {
+   "ro": "Este ora șapte și jumătate.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "(זוהי)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "jumătate",
+     "he": "חצי",
+     "en": "half",
+     "base": "jumătate",
+     "dict": [
+      "jumătate (noun): half",
+      "jumătate (name): a surname",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ],
+     "teacher": "חצי"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 4,
+     "he": "השעה שבע וחצי",
+     "en": "it is half past seven"
+    }
+   ]
+  },
+  {
+   "ro": "Ioana se trezește la ora șase dimineața.",
+   "he": "יואנה קמה בשש בבוקר.",
+   "en": "Ioana gets up at six in the morning.",
+   "tokens": [
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "trezește",
+     "he": "היא קמה",
+     "en": "she gets up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [present singular third-person]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În august, Ioana are vacanță.",
+   "he": "באוגוסט יש ליואנה חופשה.",
+   "en": "In August Ioana has a holiday.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "august",
+     "he": "אוגוסט",
+     "en": "August",
+     "base": "august",
+     "dict": [
+      "august (noun): August",
+      "august (adj): august; majestic; venerable"
+     ],
+     "teacher": "אוגוסט"
+    },
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "vacanță",
+     "he": "חופשה",
+     "en": "holiday",
+     "base": "vacanță",
+     "dict": [
+      "vacanță (noun): vacation, holiday, recess; vacancy"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Canapeaua din sufragerie este albastră.",
+   "he": "הספה בסלון כחולה.",
+   "en": "The sofa in the living room is blue.",
+   "tokens": [
+    {
+     "w": "Canapeaua",
+     "he": "הספה",
+     "en": "the sofa",
+     "base": "canapea",
+     "dict": [
+      "canapea (noun) [accusative definite nominative singular]: sofa, settee, couch, chesterfield"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "ב־ (מילולית: מ־)",
+     "en": "in (lit. from)",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "sufragerie",
+     "he": "סלון (= הסלון)",
+     "en": "living room (= the living room)",
+     "base": "sufragerie",
+     "dict": [
+      "sufragerie (noun): living room"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "albastră",
+     "he": "כחולה (נ׳)",
+     "en": "blue (f.)",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj) [feminine singular]: blue; blue, sad",
+      "gușă albastră (noun) [plural]: bluethroat (Luscinia svecica)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lampa este pe masă.",
+   "he": "המנורה על השולחן.",
+   "en": "The lamp is on the table.",
+   "tokens": [
+    {
+     "w": "Lampa",
+     "he": "המנורה",
+     "en": "the lamp",
+     "base": "lampă",
+     "dict": [
+      "lampă (noun) [accusative definite feminine form-of nominative singular]: lamp; light"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "masă",
+     "he": "שולחן (= השולחן)",
+     "en": "table (= the table)",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am un pat și un dulap.",
+   "he": "יש לי מיטה וארון.",
+   "en": "I have a bed and a wardrobe.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "pat",
+     "he": "מיטה",
+     "en": "bed",
+     "base": "pat",
+     "dict": [
+      "pat (noun): bed"
+     ],
+     "teacher": "מיטה"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "dulap",
+     "he": "ארון",
+     "en": "wardrobe",
+     "base": "dulap",
+     "dict": [
+      "dulap (noun): wardrobe (cabinet in which clothes are stored)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În cameră sunt două scaune negre.",
+   "he": "בחדר יש שני כיסאות שחורים.",
+   "en": "There are two black chairs in the room.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "cameră",
+     "he": "חדר (= החדר)",
+     "en": "room (= the room)",
+     "base": "cameră",
+     "dict": [
+      "cameră (noun): room; chamber; camera (device for taking still or moving pictures)",
+      "antenă de cameră (noun) [plural]: rabbit ears"
+     ],
+     "teacher": "חדר"
+    },
+    {
+     "w": "sunt",
+     "he": "יש",
+     "en": "there are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "scaune",
+     "he": "כיסאות",
+     "en": "chairs",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun) [plural]: chair, seat; stool; throne, seat of power, by extension capital",
+      "scaun electric (noun) [plural]: electric chair",
+      "scaun cu rotile (noun) [plural]: wheelchair",
+      "scaun rulant (noun) [plural]: wheelchair",
+      "scaun de wc (noun) [plural]: toilet seat"
+     ]
+    },
+    {
+     "w": "negre",
+     "he": "שחורים (צורת נ״ר)",
+     "en": "black (f. pl.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine neuter plural]: black; dirty, grimy",
+      "gaură neagră (noun) [plural]: black hole",
+      "lebădă neagră (noun) [plural]: black swan (Cygnus atratus)",
+      "cutie neagră (noun) [plural]: black box",
+      "vin negru (noun) [plural]: red wine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Masa mare este în bucătărie.",
+   "he": "השולחן הגדול נמצא במטבח.",
+   "en": "The big table is in the kitchen.",
+   "tokens": [
+    {
+     "w": "Masa",
+     "he": "השולחן",
+     "en": "the table",
+     "base": "masă",
+     "dict": [
+      "masa (verb): to massage",
+      "masă (noun) [accusative definite feminine form-of nominative singular]: table; meal; mass"
+     ]
+    },
+    {
+     "w": "mare",
+     "he": "גדול",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "este",
+     "he": "(נמצא/ת)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "bucătărie",
+     "he": "מטבח (= המטבח)",
+     "en": "kitchen (= the kitchen)",
+     "base": "bucătărie",
+     "dict": [
+      "bucătărie (noun): kitchen (room); cuisine",
+      "mănușă de bucătărie (noun) [plural]: oven glove"
+     ],
+     "teacher": "מטבח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Luni, Ioana merge la serviciu cu autobuzul.",
+   "he": "ביום שני יואנה נוסעת לעבודה באוטובוס.",
+   "en": "On Monday Ioana goes to work by bus.",
+   "tokens": [
+    {
+     "w": "Luni",
+     "he": "ביום שני",
+     "en": "on Monday",
+     "base": "luni",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    },
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "היא נוסעת",
+     "en": "she goes",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sâmbătă mergem la bunici cu trenul.",
+   "he": "בשבת אנחנו נוסעים לסבא וסבתא ברכבת.",
+   "en": "On Saturday we go to the grandparents by train.",
+   "tokens": [
+    {
+     "w": "Sâmbătă",
+     "he": "בשבת",
+     "en": "on Saturday",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun): Saturday",
+      "sâmbăta de sus (name) [canonical feminine]: a village in Sâmbăta de Sus, Brașov County, Romania; a commune of Brașov County, Romania"
+     ],
+     "teacher": "שבת"
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו נוסעים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "bunici",
+     "he": "סבא וסבתא",
+     "en": "grandparents",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [plural]: grandfather; grandparents",
+      "bunică (noun) [plural]: grandmother"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "trenul",
+     "he": "הרכבת",
+     "en": "the train",
+     "base": "tren",
+     "dict": [
+      "tren (noun) [accusative definite nominative singular]: train; train (convoy, caravan)",
+      "pierde trenul (verb) [canonical]: to miss the boat; Used other than figuratively or idiomatically: see pierde, tren.",
+      "face ca trenul (verb) [canonical]: to go ballistic, blow a fuse (lose one’s temper); Used other than figuratively or idiomatically: see face, ca, tren."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Duminică, copiii sunt acasă.",
+   "he": "ביום ראשון הילדים בבית.",
+   "en": "On Sunday the children are at home.",
+   "tokens": [
+    {
+     "w": "Duminică",
+     "he": "ביום ראשון",
+     "en": "on Sunday",
+     "base": "duminică",
+     "dict": [
+      "duminică (noun): Sunday",
+      "duminică (name): a surname"
+     ],
+     "teacher": "ראשון"
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi avem o mașină roșie.",
+   "he": "יש לנו מכונית אדומה.",
+   "en": "We have a red car.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mașină",
+     "he": "מכונית",
+     "en": "car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun): car; machine",
+      "машинэ (noun) [romanization]: Post-1930s Cyrillic spelling of mașină.",
+      "mașina (verb) [indicative perfect singular third-person]: to machinate",
+      "limbaj mașină (noun) [plural]: machine language"
+     ],
+     "teacher": "מכונית"
+    },
+    {
+     "w": "roșie",
+     "he": "אדומה (נ׳)",
+     "en": "red (f.)",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj) [feminine singular]: red",
+      "scufița roșie (name) [canonical feminine]: Little Red Riding Hood (folktale); Little Red Riding Hood (character)",
+      "roșie (noun): tomato",
+      "roșu ca racul (adj) [feminine singular]: red as a lobster",
+      "roșiu (adj) [feminine singular]: obsolete form of roșu"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ioana se culcă la ora unsprezece.",
+   "he": "יואנה הולכת לישון בשעה אחת־עשרה.",
+   "en": "Ioana goes to bed at eleven.",
+   "tokens": [
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "culcă",
+     "he": "היא הולכת לישון",
+     "en": "she goes to bed",
+     "base": "a se culca",
+     "dict": [
+      "culca (verb) [present singular third-person]: to lie down, recline; to go to bed; to sleep with"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "unsprezece",
+     "he": "אחת־עשרה",
+     "en": "eleven",
+     "base": "unsprezece",
+     "dict": [
+      "unsprezece (num): eleven"
+     ],
+     "teacher": "שתיים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "apă",
+   "he": "מים",
+   "en": "water",
+   "tokens": [
+    {
+     "w": "apă",
+     "he": "מים",
+     "en": "water",
+     "base": "apă",
+     "dict": [
+      "apă (noun): water",
+      "câine de apă (noun) [plural]: water dog",
+      "picătură de apă (noun) [plural]: water drop",
+      "moară de apă (noun) [plural]: watermill",
+      "apă (name): a surname"
+     ],
+     "teacher": "מים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Voi sunteți din Israel? (a fi)",
+   "he": "אתם מישראל?",
+   "en": "Are you (pl.) from Israel?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "sunteți",
+     "he": "אתם (להיות)",
+     "en": "you are (pl.)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [indicative plural present second-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fi",
+     "he": "להיות",
+     "en": "be",
+     "base": "a fi",
+     "dict": [
+      "fi (verb): to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "фи (verb) [romanization]: Post-1930s Cyrillic spelling of fi.",
+      "fi chit (verb) [canonical]: be even (on equal moral terms)",
+      "fi sănătos (verb) [canonical]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos.",
+      "îi fi totuna (verb) [canonical]: to feel indifferent to or towards something, to not care, to not have a strong opinion on something"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merg la serviciu cu mașina.",
+   "he": "אני נוסע לעבודה במכונית.",
+   "en": "I go to work by car.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני נוסע/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    },
+    {
+     "w": "cu",
+     "he": "ב־ (באמצעות)",
+     "en": "by (with)",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "mașina",
+     "he": "המכונית",
+     "en": "the car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [accusative definite nominative singular]: car; machine",
+      "mașina (verb): to machinate"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bună ziua! Mă numesc Ioana Marin.",
+   "he": "שלום! קוראים לי יואנה מרין.",
+   "en": "Good day! My name is Ioana Marin.",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טובה",
+     "en": "good (f.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "numesc",
+     "he": "אני קורא/ת (בשם)",
+     "en": "I call",
+     "base": "a numi",
+     "dict": [
+      "numi (verb) [first-person indicative present singular]: to name; to be called"
+     ]
+    },
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "Marin",
+     "he": "מרין",
+     "en": "Marin",
+     "base": "Marin",
+     "dict": [
+      "marin (adj): marine"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום (רשמי)",
+     "en": "hello (formal)"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "קוראים לי",
+     "en": "my name is"
+    }
+   ]
+  },
+  {
+   "ro": "Luni, Ioana merge la serviciu.",
+   "he": "ביום שני יואנה הולכת לעבודה.",
+   "en": "On Monday Ioana goes to work.",
+   "tokens": [
+    {
+     "w": "Luni",
+     "he": "ביום שני",
+     "en": "on Monday",
+     "base": "luni",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    },
+    {
+     "w": "Ioana",
+     "he": "יואנה",
+     "en": "Ioana",
+     "base": "Ioana",
+     "dict": [
+      "ion (name) [feminine]: a male given name from Hebrew, equivalent to English John",
+      "ioana (name): a female given name from Hebrew, equivalent to English Joan",
+      "ioana d'arc (noun) [canonical feminine]: Joan of Arc (a brave, visionary, or martial woman)"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "היא הולכת",
+     "en": "she goes",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "serviciu",
+     "he": "עבודה",
+     "en": "work",
+     "base": "serviciu",
+     "dict": [
+      "serviciu (noun): employment, work; service; practice",
+      "femeie de serviciu (noun) [plural]: janitress"
+     ],
+     "teacher": "עבודה / שירות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "În august are vacanță.",
+   "he": "באוגוסט יש לה חופשה.",
+   "en": "In August she has a holiday.",
+   "tokens": [
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "august",
+     "he": "אוגוסט",
+     "en": "August",
+     "base": "august",
+     "dict": [
+      "august (noun): August",
+      "august (adj): august; majestic; venerable"
+     ],
+     "teacher": "אוגוסט"
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "vacanță",
+     "he": "חופשה",
+     "en": "holiday",
+     "base": "vacanță",
+     "dict": [
+      "vacanță (noun): vacation, holiday, recess; vacancy"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Se trezește la ora șase și jumătate.",
+   "he": "היא קמה בשש וחצי.",
+   "en": "She gets up at half past six.",
+   "tokens": [
+    {
+     "w": "Se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "trezește",
+     "he": "היא קמה",
+     "en": "she gets up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [present singular third-person]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "jumătate",
+     "he": "חצי",
+     "en": "half",
+     "base": "jumătate",
+     "dict": [
+      "jumătate (noun): half",
+      "jumătate (name): a surname",
+      "frate pe jumătate (noun) [plural]: half brother"
+     ],
+     "teacher": "חצי"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 6,
+     "he": "שש וחצי",
+     "en": "half past six"
+    }
+   ]
+  },
+  {
+   "ro": "o canapea albastră",
+   "he": "ספה כחולה",
+   "en": "a blue sofa",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "canapea",
+     "he": "ספה",
+     "en": "sofa",
+     "base": "canapea",
+     "dict": [
+      "canapea (noun): sofa, settee, couch, chesterfield"
+     ]
+    },
+    {
+     "w": "albastră",
+     "he": "כחולה (נ׳)",
+     "en": "blue (f.)",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj) [feminine singular]: blue; blue, sad",
+      "gușă albastră (noun) [plural]: bluethroat (Luscinia svecica)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un scaun negru – două scaune negre",
+   "he": "כיסא שחור – שני כיסאות שחורים",
+   "en": "a black chair – two black chairs",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "scaun",
+     "he": "כיסא",
+     "en": "chair",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun): chair, seat; stool; throne, seat of power, by extension capital"
+     ],
+     "teacher": "כיסא"
+    },
+    {
+     "w": "negru",
+     "he": "שחור",
+     "en": "black",
+     "base": "negru",
+     "dict": [
+      "negru (adj): black; dirty, grimy",
+      "negru (noun): black (color); black person; a person of Sub-Saharan African descent",
+      "negru de fum (noun) [accusative indefinite nominative singular]: carbon black",
+      "negresă (noun) [masculine]: black woman; brownie",
+      "negru (name): a surname"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "scaune",
+     "he": "כיסאות",
+     "en": "chairs",
+     "base": "scaun",
+     "dict": [
+      "scaun (noun) [plural]: chair, seat; stool; throne, seat of power, by extension capital",
+      "scaun electric (noun) [plural]: electric chair",
+      "scaun cu rotile (noun) [plural]: wheelchair",
+      "scaun rulant (noun) [plural]: wheelchair",
+      "scaun de wc (noun) [plural]: toilet seat"
+     ]
+    },
+    {
+     "w": "negre",
+     "he": "שחורים (צורת נ״ר)",
+     "en": "black (f. pl.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine neuter plural]: black; dirty, grimy",
+      "gaură neagră (noun) [plural]: black hole",
+      "lebădă neagră (noun) [plural]: black swan (Cygnus atratus)",
+      "cutie neagră (noun) [plural]: black box",
+      "vin negru (noun) [plural]: red wine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o mașină nouă și scumpă",
+   "he": "מכונית חדשה ויקרה",
+   "en": "a new, expensive car",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mașină",
+     "he": "מכונית",
+     "en": "car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun): car; machine",
+      "машинэ (noun) [romanization]: Post-1930s Cyrillic spelling of mașină.",
+      "mașina (verb) [indicative perfect singular third-person]: to machinate",
+      "limbaj mașină (noun) [plural]: machine language"
+     ],
+     "teacher": "מכונית"
+    },
+    {
+     "w": "nouă",
+     "he": "חדשה (נ׳)",
+     "en": "new (f.)",
+     "base": "nou",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "scumpă",
+     "he": "יקרה (נ׳)",
+     "en": "expensive (f.)",
+     "base": "scump",
+     "dict": [
+      "scump (adj) [feminine singular]: expensive"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

@@ -1,0 +1,1184 @@
+{
+ "id": "p1-05",
+ "titleRo": "Zile și luni",
+ "title": {
+  "he": "ימים וחודשים",
+  "en": "Days and months"
+ },
+ "subtitle": {
+  "he": "ימי השבוע, חודשי השנה וקביעת פגישה",
+  "en": "Weekdays, months and setting a meeting"
+ },
+ "icon": "📅",
+ "stamp": "Turda",
+ "skills": [
+  {
+   "id": "vocab.days",
+   "area": "vocab",
+   "title": {
+    "he": "ימי השבוע",
+    "en": "Days of the week"
+   }
+  },
+  {
+   "id": "vocab.months",
+   "area": "vocab",
+   "title": {
+    "he": "חודשי השנה",
+    "en": "Months of the year"
+   }
+  },
+  {
+   "id": "phrases.prepositions",
+   "area": "phrases",
+   "title": {
+    "he": "מילות יחס (în, la, pe, cu…)",
+    "en": "Prepositions (în, la, pe, cu…)"
+   }
+  },
+  {
+   "id": "verbs.reflexive",
+   "area": "verbs",
+   "title": {
+    "he": "פעלים חוזרים (mă, te, se)",
+    "en": "Reflexive verbs (mă, te, se)"
+   }
+  },
+  {
+   "id": "phrases.appointments",
+   "area": "phrases",
+   "title": {
+    "he": "קביעת פגישה",
+    "en": "Setting a meeting"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "ימי השבוע",
+    "en": "Days of the week"
+   },
+   "body": {
+    "he": "השבוע הרומני מתחיל ביום שני. רוב השמות באים מגרמי השמיים: luni (הירח), marți (מאדים), miercuri (כוכב חמה), joi (צדק), vineri (נוגה). sâmbătă נשמע כמו 'שבת', ו-duminică הוא 'יום האדון'. כותבים באות קטנה, ו'ביום שני' זה פשוט luni – בלי מילת יחס: Ne întâlnim luni.",
+    "en": "The Romanian week starts on Monday. Most names come from the sky: luni (Moon), marți (Mars), miercuri (Mercury), joi (Jupiter), vineri (Venus). sâmbătă sounds like 'Shabbat', and duminică is 'the Lord's day'. Write them in lower case. 'On Monday' is just luni – no preposition: Ne întâlnim luni."
+   },
+   "table": [
+    [
+     "română",
+     "עברית",
+     "English"
+    ],
+    [
+     "luni",
+     "יום שני",
+     "Monday"
+    ],
+    [
+     "marți",
+     "יום שלישי",
+     "Tuesday"
+    ],
+    [
+     "miercuri",
+     "יום רביעי",
+     "Wednesday"
+    ],
+    [
+     "joi",
+     "יום חמישי",
+     "Thursday"
+    ],
+    [
+     "vineri",
+     "יום שישי",
+     "Friday"
+    ],
+    [
+     "sâmbătă",
+     "שבת",
+     "Saturday"
+    ],
+    [
+     "duminică",
+     "יום ראשון",
+     "Sunday"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "החודשים ו-în",
+    "en": "Months and în"
+   },
+   "body": {
+    "he": "שמות החודשים דומים מאוד לעברית ולאנגלית, וגם הם נכתבים באות קטנה. 'בחודש…' = în + החודש, או în luna + החודש: în mai, în luna mai. שואלים: În ce lună…? (באיזה חודש?). שימו לב: lună = חודש, וברבים luni = חודשים – אותה מילה כמו יום שני!",
+    "en": "Month names are very close to Hebrew and English, and they are also written in lower case. 'In (month)' = în + month, or în luna + month: în mai, în luna mai. Ask: În ce lună…? (In which month?). Note: lună = month, plural luni = months – the same word as Monday!"
+   },
+   "examples": [
+    {
+     "ro": "Crăciunul este în decembrie.",
+     "tr": {
+      "he": "חג המולד הוא בדצמבר.",
+      "en": "Christmas is in December."
+     }
+    },
+    {
+     "ro": "Anul are douăsprezece luni.",
+     "tr": {
+      "he": "בשנה יש שנים עשר חודשים.",
+      "en": "A year has twelve months."
+     }
+    },
+    {
+     "ro": "În ce lună suntem?",
+     "tr": {
+      "he": "באיזה חודש אנחנו?",
+      "en": "What month is it?"
+     }
+    },
+    {
+     "ro": "Ziua mea de naștere este în mai.",
+     "tr": {
+      "he": "יום ההולדת שלי במאי.",
+      "en": "My birthday is in May."
+     }
+    }
+   ],
+   "table": [
+    [
+     "1–4",
+     "5–8",
+     "9–12"
+    ],
+    [
+     "ianuarie",
+     "mai",
+     "septembrie"
+    ],
+    [
+     "februarie",
+     "iunie",
+     "octombrie"
+    ],
+    [
+     "martie",
+     "iulie",
+     "noiembrie"
+    ],
+    [
+     "aprilie",
+     "august",
+     "decembrie"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "a se întâlni – להיפגש",
+    "en": "a se întâlni – to meet"
+   },
+   "body": {
+    "he": "זה פועל חוזר: לפני הפועל בא כינוי קטן – mă, te, se, ne, vă, se – כמו 'את עצמי'. הנטייה עצמה זהה ל-a locui: locuiesc / întâlnesc, locuim / întâlnim. עם מי? cu: Mă întâlnesc cu mama. ממנו גם שם העצם întâlnire = פגישה: Am întâlnire joi.",
+    "en": "This is a reflexive verb: a small pronoun comes before it – mă, te, se, ne, vă, se – like 'myself'. The endings match a locui: locuiesc / întâlnesc, locuim / întâlnim. With whom? cu: Mă întâlnesc cu mama. The noun întâlnire = meeting: Am întâlnire joi."
+   },
+   "table": [
+    [
+     "",
+     "a se întâlni",
+     "עברית / English"
+    ],
+    [
+     "eu",
+     "mă întâlnesc",
+     "אני נפגש/ת · I meet"
+    ],
+    [
+     "tu",
+     "te întâlnești",
+     "את/ה נפגש/ת · you meet"
+    ],
+    [
+     "el / ea",
+     "se întâlnește",
+     "הוא/היא נפגש/ת · he/she meets"
+    ],
+    [
+     "noi",
+     "ne întâlnim",
+     "אנחנו נפגשים · we meet"
+    ],
+    [
+     "voi",
+     "vă întâlniți",
+     "אתם נפגשים · you meet"
+    ],
+    [
+     "ei / ele",
+     "se întâlnesc",
+     "הם/הן נפגשים · they meet"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "קובעים פגישה",
+    "en": "Setting a meeting"
+   },
+   "body": {
+    "he": "באיזה יום? = În ce zi? – ועונים ביום עצמו, בלי מילת יחס. היום, מחר, מחרתיים = astăzi (azi), mâine, poimâine. Ne vedem = נתראה, ו-la ora opt = בשעה שמונה.",
+    "en": "Which day? = În ce zi? – answer with the day itself, no preposition. Today, tomorrow, the day after = astăzi (azi), mâine, poimâine. Ne vedem = see you, and la ora opt = at eight o'clock."
+   },
+   "examples": [
+    {
+     "ro": "Ce zi este azi? Astăzi este luni.",
+     "tr": {
+      "he": "איזה יום היום? היום יום שני.",
+      "en": "What day is it today? Today is Monday."
+     }
+    },
+    {
+     "ro": "În ce zi ne întâlnim?",
+     "tr": {
+      "he": "באיזה יום ניפגש?",
+      "en": "Which day shall we meet?"
+     }
+    },
+    {
+     "ro": "Ne vedem vineri, la ora opt.",
+     "tr": {
+      "he": "נתראה ביום שישי בשמונה.",
+      "en": "See you on Friday at eight."
+     }
+    },
+    {
+     "ro": "Poimâine am întâlnire.",
+     "tr": {
+      "he": "מחרתיים יש לי פגישה.",
+      "en": "I have a meeting the day after tomorrow."
+     }
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-05-l1",
+   "title": {
+    "he": "ימי השבוע",
+    "en": "Days of the week"
+   },
+   "exercises": [
+    {
+     "id": "p1-05-l1-e01",
+     "type": "match",
+     "skill": "vocab.days",
+     "pairs": [
+      {
+       "ro": "luni",
+       "tr": {
+        "he": "יום שני",
+        "en": "Monday"
+       }
+      },
+      {
+       "ro": "marți",
+       "tr": {
+        "he": "יום שלישי",
+        "en": "Tuesday"
+       }
+      },
+      {
+       "ro": "miercuri",
+       "tr": {
+        "he": "יום רביעי",
+        "en": "Wednesday"
+       }
+      },
+      {
+       "ro": "joi",
+       "tr": {
+        "he": "יום חמישי",
+        "en": "Thursday"
+       }
+      },
+      {
+       "ro": "vineri",
+       "tr": {
+        "he": "יום שישי",
+        "en": "Friday"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-05-l1-e02",
+     "type": "choice",
+     "skill": "vocab.days",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "duminică",
+     "options": [
+      {
+       "he": "יום ראשון",
+       "en": "Sunday"
+      },
+      {
+       "he": "שבת",
+       "en": "Saturday"
+      },
+      {
+       "he": "יום שני",
+       "en": "Monday"
+      }
+     ],
+     "answer": "Sunday",
+     "explain": {
+      "he": "duminică = יום ראשון, 'יום האדון'. ברומניה זה סוף השבוע, והשבוע מתחיל ב-luni.",
+      "en": "duminică = Sunday, 'the Lord's day'. In Romania it ends the week; the week starts with luni."
+     }
+    },
+    {
+     "id": "p1-05-l1-e03",
+     "type": "choice",
+     "skill": "vocab.days",
+     "prompt": {
+      "he": "איך אומרים 'שבת'?",
+      "en": "How do you say 'Saturday'?"
+     },
+     "options": [
+      "sâmbătă",
+      "duminică",
+      "vineri"
+     ],
+     "answer": "sâmbătă",
+     "explain": {
+      "he": "sâmbătă נשמע כמו 'שבת' – קל לזכור. duminică = יום ראשון, vineri = יום שישי.",
+      "en": "sâmbătă comes from 'Sabbath' – easy to remember. duminică = Sunday, vineri = Friday."
+     }
+    },
+    {
+     "id": "p1-05-l1-e04",
+     "type": "listen",
+     "skill": "vocab.days",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "marți",
+     "options": [
+      "marți",
+      "martie",
+      "miercuri"
+     ],
+     "answer": "marți",
+     "explain": {
+      "he": "marți (בלי e בסוף) = יום שלישי. martie = החודש מרץ.",
+      "en": "marți (no final e) = Tuesday. martie = the month of March."
+     }
+    },
+    {
+     "id": "p1-05-l1-e05",
+     "type": "match",
+     "skill": "phrases.appointments",
+     "pairs": [
+      {
+       "ro": "astăzi",
+       "tr": {
+        "he": "היום",
+        "en": "today"
+       }
+      },
+      {
+       "ro": "mâine",
+       "tr": {
+        "he": "מחר",
+        "en": "tomorrow"
+       }
+      },
+      {
+       "ro": "poimâine",
+       "tr": {
+        "he": "מחרתיים",
+        "en": "the day after tomorrow"
+       }
+      },
+      {
+       "ro": "sâmbătă",
+       "tr": {
+        "he": "שבת",
+        "en": "Saturday"
+       }
+      },
+      {
+       "ro": "duminică",
+       "tr": {
+        "he": "יום ראשון",
+        "en": "Sunday"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-05-l1-e06",
+     "type": "choice",
+     "skill": "phrases.appointments",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does the question mean?"
+     },
+     "ro": "Ce zi este azi?",
+     "options": [
+      {
+       "he": "איזה יום היום?",
+       "en": "What day is it today?"
+      },
+      {
+       "he": "באיזה חודש אנחנו?",
+       "en": "What month is it?"
+      },
+      {
+       "he": "בן כמה אתה?",
+       "en": "How old are you?"
+      }
+     ],
+     "answer": "What day is it today?",
+     "explain": {
+      "he": "zi = יום, ו-azi = astăzi = היום. חודש היה lună.",
+      "en": "zi = day, and azi = astăzi = today. Month would be lună."
+     }
+    },
+    {
+     "id": "p1-05-l1-e07",
+     "type": "cloze",
+     "skill": "vocab.days",
+     "ro": "Astăzi este luni, mâine este ___.",
+     "options": [
+      "marți",
+      "duminică",
+      "miercuri"
+     ],
+     "answer": "marți",
+     "tr": {
+      "he": "היום יום שני, מחר יום שלישי.",
+      "en": "Today is Monday, tomorrow is Tuesday."
+     },
+     "explain": {
+      "he": "אחרי luni בא marți. miercuri יבוא רק poimâine (מחרתיים).",
+      "en": "After luni comes marți. miercuri is only poimâine (the day after tomorrow)."
+     }
+    },
+    {
+     "id": "p1-05-l1-e08",
+     "type": "cloze",
+     "skill": "vocab.days",
+     "ro": "Mâine este vineri, poimâine este ___.",
+     "options": [
+      "sâmbătă",
+      "joi",
+      "duminică"
+     ],
+     "answer": "sâmbătă",
+     "tr": {
+      "he": "מחר יום שישי, מחרתיים שבת.",
+      "en": "Tomorrow is Friday, the day after is Saturday."
+     },
+     "explain": {
+      "he": "poimâine = יומיים קדימה. אחרי vineri בא sâmbătă; joi הוא היום שלפני vineri.",
+      "en": "poimâine = two days ahead. After vineri comes sâmbătă; joi is the day before vineri."
+     }
+    },
+    {
+     "id": "p1-05-l1-e09",
+     "type": "listen",
+     "skill": "vocab.days",
+     "ro": "Astăzi este miercuri.",
+     "answer": "Astăzi este miercuri.",
+     "tr": {
+      "he": "היום יום רביעי.",
+      "en": "Today is Wednesday."
+     },
+     "explain": {
+      "he": "miercuri נשמע כמו 'מרקורי' – כוכב חמה, שעל שמו נקרא היום. este = הוא/זה.",
+      "en": "miercuri sounds like 'Mercury', the planet it is named after. este = is."
+     }
+    },
+    {
+     "id": "p1-05-l1-e10",
+     "type": "choice",
+     "skill": "vocab.days",
+     "prompt": {
+      "he": "איזה יום בא אחרי joi?",
+      "en": "Which day comes after joi?"
+     },
+     "options": [
+      "vineri",
+      "miercuri",
+      "marți"
+     ],
+     "answer": "vineri",
+     "explain": {
+      "he": "joi = יום חמישי, ולכן אחריו vineri (שישי). miercuri בא לפניו.",
+      "en": "joi = Thursday, so next is vineri (Friday). miercuri comes before it."
+     }
+    },
+    {
+     "id": "p1-05-l1-e11",
+     "type": "type",
+     "skill": "vocab.days",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "יום חמישי",
+      "en": "Thursday"
+     },
+     "answer": "joi",
+     "explain": {
+      "he": "joi (נשמע 'ז׳וי') – מהאל יופיטר (צדק), כמו jeudi בצרפתית.",
+      "en": "joi (sounds 'zhoy') – from Jove / Jupiter, like French jeudi."
+     }
+    },
+    {
+     "id": "p1-05-l1-e12",
+     "type": "build",
+     "skill": "vocab.days",
+     "tr": {
+      "he": "היום שבת, מחר יום ראשון.",
+      "en": "Today is Saturday, tomorrow is Sunday."
+     },
+     "answer": "Astăzi este sâmbătă, mâine este duminică.",
+     "distractors": [
+      "sunt",
+      "luni",
+      "marți"
+     ],
+     "explain": {
+      "he": "este = הוא/זה (אחד), sunt = הם/אני. אחרי sâmbătă בא duminică, לא luni.",
+      "en": "este = is (singular); sunt = are / am. After sâmbătă comes duminică, not luni."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-05-l2",
+   "title": {
+    "he": "חודשי השנה",
+    "en": "Months of the year"
+   },
+   "exercises": [
+    {
+     "id": "p1-05-l2-e01",
+     "type": "match",
+     "skill": "vocab.months",
+     "pairs": [
+      {
+       "ro": "ianuarie",
+       "tr": {
+        "he": "ינואר",
+        "en": "January"
+       }
+      },
+      {
+       "ro": "februarie",
+       "tr": {
+        "he": "פברואר",
+        "en": "February"
+       }
+      },
+      {
+       "ro": "martie",
+       "tr": {
+        "he": "מרץ",
+        "en": "March"
+       }
+      },
+      {
+       "ro": "aprilie",
+       "tr": {
+        "he": "אפריל",
+        "en": "April"
+       }
+      },
+      {
+       "ro": "mai",
+       "tr": {
+        "he": "מאי",
+        "en": "May"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-05-l2-e02",
+     "type": "match",
+     "skill": "vocab.months",
+     "pairs": [
+      {
+       "ro": "iunie",
+       "tr": {
+        "he": "יוני",
+        "en": "June"
+       }
+      },
+      {
+       "ro": "iulie",
+       "tr": {
+        "he": "יולי",
+        "en": "July"
+       }
+      },
+      {
+       "ro": "august",
+       "tr": {
+        "he": "אוגוסט",
+        "en": "August"
+       }
+      },
+      {
+       "ro": "septembrie",
+       "tr": {
+        "he": "ספטמבר",
+        "en": "September"
+       }
+      },
+      {
+       "ro": "octombrie",
+       "tr": {
+        "he": "אוקטובר",
+        "en": "October"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-05-l2-e03",
+     "type": "listen",
+     "skill": "vocab.months",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "iulie",
+     "options": [
+      "iulie",
+      "iunie",
+      "ianuarie"
+     ],
+     "answer": "iulie",
+     "explain": {
+      "he": "iulie עם l = יולי; iunie עם n = יוני – בדיוק כמו בעברית.",
+      "en": "iulie with l = July; iunie with n = June – just like in English."
+     }
+    },
+    {
+     "id": "p1-05-l2-e04",
+     "type": "choice",
+     "skill": "vocab.months",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "decembrie",
+     "options": [
+      {
+       "he": "דצמבר",
+       "en": "December"
+      },
+      {
+       "he": "נובמבר",
+       "en": "November"
+      },
+      {
+       "he": "ספטמבר",
+       "en": "September"
+      }
+     ],
+     "answer": "December",
+     "explain": {
+      "he": "decembrie = דצמבר. ארבעת החודשים האחרונים מסתיימים ב-‎-brie: septembrie, octombrie, noiembrie, decembrie.",
+      "en": "decembrie = December. The last four months all end in -brie: septembrie, octombrie, noiembrie, decembrie."
+     }
+    },
+    {
+     "id": "p1-05-l2-e05",
+     "type": "cloze",
+     "skill": "vocab.months",
+     "ro": "Crăciunul este în ___.",
+     "options": [
+      "decembrie",
+      "noiembrie",
+      "august"
+     ],
+     "answer": "decembrie",
+     "tr": {
+      "he": "חג המולד הוא בדצמבר.",
+      "en": "Christmas is in December."
+     },
+     "explain": {
+      "he": "Crăciunul (חג המולד) חל ב-25 בדצמבר – decembrie. noiembrie = נובמבר.",
+      "en": "Crăciunul (Christmas) is on 25 December – decembrie. noiembrie = November."
+     }
+    },
+    {
+     "id": "p1-05-l2-e06",
+     "type": "choice",
+     "skill": "vocab.months",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does the question mean?"
+     },
+     "ro": "În ce lună suntem?",
+     "options": [
+      {
+       "he": "באיזה חודש אנחנו?",
+       "en": "What month is it?"
+      },
+      {
+       "he": "איזה יום היום?",
+       "en": "What day is it today?"
+      },
+      {
+       "he": "איפה אנחנו?",
+       "en": "Where are we?"
+      }
+     ],
+     "answer": "What month is it?",
+     "explain": {
+      "he": "lună = חודש, În ce…? = באיזה…?, suntem = אנחנו (a fi). יום היה zi, ו'איפה' – unde.",
+      "en": "lună = month, În ce…? = in which…?, suntem = we are (a fi). Day would be zi, and 'where' – unde."
+     }
+    },
+    {
+     "id": "p1-05-l2-e07",
+     "type": "cloze",
+     "skill": "vocab.months",
+     "ro": "Anul are douăsprezece ___.",
+     "options": [
+      "luni",
+      "zile",
+      "ani"
+     ],
+     "answer": "luni",
+     "tr": {
+      "he": "בשנה יש שנים עשר חודשים.",
+      "en": "A year has twelve months."
+     },
+     "explain": {
+      "he": "luni כאן = חודשים (רבים של lună), לא יום שני! douăsprezece בנקבה כי lună נקבה.",
+      "en": "luni here = months (plural of lună), not Monday! douăsprezece is feminine because lună is feminine."
+     }
+    },
+    {
+     "id": "p1-05-l2-e08",
+     "type": "cloze",
+     "skill": "phrases.prepositions",
+     "ro": "Școala începe ___ septembrie.",
+     "options": [
+      "în",
+      "la",
+      "pe"
+     ],
+     "answer": "în",
+     "tr": {
+      "he": "בית הספר מתחיל בספטמבר.",
+      "en": "School starts in September."
+     },
+     "explain": {
+      "he": "עם חודשים משתמשים ב-în: în septembrie, în luna septembrie. la משמש לשעות: la ora opt.",
+      "en": "Months take în: în septembrie, în luna septembrie. la is for clock times: la ora opt."
+     }
+    },
+    {
+     "id": "p1-05-l2-e09",
+     "type": "choice",
+     "skill": "phrases.prepositions",
+     "prompt": {
+      "he": "איך אומרים 'בחודש מאי'?",
+      "en": "How do you say 'in the month of May'?"
+     },
+     "options": [
+      "în luna mai",
+      "la luna mai",
+      "în lună mai"
+     ],
+     "answer": "în luna mai",
+     "explain": {
+      "he": "în + luna (החודש, עם יידוע ‎-a) + שם החודש. בלי היידוע (lună) זה שגוי.",
+      "en": "în + luna (the month, with the article -a) + the month's name. Without the article (lună) it is wrong."
+     }
+    },
+    {
+     "id": "p1-05-l2-e10",
+     "type": "listen",
+     "skill": "vocab.months",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "noiembrie",
+     "options": [
+      "noiembrie",
+      "septembrie",
+      "decembrie"
+     ],
+     "answer": "noiembrie",
+     "explain": {
+      "he": "noiembrie מתחיל ב-noi ('נוי'), בדיוק כמו המילה noi (אנחנו).",
+      "en": "noiembrie starts with noi ('noy'), just like the word noi (we)."
+     }
+    },
+    {
+     "id": "p1-05-l2-e11",
+     "type": "type",
+     "skill": "phrases.prepositions",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "בספטמבר",
+      "en": "in September"
+     },
+     "answer": "în septembrie",
+     "accept": [
+      "în luna septembrie"
+     ],
+     "explain": {
+      "he": "בחודש = în + החודש. אפשר גם în luna septembrie. החודש נכתב באות קטנה.",
+      "en": "In a month = în + month. You can also say în luna septembrie. The month is lower case."
+     }
+    },
+    {
+     "id": "p1-05-l2-e12",
+     "type": "build",
+     "skill": "vocab.months",
+     "tr": {
+      "he": "יום ההולדת שלי ביולי.",
+      "en": "My birthday is in July."
+     },
+     "answer": "Ziua mea de naștere este în iulie.",
+     "distractors": [
+      "la",
+      "iunie",
+      "sunt"
+     ],
+     "explain": {
+      "he": "ziua de naștere = יום הולדת ('יום הלידה'). עם חודש – în, לא la. iulie = יולי, iunie = יוני.",
+      "en": "ziua de naștere = birthday ('day of birth'). With a month use în, not la. iulie = July, iunie = June."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-05-l3",
+   "title": {
+    "he": "נפגשים: a se întâlni",
+    "en": "Let's meet: a se întâlni"
+   },
+   "exercises": [
+    {
+     "id": "p1-05-l3-e01",
+     "type": "match",
+     "skill": "verbs.reflexive",
+     "pairs": [
+      {
+       "ro": "eu mă întâlnesc",
+       "tr": {
+        "he": "אני נפגש/ת",
+        "en": "I meet"
+       }
+      },
+      {
+       "ro": "tu te întâlnești",
+       "tr": {
+        "he": "את/ה נפגש/ת",
+        "en": "you (sg.) meet"
+       }
+      },
+      {
+       "ro": "noi ne întâlnim",
+       "tr": {
+        "he": "אנחנו נפגשים",
+        "en": "we meet"
+       }
+      },
+      {
+       "ro": "voi vă întâlniți",
+       "tr": {
+        "he": "אתם נפגשים",
+        "en": "you (pl.) meet"
+       }
+      },
+      {
+       "ro": "ei se întâlnesc",
+       "tr": {
+        "he": "הם נפגשים",
+        "en": "they meet"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-05-l3-e02",
+     "type": "choice",
+     "skill": "phrases.appointments",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does the sentence mean?"
+     },
+     "ro": "Am întâlnire joi.",
+     "options": [
+      {
+       "he": "יש לי פגישה ביום חמישי.",
+       "en": "I have a meeting on Thursday."
+      },
+      {
+       "he": "יש לי פגישה ביום שישי.",
+       "en": "I have a meeting on Friday."
+      },
+      {
+       "he": "אנחנו נפגשים היום.",
+       "en": "We are meeting today."
+      }
+     ],
+     "answer": "I have a meeting on Thursday.",
+     "explain": {
+      "he": "întâlnire = פגישה (מהפועל a se întâlni). joi = ביום חמישי – בלי מילת יחס. שישי היה vineri.",
+      "en": "întâlnire = meeting (from a se întâlni). joi = on Thursday – no preposition. Friday would be vineri."
+     }
+    },
+    {
+     "id": "p1-05-l3-e03",
+     "type": "cloze",
+     "skill": "verbs.reflexive",
+     "ro": "Noi ___ întâlnim vineri.",
+     "options": [
+      "ne",
+      "se",
+      "vă"
+     ],
+     "answer": "ne",
+     "tr": {
+      "he": "אנחנו נפגשים ביום שישי.",
+      "en": "We are meeting on Friday."
+     },
+     "explain": {
+      "he": "noi → ne: ne întâlnim. se שייך ל-el/ea/ei, ו-vă ל-voi.",
+      "en": "noi → ne: ne întâlnim. se is for el/ea/ei, vă for voi."
+     }
+    },
+    {
+     "id": "p1-05-l3-e04",
+     "type": "cloze",
+     "skill": "verbs.reflexive",
+     "ro": "Ei ___ întâlnesc sâmbătă.",
+     "options": [
+      "se",
+      "ne",
+      "te"
+     ],
+     "answer": "se",
+     "tr": {
+      "he": "הם נפגשים בשבת.",
+      "en": "They are meeting on Saturday."
+     },
+     "explain": {
+      "he": "ei / ele (וגם el / ea) → se. te הולך עם tu, ne עם noi.",
+      "en": "ei / ele (and el / ea) → se. te goes with tu, ne with noi."
+     }
+    },
+    {
+     "id": "p1-05-l3-e05",
+     "type": "choice",
+     "skill": "verbs.reflexive",
+     "prompt": {
+      "he": "איזו צורה נכונה?",
+      "en": "Which form is correct?"
+     },
+     "options": [
+      "Tu te întâlnești",
+      "Tu se întâlnești",
+      "Tu te întâlnește"
+     ],
+     "answer": "Tu te întâlnești",
+     "explain": {
+      "he": "עם tu גם הכינוי וגם הסיומת מתאימים: te + ‎-ești. întâlnește שייך ל-el/ea.",
+      "en": "With tu both the pronoun and the ending match: te + -ești. întâlnește is for el/ea."
+     }
+    },
+    {
+     "id": "p1-05-l3-e06",
+     "type": "choice",
+     "skill": "phrases.appointments",
+     "prompt": {
+      "he": "בחרו את התשובה המתאימה",
+      "en": "Choose the right reply"
+     },
+     "ro": "În ce zi ne întâlnim?",
+     "options": [
+      "Ne întâlnim miercuri.",
+      "Suntem în mai.",
+      "Am treizeci de ani."
+     ],
+     "answer": "Ne întâlnim miercuri.",
+     "explain": {
+      "he": "În ce zi? = באיזה יום? – עונים ביום: miercuri. Suntem în mai עונה על 'באיזה חודש?'.",
+      "en": "În ce zi? = which day? – answer with a day: miercuri. Suntem în mai answers 'which month?'."
+     }
+    },
+    {
+     "id": "p1-05-l3-e07",
+     "type": "listen",
+     "skill": "phrases.appointments",
+     "ro": "Ne vedem luni, la ora opt.",
+     "options": [
+      {
+       "he": "נתראה ביום שני בשמונה.",
+       "en": "See you on Monday at eight."
+      },
+      {
+       "he": "נתראה ביום שלישי בשמונה.",
+       "en": "See you on Tuesday at eight."
+      },
+      {
+       "he": "נתראה ביום שני בשבע.",
+       "en": "See you on Monday at seven."
+      }
+     ],
+     "answer": "See you on Monday at eight.",
+     "explain": {
+      "he": "Ne vedem = נתראה. luni = ביום שני (marți = שלישי), la ora opt = בשעה שמונה (șapte = שבע).",
+      "en": "Ne vedem = see you. luni = on Monday (marți = Tuesday), la ora opt = at eight (șapte = seven)."
+     }
+    },
+    {
+     "id": "p1-05-l3-e08",
+     "type": "type",
+     "skill": "verbs.reflexive",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Voi vă ___ duminică? (a se întâlni)",
+     "tr": {
+      "he": "אתם נפגשים ביום ראשון?",
+      "en": "Are you (pl.) meeting on Sunday?"
+     },
+     "answer": "întâlniți",
+     "explain": {
+      "he": "voi → ‎-iți, בדיוק כמו locuiți. vă כבר כתוב לפני הפועל.",
+      "en": "voi → -iți, exactly like locuiți. vă is already there before the verb."
+     }
+    },
+    {
+     "id": "p1-05-l3-e09",
+     "type": "type",
+     "skill": "verbs.reflexive",
+     "prompt": {
+      "he": "השלימו את הפועל עם הכינוי",
+      "en": "Fill in the verb with its pronoun"
+     },
+     "ro": "Eu ___ cu fratele meu sâmbătă. (a se întâlni)",
+     "tr": {
+      "he": "אני נפגש/ת עם אחי בשבת.",
+      "en": "I am meeting my brother on Saturday."
+     },
+     "answer": "mă întâlnesc",
+     "explain": {
+      "he": "eu → mă + ‎-esc: mă întâlnesc (כמו locuiesc). cu = עם.",
+      "en": "eu → mă + -esc: mă întâlnesc (like locuiesc). cu = with."
+     }
+    },
+    {
+     "id": "p1-05-l3-e10",
+     "type": "build",
+     "skill": "phrases.appointments",
+     "tr": {
+      "he": "באיזה יום אתם נפגשים?",
+      "en": "Which day are you (pl.) meeting?"
+     },
+     "answer": "În ce zi vă întâlniți?",
+     "distractors": [
+      "lună",
+      "se",
+      "la"
+     ],
+     "explain": {
+      "he": "În ce zi = באיזה יום (lună = חודש). voi → vă întâlniți; se שייך ל-el/ea/ei.",
+      "en": "În ce zi = on which day (lună = month). voi → vă întâlniți; se is for el/ea/ei."
+     }
+    },
+    {
+     "id": "p1-05-l3-e11",
+     "type": "build",
+     "skill": "phrases.appointments",
+     "tr": {
+      "he": "מחרתיים יש לי פגישה בקונסוליה.",
+      "en": "The day after tomorrow I have a meeting at the consulate."
+     },
+     "answer": "Poimâine am întâlnire la consulat.",
+     "accept": [
+      "Am întâlnire la consulat poimâine.",
+      "Am întâlnire poimâine la consulat."
+     ],
+     "distractors": [
+      "mâine",
+      "în",
+      "are"
+     ],
+     "explain": {
+      "he": "poimâine = מחרתיים (mâine = מחר). am = יש לי; are = יש לו/לה. la consulat = בקונסוליה.",
+      "en": "poimâine = the day after tomorrow (mâine = tomorrow). am = I have; are = he/she has. la consulat = at the consulate."
+     }
+    },
+    {
+     "id": "p1-05-l3-e12",
+     "type": "speak",
+     "skill": "vocab.months",
+     "ro": "În ce lună este ziua dumneavoastră de naștere?",
+     "tr": {
+      "he": "באיזה חודש יום ההולדת שלכם? (פנייה מנומסת)",
+      "en": "In which month is your birthday? (formal)"
+     },
+     "model": "Ziua mea de naștere este în martie.",
+     "modelTr": {
+      "he": "יום ההולדת שלי במרץ.",
+      "en": "My birthday is in March."
+     },
+     "keywords": [
+      [
+       "în",
+       "pe"
+      ],
+      [
+       "ianuarie",
+       "februarie",
+       "martie",
+       "aprilie",
+       "mai",
+       "iunie",
+       "iulie",
+       "august",
+       "septembrie",
+       "octombrie",
+       "noiembrie",
+       "decembrie"
+      ]
+     ],
+     "hint": {
+      "he": "התחילו ב-Ziua mea de naștere este în…",
+      "en": "Start with: Ziua mea de naștere este în…"
+     },
+     "explain": {
+      "he": "dumneavoastră = שלכם/שלך בנימוס; אתם עונים mea (שלי). עם החודש תמיד în: în martie.",
+      "en": "dumneavoastră = your (polite); you answer with mea (my). Months always take în: în martie."
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3147 @@
+{
+ "unit": "p2-05",
+ "lessons": {
+  "p2-05-l1": {
+   "words": [
+    {
+     "ro": "profesor",
+     "he": "מורה",
+     "en": "teacher"
+    },
+    {
+     "ro": "medic",
+     "he": "רופא",
+     "en": "doctor"
+    },
+    {
+     "ro": "avocat",
+     "he": "עורך דין",
+     "en": "lawyer"
+    },
+    {
+     "ro": "șofer",
+     "he": "נהג",
+     "en": "driver"
+    },
+    {
+     "ro": "inginer",
+     "he": "מהנדס",
+     "en": "engineer"
+    },
+    {
+     "ro": "bucătar",
+     "he": "טבח",
+     "en": "cook"
+    },
+    {
+     "ro": "profesoară",
+     "he": "מורה (נ׳)",
+     "en": "teacher (f.)"
+    },
+    {
+     "ro": "avocată",
+     "he": "עורכת דין",
+     "en": "lawyer (f.)"
+    },
+    {
+     "ro": "doctoriță",
+     "he": "רופאה",
+     "en": "doctor (f.)"
+    },
+    {
+     "ro": "bucătăreasă",
+     "he": "טבחית",
+     "en": "cook (f.)"
+    },
+    {
+     "ro": "Ce meserie aveți?",
+     "he": "מה המקצוע שלך? (מנומס)",
+     "en": "what is your job? (polite)"
+    },
+    {
+     "ro": "contabil",
+     "he": "מנהל חשבונות",
+     "en": "accountant"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p2-05-l2": {
+   "words": [
+    {
+     "ro": "secretar",
+     "he": "מזכיר",
+     "en": "secretary"
+    },
+    {
+     "ro": "polițist",
+     "he": "שוטר",
+     "en": "police officer"
+    },
+    {
+     "ro": "economist",
+     "he": "כלכלן",
+     "en": "economist"
+    },
+    {
+     "ro": "artist",
+     "he": "אמן",
+     "en": "artist"
+    },
+    {
+     "ro": "ghid turistic",
+     "he": "מדריך טיולים",
+     "en": "tour guide"
+    },
+    {
+     "ro": "polițistă",
+     "he": "שוטרת",
+     "en": "police officer (f.)"
+    },
+    {
+     "ro": "am lucrat",
+     "he": "עבדתי",
+     "en": "I worked"
+    },
+    {
+     "ro": "ca",
+     "he": "כ־ / בתור",
+     "en": "as"
+    },
+    {
+     "ro": "Anul trecut",
+     "he": "בשנה שעברה",
+     "en": "last year"
+    },
+    {
+     "ro": "terminat",
+     "he": "סיים",
+     "en": "finished"
+    },
+    {
+     "ro": "facultatea",
+     "he": "האוניברסיטה",
+     "en": "university (faculty)"
+    },
+    {
+     "ro": "învățat",
+     "he": "למד",
+     "en": "learned"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "p2-05-l3": {
+   "words": [
+    {
+     "ro": "Pentru mine",
+     "he": "בשבילי",
+     "en": "for me"
+    },
+    {
+     "ro": "meseria",
+     "he": "המקצוע",
+     "en": "the job"
+    },
+    {
+     "ro": "mai",
+     "he": "יותר",
+     "en": "more"
+    },
+    {
+     "ro": "grea",
+     "he": "קשה (נ׳)",
+     "en": "hard (f.)"
+    },
+    {
+     "ro": "decât",
+     "he": "מ־, מאשר",
+     "en": "than"
+    },
+    {
+     "ro": "interesantă",
+     "he": "מעניין (נ׳)",
+     "en": "interesting (f.)"
+    },
+    {
+     "ro": "la fel de … ca",
+     "he": "באותה מידה … כמו",
+     "en": "as … as"
+    },
+    {
+     "ro": "importantă",
+     "he": "חשוב (נ׳)",
+     "en": "important (f.)"
+    },
+    {
+     "ro": "cea",
+     "he": "זו / זה (במקום שם)",
+     "en": "the one (f.)"
+    },
+    {
+     "ro": "mai mult",
+     "he": "יותר",
+     "en": "more"
+    }
+   ],
+   "guide": [
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "bucătar",
+   "he": "טבח",
+   "en": "cook",
+   "tokens": [
+    {
+     "w": "bucătar",
+     "he": "טבח",
+     "en": "cook",
+     "base": "bucătar",
+     "dict": [
+      "bucătar (noun): cook"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt inginer.",
+   "he": "אני מהנדס.",
+   "en": "I'm an engineer.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "inginer",
+     "he": "מהנדס",
+     "en": "engineer",
+     "base": "inginer",
+     "dict": [
+      "inginer (noun): engineer"
+     ],
+     "teacher": "מהנדס"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Andrei este profesor. Și Ana este profesoară.",
+   "he": "אנדריי מורה. גם אנה מורה.",
+   "en": "Andrei is a teacher. Ana is a teacher too.",
+   "tokens": [
+    {
+     "w": "Andrei",
+     "he": "אנדריי",
+     "en": "Andrei",
+     "base": "Andrei",
+     "dict": [
+      "andrei (name): a male given name from Ancient Greek, equivalent to English Andrew",
+      "andreea (name) [masculine]: a female given name from Ancient Greek, equivalent to English Andrea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "profesor",
+     "he": "מורה",
+     "en": "teacher",
+     "base": "profesor",
+     "dict": [
+      "profesor (noun): professor; teacher"
+     ],
+     "teacher": "מורה"
+    },
+    {
+     "w": "Și",
+     "he": "גם",
+     "en": "also",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "Ana",
+     "he": "אנה",
+     "en": "Ana",
+     "base": "Ana",
+     "dict": [
+      "ana (name): Ana, a female given name, equivalent to English Ann, Anna, or Anne"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "profesoară",
+     "he": "מורה (נ׳)",
+     "en": "teacher (f.)",
+     "base": "profesor",
+     "dict": [
+      "profesor (noun) [feminine]: professor; teacher"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "avocată",
+   "he": "עורכת דין",
+   "en": "lawyer (woman)",
+   "tokens": [
+    {
+     "w": "avocată",
+     "he": "עורכת דין (נ׳)",
+     "en": "lawyer (f.)",
+     "base": "avocat",
+     "dict": [
+      "avocat (noun) [feminine]: lawyer, attorney, barrister"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce meserie aveți?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "meserie",
+     "he": "מקצוע",
+     "en": "job, profession",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun): profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה המקצוע שלך? (מנומס)",
+     "en": "what is your job? (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "contabil",
+   "he": "מנהל חשבונות",
+   "en": "accountant",
+   "tokens": [
+    {
+     "w": "contabil",
+     "he": "מנהל חשבונות",
+     "en": "accountant",
+     "base": "contabil",
+     "dict": [
+      "contabil (adj): accountable (requiring accountability)",
+      "contabil (noun): accountant, bookkeeper"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama mea este doctoriță.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא",
+     "en": "mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "doctoriță",
+     "he": "רופאה (נ׳)",
+     "en": "doctor (f.)",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun) [feminine]: doctor",
+      "doctoriță (noun): female doctor"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tatăl meu este avocat.",
+   "he": "אבא שלי עורך דין.",
+   "en": "My father is a lawyer.",
+   "tokens": [
+    {
+     "w": "Tatăl",
+     "he": "אבא",
+     "en": "father",
+     "base": "tată",
+     "dict": [
+      "tată (noun) [accusative definite nominative singular]: father"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "avocat",
+     "he": "עורך דין",
+     "en": "lawyer",
+     "base": "avocat",
+     "dict": [
+      "avocat (noun): lawyer, attorney, barrister"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "șofer",
+   "he": "נהג",
+   "en": "driver",
+   "tokens": [
+    {
+     "w": "șofer",
+     "he": "נהג",
+     "en": "driver",
+     "base": "șofer",
+     "dict": [
+      "șofer (noun): driver (person who drives a motor vehicle); chauffeur (person employed to drive someone around by car)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sora mea este secretară la spital.",
+   "he": "אחותי מזכירה בבית החולים.",
+   "en": "My sister is a secretary at the hospital.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות (במשפחה)",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "secretară",
+     "he": "מזכירה (נ׳)",
+     "en": "secretary (f.)",
+     "base": "secretar",
+     "dict": [
+      "secreta (verb) [indicative perfect plural third-person]: to secrete",
+      "secretar (noun) [feminine form-of]: secretary"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am lucrat ca secretară doi ani.",
+   "he": "עבדתי כמזכירה שנתיים.",
+   "en": "I worked as a secretary for two years.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "lucrat",
+     "he": "עבד",
+     "en": "worked",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [participle past]: to work",
+      "lucrat (adj): worked"
+     ]
+    },
+    {
+     "w": "ca",
+     "he": "כ־ / בתור",
+     "en": "as",
+     "base": "ca",
+     "dict": [
+      "ca (adv): than; as",
+      "ca (conj): because; in order to",
+      "ca două picături de apă (prep_phrase) [canonical]: like two peas in a pod",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything."
+     ]
+    },
+    {
+     "w": "secretară",
+     "he": "מזכירה (נ׳)",
+     "en": "secretary (f.)",
+     "base": "secretar",
+     "dict": [
+      "secreta (verb) [indicative perfect plural third-person]: to secrete",
+      "secretar (noun) [feminine form-of]: secretary"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שתי",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "עבדתי",
+     "en": "I worked"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "שנתיים",
+     "en": "(for) two years"
+    }
+   ]
+  },
+  {
+   "ro": "Anul trecut am terminat facultatea.",
+   "he": "בשנה שעברה סיימתי את הלימודים באוניברסיטה.",
+   "en": "Last year I finished university.",
+   "tokens": [
+    {
+     "w": "Anul",
+     "he": "ה־שנה",
+     "en": "the year",
+     "base": "an",
+     "dict": [
+      "an (noun) [accusative definite nominative singular]: year",
+      "ziua de anul nou (noun) [plural]: New Year's Day"
+     ]
+    },
+    {
+     "w": "trecut",
+     "he": "שעברה",
+     "en": "past, last",
+     "base": "trecut",
+     "dict": [
+      "trece (verb) [participle past]: to pass through (enter and then leave a region in space); to pass by; to have passed something (leave behind in one’s path)",
+      "trecut (noun): past",
+      "trecut (adj): past; faded, bygone, old, withered",
+      "trece ca gâsca prin apă (verb) [participle past]: to go through an experience without learning anything.",
+      "trece cu vederea (verb) [participle past]: to overlook, to ignore"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "terminat",
+     "he": "סיים",
+     "en": "finished",
+     "base": "a termina",
+     "dict": [
+      "termina (verb) [participle past]: to finish, complete; to finish (use up something in its entirety); to end (run its course)",
+      "terminat (adj): finished",
+      "terminat (noun): lowlife",
+      "termina în coadă de pește (verb) [participle past]: to have an unconvincing ending",
+      "termina școala (verb) [participle past]: to graduate"
+     ]
+    },
+    {
+     "w": "facultatea",
+     "he": "האוניברסיטה",
+     "en": "the university",
+     "base": "facultate",
+     "dict": [
+      "facultate (noun) [accusative definite nominative singular]: faculty; aptitude, gift, talent; department"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשנה שעברה",
+     "en": "last year"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "סיימתי",
+     "en": "I finished"
+    }
+   ]
+  },
+  {
+   "ro": "Noi am învățat limba română.",
+   "he": "למדנו רומנית.",
+   "en": "We learned Romanian.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "אנחנו (עבר)",
+     "en": "we (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "învățat",
+     "he": "למד",
+     "en": "learned",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [participle past]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învățat (adj): learned, cultured, erudite, scholarly; accustomed (to something)",
+      "învățat (noun): scholar",
+      "învăța minte (verb) [participle past]: to teach a lesson; to learn one’s lesson"
+     ]
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "עברית"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "למדנו",
+     "en": "we learned"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "(השפה) הרומנית",
+     "en": "Romanian (the language)"
+    }
+   ]
+  },
+  {
+   "ro": "Copiii au învățat mult la școală.",
+   "he": "הילדים למדו הרבה בבית הספר.",
+   "en": "The children learned a lot at school.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "au",
+     "he": "הם (עבר)",
+     "en": "they (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "învățat",
+     "he": "למד",
+     "en": "learned",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [participle past]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învățat (adj): learned, cultured, erudite, scholarly; accustomed (to something)",
+      "învățat (noun): scholar",
+      "învăța minte (verb) [participle past]: to teach a lesson; to learn one’s lesson"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "a lot",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "למדו",
+     "en": "they learned"
+    }
+   ]
+  },
+  {
+   "ro": "Am lucrat ca șofer cinci ani.",
+   "he": "עבדתי כנהג חמש שנים.",
+   "en": "I worked as a driver for five years.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "lucrat",
+     "he": "עבד",
+     "en": "worked",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [participle past]: to work",
+      "lucrat (adj): worked"
+     ]
+    },
+    {
+     "w": "ca",
+     "he": "כ־ / בתור",
+     "en": "as",
+     "base": "ca",
+     "dict": [
+      "ca (adv): than; as",
+      "ca (conj): because; in order to",
+      "ca două picături de apă (prep_phrase) [canonical]: like two peas in a pod",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything."
+     ]
+    },
+    {
+     "w": "șofer",
+     "he": "נהג",
+     "en": "driver",
+     "base": "șofer",
+     "dict": [
+      "șofer (noun): driver (person who drives a motor vehicle); chauffeur (person employed to drive someone around by car)"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "עבדתי",
+     "en": "I worked"
+    }
+   ]
+  },
+  {
+   "ro": "Ea este avocată. (avocat)",
+   "he": "היא עורכת דין.",
+   "en": "She is a lawyer.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "avocată",
+     "he": "עורכת דין (נ׳)",
+     "en": "lawyer (f.)",
+     "base": "avocat",
+     "dict": [
+      "avocat (noun) [feminine]: lawyer, attorney, barrister"
+     ]
+    },
+    {
+     "w": "avocat",
+     "he": "עורך דין (צורת מילון)",
+     "en": "lawyer (base form)",
+     "base": "avocat",
+     "dict": [
+      "avocat (noun): lawyer, attorney, barrister"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde ați învățat limba română? (a învăța)",
+   "he": "איפה למדתם רומנית? (בנימוס)",
+   "en": "Where did you learn Romanian? (formal)",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "ați",
+     "he": "אתה/את (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "învățat",
+     "he": "למד",
+     "en": "learned",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [participle past]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învățat (adj): learned, cultured, erudite, scholarly; accustomed (to something)",
+      "învățat (noun): scholar",
+      "învăța minte (verb) [participle past]: to teach a lesson; to learn one’s lesson"
+     ]
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "עברית"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "învăța",
+     "he": "ללמוד",
+     "en": "learn",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb): to learn; to study (prepare oneself for an educational task); to teach",
+      "învăța minte (verb) [canonical]: to teach a lesson; to learn one’s lesson"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "למדת (מנומס)",
+     "en": "you learned (polite)"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "(השפה) הרומנית",
+     "en": "Romanian (the language)"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru mine, meseria de medic este mai grea decât meseria de profesor.",
+   "he": "בשבילי, מקצוע הרופא קשה יותר ממקצוע המורה.",
+   "en": "For me, being a doctor is harder than being a teacher.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "medic",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "medic",
+     "dict": [
+      "medic (adj): medical; Median",
+      "medic (noun): doctor, physician"
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "grea",
+     "he": "קשה (נ׳)",
+     "en": "hard (f.)",
+     "base": "greu",
+     "dict": [
+      "greu (adj) [feminine singular]: heavy; hard, difficult; pregnant",
+      "grea (verb): to rig"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "profesor",
+     "he": "מורה",
+     "en": "teacher",
+     "base": "profesor",
+     "dict": [
+      "profesor (noun): professor; teacher"
+     ],
+     "teacher": "מורה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבילי / לדעתי",
+     "en": "for me / in my view"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru mine, meseria de avocat este mai interesantă decât meseria de contabil.",
+   "he": "בשבילי, מקצוע עורך הדין מעניין יותר ממקצוע מנהל החשבונות.",
+   "en": "For me, being a lawyer is more interesting than being an accountant.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "avocat",
+     "he": "עורך דין",
+     "en": "lawyer",
+     "base": "avocat",
+     "dict": [
+      "avocat (noun): lawyer, attorney, barrister"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "interesantă",
+     "he": "מעניין (נ׳)",
+     "en": "interesting (f.)",
+     "base": "interesant",
+     "dict": [
+      "interesant (adj) [feminine singular]: interesting"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "contabil",
+     "he": "מנהל חשבונות",
+     "en": "accountant",
+     "base": "contabil",
+     "dict": [
+      "contabil (adj): accountable (requiring accountability)",
+      "contabil (noun): accountant, bookkeeper"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבילי / לדעתי",
+     "en": "for me / in my view"
+    }
+   ]
+  },
+  {
+   "ro": "Meseria de profesor este la fel de importantă ca meseria de medic.",
+   "he": "מקצוע ההוראה חשוב כמו מקצוע הרפואה.",
+   "en": "Teaching is as important as being a doctor.",
+   "tokens": [
+    {
+     "w": "Meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "profesor",
+     "he": "מורה",
+     "en": "teacher",
+     "base": "profesor",
+     "dict": [
+      "profesor (noun): professor; teacher"
+     ],
+     "teacher": "מורה"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "fel",
+     "he": "אופן, סוג",
+     "en": "way, kind",
+     "base": "fel",
+     "dict": [
+      "fel (noun): sort, type, kind; manner, style, way; course of a meal"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "importantă",
+     "he": "חשוב (נ׳)",
+     "en": "important (f.)",
+     "base": "important",
+     "dict": [
+      "important (adj) [feminine singular]: important"
+     ]
+    },
+    {
+     "w": "ca",
+     "he": "כמו",
+     "en": "as, like",
+     "base": "ca",
+     "dict": [
+      "ca (adv): than; as",
+      "ca (conj): because; in order to",
+      "ca două picături de apă (prep_phrase) [canonical]: like two peas in a pod",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything."
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "medic",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "medic",
+     "dict": [
+      "medic (adj): medical; Median",
+      "medic (noun): doctor, physician"
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 6,
+     "he": "באותה מידה",
+     "en": "as (equally)"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru mine, meseria de ghid este mai interesantă decât meseria de bucătar.",
+   "he": "בשבילי, מקצוע המדריך מעניין יותר ממקצוע הטבח.",
+   "en": "For me, being a guide is more interesting than being a cook.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ghid",
+     "he": "מדריך",
+     "en": "guide",
+     "base": "ghid",
+     "dict": [
+      "ghid (noun): guide; guidebook"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "interesantă",
+     "he": "מעניין (נ׳)",
+     "en": "interesting (f.)",
+     "base": "interesant",
+     "dict": [
+      "interesant (adj) [feminine singular]: interesting"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "bucătar",
+     "he": "טבח",
+     "en": "cook",
+     "base": "bucătar",
+     "dict": [
+      "bucătar (noun): cook"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבילי / לדעתי",
+     "en": "for me / in my view"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru mine, meseria de medic este mai grea decât cea de contabil.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "medic",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "medic",
+     "dict": [
+      "medic (adj): medical; Median",
+      "medic (noun): doctor, physician"
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "grea",
+     "he": "קשה (נ׳)",
+     "en": "hard (f.)",
+     "base": "greu",
+     "dict": [
+      "greu (adj) [feminine singular]: heavy; hard, difficult; pregnant",
+      "grea (verb): to rig"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "cea",
+     "he": "זו / זה",
+     "en": "the one (f.)",
+     "base": "cel",
+     "dict": [
+      "cel (det) [feminine singular]: that",
+      "cel (article) [feminine singular]: the",
+      "cel (pron) [feminine singular]: the one (that is)",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "contabil",
+     "he": "מנהל חשבונות",
+     "en": "accountant",
+     "base": "contabil",
+     "dict": [
+      "contabil (adj): accountable (requiring accountability)",
+      "contabil (noun): accountant, bookkeeper"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבילי / לדעתי",
+     "en": "for me / in my view"
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "he": "זה של מנהל חשבונות",
+     "en": "an accountant's (job)"
+    }
+   ]
+  },
+  {
+   "ro": "Pentru mine, meseria de artist este mai interesantă decât cea de inginer.",
+   "he": "בשבילי, מקצוע האמן מעניין יותר ממקצוע המהנדס.",
+   "en": "For me, being an artist is more interesting than being an engineer.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "artist",
+     "he": "אמן",
+     "en": "artist",
+     "base": "artist",
+     "dict": [
+      "artist (noun): artist"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "interesantă",
+     "he": "מעניין (נ׳)",
+     "en": "interesting (f.)",
+     "base": "interesant",
+     "dict": [
+      "interesant (adj) [feminine singular]: interesting"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "cea",
+     "he": "זו / זה",
+     "en": "the one (f.)",
+     "base": "cel",
+     "dict": [
+      "cel (det) [feminine singular]: that",
+      "cel (article) [feminine singular]: the",
+      "cel (pron) [feminine singular]: the one (that is)",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "inginer",
+     "he": "מהנדס",
+     "en": "engineer",
+     "base": "inginer",
+     "dict": [
+      "inginer (noun): engineer"
+     ],
+     "teacher": "מהנדס"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבילי / לדעתי",
+     "en": "for me / in my view"
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "he": "זה של מהנדס",
+     "en": "an engineer's (job)"
+    }
+   ]
+  },
+  {
+   "ro": "Medicul lucrează mai mult decât contabilul.",
+   "he": "הרופא עובד יותר ממנהל החשבונות.",
+   "en": "The doctor works more than the accountant.",
+   "tokens": [
+    {
+     "w": "Medicul",
+     "he": "הרופא",
+     "en": "the doctor",
+     "base": "medic",
+     "dict": [
+      "medic (adj) [definite error-unrecognized-form masculine neuter singular]: medical; Median",
+      "medic (noun) [accusative definite nominative singular]: doctor, physician"
+     ]
+    },
+    {
+     "w": "lucrează",
+     "he": "הוא עובד",
+     "en": "he works",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [present singular third-person]: to work"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "much",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "contabilul",
+     "he": "מנהל החשבונות",
+     "en": "the accountant",
+     "base": "contabil",
+     "dict": [
+      "contabil (adj) [definite error-unrecognized-form masculine neuter singular]: accountable (requiring accountability)",
+      "contabil (noun) [accusative definite nominative singular]: accountant, bookkeeper"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "יותר",
+     "en": "more"
+    }
+   ]
+  },
+  {
+   "ro": "Ea este polițistă.",
+   "he": "היא שוטרת.",
+   "en": "She is a police officer.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "polițistă",
+     "he": "שוטרת (נ׳)",
+     "en": "police officer (f.)",
+     "base": "polițist",
+     "dict": [
+      "polițist (noun) [feminine form-of]: policeman"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pentru mine, meseria de medic este mai importantă decât cea de avocat.",
+   "he": "בשבילי, מקצוע הרופא חשוב יותר ממקצוע עורך הדין.",
+   "en": "For me, being a doctor is more important than being a lawyer.",
+   "tokens": [
+    {
+     "w": "Pentru",
+     "he": "בשביל",
+     "en": "for",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "medic",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "medic",
+     "dict": [
+      "medic (adj): medical; Median",
+      "medic (noun): doctor, physician"
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ]
+    },
+    {
+     "w": "importantă",
+     "he": "חשוב (נ׳)",
+     "en": "important (f.)",
+     "base": "important",
+     "dict": [
+      "important (adj) [feminine singular]: important"
+     ]
+    },
+    {
+     "w": "decât",
+     "he": "מ־, מאשר",
+     "en": "than",
+     "base": "decât",
+     "dict": [
+      "decât (adv): than; only, nothing but",
+      "decât (conj): than; only, nothing but; synonym of însă (“but”)"
+     ]
+    },
+    {
+     "w": "cea",
+     "he": "זו / זה",
+     "en": "the one (f.)",
+     "base": "cel",
+     "dict": [
+      "cel (det) [feminine singular]: that",
+      "cel (article) [feminine singular]: the",
+      "cel (pron) [feminine singular]: the one (that is)",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "avocat",
+     "he": "עורך דין",
+     "en": "lawyer",
+     "base": "avocat",
+     "dict": [
+      "avocat (noun): lawyer, attorney, barrister"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בשבילי / לדעתי",
+     "en": "for me / in my view"
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "he": "זה של עורך דין",
+     "en": "a lawyer's (job)"
+    }
+   ]
+  },
+  {
+   "ro": "Ce meserie aveți? Unde ați lucrat?",
+   "he": "מה המקצוע שלכם? איפה עבדתם? (בנימוס)",
+   "en": "What is your job? Where have you worked? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "meserie",
+     "he": "מקצוע",
+     "en": "job, profession",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun): profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "ați",
+     "he": "אתה/את (עבר, מנומס)",
+     "en": "you (past, polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "ați (verb): have...; would"
+     ]
+    },
+    {
+     "w": "lucrat",
+     "he": "עבד",
+     "en": "worked",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [participle past]: to work",
+      "lucrat (adj): worked"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה המקצוע שלך? (מנומס)",
+     "en": "what is your job? (polite)"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "עבדת (מנומס)",
+     "en": "you worked (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt contabilă. Am lucrat zece ani la o bancă.",
+   "he": "אני מנהלת חשבונות. עבדתי עשר שנים בבנק.",
+   "en": "I'm an accountant. I worked at a bank for ten years.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "contabilă",
+     "he": "מנהלת חשבונות (נ׳)",
+     "en": "accountant (f.)",
+     "base": "contabil",
+     "dict": [
+      "contabil (adj) [feminine singular]: accountable (requiring accountability)",
+      "contabil (noun) [feminine]: accountant, bookkeeper"
+     ]
+    },
+    {
+     "w": "Am",
+     "he": "אני (עבר)",
+     "en": "I (past)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "lucrat",
+     "he": "עבד",
+     "en": "worked",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [participle past]: to work",
+      "lucrat (adj): worked"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "bancă",
+     "he": "בנק",
+     "en": "bank",
+     "base": "bancă",
+     "dict": [
+      "bancă (noun): bench; bank (financial institution); jar",
+      "bilet de bancă (noun) [plural]: banknote",
+      "hârtie de bancă (noun) [plural]: banknote"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "עבדתי",
+     "en": "I worked"
+    }
+   ]
+  },
+  {
+   "ro": "Ce meserie aveți? — Sunt inginer.",
+   "he": "מה המקצוע שלכם? — אני מהנדס.",
+   "en": "What is your job? — I'm an engineer.",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "meserie",
+     "he": "מקצוע",
+     "en": "job, profession",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun): profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "inginer",
+     "he": "מהנדס",
+     "en": "engineer",
+     "base": "inginer",
+     "dict": [
+      "inginer (noun): engineer"
+     ],
+     "teacher": "מהנדס"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה המקצוע שלך? (מנומס)",
+     "en": "what is your job? (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Lucrez ca secretară la spital.",
+   "he": "אני עובדת כמזכירה בבית החולים.",
+   "en": "I work as a secretary at the hospital.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובדת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "ca",
+     "he": "כ־ / בתור",
+     "en": "as",
+     "base": "ca",
+     "dict": [
+      "ca (adv): than; as",
+      "ca (conj): because; in order to",
+      "ca două picături de apă (prep_phrase) [canonical]: like two peas in a pod",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything."
+     ]
+    },
+    {
+     "w": "secretară",
+     "he": "מזכירה (נ׳)",
+     "en": "secretary (f.)",
+     "base": "secretar",
+     "dict": [
+      "secreta (verb) [indicative perfect plural third-person]: to secrete",
+      "secretar (noun) [feminine form-of]: secretary"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fratele meu lucrează la o bancă.",
+   "he": "אחי עובד בבנק.",
+   "en": "My brother works at a bank.",
+   "tokens": [
+    {
+     "w": "Fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "lucrează",
+     "he": "הוא עובד",
+     "en": "he works",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [present singular third-person]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "bancă",
+     "he": "בנק",
+     "en": "bank",
+     "base": "bancă",
+     "dict": [
+      "bancă (noun): bench; bank (financial institution); jar",
+      "bilet de bancă (noun) [plural]: banknote",
+      "hârtie de bancă (noun) [plural]: banknote"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fratele meu este polițist și sora mea este polițistă.",
+   "he": "אחי שוטר ואחותי שוטרת.",
+   "en": "My brother is a policeman and my sister is a policewoman.",
+   "tokens": [
+    {
+     "w": "Fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "polițist",
+     "he": "שוטר",
+     "en": "police officer",
+     "base": "polițist",
+     "dict": [
+      "polițist (noun): policeman"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "polițistă",
+     "he": "שוטרת (נ׳)",
+     "en": "police officer (f.)",
+     "base": "polițist",
+     "dict": [
+      "polițist (noun) [feminine form-of]: policeman"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea este medic la spital.",
+   "he": "היא רופאה בבית החולים.",
+   "en": "She is a doctor at the hospital.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "medic",
+     "he": "רופא/ה",
+     "en": "doctor (m./f.)",
+     "base": "medic",
+     "dict": [
+      "medic (adj): medical; Median",
+      "medic (noun): doctor, physician"
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Meseria de profesor este la fel de importantă ca cea de medic.",
+   "he": "מקצוע ההוראה חשוב כמו מקצוע הרפואה.",
+   "en": "Teaching is as important as being a doctor.",
+   "tokens": [
+    {
+     "w": "Meseria",
+     "he": "המקצוע",
+     "en": "the job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun) [accusative definite nominative singular]: profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "profesor",
+     "he": "מורה",
+     "en": "teacher",
+     "base": "profesor",
+     "dict": [
+      "profesor (noun): professor; teacher"
+     ],
+     "teacher": "מורה"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "fel",
+     "he": "אופן, סוג",
+     "en": "way, kind",
+     "base": "fel",
+     "dict": [
+      "fel (noun): sort, type, kind; manner, style, way; course of a meal"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "importantă",
+     "he": "חשוב (נ׳)",
+     "en": "important (f.)",
+     "base": "important",
+     "dict": [
+      "important (adj) [feminine singular]: important"
+     ]
+    },
+    {
+     "w": "ca",
+     "he": "כמו",
+     "en": "as, like",
+     "base": "ca",
+     "dict": [
+      "ca (adv): than; as",
+      "ca (conj): because; in order to",
+      "ca două picături de apă (prep_phrase) [canonical]: like two peas in a pod",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect",
+      "trece ca gâsca prin apă (verb) [canonical]: to go through an experience without learning anything."
+     ]
+    },
+    {
+     "w": "cea",
+     "he": "זו / זה",
+     "en": "the one (f.)",
+     "base": "cel",
+     "dict": [
+      "cel (det) [feminine singular]: that",
+      "cel (article) [feminine singular]: the",
+      "cel (pron) [feminine singular]: the one (that is)",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "medic",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "medic",
+     "dict": [
+      "medic (adj): medical; Median",
+      "medic (noun): doctor, physician"
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 6,
+     "he": "באותה מידה",
+     "en": "as (equally)"
+    },
+    {
+     "from": 9,
+     "to": 11,
+     "he": "זה של רופא",
+     "en": "a doctor's (job)"
+    }
+   ]
+  }
+ ]
+}

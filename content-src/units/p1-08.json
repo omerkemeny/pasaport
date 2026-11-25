@@ -1,0 +1,1079 @@
+{
+ "id": "p1-08",
+ "titleRo": "Obiecte din casă",
+ "title": {
+  "he": "חפצים בבית",
+  "en": "Things at home"
+ },
+ "subtitle": {
+  "he": "שולחן, כיסא, מיטה – ואיפה הם נמצאים",
+  "en": "Table, chair, bed – and where they are"
+ },
+ "icon": "🛋️",
+ "stamp": "Sighișoara",
+ "skills": [
+  {
+   "id": "vocab.home-objects",
+   "area": "vocab",
+   "title": {
+    "he": "חפצים בבית",
+    "en": "Things at home"
+   }
+  },
+  {
+   "id": "phrases.prepositions",
+   "area": "phrases",
+   "title": {
+    "he": "מילות יחס (în, la, pe, cu…)",
+    "en": "Prepositions (în, la, pe, cu…)"
+   }
+  },
+  {
+   "id": "articles.definite",
+   "area": "articles",
+   "title": {
+    "he": "יידוע בסוף המילה (‎-ul, -a, -le)",
+    "en": "Definite article (-ul, -a, -le)"
+   }
+  },
+  {
+   "id": "adjectives.agreement",
+   "area": "adjectives",
+   "title": {
+    "he": "התאמת שם התואר",
+    "en": "Adjective agreement"
+   }
+  },
+  {
+   "id": "nouns.plural",
+   "area": "nouns",
+   "title": {
+    "he": "רבים",
+    "en": "Plurals"
+   }
+  },
+  {
+   "id": "interview.home",
+   "area": "interview",
+   "title": {
+    "he": "לתאר את הבית שלי",
+    "en": "Describing my home"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "איפה זה? pe, sub, în, lângă",
+    "en": "Where is it? pe, sub, în, lângă"
+   },
+   "body": {
+    "he": "pe = על, sub = מתחת, în = בתוך, lângă = ליד. טיפ חשוב: אחרי מילות היחס האלה שם העצם בא בלי יידוע: pe masă (על השולחן), în dormitor (בחדר השינה). רק כשיש תואר היידוע חוזר: pe masa mică.",
+    "en": "pe = on, sub = under, în = in, lângă = next to. Key tip: after these prepositions the noun has no article: pe masă (on the table), în dormitor (in the bedroom). Only when an adjective follows does the article come back: pe masa mică."
+   },
+   "examples": [
+    {
+     "ro": "Cartea este pe masă.",
+     "tr": {
+      "he": "הספר על השולחן.",
+      "en": "The book is on the table."
+     }
+    },
+    {
+     "ro": "Covorul este sub masă.",
+     "tr": {
+      "he": "השטיח מתחת לשולחן.",
+      "en": "The rug is under the table."
+     }
+    },
+    {
+     "ro": "Dulapul este în dormitor.",
+     "tr": {
+      "he": "הארון בחדר השינה.",
+      "en": "The wardrobe is in the bedroom."
+     }
+    },
+    {
+     "ro": "Patul este lângă fereastră.",
+     "tr": {
+      "he": "המיטה ליד החלון.",
+      "en": "The bed is next to the window."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "התואר בא אחרי שם העצם",
+    "en": "The adjective comes after the noun"
+   },
+   "body": {
+    "he": "כמו בעברית, התואר בא אחרי שם העצם ומתאים לו במין ובמספר. היזהרו: המין ברומנית לא תמיד כמו בעברית. televizor ניטרלי, לכן televizor nou, אף שבעברית טלוויזיה היא נקבה.",
+    "en": "As in Hebrew, the adjective follows the noun and agrees with it in gender and number. Careful: Romanian gender is not always the Hebrew one. televizor is neuter, so televizor nou, even though the Hebrew word is feminine."
+   },
+   "examples": [
+    {
+     "ro": "un scaun alb",
+     "tr": {
+      "he": "כיסא לבן",
+      "en": "a white chair"
+     }
+    },
+    {
+     "ro": "o masă mare",
+     "tr": {
+      "he": "שולחן גדול",
+      "en": "a big table"
+     }
+    },
+    {
+     "ro": "o canapea nouă",
+     "tr": {
+      "he": "ספה חדשה",
+      "en": "a new sofa"
+     }
+    },
+    {
+     "ro": "Televizorul este mare și nou.",
+     "tr": {
+      "he": "הטלוויזיה גדולה וחדשה.",
+      "en": "The TV is big and new."
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "ה׳ הידיעה בסוף המילה",
+    "en": "'The' goes at the end of the word"
+   },
+   "body": {
+    "he": "בעברית ה׳ באה לפני המילה; ברומנית היידוע נדבק לסוף המילה, בלי רווח. פעם ראשונה אומרים un/o (Am o lampă), ואחר כך, כשכבר יודעים על מה מדברים, מוסיפים יידוע: Lampa este pe masă.",
+    "en": "Hebrew puts 'the' before the word; Romanian glues it to the end, with no space. First mention uses un/o (Am o lampă); once we know which one, add the article: Lampa este pe masă."
+   },
+   "table": [
+    [
+     "סוף המילה / ending",
+     "un / o",
+     "the …"
+    ],
+    [
+     "עיצור / consonant",
+     "un scaun",
+     "scaunul"
+    ],
+    [
+     "‎-ă",
+     "o masă",
+     "masa"
+    ],
+    [
+     "‎-e (f.)",
+     "o carte",
+     "cartea"
+    ],
+    [
+     "‎-ea",
+     "o canapea",
+     "canapeaua"
+    ],
+    [
+     "plural",
+     "cărți, scaune",
+     "cărțile, scaunele"
+    ]
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-08-l1",
+   "title": {
+    "he": "רהיטים וחדרים",
+    "en": "Furniture and rooms"
+   },
+   "exercises": [
+    {
+     "id": "p1-08-l1-e01",
+     "type": "match",
+     "skill": "vocab.home-objects",
+     "pairs": [
+      {
+       "ro": "o masă",
+       "tr": {
+        "he": "שולחן",
+        "en": "a table"
+       }
+      },
+      {
+       "ro": "un scaun",
+       "tr": {
+        "he": "כיסא",
+        "en": "a chair"
+       }
+      },
+      {
+       "ro": "un pat",
+       "tr": {
+        "he": "מיטה",
+        "en": "a bed"
+       }
+      },
+      {
+       "ro": "un dulap",
+       "tr": {
+        "he": "ארון",
+        "en": "a wardrobe"
+       }
+      },
+      {
+       "ro": "o lampă",
+       "tr": {
+        "he": "מנורה",
+        "en": "a lamp"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-08-l1-e02",
+     "type": "choice",
+     "skill": "vocab.home-objects",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "o canapea",
+     "options": [
+      {
+       "he": "ספה",
+       "en": "a sofa"
+      },
+      {
+       "he": "שטיח",
+       "en": "a rug"
+      },
+      {
+       "he": "חלון",
+       "en": "a window"
+      }
+     ],
+     "answer": "a sofa",
+     "explain": {
+      "he": "canapea = ספה (כמו canapé בצרפתית). שטיח הוא covor, חלון הוא fereastră.",
+      "en": "canapea = sofa (like French canapé). A rug is covor, a window is fereastră."
+     }
+    },
+    {
+     "id": "p1-08-l1-e03",
+     "type": "match",
+     "skill": "vocab.home-objects",
+     "pairs": [
+      {
+       "ro": "o fereastră",
+       "tr": {
+        "he": "חלון",
+        "en": "a window"
+       }
+      },
+      {
+       "ro": "un covor",
+       "tr": {
+        "he": "שטיח",
+        "en": "a rug"
+       }
+      },
+      {
+       "ro": "o carte",
+       "tr": {
+        "he": "ספר",
+        "en": "a book"
+       }
+      },
+      {
+       "ro": "un televizor",
+       "tr": {
+        "he": "טלוויזיה",
+        "en": "a TV"
+       }
+      },
+      {
+       "ro": "o cameră",
+       "tr": {
+        "he": "חדר",
+        "en": "a room"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-08-l1-e04",
+     "type": "listen",
+     "skill": "vocab.home-objects",
+     "ro": "dormitor",
+     "options": [
+      {
+       "he": "חדר שינה",
+       "en": "bedroom"
+      },
+      {
+       "he": "מטבח",
+       "en": "kitchen"
+      },
+      {
+       "he": "סלון",
+       "en": "living room"
+      }
+     ],
+     "answer": "bedroom",
+     "explain": {
+      "he": "dormitor בא מ-a dormi (לישון) – החדר שישנים בו. מטבח = bucătărie, סלון = salon.",
+      "en": "dormitor comes from a dormi (to sleep) – the room you sleep in. Kitchen = bucătărie, living room = salon."
+     }
+    },
+    {
+     "id": "p1-08-l1-e05",
+     "type": "choice",
+     "skill": "vocab.home-objects",
+     "prompt": {
+      "he": "איך אומרים ״מטבח״?",
+      "en": "How do you say 'kitchen'?"
+     },
+     "options": [
+      "bucătărie",
+      "dormitor",
+      "salon"
+     ],
+     "answer": "bucătărie",
+     "explain": {
+      "he": "bucătărie = מטבח (bucate = מאכלים). dormitor הוא חדר שינה ו-salon הוא סלון.",
+      "en": "bucătărie = kitchen (bucate = dishes, food). dormitor is the bedroom, salon the living room."
+     }
+    },
+    {
+     "id": "p1-08-l1-e06",
+     "type": "cloze",
+     "skill": "nouns.plural",
+     "ro": "Am două ___.",
+     "options": [
+      "scaune",
+      "scauni",
+      "scaunuri"
+     ],
+     "answer": "scaune",
+     "tr": {
+      "he": "יש לי שני כיסאות.",
+      "en": "I have two chairs."
+     },
+     "explain": {
+      "he": "scaun ניטרלי, והרבים שלו scaune (כמו telefon → telefoane). את הצורה כדאי לשנן עם המילה: un scaun – două scaune.",
+      "en": "scaun is neuter and its plural is scaune (like telefon → telefoane). Learn it as a pair: un scaun – două scaune."
+     }
+    },
+    {
+     "id": "p1-08-l1-e07",
+     "type": "cloze",
+     "skill": "phrases.prepositions",
+     "ro": "Cartea este ___ masă.",
+     "options": [
+      "pe",
+      "sub",
+      "lângă"
+     ],
+     "answer": "pe",
+     "tr": {
+      "he": "הספר על השולחן.",
+      "en": "The book is on the table."
+     },
+     "explain": {
+      "he": "על = pe. sub = מתחת, lângă = ליד. ושימו לב: pe masă, בלי יידוע.",
+      "en": "on = pe. sub = under, lângă = next to. Note: pe masă, with no article."
+     }
+    },
+    {
+     "id": "p1-08-l1-e08",
+     "type": "choice",
+     "skill": "phrases.prepositions",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this mean?"
+     },
+     "ro": "sub",
+     "options": [
+      {
+       "he": "מתחת",
+       "en": "under"
+      },
+      {
+       "he": "על",
+       "en": "on"
+      },
+      {
+       "he": "ליד",
+       "en": "next to"
+      }
+     ],
+     "answer": "under",
+     "explain": {
+      "he": "sub = מתחת (כמו ״sub״ באנגלית: submarine – צוללת, מתחת למים). על = pe.",
+      "en": "sub = under (as in submarine). On = pe."
+     }
+    },
+    {
+     "id": "p1-08-l1-e09",
+     "type": "listen",
+     "skill": "phrases.prepositions",
+     "ro": "Lampa este lângă pat.",
+     "options": [
+      {
+       "he": "המנורה ליד המיטה.",
+       "en": "The lamp is next to the bed."
+      },
+      {
+       "he": "המנורה על המיטה.",
+       "en": "The lamp is on the bed."
+      },
+      {
+       "he": "המנורה מתחת למיטה.",
+       "en": "The lamp is under the bed."
+      }
+     ],
+     "answer": "The lamp is next to the bed.",
+     "explain": {
+      "he": "lângă = ליד. על היה pe pat, ומתחת היה sub pat.",
+      "en": "lângă = next to. 'On' would be pe pat, 'under' sub pat."
+     }
+    },
+    {
+     "id": "p1-08-l1-e10",
+     "type": "build",
+     "skill": "phrases.prepositions",
+     "tr": {
+      "he": "הטלפון על השולחן.",
+      "en": "The phone is on the table."
+     },
+     "answer": "Telefonul este pe masă.",
+     "distractors": [
+      "mesele",
+      "sunt",
+      "un"
+     ],
+     "explain": {
+      "he": "אחרי pe אין יידוע: pe masă, לא pe masa. ו-este כי telefonul ביחיד.",
+      "en": "No article after pe: pe masă, not pe masa. And este, because telefonul is singular."
+     }
+    },
+    {
+     "id": "p1-08-l1-e11",
+     "type": "type",
+     "skill": "vocab.home-objects",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "כיסא",
+      "en": "a chair"
+     },
+     "answer": "un scaun",
+     "accept": [
+      "scaun"
+     ],
+     "explain": {
+      "he": "un scaun – ניטרלי, ולכן un ביחיד. ברבים: două scaune.",
+      "en": "un scaun – neuter, so un in the singular. Plural: două scaune."
+     }
+    },
+    {
+     "id": "p1-08-l1-e12",
+     "type": "listen",
+     "skill": "vocab.home-objects",
+     "ro": "Dulapul este în dormitor.",
+     "answer": "Dulapul este în dormitor.",
+     "tr": {
+      "he": "הארון בחדר השינה.",
+      "en": "The wardrobe is in the bedroom."
+     },
+     "explain": {
+      "he": "dulapul = הארון (dulap + ul). în dormitor – בלי יידוע אחרי în.",
+      "en": "dulapul = the wardrobe (dulap + ul). în dormitor – no article after în."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-08-l2",
+   "title": {
+    "he": "ה׳ הידיעה בסוף המילה",
+    "en": "'The' at the end"
+   },
+   "exercises": [
+    {
+     "id": "p1-08-l2-e01",
+     "type": "match",
+     "skill": "articles.definite",
+     "pairs": [
+      {
+       "ro": "masa",
+       "tr": {
+        "he": "השולחן",
+        "en": "the table"
+       }
+      },
+      {
+       "ro": "scaunul",
+       "tr": {
+        "he": "הכיסא",
+        "en": "the chair"
+       }
+      },
+      {
+       "ro": "cartea",
+       "tr": {
+        "he": "הספר",
+        "en": "the book"
+       }
+      },
+      {
+       "ro": "patul",
+       "tr": {
+        "he": "המיטה",
+        "en": "the bed"
+       }
+      },
+      {
+       "ro": "canapeaua",
+       "tr": {
+        "he": "הספה",
+        "en": "the sofa"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-08-l2-e02",
+     "type": "choice",
+     "skill": "articles.definite",
+     "prompt": {
+      "he": "איך אומרים ״החלון״?",
+      "en": "How do you say 'the window'?"
+     },
+     "options": [
+      "fereastra",
+      "fereastră",
+      "o fereastră"
+     ],
+     "answer": "fereastra",
+     "explain": {
+      "he": "מילה נקבית שמסתיימת ב-ă: ה-ă הופך ל-a, וזה היידוע: fereastră → fereastra. o fereastră = חלון (כלשהו).",
+      "en": "A feminine noun in -ă: the ă becomes a, and that is the article: fereastră → fereastra. o fereastră = a window."
+     }
+    },
+    {
+     "id": "p1-08-l2-e03",
+     "type": "cloze",
+     "skill": "articles.definite",
+     "ro": "Am o lampă. ___ este pe masă.",
+     "options": [
+      "Lampa",
+      "Lămpile",
+      "Lampă"
+     ],
+     "answer": "Lampa",
+     "tr": {
+      "he": "יש לי מנורה. המנורה על השולחן.",
+      "en": "I have a lamp. The lamp is on the table."
+     },
+     "explain": {
+      "he": "בפעם הראשונה o lampă (מנורה כלשהי); בפעם השנייה כבר יודעים איזו – lampa (המנורה). Lămpile הן ״המנורות״, ולא מתאים ל-este.",
+      "en": "First mention: o lampă (a lamp); the second time we know which one – lampa (the lamp). Lămpile means 'the lamps' and does not fit este."
+     }
+    },
+    {
+     "id": "p1-08-l2-e04",
+     "type": "listen",
+     "skill": "articles.definite",
+     "ro": "Scaunul este confortabil.",
+     "answer": "Scaunul este confortabil.",
+     "tr": {
+      "he": "הכיסא נוח.",
+      "en": "The chair is comfortable."
+     },
+     "explain": {
+      "he": "scaunul = scaun + ul. confortabil דומה לאנגלית comfortable = נוח.",
+      "en": "scaunul = scaun + ul. confortabil = comfortable."
+     }
+    },
+    {
+     "id": "p1-08-l2-e05",
+     "type": "choice",
+     "skill": "vocab.home-objects",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does the sentence mean?"
+     },
+     "ro": "Ușa este deschisă.",
+     "options": [
+      {
+       "he": "הדלת פתוחה.",
+       "en": "The door is open."
+      },
+      {
+       "he": "החלון פתוח.",
+       "en": "The window is open."
+      },
+      {
+       "he": "הדלת סגורה.",
+       "en": "The door is closed."
+      }
+     ],
+     "answer": "The door is open.",
+     "explain": {
+      "he": "ușa = הדלת (o ușă), deschisă = פתוחה (נקבה, כמו ușă). החלון הוא fereastra.",
+      "en": "ușa = the door (o ușă), deschisă = open (feminine, like ușă). The window is fereastra."
+     }
+    },
+    {
+     "id": "p1-08-l2-e06",
+     "type": "cloze",
+     "skill": "phrases.prepositions",
+     "ro": "Covorul este ___ masă.",
+     "options": [
+      "sub",
+      "pe",
+      "în"
+     ],
+     "answer": "sub",
+     "tr": {
+      "he": "השטיח מתחת לשולחן.",
+      "en": "The rug is under the table."
+     },
+     "explain": {
+      "he": "מתחת = sub. pe = על, în = בתוך.",
+      "en": "under = sub. pe = on, în = in."
+     }
+    },
+    {
+     "id": "p1-08-l2-e07",
+     "type": "listen",
+     "skill": "vocab.home-objects",
+     "prompt": {
+      "he": "מה שמעתם?",
+      "en": "What did you hear?"
+     },
+     "ro": "Canapeaua este în salon.",
+     "options": [
+      "Canapeaua este în salon.",
+      "Canapelele sunt în salon.",
+      "Canapeaua este în dormitor."
+     ],
+     "answer": "Canapeaua este în salon.",
+     "explain": {
+      "he": "canapeaua = הספה (ביחיד, ולכן este). canapelele sunt = הספות.",
+      "en": "canapeaua = the sofa (singular, hence este). canapelele sunt = the sofas are."
+     }
+    },
+    {
+     "id": "p1-08-l2-e08",
+     "type": "choice",
+     "skill": "adjectives.agreement",
+     "prompt": {
+      "he": "איך אומרים ״שולחן גדול״?",
+      "en": "How do you say 'a big table'?"
+     },
+     "options": [
+      "o masă mare",
+      "un masă mare",
+      "o masă mari"
+     ],
+     "answer": "o masă mare",
+     "explain": {
+      "he": "masă נקבה → o. mare זהה בזכר ובנקבה ביחיד; mari הוא רבים.",
+      "en": "masă is feminine → o. mare is the same for masculine and feminine singular; mari is plural."
+     }
+    },
+    {
+     "id": "p1-08-l2-e09",
+     "type": "cloze",
+     "skill": "adjectives.agreement",
+     "ro": "Televizorul este mare și ___.",
+     "options": [
+      "nou",
+      "nouă",
+      "noi"
+     ],
+     "answer": "nou",
+     "tr": {
+      "he": "הטלוויזיה גדולה וחדשה.",
+      "en": "The TV is big and new."
+     },
+     "explain": {
+      "he": "מלכודת! בעברית טלוויזיה נקבה, אבל televizor ניטרלי ומתנהג כזכר ביחיד: nou. nouă לנקבה.",
+      "en": "Trap! In Hebrew 'TV' is feminine, but televizor is neuter and acts masculine in the singular: nou. nouă is feminine."
+     }
+    },
+    {
+     "id": "p1-08-l2-e10",
+     "type": "build",
+     "skill": "phrases.prepositions",
+     "tr": {
+      "he": "המיטה ליד החלון.",
+      "en": "The bed is next to the window."
+     },
+     "answer": "Patul este lângă fereastră.",
+     "distractors": [
+      "ferestrele",
+      "sunt",
+      "pat"
+     ],
+     "explain": {
+      "he": "patul עם יידוע כי הוא הנושא. אחרי lângă – בלי יידוע: lângă fereastră.",
+      "en": "patul has the article as the subject. After lângă – no article: lângă fereastră."
+     }
+    },
+    {
+     "id": "p1-08-l2-e11",
+     "type": "type",
+     "skill": "articles.definite",
+     "prompt": {
+      "he": "כתבו את המילה עם היידוע",
+      "en": "Write the noun with 'the'"
+     },
+     "ro": "___ este în bucătărie. (telefon)",
+     "answer": "Telefonul",
+     "tr": {
+      "he": "הטלפון במטבח.",
+      "en": "The phone is in the kitchen."
+     },
+     "explain": {
+      "he": "telefon מסתיים בעיצור, ולכן מוסיפים ‎-ul: telefonul.",
+      "en": "telefon ends in a consonant, so add -ul: telefonul."
+     }
+    },
+    {
+     "id": "p1-08-l2-e12",
+     "type": "type",
+     "skill": "articles.definite",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "השטיח אדום.",
+      "en": "The rug is red."
+     },
+     "answer": "Covorul este roșu.",
+     "accept": [
+      "Covorul e roșu."
+     ],
+     "explain": {
+      "he": "covor + ul = covorul (השטיח). covor ניטרלי, ולכן roșu בצורת זכר ביחיד.",
+      "en": "covor + ul = covorul (the rug). covor is neuter, so roșu in the masculine singular form."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-08-l3",
+   "title": {
+    "he": "מתארים את הבית",
+    "en": "Describing my home"
+   },
+   "exercises": [
+    {
+     "id": "p1-08-l3-e01",
+     "type": "choice",
+     "skill": "articles.definite",
+     "prompt": {
+      "he": "איך אומרים ״הספרים״?",
+      "en": "How do you say 'the books'?"
+     },
+     "options": [
+      "cărțile",
+      "cartea",
+      "cărți"
+     ],
+     "answer": "cărțile",
+     "explain": {
+      "he": "ברבים של נקבה מוסיפים ‎-le: cărți → cărțile. cartea = הספר (יחיד), cărți = ספרים.",
+      "en": "Feminine plural adds -le: cărți → cărțile. cartea = the book (singular), cărți = books."
+     }
+    },
+    {
+     "id": "p1-08-l3-e02",
+     "type": "cloze",
+     "skill": "articles.definite",
+     "ro": "___ sunt în dormitor.",
+     "options": [
+      "Paturile",
+      "Patul",
+      "Paturi"
+     ],
+     "answer": "Paturile",
+     "tr": {
+      "he": "המיטות בחדר השינה.",
+      "en": "The beds are in the bedroom."
+     },
+     "explain": {
+      "he": "sunt מראה שמדובר ברבים: paturi + le = paturile. Patul הוא יחיד (este).",
+      "en": "sunt shows it is plural: paturi + le = paturile. Patul is singular (este)."
+     }
+    },
+    {
+     "id": "p1-08-l3-e03",
+     "type": "cloze",
+     "skill": "adjectives.agreement",
+     "ro": "Lampa este pe masa ___.",
+     "options": [
+      "mică",
+      "mic",
+      "mici"
+     ],
+     "answer": "mică",
+     "tr": {
+      "he": "המנורה על השולחן הקטן.",
+      "en": "The lamp is on the small table."
+     },
+     "explain": {
+      "he": "masă נקבה → mică. וכשיש תואר, היידוע חוזר אחרי pe: pe masa mică.",
+      "en": "masă is feminine → mică. With an adjective, the article comes back after pe: pe masa mică."
+     }
+    },
+    {
+     "id": "p1-08-l3-e04",
+     "type": "choice",
+     "skill": "phrases.prepositions",
+     "prompt": {
+      "he": "איזה משפט נכון? ״הספר על השולחן.״",
+      "en": "Which is correct? 'The book is on the table.'"
+     },
+     "options": [
+      "Cartea este pe masă.",
+      "Cartea este pe masa.",
+      "Carte este pe masă."
+     ],
+     "answer": "Cartea este pe masă.",
+     "explain": {
+      "he": "הנושא מקבל יידוע (cartea), אבל אחרי pe בלי תואר – בלי יידוע (masă).",
+      "en": "The subject takes the article (cartea), but after pe with no adjective – no article (masă)."
+     }
+    },
+    {
+     "id": "p1-08-l3-e05",
+     "type": "match",
+     "skill": "nouns.plural",
+     "pairs": [
+      {
+       "ro": "mese",
+       "tr": {
+        "he": "שולחנות",
+        "en": "tables"
+       }
+      },
+      {
+       "ro": "lămpi",
+       "tr": {
+        "he": "מנורות",
+        "en": "lamps"
+       }
+      },
+      {
+       "ro": "cărți",
+       "tr": {
+        "he": "ספרים",
+        "en": "books"
+       }
+      },
+      {
+       "ro": "ferestre",
+       "tr": {
+        "he": "חלונות",
+        "en": "windows"
+       }
+      },
+      {
+       "ro": "canapele",
+       "tr": {
+        "he": "ספות",
+        "en": "sofas"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-08-l3-e06",
+     "type": "type",
+     "skill": "nouns.plural",
+     "prompt": {
+      "he": "כתבו את צורת הרבים",
+      "en": "Write the plural"
+     },
+     "ro": "Am două ___. (lampă)",
+     "answer": "lămpi",
+     "tr": {
+      "he": "יש לי שתי מנורות.",
+      "en": "I have two lamps."
+     },
+     "explain": {
+      "he": "lampă → lămpi: הסיומת ‎-i, וה-a שבשורש הופך ל-ă (כמו masă → mese, שבה a הופך ל-e).",
+      "en": "lampă → lămpi: ending -i, and the stem a turns into ă (like masă → mese, where a turns into e)."
+     }
+    },
+    {
+     "id": "p1-08-l3-e07",
+     "type": "build",
+     "skill": "adjectives.agreement",
+     "tr": {
+      "he": "הספה הכחולה בסלון.",
+      "en": "The blue sofa is in the living room."
+     },
+     "answer": "Canapeaua albastră este în salon.",
+     "distractors": [
+      "albastru",
+      "canapea",
+      "sunt"
+     ],
+     "explain": {
+      "he": "canapea נקבה → albastră. התואר בא אחרי שם העצם, והיידוע נשאר על שם העצם: canapeaua albastră.",
+      "en": "canapea is feminine → albastră. The adjective follows the noun, and the article stays on the noun: canapeaua albastră."
+     }
+    },
+    {
+     "id": "p1-08-l3-e08",
+     "type": "build",
+     "skill": "adjectives.agreement",
+     "tr": {
+      "he": "יש לי שטיח אדום בחדר.",
+      "en": "I have a red rug in the room."
+     },
+     "answer": "Eu am un covor roșu în cameră.",
+     "accept": [
+      "Am un covor roșu în cameră.",
+      "În cameră am un covor roșu."
+     ],
+     "distractors": [
+      "roșie",
+      "camerele",
+      "o"
+     ],
+     "explain": {
+      "he": "covor ניטרלי → un covor roșu. ואחרי în בלי יידוע: în cameră.",
+      "en": "covor is neuter → un covor roșu. And after în, no article: în cameră."
+     }
+    },
+    {
+     "id": "p1-08-l3-e09",
+     "type": "type",
+     "skill": "phrases.prepositions",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "הספר מתחת למיטה.",
+      "en": "The book is under the bed."
+     },
+     "answer": "Cartea este sub pat.",
+     "accept": [
+      "Cartea e sub pat."
+     ],
+     "explain": {
+      "he": "cartea (הספר) + este + sub pat. אחרי sub אין יידוע – לא sub patul.",
+      "en": "cartea (the book) + este + sub pat. No article after sub – not sub patul."
+     }
+    },
+    {
+     "id": "p1-08-l3-e10",
+     "type": "listen",
+     "skill": "nouns.plural",
+     "ro": "Ferestrele sunt mari.",
+     "answer": "Ferestrele sunt mari.",
+     "tr": {
+      "he": "החלונות גדולים.",
+      "en": "The windows are big."
+     },
+     "explain": {
+      "he": "fereastră → ferestre → ferestrele (החלונות). ברבים: sunt ו-mari.",
+      "en": "fereastră → ferestre → ferestrele (the windows). Plural: sunt and mari."
+     }
+    },
+    {
+     "id": "p1-08-l3-e11",
+     "type": "choice",
+     "skill": "interview.home",
+     "prompt": {
+      "he": "שואלים אתכם: ״Unde este televizorul?״ מה עונים?",
+      "en": "You are asked: 'Unde este televizorul?' What do you answer?"
+     },
+     "options": [
+      "Televizorul este în salon.",
+      "Televizorul este nou.",
+      "Am un televizor."
+     ],
+     "answer": "Televizorul este în salon.",
+     "explain": {
+      "he": "Unde = איפה, ולכן עונים במקום: în salon. ״nou״ עונה על ״איך הוא?״.",
+      "en": "Unde = where, so answer with a place: în salon. 'nou' answers 'what is it like?'."
+     }
+    },
+    {
+     "id": "p1-08-l3-e12",
+     "type": "speak",
+     "skill": "interview.home",
+     "ro": "Ce aveți în dormitor?",
+     "tr": {
+      "he": "מה יש לכם / לך בחדר השינה? (בפנייה מנומסת)",
+      "en": "What do you have in your bedroom? (formal)"
+     },
+     "model": "În dormitor am un pat mare, un dulap și o lampă.",
+     "modelTr": {
+      "he": "בחדר השינה יש לי מיטה גדולה, ארון ומנורה.",
+      "en": "In the bedroom I have a big bed, a wardrobe and a lamp."
+     },
+     "keywords": [
+      [
+       "am",
+       "avem",
+       "este",
+       "sunt",
+       "e"
+      ],
+      [
+       "pat",
+       "patul",
+       "dulap",
+       "dulapul",
+       "lampă",
+       "lampa",
+       "scaun",
+       "scaunul",
+       "covor",
+       "covorul",
+       "televizor",
+       "televizorul",
+       "canapea",
+       "canapeaua",
+       "masă",
+       "masa",
+       "fereastră",
+       "fereastra",
+       "carte",
+       "cartea",
+       "cărți",
+       "telefon",
+       "telefonul"
+      ]
+     ],
+     "hint": {
+      "he": "התחילו ב-În dormitor am…",
+      "en": "Start with: În dormitor am…"
+     },
+     "explain": {
+      "he": "בשאלה aveți (מנומס), ובתשובה am. ברשימה מחברים את האחרון ב-și: un pat, un dulap și o lampă.",
+      "en": "The question uses formal aveți; you answer with am. In a list, join the last item with și: un pat, un dulap și o lampă."
+     }
+    }
+   ]
+  }
+ ]
+}

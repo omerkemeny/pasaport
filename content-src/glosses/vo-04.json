@@ -1,0 +1,2485 @@
+{
+ "unit": "vo-04",
+ "lessons": {
+  "vo-04-l1": {
+   "words": [
+    {
+     "ro": "zi",
+     "he": "יום",
+     "en": "day"
+    },
+    {
+     "ro": "noapte",
+     "he": "לילה",
+     "en": "night"
+    },
+    {
+     "ro": "dimineață",
+     "he": "בוקר",
+     "en": "morning"
+    },
+    {
+     "ro": "seară",
+     "he": "ערב",
+     "en": "evening"
+    },
+    {
+     "ro": "săptămână",
+     "he": "שבוע",
+     "en": "week"
+    },
+    {
+     "ro": "mâine",
+     "he": "מחר",
+     "en": "tomorrow"
+    },
+    {
+     "ro": "lună",
+     "he": "חודש",
+     "en": "month"
+    },
+    {
+     "ro": "noaptea",
+     "he": "בלילה",
+     "en": "at night"
+    },
+    {
+     "ro": "imediat",
+     "he": "מיד",
+     "en": "right away"
+    },
+    {
+     "ro": "acum",
+     "he": "עכשיו",
+     "en": "now"
+    },
+    {
+     "ro": "devreme",
+     "he": "מוקדם",
+     "en": "early"
+    },
+    {
+     "ro": "târziu",
+     "he": "מאוחר",
+     "en": "late"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "vo-04-l2": {
+   "words": [
+    {
+     "ro": "a se trezi",
+     "he": "להתעורר",
+     "en": "to wake up"
+    },
+    {
+     "ro": "a se întoarce",
+     "he": "לחזור",
+     "en": "to come back"
+    },
+    {
+     "ro": "a dormi",
+     "he": "לישון",
+     "en": "to sleep"
+    },
+    {
+     "ro": "a lucra",
+     "he": "לעבוד",
+     "en": "to work"
+    },
+    {
+     "ro": "a găti",
+     "he": "לבשל",
+     "en": "to cook"
+    },
+    {
+     "ro": "a curăța",
+     "he": "לנקות",
+     "en": "to clean"
+    },
+    {
+     "ro": "Mă trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up"
+    },
+    {
+     "ro": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work"
+    },
+    {
+     "ro": "gătește",
+     "he": "הוא / היא מבשל/ת",
+     "en": "he / she cooks"
+    },
+    {
+     "ro": "Dimineața",
+     "he": "בבוקר",
+     "en": "in the morning"
+    },
+    {
+     "ro": "seara",
+     "he": "בערב",
+     "en": "in the evening"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  },
+  "vo-04-l3": {
+   "words": [
+    {
+     "ro": "întotdeauna",
+     "he": "תמיד",
+     "en": "always"
+    },
+    {
+     "ro": "niciodată",
+     "he": "אף פעם",
+     "en": "never"
+    },
+    {
+     "ro": "uneori",
+     "he": "לפעמים",
+     "en": "sometimes"
+    },
+    {
+     "ro": "des",
+     "he": "לעיתים קרובות",
+     "en": "often"
+    },
+    {
+     "ro": "rar",
+     "he": "לעיתים רחוקות",
+     "en": "rarely"
+    },
+    {
+     "ro": "mai târziu",
+     "he": "מאוחר יותר",
+     "en": "later"
+    },
+    {
+     "ro": "mă spăl",
+     "he": "אני מתרחץ/ת",
+     "en": "I wash (myself)"
+    },
+    {
+     "ro": "mă îmbrac",
+     "he": "אני מתלבש/ת",
+     "en": "I get dressed"
+    },
+    {
+     "ro": "Spăl vasele",
+     "he": "אני שוטף/ת כלים",
+     "en": "I wash the dishes"
+    },
+    {
+     "ro": "după",
+     "he": "אחרי",
+     "en": "after"
+    },
+    {
+     "ro": "cină",
+     "he": "ארוחת ערב",
+     "en": "dinner"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "mâine",
+   "he": "מחר",
+   "en": "tomorrow",
+   "tokens": [
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "lună",
+   "he": "חודש",
+   "en": "month",
+   "tokens": [
+    {
+     "w": "lună",
+     "he": "חודש",
+     "en": "month",
+     "base": "lună",
+     "dict": [
+      "lună (noun): moon; month",
+      "lună (name): a surname"
+     ],
+     "teacher": "חודש"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ne vedem mâine dimineață.",
+   "he": "נתראה מחר בבוקר.",
+   "en": "See you tomorrow morning.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "זה את זה",
+     "en": "each other",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "vedem",
+     "he": "אנחנו רואים",
+     "en": "we see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative plural present]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "dimineață",
+     "he": "בוקר",
+     "en": "morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun): morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נתראה",
+     "en": "see you"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מחר בבוקר",
+     "en": "tomorrow morning"
+    }
+   ]
+  },
+  {
+   "ro": "Lucrez de luni până vineri, cinci zile pe săptămână.",
+   "he": "אני עובד משני עד שישי, חמישה ימים בשבוע.",
+   "en": "I work Monday to Friday, five days a week.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "luni",
+     "he": "יום שני",
+     "en": "Monday",
+     "base": "luni",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    },
+    {
+     "w": "până",
+     "he": "עד",
+     "en": "until",
+     "base": "până",
+     "dict": [
+      "până (adv): Optionally preceding și (“even”, adverb) for emphasis or clarification.",
+      "până (conj): until, till, up to",
+      "până (prep): until, till, up to; over to"
+     ]
+    },
+    {
+     "w": "vineri",
+     "he": "יום שישי",
+     "en": "Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ],
+     "teacher": "שישי"
+    },
+    {
+     "w": "cinci",
+     "he": "חמישה",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "zile",
+     "he": "ימים",
+     "en": "days",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [plural]: day",
+      "ziua de anul nou (noun) [plural]: New Year's Day",
+      "ziuă (noun) [plural]: alternative form of zi",
+      "zi onomastică (noun) [plural]: name day",
+      "zi siderală (noun) [plural]: sidereal day"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ / לכל",
+     "en": "per",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "săptămână",
+     "he": "שבוע",
+     "en": "week",
+     "base": "săptămână",
+     "dict": [
+      "săptămână (noun): week"
+     ],
+     "teacher": "שבוע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 4,
+     "he": "מיום שני עד שישי",
+     "en": "from Monday to Friday"
+    },
+    {
+     "from": 7,
+     "to": 8,
+     "he": "בשבוע",
+     "en": "a week (per week)"
+    }
+   ]
+  },
+  {
+   "ro": "Vin imediat!",
+   "he": "אני בא מיד!",
+   "en": "I'm coming right away!",
+   "tokens": [
+    {
+     "w": "Vin",
+     "he": "אני בא/ה",
+     "en": "I come",
+     "base": "a veni",
+     "dict": [
+      "vin (noun): wine",
+      "veni (verb) [first-person form-of indicative present singular subjunctive]: to come"
+     ]
+    },
+    {
+     "w": "imediat",
+     "he": "מיד",
+     "en": "right away",
+     "base": "imediat",
+     "dict": [
+      "imediat (adv): immediately"
+     ],
+     "teacher": "מיד"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lucrez până la ora zece seara. Mă întorc acasă târziu.",
+   "he": "אני עובד עד עשר בלילה. אני חוזר הביתה מאוחר.",
+   "en": "I work until ten at night. I come home late.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "până",
+     "he": "עד",
+     "en": "until",
+     "base": "până",
+     "dict": [
+      "până (adv): Optionally preceding și (“even”, adverb) for emphasis or clarification.",
+      "până (conj): until, till, up to",
+      "până (prep): until, till, up to; over to"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־ / ל־",
+     "en": "at / to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    },
+    {
+     "w": "Mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "întorc",
+     "he": "אני חוזר/ת",
+     "en": "I come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb) [first-person indicative present singular]: to return, come back; to turn around; to turn"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "târziu",
+     "he": "מאוחר",
+     "en": "late",
+     "base": "târziu",
+     "dict": [
+      "târziu (adj): late",
+      "târziu (adv): late",
+      "târziu (name): a surname",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "מאוחר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "עד",
+     "en": "until"
+    },
+    {
+     "from": 6,
+     "to": 7,
+     "he": "אני חוזר/ת",
+     "en": "I come back"
+    }
+   ]
+  },
+  {
+   "ro": "Mâine dimineață lucrez.",
+   "he": "מחר בבוקר אני עובד.",
+   "en": "Tomorrow morning I work.",
+   "tokens": [
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "dimineață",
+     "he": "בוקר",
+     "en": "morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun): morning"
+     ],
+     "teacher": "בוקר"
+    },
+    {
+     "w": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "מחר בבוקר",
+     "en": "tomorrow morning"
+    }
+   ]
+  },
+  {
+   "ro": "ieri, azi și mâine",
+   "he": "אתמול, היום ומחר",
+   "en": "yesterday, today and tomorrow",
+   "tokens": [
+    {
+     "w": "ieri",
+     "he": "אתמול",
+     "en": "yesterday",
+     "base": "ieri",
+     "dict": [
+      "ieri (adv): yesterday"
+     ],
+     "teacher": "אתמול"
+    },
+    {
+     "w": "azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Azi sunt acasă toată ziua.",
+   "he": "היום אני בבית כל היום.",
+   "en": "Today I'm at home all day.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "toată",
+     "he": "כל",
+     "en": "all, the whole (f.)",
+     "base": "tot",
+     "dict": [
+      "tot (det) [feminine singular]: all, the whole; all, every; every",
+      "tot (pron) [accusative feminine nominative singular]: everything; everyone",
+      "din răsputeri (prep_phrase) [alternative rare]: with all one's might",
+      "o nimica toată (phrase) [alternative uncommon]: no big deal, a trifle, nothing"
+     ]
+    },
+    {
+     "w": "ziua",
+     "he": "היום (היממה)",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "כל היום",
+     "en": "all day"
+    }
+   ]
+  },
+  {
+   "ro": "a se trezi",
+   "he": "להתעורר",
+   "en": "to wake up",
+   "tokens": [
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "trezi",
+     "he": "להתעורר",
+     "en": "wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb): to get up, wake up; to rouse, awaken"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "a se întoarce",
+   "he": "לחזור",
+   "en": "to come back",
+   "tokens": [
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "întoarce",
+     "he": "לחזור",
+     "en": "come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb): to return, come back; to turn around; to turn",
+      "o întoarce ca la ploiești (verb) [canonical]: to flip-flop"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu lucrez de acasă lunea și vinerea.",
+   "he": "אני עובד מהבית בימי שני ושישי.",
+   "en": "I work from home on Mondays and Fridays.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הבית",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "lunea",
+     "he": "בימי שני",
+     "en": "on Mondays",
+     "base": "luni"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "vinerea",
+     "he": "בימי שישי",
+     "en": "on Fridays",
+     "base": "vineri",
+     "dict": [
+      "vinerea (name): a locality in Cugir, Alba County, Romania"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מהבית",
+     "en": "from home"
+    }
+   ]
+  },
+  {
+   "ro": "Dimineața beau o cafea.",
+   "he": "בבוקר אני שותה קפה.",
+   "en": "In the morning I drink a coffee.",
+   "tokens": [
+    {
+     "w": "Dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    },
+    {
+     "w": "beau",
+     "he": "אני שותה",
+     "en": "I drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii se trezesc la ora șapte.",
+   "he": "הילדים מתעוררים בשבע.",
+   "en": "The children wake up at seven.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "את עצמם (חוזר)",
+     "en": "themselves (reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "הם מתעוררים",
+     "en": "they wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "בשבע",
+     "en": "at seven o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Mă întorc acasă seara.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "întorc",
+     "he": "אני חוזר/ת",
+     "en": "I come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb) [first-person indicative present singular]: to return, come back; to turn around; to turn"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני חוזר/ת",
+     "en": "I come back"
+    }
+   ]
+  },
+  {
+   "ro": "Mama gătește în fiecare seară.",
+   "he": "אמא מבשלת כל ערב.",
+   "en": "Mom cooks every evening.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "האמא",
+     "en": "the mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "gătește",
+     "he": "היא מבשלת",
+     "en": "she cooks",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [present singular third-person]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "seară",
+     "he": "ערב",
+     "en": "evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun): evening",
+      "ținută de seară (noun) [plural]: evening dress",
+      "vânturel de seară (noun) [plural]: red-footed falcon (Falco vespertinus)"
+     ],
+     "teacher": "ערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "כל ערב",
+     "en": "every evening"
+    }
+   ]
+  },
+  {
+   "ro": "Merg la muncă cu autobuzul.",
+   "he": "אני הולך לעבודה באוטובוס.",
+   "en": "I go to work by bus.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "muncă",
+     "he": "עבודה",
+     "en": "work",
+     "base": "muncă",
+     "dict": [
+      "muncă (noun): work, labour",
+      "forță de muncă (noun) [plural]: labour force",
+      "piață de muncă (noun) [plural]: labor market",
+      "loc de muncă (noun) [plural]: workplace",
+      "zi de muncă (noun) [plural]: working day"
+     ],
+     "teacher": "עבודה"
+    },
+    {
+     "w": "cu",
+     "he": "עם / ב־",
+     "en": "with / by",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "autobuzul",
+     "he": "האוטובוס",
+     "en": "the bus",
+     "base": "autobuz",
+     "dict": [
+      "autobuz (noun) [accusative definite nominative singular]: bus"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "באוטובוס",
+     "en": "by bus"
+    }
+   ]
+  },
+  {
+   "ro": "Noaptea eu dorm opt ore. (a dormi)",
+   "he": "בלילה אני ישן שמונה שעות.",
+   "en": "At night I sleep eight hours.",
+   "tokens": [
+    {
+     "w": "Noaptea",
+     "he": "בלילה",
+     "en": "at night",
+     "base": "noapte",
+     "dict": [
+      "noapte (noun) [accusative definite nominative singular]: night",
+      "noaptea (adv): at night"
+     ],
+     "teacher": "לילה"
+    },
+    {
+     "w": "eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "dorm",
+     "he": "אני ישן/ה",
+     "en": "I sleep",
+     "base": "a dormi",
+     "dict": [
+      "dormi (verb) [first-person form-of indicative present singular subjunctive]: to sleep"
+     ]
+    },
+    {
+     "w": "opt",
+     "he": "שמונה",
+     "en": "eight",
+     "base": "opt",
+     "dict": [
+      "opt (num): eight"
+     ]
+    },
+    {
+     "w": "ore",
+     "he": "שעות",
+     "en": "hours",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [form-of plural]: hour; class",
+      "oră de vârf (noun) [plural]: rush hour, peak hour"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "dormi",
+     "he": "לישון",
+     "en": "sleep",
+     "base": "a dormi",
+     "dict": [
+      "dormi (verb): to sleep",
+      "dormi ca valiza în gară (verb) [canonical]: sleep like a log, sleep obliviously"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sâmbăta curăț casa și gătesc.",
+   "he": "בשבת אני מנקה את הבית ומבשל.",
+   "en": "On Saturdays I clean the house and cook.",
+   "tokens": [
+    {
+     "w": "Sâmbăta",
+     "he": "בשבת",
+     "en": "on Saturdays",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun) [accusative definite nominative singular]: Saturday",
+      "sâmbăta (name): a commune of Bihor County, Romania; a village in Sâmbăta, Bihor County, Romania"
+     ]
+    },
+    {
+     "w": "curăț",
+     "he": "אני מנקה",
+     "en": "I clean",
+     "base": "a curăța",
+     "dict": [
+      "curăța (verb) [first-person indicative present singular]: to clean; to peel fruits or vegetables for consumption; to clear (e.g. of trees)"
+     ]
+    },
+    {
+     "w": "casa",
+     "he": "(את) הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "gătesc",
+     "he": "אני מבשל/ת",
+     "en": "I cook",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [first-person indicative present singular]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merg rar la restaurant.",
+   "he": "אני הולך למסעדה לעיתים רחוקות.",
+   "en": "I rarely go to a restaurant.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "rar",
+     "he": "לעיתים רחוקות",
+     "en": "rarely",
+     "base": "rar",
+     "dict": [
+      "rar (adj): sparse, thin; scarce, few; rare, unusual, uncommon",
+      "rar (adv): sparsely, thinly; seldom, rarely, infrequently; slowly"
+     ],
+     "teacher": "לעיתים רחוקות"
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place să gătesc. Gătesc des.",
+   "he": "אני אוהב לבשל. אני מבשל לעיתים קרובות.",
+   "en": "I like cooking. I cook often.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "gătesc",
+     "he": "לבשל (אני)",
+     "en": "cook (I)",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [first-person indicative present singular]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    },
+    {
+     "w": "Gătesc",
+     "he": "אני מבשל/ת",
+     "en": "I cook",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [first-person indicative present singular]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    },
+    {
+     "w": "des",
+     "he": "לעיתים קרובות",
+     "en": "often",
+     "base": "des",
+     "dict": [
+      "des (adj): frequent, often; abundant, copious; dense, thick"
+     ],
+     "teacher": "לעיתים קרובות"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "לבשל",
+     "en": "to cook"
+    }
+   ]
+  },
+  {
+   "ro": "Acum nu am timp. Vorbim mai târziu.",
+   "he": "עכשיו אין לי זמן. נדבר מאוחר יותר.",
+   "en": "I don't have time now. We'll talk later.",
+   "tokens": [
+    {
+     "w": "Acum",
+     "he": "עכשיו",
+     "en": "now",
+     "base": "acum",
+     "dict": [
+      "acum (adv): now; right now; at present.; ago"
+     ],
+     "teacher": "עכשיו"
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "timp",
+     "he": "זמן",
+     "en": "time",
+     "base": "timp",
+     "dict": [
+      "timp (noun): time; weather",
+      "călătorie în timp (noun) [plural]: time travel",
+      "limită de timp (noun) [plural]: time limit",
+      "perioadă de timp (noun) [plural]: time period"
+     ],
+     "teacher": "זמן"
+    },
+    {
+     "w": "Vorbim",
+     "he": "אנחנו מדברים",
+     "en": "we talk",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [first-person indicative plural present]: to speak; to talk"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "târziu",
+     "he": "מאוחר",
+     "en": "late",
+     "base": "târziu",
+     "dict": [
+      "târziu (adj): late",
+      "târziu (adv): late",
+      "târziu (name): a surname",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "מאוחר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אין לי",
+     "en": "I don't have"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "מאוחר יותר",
+     "en": "later"
+    }
+   ]
+  },
+  {
+   "ro": "Dimineața mă trezesc, mă spăl și mă îmbrac.",
+   "he": "בבוקר אני מתעורר, מתרחץ ומתלבש.",
+   "en": "In the morning I wake up, wash and get dressed.",
+   "tokens": [
+    {
+     "w": "Dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "spăl",
+     "he": "אני מתרחץ/ת",
+     "en": "I wash (myself)",
+     "base": "a se spăla",
+     "dict": [
+      "spăla (verb) [first-person indicative present singular]: to wash; to bathe, wash oneself"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "îmbrac",
+     "he": "אני מתלבש/ת",
+     "en": "I get dressed",
+     "base": "a se îmbrăca",
+     "dict": [
+      "îmbrăca (verb) [first-person indicative present singular]: to dress up, to get dressed; to dress, to clothe; to put on an article of clothing"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Spăl vasele după cină.",
+   "he": "אני שוטף כלים אחרי ארוחת הערב.",
+   "en": "I wash the dishes after dinner.",
+   "tokens": [
+    {
+     "w": "Spăl",
+     "he": "אני שוטף/ת",
+     "en": "I wash",
+     "base": "a spăla",
+     "dict": [
+      "spăla (verb) [first-person indicative present singular]: to wash; to bathe, wash oneself"
+     ]
+    },
+    {
+     "w": "vasele",
+     "he": "הכלים",
+     "en": "the dishes",
+     "base": "vas",
+     "dict": [
+      "vas (noun) [accusative definite nominative plural]: vessel (including blood vessels), general term for receptacle or container (such as a bowl, basin, dish, bucket, etc.); watercraft; cask",
+      "vasel (noun) [plural]: warship"
+     ]
+    },
+    {
+     "w": "după",
+     "he": "אחרי",
+     "en": "after",
+     "base": "după",
+     "dict": [
+      "după (prep): behind; after; by",
+      "unchi după mamă (noun) [plural]: maternal uncle",
+      "unchi după tată (noun) [plural]: paternal uncle",
+      "se ascunde după deget (verb) [canonical]: to bury one's head in the sand"
+     ],
+     "teacher": "אחרי"
+    },
+    {
+     "w": "cină",
+     "he": "ארוחת ערב",
+     "en": "dinner",
+     "base": "cină",
+     "dict": [
+      "cina (verb) [indicative perfect singular third-person]: to dine, sup, have dinner",
+      "cină (noun): dinner, supper (evening meal)",
+      "cină (verb): third-person singular simple perfect indicative of cina"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Uneori mă întorc acasă târziu.",
+   "he": "לפעמים אני חוזר הביתה מאוחר.",
+   "en": "Sometimes I come home late.",
+   "tokens": [
+    {
+     "w": "Uneori",
+     "he": "לפעמים",
+     "en": "sometimes",
+     "base": "uneori",
+     "dict": [
+      "uneori (adv): sometimes, occasionally"
+     ],
+     "teacher": "לפעמים"
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "întorc",
+     "he": "אני חוזר/ת",
+     "en": "I come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb) [first-person indicative present singular]: to return, come back; to turn around; to turn"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "târziu",
+     "he": "מאוחר",
+     "en": "late",
+     "base": "târziu",
+     "dict": [
+      "târziu (adj): late",
+      "târziu (adv): late",
+      "târziu (name): a surname",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ],
+     "teacher": "מאוחר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu lucrez niciodată sâmbăta.",
+   "he": "אני אף פעם לא עובד בשבת.",
+   "en": "I never work on Saturdays.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "niciodată",
+     "he": "אף פעם",
+     "en": "never",
+     "base": "niciodată",
+     "dict": [
+      "niciodată (adv): never"
+     ],
+     "teacher": "אף פעם"
+    },
+    {
+     "w": "sâmbăta",
+     "he": "בשבת",
+     "en": "on Saturdays",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun) [accusative definite nominative singular]: Saturday",
+      "sâmbăta (name): a commune of Bihor County, Romania; a village in Sâmbăta, Bihor County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "întotdeauna",
+   "he": "תמיד",
+   "en": "always",
+   "tokens": [
+    {
+     "w": "întotdeauna",
+     "he": "תמיד",
+     "en": "always",
+     "base": "întotdeauna",
+     "dict": [
+      "întotdeauna (adv): always"
+     ],
+     "teacher": "תמיד"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Seara noi ne întoarcem acasă la ora șase. (a se întoarce)",
+   "he": "בערב אנחנו חוזרים הביתה בשש.",
+   "en": "In the evening we come home at six.",
+   "tokens": [
+    {
+     "w": "Seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    },
+    {
+     "w": "noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "ne",
+     "he": "את עצמנו (חוזר)",
+     "en": "ourselves (reflexive)",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "întoarcem",
+     "he": "אנחנו חוזרים",
+     "en": "we come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb) [first-person indicative plural present]: to return, come back; to turn around; to turn"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șase",
+     "he": "שש",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "întoarce",
+     "he": "לחזור",
+     "en": "come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb): to return, come back; to turn around; to turn",
+      "o întoarce ca la ploiești (verb) [canonical]: to flip-flop"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 7,
+     "he": "בשש",
+     "en": "at six o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Ce faceți într-o zi obișnuită?",
+   "he": "מה אתה עושה ביום רגיל? (בפנייה מנומסת)",
+   "en": "What do you do on a normal day? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faceți",
+     "he": "אתם עושים (מנומס)",
+     "en": "you do (formal)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative plural present second-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative plural present second-person]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative plural present second-person]: to have sex"
+     ]
+    },
+    {
+     "w": "într-o",
+     "he": "ב־ (+ סתמי, נ׳)",
+     "en": "in a",
+     "base": "într-o",
+     "dict": [
+      "într-o (contraction): contraction of în + o: in a; into a"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "obișnuită",
+     "he": "רגיל",
+     "en": "ordinary (f.)",
+     "base": "obișnuit",
+     "dict": [
+      "obișnuit (adj) [feminine singular]: common, ordinary, usual, normal"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă trezesc devreme, la ora șapte. Merg la muncă și mă întorc acasă seara. Uneori gătesc.",
+   "he": "אני מתעורר מוקדם, בשבע. אני הולך לעבודה וחוזר הביתה בערב. לפעמים אני מבשל.",
+   "en": "I wake up early, at seven. I go to work and come home in the evening. Sometimes I cook.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "ora",
+     "he": "השעה",
+     "en": "the hour",
+     "base": "oră",
+     "dict": [
+      "oră (noun) [accusative definite form-of nominative singular]: hour; class"
+     ],
+     "teacher": "שעה"
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "muncă",
+     "he": "עבודה",
+     "en": "work",
+     "base": "muncă",
+     "dict": [
+      "muncă (noun): work, labour",
+      "forță de muncă (noun) [plural]: labour force",
+      "piață de muncă (noun) [plural]: labor market",
+      "loc de muncă (noun) [plural]: workplace",
+      "zi de muncă (noun) [plural]: working day"
+     ],
+     "teacher": "עבודה"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "întorc",
+     "he": "אני חוזר/ת",
+     "en": "I come back",
+     "base": "a se întoarce",
+     "dict": [
+      "întoarce (verb) [first-person indicative present singular]: to return, come back; to turn around; to turn"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "הביתה",
+     "en": "home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    },
+    {
+     "w": "Uneori",
+     "he": "לפעמים",
+     "en": "sometimes",
+     "base": "uneori",
+     "dict": [
+      "uneori (adv): sometimes, occasionally"
+     ],
+     "teacher": "לפעמים"
+    },
+    {
+     "w": "gătesc",
+     "he": "אני מבשל/ת",
+     "en": "I cook",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [first-person indicative present singular]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "בשבע",
+     "en": "at seven o'clock"
+    }
+   ]
+  },
+  {
+   "ro": "Lucrez cinci zile pe săptămână.",
+   "he": "אני עובד חמישה ימים בשבוע.",
+   "en": "I work five days a week.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמישה",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "zile",
+     "he": "ימים",
+     "en": "days",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [plural]: day",
+      "ziua de anul nou (noun) [plural]: New Year's Day",
+      "ziuă (noun) [plural]: alternative form of zi",
+      "zi onomastică (noun) [plural]: name day",
+      "zi siderală (noun) [plural]: sidereal day"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־ / לכל",
+     "en": "per",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "săptămână",
+     "he": "שבוע",
+     "en": "week",
+     "base": "săptămână",
+     "dict": [
+      "săptămână (noun): week"
+     ],
+     "teacher": "שבוע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בשבוע",
+     "en": "a week (per week)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă trezesc întotdeauna devreme.",
+   "he": "אני תמיד מתעורר מוקדם.",
+   "en": "I always wake up early.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "trezesc",
+     "he": "אני מתעורר/ת",
+     "en": "I wake up",
+     "base": "a se trezi",
+     "dict": [
+      "trezi (verb) [first-person indicative present singular]: to get up, wake up; to rouse, awaken"
+     ]
+    },
+    {
+     "w": "întotdeauna",
+     "he": "תמיד",
+     "en": "always",
+     "base": "întotdeauna",
+     "dict": [
+      "întotdeauna (adv): always"
+     ],
+     "teacher": "תמיד"
+    },
+    {
+     "w": "devreme",
+     "he": "מוקדם",
+     "en": "early",
+     "base": "devreme",
+     "dict": [
+      "devreme (adv): early; soon, promptly, shortly, before long"
+     ],
+     "teacher": "מוקדם"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Uneori gătesc seara.",
+   "he": "לפעמים אני מבשל בערב.",
+   "en": "Sometimes I cook in the evening.",
+   "tokens": [
+    {
+     "w": "Uneori",
+     "he": "לפעמים",
+     "en": "sometimes",
+     "base": "uneori",
+     "dict": [
+      "uneori (adv): sometimes, occasionally"
+     ],
+     "teacher": "לפעמים"
+    },
+    {
+     "w": "gătesc",
+     "he": "אני מבשל/ת",
+     "en": "I cook",
+     "base": "a găti",
+     "dict": [
+      "găti (verb) [first-person indicative present singular]: to cook; to dress up, get ready, adorn oneself; to prepare (oneself, respectively something else)"
+     ]
+    },
+    {
+     "w": "seara",
+     "he": "בערב",
+     "en": "in the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu beau niciodată cafea.",
+   "he": "אני אף פעם לא שותה קפה.",
+   "en": "I never drink coffee.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "beau",
+     "he": "אני שותה",
+     "en": "I drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "niciodată",
+     "he": "אף פעם",
+     "en": "never",
+     "base": "niciodată",
+     "dict": [
+      "niciodată (adv): never"
+     ],
+     "teacher": "אף פעם"
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

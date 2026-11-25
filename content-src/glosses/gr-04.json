@@ -1,0 +1,2388 @@
+{
+ "unit": "gr-04",
+ "lessons": {
+  "gr-04-l1": {
+   "words": [
+    {
+     "ro": "bun",
+     "he": "טוב",
+     "en": "good"
+    },
+    {
+     "ro": "înalt",
+     "he": "גבוה",
+     "en": "tall"
+    },
+    {
+     "ro": "obosit",
+     "he": "עייף",
+     "en": "tired"
+    },
+    {
+     "ro": "fericit",
+     "he": "שמח",
+     "en": "happy"
+    },
+    {
+     "ro": "curat",
+     "he": "נקי",
+     "en": "clean"
+    },
+    {
+     "ro": "interesant",
+     "he": "מעניין",
+     "en": "interesting"
+    },
+    {
+     "ro": "albe",
+     "he": "לבנים (נ׳/ניטרלי ר׳)",
+     "en": "white (f./n. pl.)"
+    },
+    {
+     "ro": "bună",
+     "he": "טובה (נ׳)",
+     "en": "good (f.)"
+    },
+    {
+     "ro": "buni",
+     "he": "טובים (ז׳ ר׳)",
+     "en": "good (m. pl.)"
+    },
+    {
+     "ro": "bune",
+     "he": "טובות (נ׳ ר׳)",
+     "en": "good (f. pl.)"
+    }
+   ],
+   "guide": [
+    1,
+    0
+   ]
+  },
+  "gr-04-l2": {
+   "words": [
+    {
+     "ro": "frumos",
+     "he": "יפה",
+     "en": "beautiful"
+    },
+    {
+     "ro": "negru",
+     "he": "שחור",
+     "en": "black"
+    },
+    {
+     "ro": "greu",
+     "he": "כבד, קשה",
+     "en": "heavy, difficult"
+    },
+    {
+     "ro": "nou",
+     "he": "חדש",
+     "en": "new"
+    },
+    {
+     "ro": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "beautiful (f.)"
+    },
+    {
+     "ro": "neagră",
+     "he": "שחורה (נ׳)",
+     "en": "black (f.)"
+    },
+    {
+     "ro": "grea",
+     "he": "כבדה (נ׳)",
+     "en": "heavy (f.)"
+    },
+    {
+     "ro": "mică",
+     "he": "קטנה (נ׳)",
+     "en": "small (f.)"
+    },
+    {
+     "ro": "mici",
+     "he": "קטנים (ר׳)",
+     "en": "small (pl.)"
+    },
+    {
+     "ro": "roșu",
+     "he": "אדום",
+     "en": "red"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  },
+  "gr-04-l3": {
+   "words": [
+    {
+     "ro": "mare",
+     "he": "גדול",
+     "en": "big"
+    },
+    {
+     "ro": "rece",
+     "he": "קר",
+     "en": "cold"
+    },
+    {
+     "ro": "fierbinte",
+     "he": "חם מאוד, רותח",
+     "en": "hot"
+    },
+    {
+     "ro": "dulce",
+     "he": "מתוק",
+     "en": "sweet"
+    },
+    {
+     "ro": "gri",
+     "he": "אפור",
+     "en": "grey"
+    },
+    {
+     "ro": "mari",
+     "he": "גדולים (ר׳)",
+     "en": "big (pl.)"
+    },
+    {
+     "ro": "verzi",
+     "he": "ירוקים (ר׳)",
+     "en": "green (pl.)"
+    },
+    {
+     "ro": "veche",
+     "he": "ישנה (נ׳)",
+     "en": "old (f.)"
+    },
+    {
+     "ro": "vechi",
+     "he": "ישן",
+     "en": "old"
+    }
+   ],
+   "guide": [
+    3,
+    0
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "interesant",
+   "he": "מעניין",
+   "en": "interesting",
+   "tokens": [
+    {
+     "w": "interesant",
+     "he": "מעניין",
+     "en": "interesting",
+     "base": "interesant",
+     "dict": [
+      "interesant (adj): interesting"
+     ],
+     "teacher": "מעניין"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "băieți fericiți",
+   "he": "ילדים שמחים",
+   "en": "happy boys",
+   "tokens": [
+    {
+     "w": "băieți",
+     "he": "ילדים, בנים",
+     "en": "boys",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun) [plural]: boy",
+      "băiet (noun) [plural]: alternative form of băiat"
+     ]
+    },
+    {
+     "w": "fericiți",
+     "he": "שמחים (ז׳ ר׳)",
+     "en": "happy (m. pl.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [masculine plural]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [indicative plural present second-person]: to make happy; to congratulate",
+      "fericita (verb) [indicative present second-person singular]: alternative form of felicita"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Băiatul este înalt.",
+   "he": "הילד גבוה.",
+   "en": "The boy is tall.",
+   "tokens": [
+    {
+     "w": "Băiatul",
+     "he": "הילד",
+     "en": "the boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun) [accusative definite nominative singular]: boy"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "înalt",
+     "he": "גבוה (ז׳)",
+     "en": "tall (m.)",
+     "base": "înalt",
+     "dict": [
+      "înalt (adj): tall; high"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fetele sunt obosite.",
+   "he": "הבנות עייפות.",
+   "en": "The girls are tired.",
+   "tokens": [
+    {
+     "w": "Fetele",
+     "he": "הבנות",
+     "en": "the girls",
+     "base": "fată",
+     "dict": [
+      "fată (noun) [accusative definite nominative plural]: girl; daughter"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are (they)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "obosite",
+     "he": "עייפות (נ׳ ר׳)",
+     "en": "tired (f. pl.)",
+     "base": "obosit",
+     "dict": [
+      "obosit (adj) [feminine neuter plural]: tired, weary, fatigued"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două telefoane ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "telefoane",
+     "he": "טלפונים",
+     "en": "phones (n.)",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [plural]: telephone",
+      "telefon mobil (noun) [plural]: mobile phone",
+      "telefon celular (noun) [plural]: cellphone"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Prietenul meu este obosit.",
+   "he": "החבר שלי עייף.",
+   "en": "My friend is tired.",
+   "tokens": [
+    {
+     "w": "Prietenul",
+     "he": "החבר",
+     "en": "the friend",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun) [accusative definite nominative singular]: friend; boyfriend"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "obosit",
+     "he": "עייף (ז׳)",
+     "en": "tired (m.)",
+     "base": "obosit",
+     "dict": [
+      "obosit (adj): tired, weary, fatigued",
+      "obosi (verb) [form-of participle past]: to tire, tire oneself, become tired or fatigued, weary"
+     ],
+     "teacher": "עייף"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii sunt fericiți. (fericit)",
+   "he": "הילדים שמחים.",
+   "en": "The children are happy.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are (they)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "fericiți",
+     "he": "שמחים (ז׳ ר׳)",
+     "en": "happy (m. pl.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [masculine plural]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [indicative plural present second-person]: to make happy; to congratulate",
+      "fericita (verb) [indicative present second-person singular]: alternative form of felicita"
+     ]
+    },
+    {
+     "w": "fericit",
+     "he": "שמח (צורת מילון)",
+     "en": "happy (base form)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj): happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [participle past]: to make happy; to congratulate",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "fericita (verb) [first-person indicative present singular]: alternative form of felicita"
+     ],
+     "teacher": "שמח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o masă albă",
+   "he": "שולחן לבן",
+   "en": "a white table",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "masă",
+     "he": "שולחן",
+     "en": "table (f.)",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    },
+    {
+     "w": "albă",
+     "he": "לבן (נ׳)",
+     "en": "white (f.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [feminine singular]: white; white (Caucasian)",
+      "alb (noun) [feminine]: the color white; white person",
+      "nagâț cu coadă albă (noun) [plural]: white-tailed lapwing (Vanellus leucurus)",
+      "fântâna albă (name) [canonical feminine]: a river in Brașov, Romania, tributary to the Măieruș"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "frumos",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "frumos",
+     "he": "יפה (ז׳)",
+     "en": "beautiful (m.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj): beautiful; handsome",
+      "frumos (adv): beautifully, nicely",
+      "frumos (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "negru",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "negru",
+     "he": "שחור (ז׳)",
+     "en": "black (m.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj): black; dirty, grimy",
+      "negru (noun): black (color); black person; a person of Sub-Saharan African descent",
+      "negru de fum (noun) [accusative indefinite nominative singular]: carbon black",
+      "negresă (noun) [masculine]: black woman; brownie",
+      "negru (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cartea este grea.",
+   "he": "הספר כבד.",
+   "en": "The book is heavy.",
+   "tokens": [
+    {
+     "w": "Cartea",
+     "he": "הספר",
+     "en": "the book",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [accusative definite nominative singular]: book; card; a letter, missive"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "grea",
+     "he": "כבד (נ׳)",
+     "en": "heavy (f.)",
+     "base": "greu",
+     "dict": [
+      "greu (adj) [feminine singular]: heavy; hard, difficult; pregnant",
+      "grea (verb): to rig"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o casă mică",
+   "he": "בית קטן",
+   "en": "a small house",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house (f.)",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "mică",
+     "he": "קטן (נ׳)",
+     "en": "small (f.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [feminine singular]: little, small",
+      "mic (noun) [feminine]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun): fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "bozânta mică (name) [alternative]: a village in Recea, Maramureș County, Romania",
+      "bârcea mică (name) [alternative]: a village in Deva, Hunedoara County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două case ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "case",
+     "he": "בתים",
+     "en": "houses",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [form-of plural]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casă de modă (noun) [plural]: fashion house",
+      "casă de prostituție (noun) [plural]: brothel",
+      "casă de nebuni (noun) [plural]: insane asylum, mental hospital",
+      "casă de economii (noun) [plural]: savings bank"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Avem o mașină nouă.",
+   "he": "יש לנו מכונית חדשה.",
+   "en": "We have a new car.",
+   "tokens": [
+    {
+     "w": "Avem",
+     "he": "יש לנו",
+     "en": "we have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person indicative plural present]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [first-person indicative plural present]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "mașină",
+     "he": "מכונית",
+     "en": "car (f.)",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun): car; machine",
+      "машинэ (noun) [romanization]: Post-1930s Cyrillic spelling of mașină.",
+      "mașina (verb) [indicative perfect singular third-person]: to machinate",
+      "limbaj mașină (noun) [plural]: machine language"
+     ],
+     "teacher": "מכונית"
+    },
+    {
+     "w": "nouă",
+     "he": "חדשה (נ׳)",
+     "en": "new (f.)",
+     "base": "nou",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am doi câini negri.",
+   "he": "יש לי שני כלבים שחורים.",
+   "en": "I have two black dogs.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "câini",
+     "he": "כלבים",
+     "en": "dogs",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [plural]: dog",
+      "câine de apă (noun) [plural]: water dog",
+      "câine ciobănesc (noun) [plural]: sheepdog",
+      "câne (noun) [plural]: alternative form of câine",
+      "câine de vânătoare (noun) [plural]: hunting dog"
+     ]
+    },
+    {
+     "w": "negri",
+     "he": "שחורים (ז׳ ר׳)",
+     "en": "black (m. pl.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [accusative form-of masculine nominative plural]: black; dirty, grimy",
+      "negru (noun) [form-of masculine plural]: black (color); black person; a person of Sub-Saharan African descent",
+      "negri (verb): to blacken",
+      "negri (name): a commune of Bacău County, Romania; a village in Negri, Bacău County, Romania",
+      "urs negru american (noun) [plural]: American black bear"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sora mea are o rochie neagră.",
+   "he": "לאחותי יש שמלה שחורה.",
+   "en": "My sister has a black dress.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rochie",
+     "he": "שמלה",
+     "en": "dress",
+     "base": "rochie",
+     "dict": [
+      "rochie (noun): dress"
+     ]
+    },
+    {
+     "w": "neagră",
+     "he": "שחורה (נ׳)",
+     "en": "black (f.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine singular]: black; dirty, grimy",
+      "sfrâncioc cu frunte neagră (noun) [plural]: lesser grey shrike (Lanius minor)",
+      "negru ca tăciunele (adj) [feminine singular]: black as coal, black as night"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ai o casă frumoasă! (frumos)",
+   "he": "יש לך בית יפה!",
+   "en": "You have a beautiful house!",
+   "tokens": [
+    {
+     "w": "Ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house (f.)",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "beautiful (f.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    },
+    {
+     "w": "frumos",
+     "he": "יפה (צורת מילון)",
+     "en": "beautiful (base form)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj): beautiful; handsome",
+      "frumos (adv): beautifully, nicely",
+      "frumos (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "case noi",
+   "he": "בתים חדשים",
+   "en": "new houses",
+   "tokens": [
+    {
+     "w": "case",
+     "he": "בתים",
+     "en": "houses",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [form-of plural]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casă de modă (noun) [plural]: fashion house",
+      "casă de prostituție (noun) [plural]: brothel",
+      "casă de nebuni (noun) [plural]: insane asylum, mental hospital",
+      "casă de economii (noun) [plural]: savings bank"
+     ]
+    },
+    {
+     "w": "noi",
+     "he": "חדשים (נ׳ ר׳)",
+     "en": "new (f. pl.)",
+     "base": "nou",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două tricouri verzi.",
+   "he": "יש לי שתי חולצות טי ירוקות.",
+   "en": "I have two green T-shirts.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "tricouri",
+     "he": "חולצות טי",
+     "en": "T-shirts",
+     "base": "tricou",
+     "dict": [
+      "tricou (noun) [plural]: T-shirt",
+      "trico (noun) [plural]: alternative form of tricou",
+      "tricou galben (noun) [plural]: yellow jersey"
+     ]
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקות (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două umbrele ___",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "umbrele",
+     "he": "מטריות",
+     "en": "umbrellas",
+     "base": "umbrelă",
+     "dict": [
+      "umbrelă (noun) [plural]: umbrella",
+      "umbră (noun) [accusative definite feminine form-of nominative plural]: shadow"
+     ]
+    },
+    {
+     "w": "___",
+     "he": "(מקום ריק)",
+     "en": "(blank)",
+     "base": "___"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cafeaua este fierbinte.",
+   "he": "הקפה חם מאוד.",
+   "en": "The coffee is hot.",
+   "tokens": [
+    {
+     "w": "Cafeaua",
+     "he": "הקפה",
+     "en": "the coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun) [accusative definite nominative singular]: coffee; serving of coffee"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "fierbinte",
+     "he": "חם מאוד, רותח",
+     "en": "hot",
+     "base": "fierbinte",
+     "dict": [
+      "fierbinte (adj): hot; scorching; burning; ardent, fervent"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunicul meu are un telefon vechi.",
+   "he": "לסבא שלי יש טלפון ישן.",
+   "en": "My grandfather has an old phone.",
+   "tokens": [
+    {
+     "w": "Bunicul",
+     "he": "הסבא",
+     "en": "the grandfather",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative singular]: grandfather; grandparents"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "telefon",
+     "he": "טלפון",
+     "en": "phone (n.)",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun): telephone",
+      "număr de telefon (noun) [plural]: telephone number",
+      "linie de telefon (noun) [plural]: telephone line",
+      "carte de telefon (noun) [plural]: telephone directory"
+     ],
+     "teacher": "טלפון"
+    },
+    {
+     "w": "vechi",
+     "he": "ישן",
+     "en": "old",
+     "base": "vechi",
+     "dict": [
+      "vechi (adj): old",
+      "cea mai veche profesie din lume (noun) [dative definite genitive]: the world's oldest profession",
+      "învechi (verb) [alternative archaic]: to wear out, degrade; to become old, obsolete, antiquated",
+      "olarii vechi (name) [canonical masculine]: a village in Olari, Prahova County, Romania",
+      "dubăsarii vechi (name) [canonical masculine]: a village in Dubăsarii Vechi, Criuleni Raion, Moldova; a commune of Criuleni Raion, Moldova"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc într-un apartament mic.",
+   "he": "אני גר/ה בדירה קטנה.",
+   "en": "I live in a small apartment.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "într-un",
+     "he": "ב־ (în + un)",
+     "en": "in a",
+     "base": "într-un",
+     "dict": [
+      "într-un (contraction): contraction of în + un: in a; into a"
+     ]
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment (n.)",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "mic",
+     "he": "קטן (ז׳/ניטרלי)",
+     "en": "small (m./n.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj): little, small",
+      "mic (noun): little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "nimic (adv) [alternative regional syncope]: synonym of deloc (“not at all”)",
+      "nimic (noun) [alternative regional syncope]: nothingness; trifle, nothing, bagatelle",
+      "nimic (pron) [alternative regional syncope]: nothing"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două pisici gri. (gri)",
+   "he": "יש לי שני חתולים אפורים.",
+   "en": "I have two grey cats.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "pisici",
+     "he": "חתולים",
+     "en": "cats",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [plural]: cat",
+      "pisică sălbatică (noun) [plural]: wildcat (Felis silvestris, a common small Old World wild cat)",
+      "pisic (noun) [plural]: kitten; cat, tomcat",
+      "pisici (verb): to act like a cat",
+      "pisică domestică (noun) [plural]: domestic cat"
+     ]
+    },
+    {
+     "w": "gri",
+     "he": "אפורים (לא משתנה)",
+     "en": "grey (never changes)",
+     "base": "gri",
+     "dict": [
+      "gri (adj): grey",
+      "gri (noun): grey (colour)"
+     ]
+    },
+    {
+     "w": "gri",
+     "he": "אפור (צורת מילון)",
+     "en": "grey (base form)",
+     "base": "gri",
+     "dict": [
+      "gri (adj): grey",
+      "gri (noun): grey (colour)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Apa este rece.",
+   "he": "המים קרים.",
+   "en": "The water is cold.",
+   "tokens": [
+    {
+     "w": "Apa",
+     "he": "המים",
+     "en": "the water",
+     "base": "apă",
+     "dict": [
+      "apă (noun) [accusative definite form-of nominative singular]: water",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "apa (name): a commune of Satu Mare County, Romania; a village in Apa, Satu Mare County, Romania",
+      "trage apa (verb) [canonical]: to flush (to cleanse a toilet by flooding it)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "rece",
+     "he": "קר",
+     "en": "cold",
+     "base": "rece",
+     "dict": [
+      "rece (adj): cold",
+      "rece (name): a river in Caraș-Severin, Romania, tributary to the Timiș"
+     ],
+     "teacher": "קר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum este casa dumneavoastră?",
+   "he": "איך הבית שלכם? (פנייה מנומסת)",
+   "en": "What is your house like? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "dumneavoastră",
+     "he": "שלכם (מנומס)",
+     "en": "your (formal)",
+     "base": "dumneavoastră",
+     "dict": [
+      "dumneavoastră (pron): you (singular and plural, polite)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Casa mea este mică, dar frumoasă și curată.",
+   "he": "הבית שלי קטן, אבל יפה ונקי.",
+   "en": "My house is small, but beautiful and clean.",
+   "tokens": [
+    {
+     "w": "Casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mică",
+     "he": "קטן (נ׳)",
+     "en": "small (f.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [feminine singular]: little, small",
+      "mic (noun) [feminine]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun): fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "bozânta mică (name) [alternative]: a village in Recea, Maramureș County, Romania",
+      "bârcea mică (name) [alternative]: a village in Deva, Hunedoara County, Romania"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "beautiful (f.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "curată",
+     "he": "נקי (נ׳)",
+     "en": "clean (f.)",
+     "base": "curat",
+     "dict": [
+      "curat (adj) [feminine singular]: clean"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un băiat fericit",
+   "he": "ילד שמח",
+   "en": "a happy boy",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "băiat",
+     "he": "ילד",
+     "en": "boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun): boy",
+      "бэят (noun) [romanization]: Post-1930s Cyrillic spelling of băiat.",
+      "băia (verb) [participle past]: To bathe; To care for or feed an infant."
+     ]
+    },
+    {
+     "w": "fericit",
+     "he": "שמח (ז׳)",
+     "en": "happy (m.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj): happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [participle past]: to make happy; to congratulate",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "fericita (verb) [first-person indicative present singular]: alternative form of felicita"
+     ],
+     "teacher": "שמח"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o fată fericită",
+   "he": "ילדה שמחה",
+   "en": "a happy girl",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fată",
+     "he": "ילדה",
+     "en": "girl",
+     "base": "fată",
+     "dict": [
+      "fată (noun): girl; daughter",
+      "făta (verb) [present singular third-person]: to give birth to, foal, litter, yean, calve, whelp, farrow, pup"
+     ]
+    },
+    {
+     "w": "fericită",
+     "he": "שמחה (נ׳)",
+     "en": "happy (f.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [feminine singular]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "fericit (noun) [feminine form-of]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "fericita (verb) [present singular third-person]: alternative form of felicita"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Casa mare este nouă.",
+   "he": "הבית הגדול חדש.",
+   "en": "The big house is new.",
+   "tokens": [
+    {
+     "w": "Casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "mare",
+     "he": "גדול (בלי יידוע)",
+     "en": "big (no article)",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "nouă",
+     "he": "חדש (נ׳)",
+     "en": "new (f.)",
+     "base": "nou",
+     "dict": [
+      "noi (pron) [dative stressed]: we; us",
+      "nou (adj) [feminine singular]: new",
+      "nouă (num): nine",
+      "nouă (pron): (to) us",
+      "letca nouă (name) [canonical feminine]: a commune of Giurgiu County, Romania; a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un prieten bun – doi prieteni buni",
+   "he": "חבר טוב – שני חברים טובים",
+   "en": "a good friend – two good friends",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "prieten",
+     "he": "חבר",
+     "en": "friend",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun): friend; boyfriend",
+      "prietenă (noun) [masculine]: friend; girlfriend"
+     ],
+     "teacher": "חבר"
+    },
+    {
+     "w": "bun",
+     "he": "טוב (ז׳)",
+     "en": "good (m.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj): good",
+      "bun (noun): good, asset, possession; grandfather",
+      "lua de bun (verb) [canonical]: take at face value"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שניים (ז׳)",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "prieteni",
+     "he": "חברים",
+     "en": "friends",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun) [plural]: friend; boyfriend"
+     ]
+    },
+    {
+     "w": "buni",
+     "he": "טובים (ז׳ ר׳)",
+     "en": "good (m. pl.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [masculine plural]: good",
+      "bun (noun) [plural]: good, asset, possession; grandfather"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o carte bună – două cărți bune",
+   "he": "ספר טוב – שני ספרים טובים",
+   "en": "a good book – two good books",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "carte",
+     "he": "ספר",
+     "en": "book (f.)",
+     "base": "carte",
+     "dict": [
+      "carte (noun): book; card; a letter, missive",
+      "cartă (noun) [feminine form-of plural]: charter",
+      "neștiutor de carte (noun) [plural]: illiterate person",
+      "semn de carte (noun) [plural]: bookmark"
+     ],
+     "teacher": "ספר"
+    },
+    {
+     "w": "bună",
+     "he": "טוב (נ׳)",
+     "en": "good (f.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "cărți",
+     "he": "ספרים",
+     "en": "books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [plural]: book; card; a letter, missive",
+      "carte de credit (noun) [plural]: credit card (plastic card with a magnetic strip)",
+      "carte de vizită (noun) [plural]: business card",
+      "joc de cărți (noun) [plural]: card game",
+      "carte poștală (noun) [plural]: postcard"
+     ]
+    },
+    {
+     "w": "bune",
+     "he": "טובים (נ׳ ר׳)",
+     "en": "good (f. pl.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine neuter plural]: good"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un telefon alb – două telefoane albe",
+   "he": "טלפון לבן – שני טלפונים לבנים",
+   "en": "a white phone – two white phones",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "telefon",
+     "he": "טלפון",
+     "en": "phone (n.)",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun): telephone",
+      "număr de telefon (noun) [plural]: telephone number",
+      "linie de telefon (noun) [plural]: telephone line",
+      "carte de telefon (noun) [plural]: telephone directory"
+     ],
+     "teacher": "טלפון"
+    },
+    {
+     "w": "alb",
+     "he": "לבן (ז׳/ניטרלי)",
+     "en": "white (m./n.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj): white; white (Caucasian)",
+      "alb (noun): the color white; white person",
+      "alb (name): a surname",
+      "chirighiță cu obraz alb (noun) [plural]: whiskered tern (Chlidonias hybrida)",
+      "cufundar cu cioc alb (noun) [plural]: yellow-billed loon (Gavia adamsii)"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "telefoane",
+     "he": "טלפונים",
+     "en": "phones",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [plural]: telephone",
+      "telefon mobil (noun) [plural]: mobile phone",
+      "telefon celular (noun) [plural]: cellphone"
+     ]
+    },
+    {
+     "w": "albe",
+     "he": "לבנים (נ׳/ניטרלי ר׳)",
+     "en": "white (f./n. pl.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [feminine neuter plural]: white; white (Caucasian)",
+      "alba (noun) [plural]: dawn, daybreak, sunrise",
+      "hârtie albă (noun) [plural]: white paper",
+      "pitică albă (noun) [plural]: white dwarf",
+      "globulă albă (noun) [plural]: white blood cell"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un oraș frumos – o stradă frumoasă",
+   "he": "עיר יפה – רחוב יפה",
+   "en": "a beautiful city – a beautiful street",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "oraș",
+     "he": "עיר",
+     "en": "city (n.)",
+     "base": "oraș",
+     "dict": [
+      "oraș (noun): city, town"
+     ],
+     "teacher": "עיר"
+    },
+    {
+     "w": "frumos",
+     "he": "יפה (ז׳/ניטרלי)",
+     "en": "beautiful (m./n.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj): beautiful; handsome",
+      "frumos (adv): beautifully, nicely",
+      "frumos (name): a surname"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "stradă",
+     "he": "רחוב",
+     "en": "street (f.)",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun): street",
+      "artist de stradă (noun) [plural]: street artist"
+     ],
+     "teacher": "רחוב"
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "beautiful (f.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un câine negru – o pisică neagră",
+   "he": "כלב שחור – חתולה שחורה",
+   "en": "a black dog – a black cat",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "câine",
+     "he": "כלב",
+     "en": "dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun): dog",
+      "cățea (noun) [masculine]: female dog; bitch; bitch",
+      "câine de apă (noun) [accusative indefinite nominative singular]: water dog"
+     ]
+    },
+    {
+     "w": "negru",
+     "he": "שחור (ז׳)",
+     "en": "black (m.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj): black; dirty, grimy",
+      "negru (noun): black (color); black person; a person of Sub-Saharan African descent",
+      "negru de fum (noun) [accusative indefinite nominative singular]: carbon black",
+      "negresă (noun) [masculine]: black woman; brownie",
+      "negru (name): a surname"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "pisică",
+     "he": "חתולה",
+     "en": "cat (f.)",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun): cat",
+      "pisică (name): a surname",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ]
+    },
+    {
+     "w": "neagră",
+     "he": "שחורה (נ׳)",
+     "en": "black (f.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine singular]: black; dirty, grimy",
+      "sfrâncioc cu frunte neagră (noun) [plural]: lesser grey shrike (Lanius minor)",
+      "negru ca tăciunele (adj) [feminine singular]: black as coal, black as night"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Geanta este grea.",
+   "he": "התיק כבד.",
+   "en": "The bag is heavy.",
+   "tokens": [
+    {
+     "w": "Geanta",
+     "he": "התיק",
+     "en": "the bag",
+     "base": "geantă",
+     "dict": [
+      "geantă (noun) [accusative definite nominative singular]: bag; handbag, purse; satchel"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "grea",
+     "he": "כבד (נ׳)",
+     "en": "heavy (f.)",
+     "base": "greu",
+     "dict": [
+      "greu (adj) [feminine singular]: heavy; hard, difficult; pregnant",
+      "grea (verb): to rig"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o casă mică – două case mici",
+   "he": "בית קטן – שני בתים קטנים",
+   "en": "a small house – two small houses",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "casă",
+     "he": "בית",
+     "en": "house (f.)",
+     "base": "casă",
+     "dict": [
+      "casa (verb) [indicative perfect singular third-person]: to annul a court decision",
+      "casă (noun): house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "registru de casă (noun) [plural]: cash register",
+      "fată în casă (noun) [plural]: maid",
+      "pisică de casă (noun) [plural]: domestic cat"
+     ],
+     "teacher": "בית"
+    },
+    {
+     "w": "mică",
+     "he": "קטן (נ׳)",
+     "en": "small (f.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [feminine singular]: little, small",
+      "mic (noun) [feminine]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun): fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "bozânta mică (name) [alternative]: a village in Recea, Maramureș County, Romania",
+      "bârcea mică (name) [alternative]: a village in Deva, Hunedoara County, Romania"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "case",
+     "he": "בתים",
+     "en": "houses",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [form-of plural]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casă de modă (noun) [plural]: fashion house",
+      "casă de prostituție (noun) [plural]: brothel",
+      "casă de nebuni (noun) [plural]: insane asylum, mental hospital",
+      "casă de economii (noun) [plural]: savings bank"
+     ]
+    },
+    {
+     "w": "mici",
+     "he": "קטנים (ר׳)",
+     "en": "small (pl.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [plural]: little, small",
+      "mic (noun) [plural]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun) [plural]: fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "mici (noun): Romanian grilled minced meat rolls",
+      "asia mică (name) [dative genitive]: Asia Minor (a peninsula in the eastern Mediterranean)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un tricou verde – două tricouri verzi",
+   "he": "חולצת טי ירוקה – שתי חולצות טי ירוקות",
+   "en": "a green T-shirt – two green T-shirts",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "tricou",
+     "he": "חולצת טי",
+     "en": "T-shirt (n.)",
+     "base": "tricou",
+     "dict": [
+      "tricou (noun): T-shirt"
+     ]
+    },
+    {
+     "w": "verde",
+     "he": "ירוק (יחיד)",
+     "en": "green (sg.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj): green (color/colour)",
+      "verde (noun): green (color/colour); green, marijuana",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "verde (name): a surname"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "tricouri",
+     "he": "חולצות טי",
+     "en": "T-shirts",
+     "base": "tricou",
+     "dict": [
+      "tricou (noun) [plural]: T-shirt",
+      "trico (noun) [plural]: alternative form of tricou",
+      "tricou galben (noun) [plural]: yellow jersey"
+     ]
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקות (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o umbrelă gri – două umbrele gri",
+   "he": "מטרייה אפורה – שתי מטריות אפורות",
+   "en": "a grey umbrella – two grey umbrellas",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "umbrelă",
+     "he": "מטרייה",
+     "en": "umbrella (f.)",
+     "base": "umbrelă",
+     "dict": [
+      "umbrelă (noun): umbrella"
+     ]
+    },
+    {
+     "w": "gri",
+     "he": "אפורה (לא משתנה)",
+     "en": "grey (never changes)",
+     "base": "gri",
+     "dict": [
+      "gri (adj): grey",
+      "gri (noun): grey (colour)"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים (נ׳ / ניטרלי)",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "umbrele",
+     "he": "מטריות",
+     "en": "umbrellas",
+     "base": "umbrelă",
+     "dict": [
+      "umbrelă (noun) [plural]: umbrella",
+      "umbră (noun) [accusative definite feminine form-of nominative plural]: shadow"
+     ]
+    },
+    {
+     "w": "gri",
+     "he": "אפורות (לא משתנה)",
+     "en": "grey (never changes)",
+     "base": "gri",
+     "dict": [
+      "gri (adj): grey",
+      "gri (noun): grey (colour)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un prieten vechi – o bluză veche",
+   "he": "חבר ותיק – חולצה ישנה",
+   "en": "an old friend – an old blouse",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "prieten",
+     "he": "חבר",
+     "en": "friend",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun): friend; boyfriend",
+      "prietenă (noun) [masculine]: friend; girlfriend"
+     ],
+     "teacher": "חבר"
+    },
+    {
+     "w": "vechi",
+     "he": "ותיק, ישן (ז׳)",
+     "en": "old (m.)",
+     "base": "vechi",
+     "dict": [
+      "vechi (adj): old",
+      "cea mai veche profesie din lume (noun) [dative definite genitive]: the world's oldest profession",
+      "învechi (verb) [alternative archaic]: to wear out, degrade; to become old, obsolete, antiquated",
+      "olarii vechi (name) [canonical masculine]: a village in Olari, Prahova County, Romania",
+      "dubăsarii vechi (name) [canonical masculine]: a village in Dubăsarii Vechi, Criuleni Raion, Moldova; a commune of Criuleni Raion, Moldova"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "bluză",
+     "he": "חולצה",
+     "en": "blouse",
+     "base": "bluză",
+     "dict": [
+      "bluză (noun): blouse (an outer garment, usually loose, that is similar to a shirt)"
+     ]
+    },
+    {
+     "w": "veche",
+     "he": "ישנה (נ׳ יחיד)",
+     "en": "old (f. sg.)",
+     "base": "vechi",
+     "dict": [
+      "vechi (adj) [feminine singular]: old",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "lunca veche (name) [canonical feminine]: a village in Lunca Banului, Vaslui County, Romania",
+      "șinca veche (name) [canonical feminine]: a village in Șinca, Brașov County, Romania",
+      "letca veche (name) [canonical feminine]: a village in Letca Nouă, Giurgiu County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

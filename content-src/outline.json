@@ -1,0 +1,111 @@
+{
+  "sections": [
+    {
+      "id": "p1", "titleRo": "Primii pași", "color": "blue", "icon": "🚶",
+      "title": {"he": "צעדים ראשונים", "en": "First steps"},
+      "subtitle": {"he": "שיעורים 1–15 של הקורס, ומבחנים לדוגמה", "en": "Course lessons 1–15, plus practice exams"},
+      "units": [
+        {"id": "p1-01", "titleRo": "Saluturi", "icon": "👋", "stamp": "Timișoara", "lessons": 3},
+        {"id": "p1-02", "titleRo": "Prezentare personală", "icon": "🙋", "stamp": "Arad", "lessons": 3},
+        {"id": "p1-03", "titleRo": "Familia", "icon": "👨‍👩‍👧", "stamp": "Oradea", "lessons": 3},
+        {"id": "p1-04", "titleRo": "Numere", "icon": "🔢", "stamp": "Cluj-Napoca", "lessons": 3},
+        {"id": "p1-05", "titleRo": "Zile și luni", "icon": "📅", "stamp": "Turda", "lessons": 3},
+        {"id": "p1-06", "titleRo": "Timpul și ora", "icon": "⏰", "stamp": "Alba Iulia", "lessons": 3},
+        {"id": "p1-07", "titleRo": "Culori și forme", "icon": "🎨", "stamp": "Sibiu", "lessons": 3},
+        {"id": "p1-08", "titleRo": "Obiecte din casă", "icon": "🛋️", "stamp": "Sighișoara", "lessons": 3},
+        {"id": "p1-09", "titleRo": "Transport", "icon": "🚌", "stamp": "Brașov", "lessons": 3},
+        {"id": "p1-10", "titleRo": "Alimente și băuturi", "icon": "🍎", "stamp": "Bran", "lessons": 3},
+        {"id": "p1-11", "titleRo": "Recapitulare", "icon": "🔁", "stamp": "Sinaia", "lessons": 3},
+        {"id": "p1-12", "titleRo": "Ce? Cine? Unde? Cum?", "icon": "❓", "stamp": "Târgu Mureș", "lessons": 3},
+        {"id": "p1-13", "titleRo": "Când? Al cui?", "icon": "🕵️", "stamp": "Bistrița", "lessons": 3},
+        {"id": "p1-14", "titleRo": "Locuința", "icon": "🏠", "stamp": "Baia Mare", "lessons": 3},
+        {"id": "p1-15", "titleRo": "Magazine și cumpărături", "icon": "🛒", "stamp": "Satu Mare", "lessons": 3},
+        {"id": "p1-21", "titleRo": "Model de examen A1", "icon": "🎓", "stamp": "Carei", "lessons": 3},
+        {"id": "p1-22", "titleRo": "Model de examen A2", "icon": "📝", "stamp": "Marghita", "lessons": 3}
+      ]
+    },
+    {
+      "id": "p2", "titleRo": "Partea a doua", "color": "teal", "icon": "📖",
+      "title": {"he": "החלק השני", "en": "Part two"},
+      "subtitle": {"he": "שיעורים 1–10 של חלק ב׳: עבר, עתיד וחיי היום־יום", "en": "Part 2, lessons 1–10: past, future and everyday life"},
+      "units": [
+        {"id": "p2-01", "titleRo": "La magazin", "icon": "🏷", "stamp": "Făgăraș", "lessons": 3},
+        {"id": "p2-02", "titleRo": "În oraș", "icon": "🏙", "stamp": "Sfântu Gheorghe", "lessons": 3},
+        {"id": "p2-03", "titleRo": "La medic", "icon": "💊", "stamp": "Miercurea Ciuc", "lessons": 3},
+        {"id": "p2-04", "titleRo": "Locuința și mobilierul", "icon": "🛏", "stamp": "Odorheiu Secuiesc", "lessons": 3},
+        {"id": "p2-05", "titleRo": "Profesiile", "icon": "👷", "stamp": "Gheorgheni", "lessons": 3},
+        {"id": "p2-06", "titleRo": "Transport și călătorii", "icon": "🚆", "stamp": "Toplița", "lessons": 3},
+        {"id": "p2-07", "titleRo": "Timp liber și hobby-uri", "icon": "🎭", "stamp": "Reghin", "lessons": 3},
+        {"id": "p2-08", "titleRo": "Clima și anotimpurile", "icon": "❄", "stamp": "Năsăud", "lessons": 3},
+        {"id": "p2-09", "titleRo": "Aspect fizic și îngrijire", "icon": "💇", "stamp": "Dej", "lessons": 3},
+        {"id": "p2-10", "titleRo": "Stări, emoții și gânduri", "icon": "😊", "stamp": "Gherla", "lessons": 3}
+      ]
+    },
+    {
+      "id": "gr", "titleRo": "Gramatică", "color": "purple", "icon": "🧩",
+      "title": {"he": "דקדוק", "en": "Grammar"},
+      "subtitle": {"he": "שם עצם, יידוע, תואר, מספרים ופעלים", "en": "Nouns, articles, adjectives, numbers, verbs"},
+      "units": [
+        {"id": "gr-01", "titleRo": "Substantivul: genul", "icon": "🧱", "stamp": "Suceava", "lessons": 3},
+        {"id": "gr-02", "titleRo": "Substantivul: pluralul", "icon": "👯", "stamp": "Iași", "lessons": 3},
+        {"id": "gr-03", "titleRo": "Articolul", "icon": "🔤", "stamp": "Botoșani", "lessons": 3},
+        {"id": "gr-04", "titleRo": "Adjectivul", "icon": "🌈", "stamp": "Piatra Neamț", "lessons": 3},
+        {"id": "gr-05", "titleRo": "Gradele de comparație", "icon": "📏", "stamp": "Bacău", "lessons": 3},
+        {"id": "gr-06", "titleRo": "Numeralul și ora", "icon": "🕰️", "stamp": "Vaslui", "lessons": 3},
+        {"id": "gr-07", "titleRo": "Numeralul ordinal", "icon": "🥇", "stamp": "Focșani", "lessons": 3},
+        {"id": "gr-08", "titleRo": "Verbe: grupele 1 și 2", "icon": "⚡️", "stamp": "Galați", "lessons": 3},
+        {"id": "gr-09", "titleRo": "Verbe: grupele 3 și 4", "icon": "🌀", "stamp": "Brăila", "lessons": 3},
+        {"id": "gr-10", "titleRo": "Vreau să, pot să, știu să", "icon": "🎯", "stamp": "Buzău", "lessons": 3},
+        {"id": "gr-11", "titleRo": "Interogative și cazuri", "icon": "🧭", "stamp": "Ploiești", "lessons": 3}
+      ]
+    },
+    {
+      "id": "vo", "titleRo": "Vocabular", "color": "green", "icon": "📚",
+      "title": {"he": "אוצר מילים", "en": "Vocabulary"},
+      "subtitle": {"he": "מילים ומשפטים לפי נושאים", "en": "Words and sentences by topic"},
+      "units": [
+        {"id": "vo-01", "titleRo": "Oameni și emoții", "icon": "💞", "stamp": "Constanța", "lessons": 3},
+        {"id": "vo-02", "titleRo": "Acasă", "icon": "🏡", "stamp": "Mangalia", "lessons": 3},
+        {"id": "vo-03", "titleRo": "Mâncare și bani", "icon": "🍲", "stamp": "Tulcea", "lessons": 3},
+        {"id": "vo-04", "titleRo": "Timp și rutină", "icon": "⌛️", "stamp": "Delta Dunării", "lessons": 3},
+        {"id": "vo-05", "titleRo": "Verbe esențiale", "icon": "🏃", "stamp": "Călărași", "lessons": 3},
+        {"id": "vo-06", "titleRo": "Oraș și drum", "icon": "🗺️", "stamp": "Slobozia", "lessons": 3},
+        {"id": "vo-07", "titleRo": "Muncă și școală", "icon": "💼", "stamp": "Giurgiu", "lessons": 3},
+        {"id": "vo-08", "titleRo": "Corp și sănătate", "icon": "🩺", "stamp": "Alexandria", "lessons": 3},
+        {"id": "vo-09", "titleRo": "Vreme și descrieri", "icon": "🌦️", "stamp": "Pitești", "lessons": 3},
+        {"id": "vo-10", "titleRo": "Cuvinte de legătură", "icon": "🔗", "stamp": "Târgoviște", "lessons": 3},
+        {"id": "vo-11", "titleRo": "Conversație", "icon": "💬", "stamp": "Râmnicu Vâlcea", "lessons": 3},
+        {"id": "vo-12", "titleRo": "Opinii și fraze B1", "icon": "🧠", "stamp": "Craiova", "lessons": 3},
+        {"id": "vo-13", "titleRo": "În vacanță", "icon": "🏖", "stamp": "Băile Herculane", "lessons": 3}
+      ]
+    },
+    {
+      "id": "in", "titleRo": "Interviul", "color": "red", "icon": "🎤",
+      "title": {"he": "הראיון", "en": "The interview"},
+      "subtitle": {"he": "שאלות ותשובות לראיון האזרחות", "en": "Questions and answers for the citizenship interview"},
+      "units": [
+        {"id": "in-01", "titleRo": "Despre mine", "icon": "🪪", "stamp": "Târgu Jiu", "lessons": 3},
+        {"id": "in-02", "titleRo": "Familia și rădăcinile", "icon": "🌳", "stamp": "Drobeta-Turnu Severin", "lessons": 3},
+        {"id": "in-03", "titleRo": "Munca și ziua mea", "icon": "🧑‍💻", "stamp": "Reșița", "lessons": 3},
+        {"id": "in-04", "titleRo": "De ce cetățenia?", "icon": "💛", "stamp": "Hunedoara", "lessons": 3},
+        {"id": "in-05", "titleRo": "La consulat", "icon": "🏢", "stamp": "Deva", "lessons": 3},
+        {"id": "in-06", "titleRo": "Jurământul", "icon": "✋", "stamp": "Sarmizegetusa", "lessons": 3},
+        {"id": "in-07", "titleRo": "Simulare de interviu", "icon": "🎙️", "stamp": "Zalău", "lessons": 3}
+      ]
+    },
+    {
+      "id": "ro", "titleRo": "România", "color": "yellow", "icon": "🇷🇴",
+      "title": {"he": "רומניה", "en": "Romania"},
+      "subtitle": {"he": "סמלים, גאוגרפיה, היסטוריה, חוקה ותרבות", "en": "Symbols, geography, history, constitution, culture"},
+      "units": [
+        {"id": "ro-01", "titleRo": "Simbolurile României", "icon": "🚩", "stamp": "Curtea de Argeș", "lessons": 3},
+        {"id": "ro-02", "titleRo": "Geografia", "icon": "🏔️", "stamp": "Transfăgărășan", "lessons": 3},
+        {"id": "ro-03", "titleRo": "Istoria", "icon": "⚔️", "stamp": "Putna", "lessons": 3},
+        {"id": "ro-04", "titleRo": "Statul și Constituția", "icon": "⚖️", "stamp": "Palatul Parlamentului", "lessons": 3},
+        {"id": "ro-05", "titleRo": "Cultură și personalități", "icon": "🎻", "stamp": "Ipotești", "lessons": 3},
+        {"id": "ro-06", "titleRo": "Tradiții și sărbători", "icon": "🥚", "stamp": "Maramureș", "lessons": 3},
+        {"id": "ro-07", "titleRo": "Marele test", "icon": "🏆", "stamp": "București", "lessons": 3}
+      ]
+    }
+  ]
+}

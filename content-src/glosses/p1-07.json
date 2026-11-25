@@ -1,0 +1,2147 @@
+{
+ "unit": "p1-07",
+ "lessons": {
+  "p1-07-l1": {
+   "words": [
+    {
+     "ro": "roșu",
+     "he": "אדום",
+     "en": "red"
+    },
+    {
+     "ro": "galben",
+     "he": "צהוב",
+     "en": "yellow"
+    },
+    {
+     "ro": "albastru",
+     "he": "כחול",
+     "en": "blue"
+    },
+    {
+     "ro": "verde",
+     "he": "ירוק",
+     "en": "green"
+    },
+    {
+     "ro": "negru",
+     "he": "שחור",
+     "en": "black"
+    },
+    {
+     "ro": "alb",
+     "he": "לבן",
+     "en": "white"
+    },
+    {
+     "ro": "portocaliu",
+     "he": "כתום",
+     "en": "orange"
+    },
+    {
+     "ro": "maro",
+     "he": "חום",
+     "en": "brown"
+    },
+    {
+     "ro": "un cerc",
+     "he": "עיגול",
+     "en": "a circle"
+    },
+    {
+     "ro": "un pătrat",
+     "he": "ריבוע",
+     "en": "a square"
+    },
+    {
+     "ro": "un triunghi",
+     "he": "משולש",
+     "en": "a triangle"
+    },
+    {
+     "ro": "o stea",
+     "he": "כוכב",
+     "en": "a star"
+    }
+   ],
+   "guide": [
+    1,
+    0
+   ]
+  },
+  "p1-07-l2": {
+   "words": [
+    {
+     "ro": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)"
+    },
+    {
+     "ro": "pătrate",
+     "he": "ריבועים",
+     "en": "squares"
+    },
+    {
+     "ro": "stele",
+     "he": "כוכבים",
+     "en": "stars"
+    },
+    {
+     "ro": "albe",
+     "he": "לבנים / לבנות (נ״ר)",
+     "en": "white (f. pl.)"
+    },
+    {
+     "ro": "mari",
+     "he": "גדולים",
+     "en": "big (pl.)"
+    },
+    {
+     "ro": "roșii",
+     "he": "אדומים / אדומות",
+     "en": "red (pl.)"
+    },
+    {
+     "ro": "o rochie",
+     "he": "שמלה",
+     "en": "a dress"
+    },
+    {
+     "ro": "roșie",
+     "he": "אדומה",
+     "en": "red (f.)"
+    },
+    {
+     "ro": "pantofii",
+     "he": "הנעליים",
+     "en": "the shoes"
+    },
+    {
+     "ro": "verzi",
+     "he": "ירוקים / ירוקות",
+     "en": "green (pl.)"
+    },
+    {
+     "ro": "mea",
+     "he": "שלי",
+     "en": "my (f.)"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p1-07-l3": {
+   "words": [
+    {
+     "ro": "Ce culoare",
+     "he": "איזה צבע",
+     "en": "what colour"
+    },
+    {
+     "ro": "îți place",
+     "he": "אתה אוהב / את אוהבת",
+     "en": "you like"
+    },
+    {
+     "ro": "Îmi plac",
+     "he": "אני אוהב/ת (כמה דברים)",
+     "en": "I like (several things)"
+    },
+    {
+     "ro": "eu văd",
+     "he": "אני רואה",
+     "en": "I see"
+    },
+    {
+     "ro": "tu vezi",
+     "he": "אתה/את רואה",
+     "en": "you see (sg.)"
+    },
+    {
+     "ro": "el vede",
+     "he": "הוא רואה",
+     "en": "he sees"
+    },
+    {
+     "ro": "noi vedem",
+     "he": "אנחנו רואים",
+     "en": "we see"
+    },
+    {
+     "ro": "voi vedeți",
+     "he": "אתם רואים",
+     "en": "you see (pl.)"
+    },
+    {
+     "ro": "dreptunghi",
+     "he": "מלבן",
+     "en": "rectangle"
+    },
+    {
+     "ro": "mov",
+     "he": "סגול",
+     "en": "purple"
+    },
+    {
+     "ro": "preferată",
+     "he": "מועדף / אהוב (נ׳)",
+     "en": "favourite (f.)"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "alb",
+   "he": "לבן",
+   "en": "white",
+   "tokens": [
+    {
+     "w": "alb",
+     "he": "לבן",
+     "en": "white",
+     "base": "alb",
+     "dict": [
+      "alb (adj): white; white (Caucasian)",
+      "alb (noun): the color white; white person",
+      "alb (name): a surname",
+      "chirighiță cu obraz alb (noun) [plural]: whiskered tern (Chlidonias hybrida)",
+      "cufundar cu cioc alb (noun) [plural]: yellow-billed loon (Gavia adamsii)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "portocaliu",
+   "he": "כתום",
+   "en": "orange",
+   "tokens": [
+    {
+     "w": "portocaliu",
+     "he": "כתום",
+     "en": "orange",
+     "base": "portocaliu",
+     "dict": [
+      "portocaliu (adj): orange",
+      "portocaliu (noun): orange (colour)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "maro",
+   "he": "חום",
+   "en": "brown",
+   "tokens": [
+    {
+     "w": "maro",
+     "he": "חום",
+     "en": "brown",
+     "base": "maro",
+     "dict": [
+      "maro (adj): brown",
+      "maro (noun): brown",
+      "ochi maro (noun) [plural]: brown eye (anus)",
+      "mară (noun) [singular vocative]: apple"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un triunghi verde",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "triunghi",
+     "he": "משולש",
+     "en": "triangle",
+     "base": "triunghi",
+     "dict": [
+      "triunghi (noun): triangle"
+     ]
+    },
+    {
+     "w": "verde",
+     "he": "ירוק",
+     "en": "green",
+     "base": "verde",
+     "dict": [
+      "verde (adj): green (color/colour)",
+      "verde (noun): green (color/colour); green, marijuana",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "verde (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mingea este albastră.",
+   "he": "הכדור כחול.",
+   "en": "The ball is blue.",
+   "tokens": [
+    {
+     "w": "Mingea",
+     "he": "הכדור",
+     "en": "the ball",
+     "base": "minge",
+     "dict": [
+      "minge (noun) [accusative definite nominative singular]: ball (especially a soft one)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "albastră",
+     "he": "כחול (צורת נ׳)",
+     "en": "blue (f.)",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj) [feminine singular]: blue; blue, sad",
+      "gușă albastră (noun) [plural]: bluethroat (Luscinia svecica)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Steaua este galbenă.",
+   "he": "הכוכב צהוב.",
+   "en": "The star is yellow.",
+   "tokens": [
+    {
+     "w": "Steaua",
+     "he": "הכוכב",
+     "en": "the star",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative definite nominative singular]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "steaua lui david (name) [accusative definite nominative]: Star of David",
+      "steauă (noun) [accusative definite nominative singular]: alternative form of stea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "galbenă",
+     "he": "צהוב (צורת נ׳)",
+     "en": "yellow (f.)",
+     "base": "galben",
+     "dict": [
+      "galben (adj) [feminine singular]: yellow",
+      "pitulice cu sprânceană galbenă (noun) [plural]: yellow-browed warbler (Phylloscopus inornatus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu am un cerc roșu.",
+   "he": "יש לי עיגול אדום.",
+   "en": "I have a red circle.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "cerc",
+     "he": "עיגול",
+     "en": "circle",
+     "base": "cerc",
+     "dict": [
+      "cerca (verb) [first-person indicative present singular]: to examine, inspect, analyze, study; to search, ask, take interest in",
+      "cerc (noun): a circle",
+      "segment de cerc (noun) [plural]: circular segment",
+      "cerc (name): a village in Valea Ierii, Cluj County, Romania",
+      "sector de cerc (noun) [plural]: circular sector"
+     ]
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "verde",
+   "he": "ירוק",
+   "en": "green",
+   "tokens": [
+    {
+     "w": "verde",
+     "he": "ירוק",
+     "en": "green",
+     "base": "verde",
+     "dict": [
+      "verde (adj): green (color/colour)",
+      "verde (noun): green (color/colour); green, marijuana",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "verde (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pătratul este negru.",
+   "he": "הריבוע שחור.",
+   "en": "The square is black.",
+   "tokens": [
+    {
+     "w": "Pătratul",
+     "he": "הריבוע",
+     "en": "the square",
+     "base": "pătrat",
+     "dict": [
+      "pătrat (adj) [definite error-unrecognized-form masculine neuter singular]: quadratic",
+      "pătrat (noun) [accusative definite nominative singular]: square; quadrat; square"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "negru",
+     "he": "שחור",
+     "en": "black",
+     "base": "negru",
+     "dict": [
+      "negru (adj): black; dirty, grimy",
+      "negru (noun): black (color); black person; a person of Sub-Saharan African descent",
+      "negru de fum (noun) [accusative indefinite nominative singular]: carbon black",
+      "negresă (noun) [masculine]: black woman; brownie",
+      "negru (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două pătrate albe.",
+   "he": "יש לי שני ריבועים לבנים.",
+   "en": "I have two white squares.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "pătrate",
+     "he": "ריבועים",
+     "en": "squares",
+     "base": "pătrat",
+     "dict": [
+      "pătrat (adj) [feminine neuter plural]: quadratic",
+      "pătrat (noun) [plural]: square; quadrat; square",
+      "pătrat perfect (noun) [plural]: perfect square",
+      "rădăcină pătrată (noun) [plural]: square root",
+      "pătrat magic (noun) [plural]: magic square"
+     ]
+    },
+    {
+     "w": "albe",
+     "he": "לבנים (צורת נ״ר)",
+     "en": "white (f. pl.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [feminine neuter plural]: white; white (Caucasian)",
+      "alba (noun) [plural]: dawn, daybreak, sunrise",
+      "hârtie albă (noun) [plural]: white paper",
+      "pitică albă (noun) [plural]: white dwarf",
+      "globulă albă (noun) [plural]: white blood cell"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pătratele sunt mari.",
+   "he": "הריבועים גדולים.",
+   "en": "The squares are big.",
+   "tokens": [
+    {
+     "w": "Pătratele",
+     "he": "הריבועים",
+     "en": "the squares",
+     "base": "pătrat",
+     "dict": [
+      "pătrat (adj) [definite error-unrecognized-form feminine neuter plural]: quadratic",
+      "pătrat (noun) [accusative definite nominative plural]: square; quadrat; square"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "mari",
+     "he": "גדולים (ר׳)",
+     "en": "big (pl.)",
+     "base": "mare",
+     "dict": [
+      "mare (adj) [plural]: big, large, great; great, mighty",
+      "deget mare (noun) [plural]: thumb; big toe",
+      "literă mare (noun) [plural]: capital letter",
+      "mare putere (noun) [plural]: great power",
+      "fată mare (noun) [plural]: virgin"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două stele roșii",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "stele",
+     "he": "כוכבים",
+     "en": "stars",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative feminine form-of indefinite nominative plural]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "stea de mare (noun) [plural]: starfish",
+      "stelă (noun) [plural]: stele",
+      "steauă (noun) [plural]: alternative form of stea",
+      "ploaie de stele (noun) [plural]: meteor shower"
+     ]
+    },
+    {
+     "w": "roșii",
+     "he": "אדומים (ר׳)",
+     "en": "red (pl.)",
+     "base": "roșu",
+     "dict": [
+      "ros (adj) [definite error-unrecognized-form masculine plural]: gnawed, eaten away at; eroded, consumed; careworn, threadbare, shabby, seedy, frayed",
+      "roșu (adj) [plural]: red",
+      "roși (verb) [first-person indicative perfect singular]: to redden, turn red; to blush",
+      "roșie (noun) [plural]: tomato",
+      "pepene roșu (noun) [plural]: watermelon"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o rochie roșie",
+   "he": "שמלה אדומה",
+   "en": "a red dress",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "rochie",
+     "he": "שמלה",
+     "en": "dress",
+     "base": "rochie",
+     "dict": [
+      "rochie (noun): dress"
+     ]
+    },
+    {
+     "w": "roșie",
+     "he": "אדומה (נ׳)",
+     "en": "red (f.)",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj) [feminine singular]: red",
+      "scufița roșie (name) [canonical feminine]: Little Red Riding Hood (folktale); Little Red Riding Hood (character)",
+      "roșie (noun): tomato",
+      "roșu ca racul (adj) [feminine singular]: red as a lobster",
+      "roșiu (adj) [feminine singular]: obsolete form of roșu"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pantofii sunt verzi.",
+   "he": "הנעליים ירוקות.",
+   "en": "The shoes are green.",
+   "tokens": [
+    {
+     "w": "Pantofii",
+     "he": "הנעליים",
+     "en": "the shoes",
+     "base": "pantof",
+     "dict": [
+      "pantof (noun) [accusative definite nominative plural]: shoe"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "verzi",
+     "he": "ירוקות (ר׳)",
+     "en": "green (pl.)",
+     "base": "verde",
+     "dict": [
+      "verde (adj) [plural]: green (color/colour)",
+      "pepene verde (noun) [plural]: watermelon",
+      "lămâie verde (noun) [plural]: lime (citrus fruit)",
+      "ceai verde (noun) [plural]: green tea",
+      "ardei verde (noun) [plural]: green pepper"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două stele galbene.",
+   "he": "יש לי שני כוכבים צהובים.",
+   "en": "I have two yellow stars.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "stele",
+     "he": "כוכבים",
+     "en": "stars",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative feminine form-of indefinite nominative plural]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "stea de mare (noun) [plural]: starfish",
+      "stelă (noun) [plural]: stele",
+      "steauă (noun) [plural]: alternative form of stea",
+      "ploaie de stele (noun) [plural]: meteor shower"
+     ]
+    },
+    {
+     "w": "galbene",
+     "he": "צהובים (צורת נ״ר)",
+     "en": "yellow (f. pl.)",
+     "base": "galben",
+     "dict": [
+      "galben (adj) [feminine neuter plural]: yellow",
+      "cartonaș galben (noun) [plural]: yellow card",
+      "tricou galben (noun) [plural]: yellow jersey",
+      "codobatură galbenă (noun) [plural]: western yellow wagtail (Motacilla flava)",
+      "frunzăriță galbenă (noun) [plural]: icterine warbler (Hippolais icterina)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mingea mea este albastră.",
+   "he": "הכדור שלי כחול.",
+   "en": "My ball is blue.",
+   "tokens": [
+    {
+     "w": "Mingea",
+     "he": "הכדור",
+     "en": "the ball",
+     "base": "minge",
+     "dict": [
+      "minge (noun) [accusative definite nominative singular]: ball (especially a soft one)"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "albastră",
+     "he": "כחול (צורת נ׳)",
+     "en": "blue (f.)",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj) [feminine singular]: blue; blue, sad",
+      "gușă albastră (noun) [plural]: bluethroat (Luscinia svecica)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o stea albă",
+   "he": "כוכב לבן",
+   "en": "a white star",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "stea",
+     "he": "כוכב",
+     "en": "star",
+     "base": "stea",
+     "dict": [
+      "sta (verb) [subjunctive third-person]: to stay; to stand; to sit",
+      "stea (noun): star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)"
+     ]
+    },
+    {
+     "w": "albă",
+     "he": "לבן (צורת נ׳)",
+     "en": "white (f.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [feminine singular]: white; white (Caucasian)",
+      "alb (noun) [feminine]: the color white; white person",
+      "nagâț cu coadă albă (noun) [plural]: white-tailed lapwing (Vanellus leucurus)",
+      "fântâna albă (name) [canonical feminine]: a river in Brașov, Romania, tributary to the Măieruș"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cercurile sunt negre. (negru)",
+   "he": "העיגולים שחורים.",
+   "en": "The circles are black.",
+   "tokens": [
+    {
+     "w": "Cercurile",
+     "he": "העיגולים",
+     "en": "the circles",
+     "base": "cerc",
+     "dict": [
+      "cerc (noun) [accusative definite nominative plural]: a circle"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "negre",
+     "he": "שחורים (צורת נ״ר)",
+     "en": "black (f. pl.)",
+     "base": "negru",
+     "dict": [
+      "negru (adj) [feminine neuter plural]: black; dirty, grimy",
+      "gaură neagră (noun) [plural]: black hole",
+      "lebădă neagră (noun) [plural]: black swan (Cygnus atratus)",
+      "cutie neagră (noun) [plural]: black box",
+      "vin negru (noun) [plural]: red wine"
+     ]
+    },
+    {
+     "w": "negru",
+     "he": "שחור (צורת מילון)",
+     "en": "black (dictionary form)",
+     "base": "negru",
+     "dict": [
+      "negru (adj): black; dirty, grimy",
+      "negru (noun): black (color); black person; a person of Sub-Saharan African descent",
+      "negru de fum (noun) [accusative indefinite nominative singular]: carbon black",
+      "negresă (noun) [masculine]: black woman; brownie",
+      "negru (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce culoare îți place?",
+   "he": "איזה צבע אתה אוהב?",
+   "en": "What colour do you like?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "culoare",
+     "he": "צבע",
+     "en": "colour",
+     "base": "culoare",
+     "dict": [
+      "culoare (noun): color",
+      "culoar (noun) [form-of indefinite neuter plural]: corridor"
+     ]
+    },
+    {
+     "w": "îți",
+     "he": "לך",
+     "en": "(to) you",
+     "base": "îți",
+     "dict": [
+      "tu (pron) [dative error-unrecognized-form]: you (singular), thou",
+      "îți (pron): to you"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "אתה אוהב / את אוהבת",
+     "en": "you like"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac stelele.",
+   "he": "אני אוהב/ת את הכוכבים.",
+   "en": "I like the stars.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "stelele",
+     "he": "הכוכבים",
+     "en": "the stars",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative definite nominative plural]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "stelă (noun) [accusative definite nominative plural]: stele",
+      "steauă (noun) [accusative definite nominative plural]: alternative form of stea"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "Tu vezi un cerc verde.",
+   "he": "אתה רואה עיגול ירוק.",
+   "en": "You see a green circle.",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה/את",
+     "en": "you (sg.)",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "vezi",
+     "he": "אתה/את רואה",
+     "en": "you see (sg.)",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [indicative present second-person singular]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "cerc",
+     "he": "עיגול",
+     "en": "circle",
+     "base": "cerc",
+     "dict": [
+      "cerca (verb) [first-person indicative present singular]: to examine, inspect, analyze, study; to search, ask, take interest in",
+      "cerc (noun): a circle",
+      "segment de cerc (noun) [plural]: circular segment",
+      "cerc (name): a village in Valea Ierii, Cluj County, Romania",
+      "sector de cerc (noun) [plural]: circular sector"
+     ]
+    },
+    {
+     "w": "verde",
+     "he": "ירוק",
+     "en": "green",
+     "base": "verde",
+     "dict": [
+      "verde (adj): green (color/colour)",
+      "verde (noun): green (color/colour); green, marijuana",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "verde (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi vedem un triunghi.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "vedem",
+     "he": "אנחנו רואים",
+     "en": "we see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative plural present]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "triunghi",
+     "he": "משולש",
+     "en": "triangle",
+     "base": "triunghi",
+     "dict": [
+      "triunghi (noun): triangle"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea vede o stea albă. (a vedea)",
+   "he": "היא רואה כוכב לבן.",
+   "en": "She sees a white star.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "vede",
+     "he": "היא רואה",
+     "en": "she sees",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [present singular third-person]: to see; to watch out, to take care (to); to be seen, to be visible",
+      "vede (noun): Vedas (Hindu religious texts)",
+      "vedea lumina zilei (verb) [present singular third-person]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [present singular third-person]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [present singular third-person]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "stea",
+     "he": "כוכב",
+     "en": "star",
+     "base": "stea",
+     "dict": [
+      "sta (verb) [subjunctive third-person]: to stay; to stand; to sit",
+      "stea (noun): star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)"
+     ]
+    },
+    {
+     "w": "albă",
+     "he": "לבן (צורת נ׳)",
+     "en": "white (f.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [feminine singular]: white; white (Caucasian)",
+      "alb (noun) [feminine]: the color white; white person",
+      "nagâț cu coadă albă (noun) [plural]: white-tailed lapwing (Vanellus leucurus)",
+      "fântâna albă (name) [canonical feminine]: a river in Brașov, Romania, tributary to the Măieruș"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "vedea",
+     "he": "לראות",
+     "en": "see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb): to see; to watch out, to take care (to); to be seen, to be visible",
+      "vz (verb) [participle past]: alternative form of vzt (“seen”)",
+      "vedea lumina zilei (verb) [canonical]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [canonical]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [canonical]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu văd două pătrate. (a vedea)",
+   "he": "אני רואה שני ריבועים.",
+   "en": "I see two squares.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "văd",
+     "he": "אני רואה",
+     "en": "I see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [first-person indicative present singular]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "pătrate",
+     "he": "ריבועים",
+     "en": "squares",
+     "base": "pătrat",
+     "dict": [
+      "pătrat (adj) [feminine neuter plural]: quadratic",
+      "pătrat (noun) [plural]: square; quadrat; square",
+      "pătrat perfect (noun) [plural]: perfect square",
+      "rădăcină pătrată (noun) [plural]: square root",
+      "pătrat magic (noun) [plural]: magic square"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "vedea",
+     "he": "לראות",
+     "en": "see",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb): to see; to watch out, to take care (to); to be seen, to be visible",
+      "vz (verb) [participle past]: alternative form of vzt (“seen”)",
+      "vedea lumina zilei (verb) [canonical]: to see the light of day",
+      "își vedea moartea cu ochii (verb) [canonical]: to cheat death",
+      "vedea roșu înaintea ochilor (verb) [canonical]: synonym of vedea negru înaintea ochilor (“to see red”)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Voi vedeți un dreptunghi mov.",
+   "he": "אתם רואים מלבן סגול.",
+   "en": "You (pl.) see a purple rectangle.",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "vedeți",
+     "he": "אתם רואים",
+     "en": "you see (pl.)",
+     "base": "a vedea",
+     "dict": [
+      "vedea (verb) [indicative plural present second-person]: to see; to watch out, to take care (to); to be seen, to be visible"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "dreptunghi",
+     "he": "מלבן",
+     "en": "rectangle",
+     "base": "dreptunghi",
+     "dict": [
+      "dreptunghi (noun): rectangle"
+     ]
+    },
+    {
+     "w": "mov",
+     "he": "סגול",
+     "en": "purple",
+     "base": "mov",
+     "dict": [
+      "mov (adj): mauve (colour); purple (colour)",
+      "mov (noun): mauve (colour); purple (colour)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi plac cercurile roșii.",
+   "he": "אני אוהב/ת את העיגולים האדומים.",
+   "en": "I like the red circles.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "cercurile",
+     "he": "העיגולים",
+     "en": "the circles",
+     "base": "cerc",
+     "dict": [
+      "cerc (noun) [accusative definite nominative plural]: a circle"
+     ]
+    },
+    {
+     "w": "roșii",
+     "he": "אדומים (ר׳)",
+     "en": "red (pl.)",
+     "base": "roșu",
+     "dict": [
+      "ros (adj) [definite error-unrecognized-form masculine plural]: gnawed, eaten away at; eroded, consumed; careworn, threadbare, shabby, seedy, frayed",
+      "roșu (adj) [plural]: red",
+      "roși (verb) [first-person indicative perfect singular]: to redden, turn red; to blush",
+      "roșie (noun) [plural]: tomato",
+      "pepene roșu (noun) [plural]: watermelon"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "Ce culoare vă place?",
+   "he": "איזה צבע אתם אוהבים / אתה אוהב (בפנייה מנומסת)?",
+   "en": "What colour do you like? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "culoare",
+     "he": "צבע",
+     "en": "colour",
+     "base": "culoare",
+     "dict": [
+      "culoare (noun): color",
+      "culoar (noun) [form-of indefinite neuter plural]: corridor"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "לכם / לך (מנומס)",
+     "en": "(to) you (pl./formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "אתם אוהבים / אתה אוהב (מנומס)",
+     "en": "you like (pl./formal)"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place verde. Îmi plac și stelele galbene.",
+   "he": "אני אוהב/ת ירוק. אני אוהב/ת גם את הכוכבים הצהובים.",
+   "en": "I like green. I also like the yellow stars.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "verde",
+     "he": "ירוק",
+     "en": "green",
+     "base": "verde",
+     "dict": [
+      "verde (adj): green (color/colour)",
+      "verde (noun): green (color/colour); green, marijuana",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "verde (name): a surname"
+     ]
+    },
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "גם",
+     "en": "also",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "stelele",
+     "he": "הכוכבים",
+     "en": "the stars",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative definite nominative plural]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "stelă (noun) [accusative definite nominative plural]: stele",
+      "steauă (noun) [accusative definite nominative plural]: alternative form of stea"
+     ]
+    },
+    {
+     "w": "galbene",
+     "he": "צהובים (צורת נ״ר)",
+     "en": "yellow (f. pl.)",
+     "base": "galben",
+     "dict": [
+      "galben (adj) [feminine neuter plural]: yellow",
+      "cartonaș galben (noun) [plural]: yellow card",
+      "tricou galben (noun) [plural]: yellow jersey",
+      "codobatură galbenă (noun) [plural]: western yellow wagtail (Motacilla flava)",
+      "frunzăriță galbenă (noun) [plural]: icterine warbler (Hippolais icterina)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "un cerc roșu",
+   "he": "עיגול אדום",
+   "en": "a red circle",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "cerc",
+     "he": "עיגול",
+     "en": "circle",
+     "base": "cerc",
+     "dict": [
+      "cerca (verb) [first-person indicative present singular]: to examine, inspect, analyze, study; to search, ask, take interest in",
+      "cerc (noun): a circle",
+      "segment de cerc (noun) [plural]: circular segment",
+      "cerc (name): a village in Valea Ierii, Cluj County, Romania",
+      "sector de cerc (noun) [plural]: circular sector"
+     ]
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o stea roșie",
+   "he": "כוכב אדום",
+   "en": "a red star",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "stea",
+     "he": "כוכב",
+     "en": "star",
+     "base": "stea",
+     "dict": [
+      "sta (verb) [subjunctive third-person]: to stay; to stand; to sit",
+      "stea (noun): star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)"
+     ]
+    },
+    {
+     "w": "roșie",
+     "he": "אדום (צורת נ׳)",
+     "en": "red (f.)",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj) [feminine singular]: red",
+      "scufița roșie (name) [canonical feminine]: Little Red Riding Hood (folktale); Little Red Riding Hood (character)",
+      "roșie (noun): tomato",
+      "roșu ca racul (adj) [feminine singular]: red as a lobster",
+      "roșiu (adj) [feminine singular]: obsolete form of roșu"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două pătrate albe",
+   "he": "שני ריבועים לבנים",
+   "en": "two white squares",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "pătrate",
+     "he": "ריבועים",
+     "en": "squares",
+     "base": "pătrat",
+     "dict": [
+      "pătrat (adj) [feminine neuter plural]: quadratic",
+      "pătrat (noun) [plural]: square; quadrat; square",
+      "pătrat perfect (noun) [plural]: perfect square",
+      "rădăcină pătrată (noun) [plural]: square root",
+      "pătrat magic (noun) [plural]: magic square"
+     ]
+    },
+    {
+     "w": "albe",
+     "he": "לבנים (צורת נ״ר)",
+     "en": "white (f. pl.)",
+     "base": "alb",
+     "dict": [
+      "alb (adj) [feminine neuter plural]: white; white (Caucasian)",
+      "alba (noun) [plural]: dawn, daybreak, sunrise",
+      "hârtie albă (noun) [plural]: white paper",
+      "pitică albă (noun) [plural]: white dwarf",
+      "globulă albă (noun) [plural]: white blood cell"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "două stele maro",
+   "he": "שני כוכבים חומים",
+   "en": "two brown stars",
+   "tokens": [
+    {
+     "w": "două",
+     "he": "שני / שתי",
+     "en": "two (f./n.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "stele",
+     "he": "כוכבים",
+     "en": "stars",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative feminine form-of indefinite nominative plural]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "stea de mare (noun) [plural]: starfish",
+      "stelă (noun) [plural]: stele",
+      "steauă (noun) [plural]: alternative form of stea",
+      "ploaie de stele (noun) [plural]: meteor shower"
+     ]
+    },
+    {
+     "w": "maro",
+     "he": "חומים (לא משתנה)",
+     "en": "brown (never changes)",
+     "base": "maro",
+     "dict": [
+      "maro (adj): brown",
+      "maro (noun): brown",
+      "ochi maro (noun) [plural]: brown eye (anus)",
+      "mară (noun) [singular vocative]: apple"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pătratul este verde.",
+   "he": "הריבוע ירוק.",
+   "en": "The square is green.",
+   "tokens": [
+    {
+     "w": "Pătratul",
+     "he": "הריבוע",
+     "en": "the square",
+     "base": "pătrat",
+     "dict": [
+      "pătrat (adj) [definite error-unrecognized-form masculine neuter singular]: quadratic",
+      "pătrat (noun) [accusative definite nominative singular]: square; quadrat; square"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "verde",
+     "he": "ירוק",
+     "en": "green",
+     "base": "verde",
+     "dict": [
+      "verde (adj): green (color/colour)",
+      "verde (noun): green (color/colour); green, marijuana",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "verde (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cercurile sunt mari.",
+   "he": "העיגולים גדולים.",
+   "en": "The circles are big.",
+   "tokens": [
+    {
+     "w": "Cercurile",
+     "he": "העיגולים",
+     "en": "the circles",
+     "base": "cerc",
+     "dict": [
+      "cerc (noun) [accusative definite nominative plural]: a circle"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "mari",
+     "he": "גדולים (ר׳)",
+     "en": "big (pl.)",
+     "base": "mare",
+     "dict": [
+      "mare (adj) [plural]: big, large, great; great, mighty",
+      "deget mare (noun) [plural]: thumb; big toe",
+      "literă mare (noun) [plural]: capital letter",
+      "mare putere (noun) [plural]: great power",
+      "fată mare (noun) [plural]: virgin"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce culoare are mingea?",
+   "he": "באיזה צבע הכדור?",
+   "en": "What colour is the ball?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "culoare",
+     "he": "צבע",
+     "en": "colour",
+     "base": "culoare",
+     "dict": [
+      "culoare (noun): color",
+      "culoar (noun) [form-of indefinite neuter plural]: corridor"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש ל־",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "mingea",
+     "he": "הכדור",
+     "en": "the ball",
+     "base": "minge",
+     "dict": [
+      "minge (noun) [accusative definite nominative singular]: ball (especially a soft one)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "באיזה צבע",
+     "en": "what colour is"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place roșu.",
+   "he": "אני אוהב/ת אדום.",
+   "en": "I like red.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "roșu",
+     "he": "אדום",
+     "en": "red",
+     "base": "roșu",
+     "dict": [
+      "roșu (adj): red",
+      "roșu (name): a village in Răducăneni, Iași County, Romania; a village in Chiajna, Ilfov County, Romania; a locality in Vatra Dornei, Suceava County, Romania",
+      "corcodel cu gât roșu (noun) [plural]: red-necked grebe (Podiceps grisegena)",
+      "gâscă cu gât roșu (noun) [plural]: red-breasted goose (Branta ruficollis)",
+      "mugurar roșu (noun) [plural]: common rosefinch (Carpodacus erythrinus)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac stelele mov.",
+   "he": "אני אוהב/ת את הכוכבים הסגולים.",
+   "en": "I like the purple stars.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "(to) me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "stelele",
+     "he": "הכוכבים",
+     "en": "the stars",
+     "base": "stea",
+     "dict": [
+      "stea (noun) [accusative definite nominative plural]: star (celestial body); star (star-shaped thing); star (most important person in e.g. a film)",
+      "stelă (noun) [accusative definite nominative plural]: stele",
+      "steauă (noun) [accusative definite nominative plural]: alternative form of stea"
+     ]
+    },
+    {
+     "w": "mov",
+     "he": "סגולים (לא משתנה)",
+     "en": "purple (never changes)",
+     "base": "mov",
+     "dict": [
+      "mov (adj): mauve (colour); purple (colour)",
+      "mov (noun): mauve (colour); purple (colour)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "Culoarea mea preferată este albastru.",
+   "he": "הצבע האהוב עליי הוא כחול.",
+   "en": "My favourite colour is blue.",
+   "tokens": [
+    {
+     "w": "Culoarea",
+     "he": "הצבע",
+     "en": "the colour",
+     "base": "culoare",
+     "dict": [
+      "culoare (noun) [accusative definite nominative singular]: color"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "preferată",
+     "he": "מועדף (צורת נ׳)",
+     "en": "favourite (f.)",
+     "base": "preferat",
+     "dict": [
+      "preferat (adj) [feminine singular]: preferred, of choice; favourite"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "albastru",
+     "he": "כחול",
+     "en": "blue",
+     "base": "albastru",
+     "dict": [
+      "albastru (adj): blue; blue, sad"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

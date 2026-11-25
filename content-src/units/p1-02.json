@@ -1,0 +1,1118 @@
+{
+ "id": "p1-02",
+ "titleRo": "Prezentare personală",
+ "title": {
+  "he": "הצגה עצמית",
+  "en": "Introducing yourself"
+ },
+ "subtitle": {
+  "he": "שם, גיל, מאיפה ואיפה גרים",
+  "en": "Name, age, where you're from and live"
+ },
+ "icon": "🙋",
+ "stamp": "Arad",
+ "skills": [
+  {
+   "id": "vocab.personal-info",
+   "area": "vocab",
+   "title": {
+    "he": "פרטים אישיים",
+    "en": "Personal details"
+   }
+  },
+  {
+   "id": "verbs.a-fi",
+   "area": "verbs",
+   "title": {
+    "he": "הפועל a fi (להיות)",
+    "en": "Verb a fi (to be)"
+   }
+  },
+  {
+   "id": "verbs.group4",
+   "area": "verbs",
+   "title": {
+    "he": "פעלים בקבוצה 4 (‎-i / -î)",
+    "en": "Group 4 verbs (-i / -î)"
+   }
+  },
+  {
+   "id": "questions.basic",
+   "area": "questions",
+   "title": "ce, cine, unde, cum"
+  },
+  {
+   "id": "interview.about-me",
+   "area": "interview",
+   "title": {
+    "he": "ראיון: על עצמי",
+    "en": "Interview: about me"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "איך מציגים את עצמך",
+    "en": "How to introduce yourself"
+   },
+   "body": {
+    "he": "ארבעה משפטים מספיקים להצגה עצמית: השם (Mă numesc…), מאיפה אתם (Sunt din…), איפה אתם גרים (Locuiesc în…) והגיל (Am … de ani). שימו לב: ברומנית \"יש לי\" שנים — Am 40 de ani. מקבלים פנים ב-Îmi pare bine (נעים מאוד).",
+    "en": "Four sentences are enough: your name (Mă numesc…), where you are from (Sunt din…), where you live (Locuiesc în…) and your age (Am … de ani). Note: in Romanian you \"have\" years — Am 40 de ani. Greet a new person with Îmi pare bine (nice to meet you)."
+   },
+   "examples": [
+    {
+     "ro": "Mă numesc Dan Cohen.",
+     "tr": {
+      "he": "קוראים לי דן כהן.",
+      "en": "My name is Dan Cohen."
+     }
+    },
+    {
+     "ro": "Sunt din Israel.",
+     "tr": {
+      "he": "אני מישראל.",
+      "en": "I am from Israel."
+     }
+    },
+    {
+     "ro": "Locuiesc în Haifa.",
+     "tr": {
+      "he": "אני גר/ה בחיפה.",
+      "en": "I live in Haifa."
+     }
+    },
+    {
+     "ro": "Am 40 de ani.",
+     "tr": {
+      "he": "אני בן/בת 40.",
+      "en": "I am 40 years old."
+     }
+    },
+    {
+     "ro": "Îmi pare bine!",
+     "tr": {
+      "he": "נעים מאוד!",
+      "en": "Nice to meet you!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "הפועל a fi — להיות",
+    "en": "The verb a fi — to be"
+   },
+   "body": {
+    "he": "בעברית אומרים \"אני מישראל\" בלי פועל, אבל ברומנית חייבים את a fi: Eu sunt din Israel. הצורות לא סדירות ויש ללמוד אותן בעל פה. בניגוד לעברית, הפועל לא משתנה לפי מין. את כינוי הגוף אפשר להשמיט: Sunt din Israel.",
+    "en": "Hebrew says \"I from Israel\" with no verb, but Romanian needs a fi: Eu sunt din Israel. The forms are irregular — learn them by heart. The verb does not change for gender. The pronoun can be dropped: Sunt din Israel."
+   },
+   "table": [
+    [
+     "",
+     "יחיד / singular",
+     "רבים / plural"
+    ],
+    [
+     "1",
+     "eu sunt",
+     "noi suntem"
+    ],
+    [
+     "2",
+     "tu ești",
+     "voi sunteți"
+    ],
+    [
+     "3",
+     "el, ea este (e)",
+     "ei, ele sunt"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "הפועל a locui — לגור",
+    "en": "The verb a locui — to live"
+   },
+   "body": {
+    "he": "a locui שייך לקבוצה 4 (סיומת ‎-i). רוב הגופים מקבלים ‎-esc / ‎-ești / ‎-ește. אחרי הפועל באה מילת היחס în (ב-): Locuiesc în Haifa. אל תבלבלו עם din (מ-): Sunt din Israel.",
+    "en": "a locui belongs to group 4 (ending -i). Most persons take -esc / -ești / -ește. After it comes the preposition în (in): Locuiesc în Haifa. Don't confuse it with din (from): Sunt din Israel."
+   },
+   "table": [
+    [
+     "",
+     "יחיד / singular",
+     "רבים / plural"
+    ],
+    [
+     "1",
+     "eu locuiesc",
+     "noi locuim"
+    ],
+    [
+     "2",
+     "tu locuiești",
+     "voi locuiți"
+    ],
+    [
+     "3",
+     "el, ea locuiește",
+     "ei, ele locuiesc"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "שאלות — ובפנייה מנומסת",
+    "en": "Questions — and the polite form"
+   },
+   "body": {
+    "he": "מילת השאלה באה בהתחלה, כמו בעברית: Cum? (איך?), Unde? (איפה?), De unde? (מאיפה?). בראיון הפקיד פונה אליכם ב-dumneavoastră, ולכן הפועל מסתיים לרוב ב-‎-ți. אתם עונים בגוף ראשון.",
+    "en": "The question word comes first, as in Hebrew: Cum? (how?), Unde? (where?), De unde? (where from?). In the interview the official uses dumneavoastră, so the verb usually ends in -ți. You answer in the first person."
+   },
+   "table": [
+    [
+     "",
+     "tu",
+     "dumneavoastră"
+    ],
+    [
+     "איך קוראים לך? / Your name?",
+     "Cum te cheamă?",
+     "Cum vă numiți?"
+    ],
+    [
+     "מאיפה? / Where from?",
+     "De unde ești?",
+     "De unde sunteți?"
+    ],
+    [
+     "איפה גר? / Where live?",
+     "Unde locuiești?",
+     "Unde locuiți?"
+    ],
+    [
+     "בן כמה? / How old?",
+     "Câți ani ai?",
+     "Câți ani aveți?"
+    ]
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-02-l1",
+   "title": {
+    "he": "שם, עיר ומדינה",
+    "en": "Name, city and country"
+   },
+   "exercises": [
+    {
+     "id": "p1-02-l1-e01",
+     "type": "choice",
+     "skill": "vocab.personal-info",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "oraș",
+     "options": [
+      {
+       "he": "עיר",
+       "en": "city"
+      },
+      {
+       "he": "מדינה",
+       "en": "country"
+      },
+      {
+       "he": "גיל",
+       "en": "age"
+      }
+     ],
+     "answer": "city",
+     "explain": {
+      "he": "oraș = עיר (București, Haifa). ș נשמעת כמו ש. מדינה זו țară.",
+      "en": "oraș = city (București, Haifa). ș sounds like \"sh\". Country is țară."
+     }
+    },
+    {
+     "id": "p1-02-l1-e02",
+     "type": "choice",
+     "skill": "vocab.personal-info",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "țară",
+     "options": [
+      {
+       "he": "מדינה",
+       "en": "country"
+      },
+      {
+       "he": "עיר",
+       "en": "city"
+      },
+      {
+       "he": "אישה",
+       "en": "woman"
+      }
+     ],
+     "answer": "country",
+     "explain": {
+      "he": "țară = מדינה, ארץ (România, Israel). ț נשמעת כמו צ. עיר זו oraș.",
+      "en": "țară = country (România, Israel). ț sounds like \"ts\". City is oraș."
+     }
+    },
+    {
+     "id": "p1-02-l1-e03",
+     "type": "match",
+     "skill": "vocab.personal-info",
+     "pairs": [
+      {
+       "ro": "nume",
+       "tr": {
+        "he": "שם משפחה",
+        "en": "surname"
+       }
+      },
+      {
+       "ro": "prenume",
+       "tr": {
+        "he": "שם פרטי",
+        "en": "first name"
+       }
+      },
+      {
+       "ro": "vârstă",
+       "tr": {
+        "he": "גיל",
+        "en": "age"
+       }
+      },
+      {
+       "ro": "bărbat",
+       "tr": {
+        "he": "גבר",
+        "en": "man"
+       }
+      },
+      {
+       "ro": "femeie",
+       "tr": {
+        "he": "אישה",
+        "en": "woman"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-02-l1-e04",
+     "type": "listen",
+     "skill": "vocab.personal-info",
+     "ro": "Mă numesc Dan.",
+     "options": [
+      {
+       "he": "קוראים לי דן.",
+       "en": "My name is Dan."
+      },
+      {
+       "he": "אני גר אצל דן.",
+       "en": "I live at Dan's."
+      },
+      {
+       "he": "דן הוא חבר שלי.",
+       "en": "Dan is my friend."
+      }
+     ],
+     "answer": "My name is Dan.",
+     "explain": {
+      "he": "Mă numesc = \"אני נקרא\", כלומר קוראים לי. זו הדרך הנפוצה לומר את שמך.",
+      "en": "Mă numesc = \"I am called\", i.e. my name is. It is the usual way to give your name."
+     }
+    },
+    {
+     "id": "p1-02-l1-e05",
+     "type": "choice",
+     "skill": "questions.basic",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does this question mean?"
+     },
+     "ro": "Cum te cheamă?",
+     "options": [
+      {
+       "he": "איך קוראים לך?",
+       "en": "What's your name?"
+      },
+      {
+       "he": "מאיפה את/ה?",
+       "en": "Where are you from?"
+      },
+      {
+       "he": "מה שלומך?",
+       "en": "How are you?"
+      }
+     ],
+     "answer": "What's your name?",
+     "explain": {
+      "he": "Cum = איך, ובדיוק כמו בעברית: \"איך קוראים לך?\". מה שלומך זה Ce faci?.",
+      "en": "Cum = how, literally \"how do they call you?\". How are you is Ce faci?."
+     }
+    },
+    {
+     "id": "p1-02-l1-e06",
+     "type": "choice",
+     "skill": "vocab.personal-info",
+     "prompt": {
+      "he": "הכרתם מישהו חדש. מה אומרים?",
+      "en": "You've just met someone new. What do you say?"
+     },
+     "options": [
+      "Îmi pare bine!",
+      "Îmi pare rău!",
+      "Noapte bună!"
+     ],
+     "answer": "Îmi pare bine!",
+     "explain": {
+      "he": "Îmi pare bine = נעים מאוד (מילולית \"טוב לי\"). Îmi pare rău עם rău (רע) הוא דווקא \"אני מצטער/ת\".",
+      "en": "Îmi pare bine = nice to meet you (literally \"it seems good to me\"). Îmi pare rău with rău (bad) means \"I'm sorry\"."
+     }
+    },
+    {
+     "id": "p1-02-l1-e07",
+     "type": "listen",
+     "skill": "questions.basic",
+     "ro": "De unde ești?",
+     "options": [
+      {
+       "he": "מאיפה את/ה?",
+       "en": "Where are you from?"
+      },
+      {
+       "he": "איפה את/ה גר/ה?",
+       "en": "Where do you live?"
+      },
+      {
+       "he": "איך קוראים לך?",
+       "en": "What's your name?"
+      }
+     ],
+     "answer": "Where are you from?",
+     "explain": {
+      "he": "de = מ-, unde = איפה: De unde = מאיפה. \"איפה את/ה גר/ה\" היה Unde locuiești?.",
+      "en": "de = from, unde = where: De unde = where from. \"Where do you live\" would be Unde locuiești?."
+     }
+    },
+    {
+     "id": "p1-02-l1-e08",
+     "type": "cloze",
+     "skill": "vocab.personal-info",
+     "ro": "Mă ___ Dan Cohen.",
+     "options": [
+      "numesc",
+      "locuiesc",
+      "pare"
+     ],
+     "answer": "numesc",
+     "tr": {
+      "he": "קוראים לי דן כהן.",
+      "en": "My name is Dan Cohen."
+     },
+     "explain": {
+      "he": "Mă numesc = קוראים לי. Mă locuiesc לא קיים — אומרים פשוט Locuiesc (אני גר/ה).",
+      "en": "Mă numesc = my name is. Mă locuiesc doesn't exist — just Locuiesc (I live)."
+     }
+    },
+    {
+     "id": "p1-02-l1-e09",
+     "type": "choice",
+     "skill": "questions.basic",
+     "prompt": {
+      "he": "מה פירוש מילת השאלה?",
+      "en": "What does this question word mean?"
+     },
+     "ro": "Unde?",
+     "options": [
+      {
+       "he": "איפה?",
+       "en": "Where?"
+      },
+      {
+       "he": "איך?",
+       "en": "How?"
+      },
+      {
+       "he": "מה?",
+       "en": "What?"
+      }
+     ],
+     "answer": "Where?",
+     "explain": {
+      "he": "Unde = איפה, ומכאן De unde = מאיפה. איך זה Cum.",
+      "en": "Unde = where, hence De unde = where from. How is Cum."
+     }
+    },
+    {
+     "id": "p1-02-l1-e10",
+     "type": "cloze",
+     "skill": "questions.basic",
+     "ro": "___ te cheamă?",
+     "options": [
+      "Cum",
+      "Unde",
+      "De unde"
+     ],
+     "answer": "Cum",
+     "tr": {
+      "he": "איך קוראים לך?",
+      "en": "What's your name?"
+     },
+     "explain": {
+      "he": "שואלים על שם ב-Cum (איך), כמו בעברית. Unde שואל על מקום.",
+      "en": "You ask a name with Cum (how). Unde asks about a place."
+     }
+    },
+    {
+     "id": "p1-02-l1-e11",
+     "type": "type",
+     "skill": "vocab.personal-info",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "שם פרטי",
+      "en": "first name"
+     },
+     "answer": "prenume",
+     "explain": {
+      "he": "pre + nume: מה שבא לפני שם המשפחה. nume לבד מופיע בטפסים כשם המשפחה.",
+      "en": "pre + nume: what comes before the surname. On forms, nume alone means the surname."
+     }
+    },
+    {
+     "id": "p1-02-l1-e12",
+     "type": "build",
+     "skill": "vocab.personal-info",
+     "tr": {
+      "he": "קוראים לי דן. נעים מאוד!",
+      "en": "My name is Dan. Nice to meet you!"
+     },
+     "answer": "Mă numesc Dan. Îmi pare bine!",
+     "distractors": [
+      "rău",
+      "te"
+     ],
+     "explain": {
+      "he": "Mă numesc + שם, ואז Îmi pare bine. עם rău המשמעות הייתה הופכת ל\"אני מצטער/ת\".",
+      "en": "Mă numesc + name, then Îmi pare bine. With rău it would mean \"I'm sorry\"."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-02-l2",
+   "title": {
+    "he": "אני מ… ואני גר/ה ב…",
+    "en": "I'm from… and I live in…"
+   },
+   "exercises": [
+    {
+     "id": "p1-02-l2-e01",
+     "type": "choice",
+     "skill": "verbs.a-fi",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does this sentence mean?"
+     },
+     "ro": "Sunt din Israel.",
+     "options": [
+      {
+       "he": "אני מישראל.",
+       "en": "I am from Israel."
+      },
+      {
+       "he": "אני גר/ה בישראל.",
+       "en": "I live in Israel."
+      },
+      {
+       "he": "הם בישראל.",
+       "en": "They are in Israel."
+      }
+     ],
+     "answer": "I am from Israel.",
+     "explain": {
+      "he": "din = מ- (מוצא). Sunt בלי כינוי גוף מובן כאן כ\"אני\". \"גר בישראל\" היה Locuiesc în Israel.",
+      "en": "din = from (origin). Sunt with no pronoun means \"I am\" here. \"I live in Israel\" would be Locuiesc în Israel."
+     }
+    },
+    {
+     "id": "p1-02-l2-e02",
+     "type": "cloze",
+     "skill": "verbs.a-fi",
+     "ro": "Eu ___ din Haifa.",
+     "options": [
+      "sunt",
+      "ești",
+      "este"
+     ],
+     "answer": "sunt",
+     "tr": {
+      "he": "אני מחיפה.",
+      "en": "I am from Haifa."
+     },
+     "explain": {
+      "he": "עם eu הצורה היא sunt. ești שייך ל-tu ו-este ל-el/ea.",
+      "en": "With eu the form is sunt. ești goes with tu and este with el/ea."
+     }
+    },
+    {
+     "id": "p1-02-l2-e03",
+     "type": "match",
+     "skill": "verbs.a-fi",
+     "pairs": [
+      {
+       "ro": "eu sunt",
+       "tr": {
+        "he": "אני",
+        "en": "I am"
+       }
+      },
+      {
+       "ro": "tu ești",
+       "tr": {
+        "he": "את/ה",
+        "en": "you are"
+       }
+      },
+      {
+       "ro": "el este",
+       "tr": {
+        "he": "הוא",
+        "en": "he is"
+       }
+      },
+      {
+       "ro": "noi suntem",
+       "tr": {
+        "he": "אנחנו",
+        "en": "we are"
+       }
+      },
+      {
+       "ro": "voi sunteți",
+       "tr": {
+        "he": "אתם / אתן",
+        "en": "you (pl.) are"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-02-l2-e04",
+     "type": "listen",
+     "skill": "verbs.group4",
+     "ro": "Locuiesc în Haifa.",
+     "options": [
+      {
+       "he": "אני גר/ה בחיפה.",
+       "en": "I live in Haifa."
+      },
+      {
+       "he": "אני מחיפה.",
+       "en": "I am from Haifa."
+      },
+      {
+       "he": "אנחנו גרים בחיפה.",
+       "en": "We live in Haifa."
+      }
+     ],
+     "answer": "I live in Haifa.",
+     "explain": {
+      "he": "הסיומת ‎-esc מסמנת \"אני\": locuiesc = אני גר/ה. \"אנחנו גרים\" היה locuim.",
+      "en": "The ending -esc marks \"I\": locuiesc = I live. \"We live\" would be locuim."
+     }
+    },
+    {
+     "id": "p1-02-l2-e05",
+     "type": "cloze",
+     "skill": "verbs.group4",
+     "ro": "Ea ___ în București.",
+     "options": [
+      "locuiește",
+      "locuiesc",
+      "locuim"
+     ],
+     "answer": "locuiește",
+     "tr": {
+      "he": "היא גרה בבוקרשט.",
+      "en": "She lives in Bucharest."
+     },
+     "explain": {
+      "he": "el/ea מקבלים ‎-ește: locuiește. locuiesc הוא אני (או הם), locuim הוא אנחנו.",
+      "en": "el/ea take -ește: locuiește. locuiesc is I (or they), locuim is we."
+     }
+    },
+    {
+     "id": "p1-02-l2-e06",
+     "type": "cloze",
+     "skill": "verbs.group4",
+     "ro": "Locuiesc ___ Ierusalim.",
+     "options": [
+      "în",
+      "din",
+      "de"
+     ],
+     "answer": "în",
+     "tr": {
+      "he": "אני גר/ה בירושלים.",
+      "en": "I live in Jerusalem."
+     },
+     "explain": {
+      "he": "גרים ב- = în. din פירושו מ- ומשמש עם a fi: Sunt din Ierusalim.",
+      "en": "Live in = în. din means from and goes with a fi: Sunt din Ierusalim."
+     }
+    },
+    {
+     "id": "p1-02-l2-e07",
+     "type": "choice",
+     "skill": "questions.basic",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does this question mean?"
+     },
+     "ro": "Ce vârstă ai?",
+     "options": [
+      {
+       "he": "בן/בת כמה את/ה?",
+       "en": "How old are you?"
+      },
+      {
+       "he": "איך קוראים לך?",
+       "en": "What's your name?"
+      },
+      {
+       "he": "איפה את/ה גר/ה?",
+       "en": "Where do you live?"
+      }
+     ],
+     "answer": "How old are you?",
+     "explain": {
+      "he": "vârstă = גיל, ולכן \"איזה גיל יש לך?\". שואלים גם Câți ani ai? — \"כמה שנים יש לך?\".",
+      "en": "vârstă = age: \"what age do you have?\". You can also ask Câți ani ai? — \"how many years do you have?\"."
+     }
+    },
+    {
+     "id": "p1-02-l2-e08",
+     "type": "choice",
+     "skill": "vocab.personal-info",
+     "prompt": {
+      "he": "מה פירוש המשפט?",
+      "en": "What does this sentence mean?"
+     },
+     "ro": "Am 30 de ani.",
+     "options": [
+      {
+       "he": "אני בן/בת 30.",
+       "en": "I am 30 years old."
+      },
+      {
+       "he": "אני גר/ה כאן 30 שנה.",
+       "en": "I've lived here for 30 years."
+      },
+      {
+       "he": "יש לי 30 חברים.",
+       "en": "I have 30 friends."
+      }
+     ],
+     "answer": "I am 30 years old.",
+     "explain": {
+      "he": "ברומנית \"יש לי\" שנים: Am 30 de ani. מ-20 ומעלה מוסיפים de לפני ani.",
+      "en": "In Romanian you \"have\" years: Am 30 de ani. From 20 up, add de before ani."
+     }
+    },
+    {
+     "id": "p1-02-l2-e09",
+     "type": "cloze",
+     "skill": "vocab.personal-info",
+     "ro": "Ea este ___.",
+     "options": [
+      "israeliană",
+      "israelian",
+      "Israel"
+     ],
+     "answer": "israeliană",
+     "tr": {
+      "he": "היא ישראלית.",
+      "en": "She is Israeli."
+     },
+     "explain": {
+      "he": "לאום לאישה מקבל ‎-ă: israelian (גבר) → israeliană (אישה). Israel הוא שם המדינה, ומילות לאום נכתבות באות קטנה.",
+      "en": "A nationality for a woman takes -ă: israelian (man) → israeliană (woman). Israel is the country; nationality words are lowercase."
+     }
+    },
+    {
+     "id": "p1-02-l2-e10",
+     "type": "build",
+     "skill": "verbs.group4",
+     "tr": {
+      "he": "אנחנו גרים בנתניה.",
+      "en": "We live in Netanya."
+     },
+     "answer": "Noi locuim în Netanya.",
+     "accept": [
+      "Locuim în Netanya."
+     ],
+     "distractors": [
+      "locuiesc",
+      "din"
+     ],
+     "explain": {
+      "he": "noi מקבל ‎-im: locuim. locuiesc הוא אני או הם, ו-din פירושו מ-.",
+      "en": "noi takes -im: locuim. locuiesc is I or they, and din means from."
+     }
+    },
+    {
+     "id": "p1-02-l2-e11",
+     "type": "type",
+     "skill": "verbs.group4",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Noi ___ în Israel. (a locui)",
+     "tr": {
+      "he": "אנחנו גרים בישראל.",
+      "en": "We live in Israel."
+     },
+     "answer": "locuim",
+     "explain": {
+      "he": "noi → ‎-im: locuim. זוכרים לפי ה-m: noi ‎…m, בדיוק כמו suntem.",
+      "en": "noi → -im: locuim. Remember the m: noi …m, just like suntem."
+     }
+    },
+    {
+     "id": "p1-02-l2-e12",
+     "type": "build",
+     "skill": "verbs.a-fi",
+     "tr": {
+      "he": "היא מרומניה.",
+      "en": "She is from Romania."
+     },
+     "answer": "Ea este din România.",
+     "distractors": [
+      "sunt",
+      "ești"
+     ],
+     "explain": {
+      "he": "ea + este + din. sunt שייך ל-eu ו-ești ל-tu.",
+      "en": "ea + este + din. sunt goes with eu and ești with tu."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-02-l3",
+   "title": {
+    "he": "בראיון: שאלות מנומסות",
+    "en": "At the interview: polite questions"
+   },
+   "exercises": [
+    {
+     "id": "p1-02-l3-e01",
+     "type": "choice",
+     "skill": "questions.basic",
+     "prompt": {
+      "he": "הפקיד שואל אתכם. מה פירוש השאלה?",
+      "en": "The official asks you. What does it mean?"
+     },
+     "ro": "Cum vă numiți?",
+     "options": [
+      {
+       "he": "איך קוראים לך?",
+       "en": "What's your name?"
+      },
+      {
+       "he": "מאיפה אתה?",
+       "en": "Where are you from?"
+      },
+      {
+       "he": "איפה אתה גר?",
+       "en": "Where do you live?"
+      }
+     ],
+     "answer": "What's your name?",
+     "explain": {
+      "he": "זו הגרסה המנומסת של Cum te cheamă?. vă ו-‎-ți מסמנים dumneavoastră. עונים: Mă numesc…",
+      "en": "This is the polite version of Cum te cheamă?. vă and -ți mark dumneavoastră. Answer: Mă numesc…"
+     }
+    },
+    {
+     "id": "p1-02-l3-e02",
+     "type": "choice",
+     "skill": "questions.basic",
+     "prompt": {
+      "he": "מה פירוש השאלה?",
+      "en": "What does this question mean?"
+     },
+     "ro": "Ce vârstă aveți?",
+     "options": [
+      {
+       "he": "בן כמה אתה? (בנימוס)",
+       "en": "How old are you? (polite)"
+      },
+      {
+       "he": "מה הלאום שלך?",
+       "en": "What's your nationality?"
+      },
+      {
+       "he": "איפה אתה גר?",
+       "en": "Where do you live?"
+      }
+     ],
+     "answer": "How old are you? (polite)",
+     "explain": {
+      "he": "vârstă = גיל. ai (לחבר) הופך ל-aveți בפנייה מנומסת. עונים: Am … de ani.",
+      "en": "vârstă = age. ai (to a friend) becomes aveți when polite. Answer: Am … de ani."
+     }
+    },
+    {
+     "id": "p1-02-l3-e03",
+     "type": "match",
+     "skill": "vocab.personal-info",
+     "pairs": [
+      {
+       "ro": "nume",
+       "tr": {
+        "he": "שם משפחה",
+        "en": "surname"
+       }
+      },
+      {
+       "ro": "prenume",
+       "tr": {
+        "he": "שם פרטי",
+        "en": "first name"
+       }
+      },
+      {
+       "ro": "naționalitate",
+       "tr": {
+        "he": "לאום",
+        "en": "nationality"
+       }
+      },
+      {
+       "ro": "oraș",
+       "tr": {
+        "he": "עיר",
+        "en": "city"
+       }
+      },
+      {
+       "ro": "țară",
+       "tr": {
+        "he": "מדינה",
+        "en": "country"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-02-l3-e04",
+     "type": "choice",
+     "skill": "vocab.personal-info",
+     "prompt": {
+      "he": "בטופס כתוב: Naționalitate: ___. מה כותב גבר ישראלי?",
+      "en": "The form says: Naționalitate: ___. What does an Israeli man write?"
+     },
+     "options": [
+      "israelian",
+      "Tel Aviv",
+      "Cohen"
+     ],
+     "answer": "israelian",
+     "explain": {
+      "he": "naționalitate = לאום, ולכן israelian (ישראלי). Tel Aviv מתאים לשדה oraș ו-Cohen לשדה nume.",
+      "en": "naționalitate = nationality, so israelian. Tel Aviv fits the oraș field and Cohen the nume field."
+     }
+    },
+    {
+     "id": "p1-02-l3-e05",
+     "type": "cloze",
+     "skill": "verbs.a-fi",
+     "ro": "Dumneavoastră ___ din România?",
+     "options": [
+      "sunteți",
+      "ești",
+      "este"
+     ],
+     "answer": "sunteți",
+     "tr": {
+      "he": "אתה מרומניה? (בפנייה מנומסת)",
+      "en": "Are you from Romania? (polite)"
+     },
+     "explain": {
+      "he": "dumneavoastră מקבל את צורת הרבים sunteți, גם כשמדברים לאדם אחד. ești שייך ל-tu.",
+      "en": "dumneavoastră takes the plural form sunteți, even for one person. ești belongs to tu."
+     }
+    },
+    {
+     "id": "p1-02-l3-e06",
+     "type": "cloze",
+     "skill": "verbs.group4",
+     "ro": "Voi ___ în Cluj?",
+     "options": [
+      "locuiți",
+      "locuiești",
+      "locuiesc"
+     ],
+     "answer": "locuiți",
+     "tr": {
+      "he": "אתם גרים בקלוז'?",
+      "en": "Do you (pl.) live in Cluj?"
+     },
+     "explain": {
+      "he": "voi מקבל ‎-iți: locuiți — וזו גם הצורה המנומסת לאדם אחד. locuiești הוא tu.",
+      "en": "voi takes -iți: locuiți — also the polite form for one person. locuiești is tu."
+     }
+    },
+    {
+     "id": "p1-02-l3-e07",
+     "type": "choice",
+     "skill": "interview.about-me",
+     "prompt": {
+      "he": "הפקיד שואל: Unde locuiți? מה עונים?",
+      "en": "The official asks: Unde locuiți? What do you answer?"
+     },
+     "options": [
+      "Locuiesc în Tel Aviv.",
+      "Mă numesc Dan.",
+      "Am 40 de ani."
+     ],
+     "answer": "Locuiesc în Tel Aviv.",
+     "explain": {
+      "he": "Unde locuiți = איפה אתה גר. עונים באותו פועל בגוף ראשון: Locuiesc în…",
+      "en": "Unde locuiți = where do you live. Answer with the same verb in the first person: Locuiesc în…"
+     }
+    },
+    {
+     "id": "p1-02-l3-e08",
+     "type": "listen",
+     "skill": "verbs.group4",
+     "ro": "Locuim în Haifa.",
+     "options": [
+      "Locuim în Haifa.",
+      "Locuiți în Haifa.",
+      "Locuiesc în Haifa."
+     ],
+     "answer": "Locuim în Haifa.",
+     "explain": {
+      "he": "שמעתם ‎-im בסוף: locuim = אנחנו גרים. locuiți נגמר ב\"צ\" ו-locuiesc ב\"סק\".",
+      "en": "You heard -im at the end: locuim = we live. locuiți ends in \"ts\" and locuiesc in \"sk\"."
+     }
+    },
+    {
+     "id": "p1-02-l3-e09",
+     "type": "type",
+     "skill": "verbs.a-fi",
+     "prompt": {
+      "he": "השלימו את הפועל",
+      "en": "Fill in the verb"
+     },
+     "ro": "Noi ___ din Israel. (a fi)",
+     "tr": {
+      "he": "אנחנו מישראל.",
+      "en": "We are from Israel."
+     },
+     "answer": "suntem",
+     "explain": {
+      "he": "noi + a fi = suntem. sunt הוא אני/הם, ו-sunteți הוא אתם או הפנייה המנומסת.",
+      "en": "noi + a fi = suntem. sunt is I/they, and sunteți is you (pl.) or the polite form."
+     }
+    },
+    {
+     "id": "p1-02-l3-e10",
+     "type": "build",
+     "skill": "interview.about-me",
+     "tr": {
+      "he": "אני מישראל. אני גר/ה בירושלים.",
+      "en": "I am from Israel. I live in Jerusalem."
+     },
+     "answer": "Sunt din Israel. Locuiesc în Ierusalim.",
+     "distractors": [
+      "ești",
+      "locuim"
+     ],
+     "explain": {
+      "he": "din הולך עם a fi (מוצא), în הולך עם a locui (מקום מגורים). ești ו-locuim הם גופים אחרים.",
+      "en": "din goes with a fi (origin), în with a locui (residence). ești and locuim are other persons."
+     },
+     "accept": [
+      "Locuiesc în Ierusalim. Sunt din Israel."
+     ]
+    },
+    {
+     "id": "p1-02-l3-e11",
+     "type": "type",
+     "skill": "questions.basic",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "מאיפה אתה? (בפנייה מנומסת)",
+      "en": "Where are you from? (polite)"
+     },
+     "answer": "De unde sunteți?",
+     "accept": [
+      "De unde sunteți dumneavoastră?",
+      "Dumneavoastră de unde sunteți?"
+     ],
+     "explain": {
+      "he": "De unde (מאיפה) + sunteți (הצורה המנומסת של a fi). לחבר שואלים De unde ești?.",
+      "en": "De unde (where from) + sunteți (polite form of a fi). A friend gets De unde ești?."
+     }
+    },
+    {
+     "id": "p1-02-l3-e12",
+     "type": "speak",
+     "skill": "interview.about-me",
+     "ro": "Prezentați-vă, vă rog.",
+     "tr": {
+      "he": "הציגו את עצמכם, בבקשה. (בפנייה מנומסת)",
+      "en": "Please introduce yourself. (polite)"
+     },
+     "model": "Mă numesc Dan Cohen. Sunt din Israel. Locuiesc în Haifa.",
+     "modelTr": {
+      "he": "קוראים לי דן כהן. אני מישראל. אני גר בחיפה.",
+      "en": "My name is Dan Cohen. I am from Israel. I live in Haifa."
+     },
+     "keywords": [
+      [
+       "numesc",
+       "cheamă",
+       "sunt"
+      ],
+      [
+       "din",
+       "locuiesc",
+       "locuim"
+      ]
+     ],
+     "hint": {
+      "he": "שם (Mă numesc…), מוצא (Sunt din…), מגורים (Locuiesc în…).",
+      "en": "Name (Mă numesc…), origin (Sunt din…), home (Locuiesc în…)."
+     },
+     "explain": {
+      "he": "זו לרוב הבקשה הראשונה בראיון. אמרו לפחות שם ומאיפה אתם, במשפטים קצרים ובטוחים.",
+      "en": "This is often the first request in the interview. Give at least your name and where you're from, in short, confident sentences."
+     }
+    }
+   ]
+  }
+ ]
+}

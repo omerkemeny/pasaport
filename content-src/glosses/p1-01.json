@@ -1,0 +1,1046 @@
+{
+ "unit": "p1-01",
+ "lessons": {
+  "p1-01-l1": {
+   "words": [
+    {
+     "ro": "Bună",
+     "he": "שלום",
+     "en": "hi / hello"
+    },
+    {
+     "ro": "Mulțumesc",
+     "he": "תודה",
+     "en": "thank you"
+    },
+    {
+     "ro": "Bună dimineața",
+     "he": "בוקר טוב",
+     "en": "good morning"
+    },
+    {
+     "ro": "Salut",
+     "he": "היי",
+     "en": "hi"
+    },
+    {
+     "ro": "Bună ziua",
+     "he": "שלום / יום טוב",
+     "en": "hello / good day"
+    },
+    {
+     "ro": "Bună seara",
+     "he": "ערב טוב",
+     "en": "good evening"
+    },
+    {
+     "ro": "Noapte bună",
+     "he": "לילה טוב",
+     "en": "good night"
+    },
+    {
+     "ro": "La revedere",
+     "he": "להתראות",
+     "en": "goodbye"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "p1-01-l2": {
+   "words": [
+    {
+     "ro": "Îmi pare rău",
+     "he": "אני מצטער/ת",
+     "en": "I'm sorry"
+    },
+    {
+     "ro": "Poftim",
+     "he": "בבקשה (בהגשה)",
+     "en": "here you go"
+    },
+    {
+     "ro": "Drum bun",
+     "he": "נסיעה טובה",
+     "en": "have a good trip"
+    },
+    {
+     "ro": "Noroc",
+     "he": "לחיים / בהצלחה",
+     "en": "cheers / good luck"
+    },
+    {
+     "ro": "Pe curând",
+     "he": "נתראה בקרוב",
+     "en": "see you soon"
+    },
+    {
+     "ro": "mult",
+     "he": "הרבה",
+     "en": "a lot"
+    },
+    {
+     "ro": "Ce faci?",
+     "he": "מה שלומך?",
+     "en": "how are you?"
+    },
+    {
+     "ro": "Bine",
+     "he": "טוב",
+     "en": "fine / well"
+    },
+    {
+     "ro": "Scuză-mă",
+     "he": "סליחה (לא רשמי)",
+     "en": "excuse me (informal)"
+    }
+   ],
+   "guide": [
+    1
+   ]
+  },
+  "p1-01-l3": {
+   "words": [
+    {
+     "ro": "Ce faceți?",
+     "he": "מה שלומך? (מנומס)",
+     "en": "how are you? (polite)"
+    },
+    {
+     "ro": "un",
+     "he": "(תווית סתמית, ז׳/ניטרלי)",
+     "en": "a / an (m./n.)"
+    },
+    {
+     "ro": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)"
+    },
+    {
+     "ro": "băiat",
+     "he": "נער",
+     "en": "boy"
+    },
+    {
+     "ro": "fată",
+     "he": "נערה",
+     "en": "girl"
+    },
+    {
+     "ro": "floare",
+     "he": "פרח",
+     "en": "flower"
+    },
+    {
+     "ro": "scaun",
+     "he": "כיסא",
+     "en": "chair"
+    },
+    {
+     "ro": "Scuzați-mă",
+     "he": "סלחו לי (מנומס)",
+     "en": "excuse me (polite)"
+    },
+    {
+     "ro": "vă rog",
+     "he": "בבקשה (מנומס)",
+     "en": "please (polite)"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Bună!",
+   "he": "שלום!",
+   "en": "Hello!",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "שלום",
+     "en": "hi / hello",
+     "base": "bună",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mulțumesc",
+   "he": "תודה",
+   "en": "Thank you",
+   "tokens": [
+    {
+     "w": "Mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "a mulțumi",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bună dimineața!",
+   "he": "בוקר טוב!",
+   "en": "Good morning!",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "dimineața",
+     "he": "הבוקר",
+     "en": "the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בוקר טוב",
+     "en": "good morning"
+    }
+   ]
+  },
+  {
+   "ro": "Salut!",
+   "he": "היי!",
+   "en": "Hi!",
+   "tokens": [
+    {
+     "w": "Salut",
+     "he": "היי",
+     "en": "hi",
+     "base": "salut",
+     "dict": [
+      "salut (intj): hello! greetings!",
+      "salut (noun): greeting, salutation; happiness, wellness, prosperity",
+      "saluta (verb) [first-person form-of indicative present singular subjunctive]: to greet, to salute"
+     ],
+     "teacher": "הי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bună seara!",
+   "he": "ערב טוב!",
+   "en": "Good evening!",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "seara",
+     "he": "הערב",
+     "en": "the evening",
+     "base": "seară",
+     "dict": [
+      "seară (noun) [accusative definite nominative singular]: evening",
+      "seara (adv): in the evening; every evening"
+     ],
+     "teacher": "ערב"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "ערב טוב",
+     "en": "good evening"
+    }
+   ]
+  },
+  {
+   "ro": "Mulțumesc! La revedere!",
+   "he": "תודה! להתראות!",
+   "en": "Thank you! Goodbye!",
+   "tokens": [
+    {
+     "w": "Mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "a mulțumi",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    },
+    {
+     "w": "La",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "revedere",
+     "he": "פגישה חוזרת",
+     "en": "seeing again",
+     "base": "revedere",
+     "dict": [
+      "revedere (noun): seeing again"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "להתראות",
+     "en": "goodbye"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi pare rău.",
+   "he": "אני מצטער/ת.",
+   "en": "I'm sorry.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "pare",
+     "he": "נראה",
+     "en": "seems",
+     "base": "a părea",
+     "dict": [
+      "pară (noun) [plural]: pear; flame",
+      "părea (verb) [form-of indicative present singular third-person]: to look (to appear, to seem); for someone’s senses to deceive him; to be convenient, agreeable",
+      "par (adj) [feminine form-of indefinite neuter plural]: even; divisible by two"
+     ]
+    },
+    {
+     "w": "rău",
+     "he": "רע",
+     "en": "bad",
+     "base": "rău",
+     "dict": [
+      "rău (adj): bad; wrong; sick",
+      "rău (adv): badly, poorly; very (colloquial)",
+      "rău (noun): evil",
+      "rău intenționat (adj) [feminine singular]: ill-intentioned, evil-minded",
+      "rău (name): a river in Bacău County, Romania, tributary to the Bârsănești; a river in Vrancea County, Romania, tributary to the Vulturu"
+     ],
+     "teacher": "רע"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני מצטער/ת",
+     "en": "I'm sorry"
+    }
+   ]
+  },
+  {
+   "ro": "Poftim!",
+   "he": "בבקשה (הנה).",
+   "en": "Here you go.",
+   "tokens": [
+    {
+     "w": "Poftim",
+     "he": "בבקשה (הנה)",
+     "en": "here you go",
+     "base": "poftim",
+     "dict": [
+      "pofti (verb) [first-person indicative plural present]: to desire, wish for, crave; to covet; to invite",
+      "poftim (intj): please!, please?, pardon!, I beg your pardon, pardon me, excuse me, come again (phrase used to request something, or ask for clarification); here you are, here you go, here it is (phrase used when giving or presenting someone something); polite phrase inviting someone to come, enter, sit somewhere, etc., roughly translated to \"please do!\", or \"oh, do!\""
+     ],
+     "teacher": "בבקשה (הגשה)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce faci?",
+   "he": "מה שלומך?",
+   "en": "How are you?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faci",
+     "he": "את/ה עושה",
+     "en": "you do",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative present second-person singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative present second-person singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative present second-person singular]: to have sex"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "מה שלומך?",
+     "en": "how are you?"
+    }
+   ]
+  },
+  {
+   "ro": "Mulțumesc mult!",
+   "he": "תודה רבה!",
+   "en": "Thanks a lot!",
+   "tokens": [
+    {
+     "w": "Mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "a mulțumi",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "a lot",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pe curând!",
+   "he": "נתראה בקרוב!",
+   "en": "See you soon!",
+   "tokens": [
+    {
+     "w": "Pe",
+     "he": "עד",
+     "en": "till",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "curând",
+     "he": "בקרוב",
+     "en": "soon",
+     "base": "curând",
+     "dict": [
+      "cure (verb) [gerund]: to run; to flow; to drain",
+      "cura (verb) [gerund]: to clean; to clear, eliminate, deforest; to cure, treat an illness, care for",
+      "curând (adj): short",
+      "curând (adv): synonym of în curând (“soon”); immediately, quickly, forthwith",
+      "mai devreme sau mai târziu (adv) [alternative archaic]: sooner or later"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נתראה בקרוב",
+     "en": "see you soon"
+    }
+   ]
+  },
+  {
+   "ro": "Ce faci? Bine, mulțumesc.",
+   "he": "מה שלומך? טוב, תודה.",
+   "en": "How are you? Fine, thanks.",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faci",
+     "he": "את/ה עושה",
+     "en": "you do",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative present second-person singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative present second-person singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative present second-person singular]: to have sex"
+     ]
+    },
+    {
+     "w": "Bine",
+     "he": "טוב",
+     "en": "fine / well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "a mulțumi",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "מה שלומך?",
+     "en": "how are you?"
+    }
+   ]
+  },
+  {
+   "ro": "Ce faceți?",
+   "he": "לפקיד או לאדם מבוגר",
+   "en": "An official or an older person",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faceți",
+     "he": "אתם עושים (מנומס)",
+     "en": "you do (polite)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative plural present second-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative plural present second-person]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative plural present second-person]: to have sex"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "מה שלומך? (מנומס)",
+     "en": "how are you? (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "o fată",
+   "he": "נערה (אחת)",
+   "en": "a girl",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fată",
+     "he": "נערה",
+     "en": "girl",
+     "base": "fată",
+     "dict": [
+      "fată (noun): girl; daughter",
+      "făta (verb) [present singular third-person]: to give birth to, foal, litter, yean, calve, whelp, farrow, pup"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un băiat",
+   "he": "נער (אחד)",
+   "en": "a boy",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "băiat",
+     "he": "נער",
+     "en": "boy",
+     "base": "băiat",
+     "dict": [
+      "băiat (noun): boy",
+      "бэят (noun) [romanization]: Post-1930s Cyrillic spelling of băiat.",
+      "băia (verb) [participle past]: To bathe; To care for or feed an infant."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Scuzați-mă, vă rog.",
+   "he": "סליחה, בבקשה (בפנייה מנומסת).",
+   "en": "Excuse me, please (polite).",
+   "tokens": [
+    {
+     "w": "Scuzați-mă",
+     "he": "סלחו לי (מנומס)",
+     "en": "excuse me (polite)",
+     "base": "scuzați-mă",
+     "dict": [
+      "scuzați-mă (intj): excuse me"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "אתכם (מנומס)",
+     "en": "you (polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "בבקשה (מנומס)",
+     "en": "please (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Bună ziua! Ce faceți?",
+   "he": "יום טוב! מה שלומך? (בפנייה מנומסת)",
+   "en": "Good day! How are you? (polite)",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faceți",
+     "he": "אתם עושים (מנומס)",
+     "en": "you do (polite)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative plural present second-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative plural present second-person]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative plural present second-person]: to have sex"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום / יום טוב",
+     "en": "hello / good day"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מה שלומך? (מנומס)",
+     "en": "how are you? (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Bună ziua! Bine, mulțumesc.",
+   "he": "יום טוב! טוב, תודה.",
+   "en": "Good day! Fine, thank you.",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Bine",
+     "he": "טוב",
+     "en": "fine / well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "a mulțumi",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום / יום טוב",
+     "en": "hello / good day"
+    }
+   ]
+  },
+  {
+   "ro": "Bună ziua!",
+   "he": "יום טוב! / שלום!",
+   "en": "Good day! / Hello!",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום / יום טוב",
+     "en": "hello / good day"
+    }
+   ]
+  },
+  {
+   "ro": "La revedere!",
+   "he": "להתראות!",
+   "en": "Goodbye!",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "revedere",
+     "he": "פגישה חוזרת",
+     "en": "seeing again",
+     "base": "revedere",
+     "dict": [
+      "revedere (noun): seeing again"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "להתראות",
+     "en": "goodbye"
+    }
+   ]
+  },
+  {
+   "ro": "Poftim, ia loc.",
+   "he": "בבקשה, שב/י.",
+   "en": "Here you go, take a seat.",
+   "tokens": [
+    {
+     "w": "Poftim",
+     "he": "בבקשה (הנה)",
+     "en": "here you go",
+     "base": "poftim",
+     "dict": [
+      "pofti (verb) [first-person indicative plural present]: to desire, wish for, crave; to covet; to invite",
+      "poftim (intj): please!, please?, pardon!, I beg your pardon, pardon me, excuse me, come again (phrase used to request something, or ask for clarification); here you are, here you go, here it is (phrase used when giving or presenting someone something); polite phrase inviting someone to come, enter, sit somewhere, etc., roughly translated to \"please do!\", or \"oh, do!\""
+     ],
+     "teacher": "בבקשה (הגשה)"
+    },
+    {
+     "w": "ia",
+     "he": "קח/י",
+     "en": "take",
+     "base": "a lua",
+     "dict": [
+      "ia (noun): AI (artificial intelligence)",
+      "ia (intj): used to attract attention to the speaker; well, now, now then",
+      "lua (verb) [form-of indicative present singular subjunctive third-person]: to take; synonym of cumpăra (“to buy”); to take (to use up time)",
+      "я (character) [romanization]: The thirty-first letter of the Moldovan alphabet, written in the Cyrillic script.",
+      "ii (verb) [imperfect indicative singular third-person]: to go"
+     ]
+    },
+    {
+     "w": "loc",
+     "he": "מקום",
+     "en": "place / seat",
+     "base": "loc",
+     "dict": [
+      "loc (noun): place, location; stead",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "o lua din loc (verb) [canonical]: to get going, to depart"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "שב/י",
+     "en": "take a seat"
+    }
+   ]
+  },
+  {
+   "ro": "Drum bun!",
+   "he": "נסיעה טובה!",
+   "en": "Have a good trip!",
+   "tokens": [
+    {
+     "w": "Drum",
+     "he": "דרך",
+     "en": "road / way",
+     "base": "drum",
+     "dict": [
+      "drum (noun): road"
+     ],
+     "teacher": "כביש"
+    },
+    {
+     "w": "bun",
+     "he": "טוב",
+     "en": "good",
+     "base": "bun",
+     "dict": [
+      "bun (adj): good",
+      "bun (noun): good, asset, possession; grandfather",
+      "lua de bun (verb) [canonical]: take at face value"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נסיעה טובה",
+     "en": "have a good trip"
+    }
+   ]
+  }
+ ]
+}

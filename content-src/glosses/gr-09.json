@@ -1,0 +1,2087 @@
+{
+ "unit": "gr-09",
+ "lessons": {
+  "gr-09-l1": {
+   "words": [
+    {
+     "ro": "a merge",
+     "he": "ללכת",
+     "en": "to go"
+    },
+    {
+     "ro": "a face",
+     "he": "לעשות",
+     "en": "to do, to make"
+    },
+    {
+     "ro": "a scrie",
+     "he": "לכתוב",
+     "en": "to write"
+    },
+    {
+     "ro": "a spune",
+     "he": "לומר, להגיד",
+     "en": "to say"
+    },
+    {
+     "ro": "a înțelege",
+     "he": "להבין",
+     "en": "to understand"
+    },
+    {
+     "ro": "Ce faceți?",
+     "he": "מה שלומכם?",
+     "en": "how are you? (formal)"
+    },
+    {
+     "ro": "Nu înțeleg",
+     "he": "אני לא מבין/ה",
+     "en": "I don't understand"
+    },
+    {
+     "ro": "pe jos",
+     "he": "ברגל",
+     "en": "on foot"
+    },
+    {
+     "ro": "scriu",
+     "he": "אני כותב/ת",
+     "en": "I write"
+    },
+    {
+     "ro": "pui",
+     "he": "אתה/את שם/ה",
+     "en": "you put"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "gr-09-l2": {
+   "words": [
+    {
+     "ro": "a vorbi",
+     "he": "לדבר",
+     "en": "to speak"
+    },
+    {
+     "ro": "a citi",
+     "he": "לקרוא",
+     "en": "to read"
+    },
+    {
+     "ro": "a dormi",
+     "he": "לישון",
+     "en": "to sleep"
+    },
+    {
+     "ro": "a veni",
+     "he": "לבוא",
+     "en": "to come"
+    },
+    {
+     "ro": "a ști",
+     "he": "לדעת",
+     "en": "to know"
+    },
+    {
+     "ro": "vorbesc",
+     "he": "אני מדבר/ת",
+     "en": "I speak"
+    },
+    {
+     "ro": "citesc",
+     "he": "אני קורא/ת",
+     "en": "I read"
+    },
+    {
+     "ro": "vine",
+     "he": "הוא/היא בא/ה",
+     "en": "he/she comes"
+    },
+    {
+     "ro": "doarme",
+     "he": "הוא/היא ישן/ה",
+     "en": "he/she sleeps"
+    },
+    {
+     "ro": "Știți",
+     "he": "אתם יודעים",
+     "en": "you know (pl./formal)"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "gr-09-l3": {
+   "words": [
+    {
+     "ro": "Coborâm",
+     "he": "אנחנו יורדים",
+     "en": "we get off"
+    },
+    {
+     "ro": "stația următoare",
+     "he": "התחנה הבאה",
+     "en": "the next stop"
+    },
+    {
+     "ro": "părinții",
+     "he": "ההורים",
+     "en": "the parents"
+    },
+    {
+     "ro": "până la",
+     "he": "עד",
+     "en": "until"
+    },
+    {
+     "ro": "de cinci ani",
+     "he": "כבר חמש שנים",
+     "en": "for five years"
+    },
+    {
+     "ro": "în weekend",
+     "he": "בסוף השבוע",
+     "en": "at the weekend"
+    },
+    {
+     "ro": "Vorbiți românește?",
+     "he": "אתם מדברים רומנית?",
+     "en": "do you speak Romanian?"
+    },
+    {
+     "ro": "la noi",
+     "he": "אלינו",
+     "en": "to our place"
+    },
+    {
+     "ro": "acum",
+     "he": "עכשיו",
+     "en": "now"
+    },
+    {
+     "ro": "Ce limbi vorbiți?",
+     "he": "אילו שפות אתם מדברים?",
+     "en": "what languages do you speak?"
+    }
+   ],
+   "guide": [
+    3,
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Nu înțeleg.",
+   "he": "אני לא מבין/ה",
+   "en": "I don't understand",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "înțeleg",
+     "he": "אני מבין/ה",
+     "en": "I understand",
+     "base": "a înțelege",
+     "dict": [
+      "înțelege (verb) [first-person indicative present singular]: to understand; to get along, to get on; to make an arrangement, a deal, to agree to something"
+     ],
+     "teacher": "אני מבין"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii merg la școală pe jos.",
+   "he": "הילדים הולכים לבית הספר ברגל.",
+   "en": "The children walk to school.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "הם הולכים",
+     "en": "they go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "jos",
+     "he": "למטה",
+     "en": "down",
+     "base": "jos",
+     "dict": [
+      "jos (adv): down",
+      "jos (adj): low; down",
+      "țările de jos (name) [accusative definite nominative]: Netherlands (the main constituent country of the Kingdom of the Netherlands, located primarily in Western Europe bordering Germany and Belgium); Netherlands (a country in Western Europe, consisting of four constituent countries: the Netherlands per se, Aruba, Curaçao and Sint Maarten the Kingdom of the Netherlands)",
+      "da jos (verb) [canonical]: to take down; to take off, remove an article of clothing; to shed body weight, lose weight",
+      "homorodu de mijloc (name) [canonical masculine]: a village in Homoroade, Satu Mare County, Romania"
+     ],
+     "teacher": "למטה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "ברגל",
+     "en": "on foot"
+    }
+   ]
+  },
+  {
+   "ro": "Ce pui în cafea? Lapte?",
+   "he": "מה אתה שם בקפה? חלב?",
+   "en": "What do you put in your coffee? Milk?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "pui",
+     "he": "אתה/את שם/ה",
+     "en": "you put (sg.)",
+     "base": "a pune",
+     "dict": [
+      "pune (verb) [indicative present second-person singular]: to put; to plant for cultivation; to lie or seat oneself",
+      "pui (noun): chicken; chick; cub, youngling, nestling, whelp, young of an animal, or less commonly of people",
+      "pui (name): a commune of Hunedoara County, Romania; a village in Pui, Hunedoara County, Romania; a surname",
+      "pui de somn (noun) [plural]: nap",
+      "pui de baltă (noun) [plural]: frog legs"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    },
+    {
+     "w": "Lapte",
+     "he": "חלב",
+     "en": "milk",
+     "base": "lapte",
+     "dict": [
+      "lapte (noun): milk; type of milk",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth",
+      "lapte (name): a surname",
+      "soră de lapte (noun) [plural]: milk sister",
+      "frate de lapte (noun) [plural]: milk brother"
+     ],
+     "teacher": "חלב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Scuzați, nu înțeleg întrebarea.",
+   "he": "סליחה, אני לא מבין/ה את השאלה.",
+   "en": "Sorry, I don't understand the question.",
+   "tokens": [
+    {
+     "w": "Scuzați",
+     "he": "סליחה (מנומס)",
+     "en": "excuse me (formal)",
+     "base": "a scuza",
+     "dict": [
+      "scuza (verb) [indicative plural present second-person]: to excuse, to pardon; to justify",
+      "scuzat (adj) [masculine plural]: excused, justified"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "înțeleg",
+     "he": "אני מבין/ה",
+     "en": "I understand",
+     "base": "a înțelege",
+     "dict": [
+      "înțelege (verb) [first-person indicative present singular]: to understand; to get along, to get on; to make an arrangement, a deal, to agree to something"
+     ],
+     "teacher": "אני מבין"
+    },
+    {
+     "w": "întrebarea",
+     "he": "השאלה",
+     "en": "the question",
+     "base": "întrebare",
+     "dict": [
+      "întrebare (noun) [accusative definite nominative singular]: question"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vinerea noi mergem la piață. (a merge)",
+   "he": "בימי שישי אנחנו הולכים לשוק.",
+   "en": "On Fridays we go to the market.",
+   "tokens": [
+    {
+     "w": "Vinerea",
+     "he": "בימי שישי",
+     "en": "on Fridays",
+     "base": "vineri",
+     "dict": [
+      "vinerea (name): a locality in Cugir, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "piață",
+     "he": "שוק",
+     "en": "market",
+     "base": "piață",
+     "dict": [
+      "piață (noun): market (farmers’ market, supermarket, stock market, co-op); square (open space often in the center of a town)"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "merge",
+     "he": "ללכת",
+     "en": "go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb): to walk; to move; to go (take oneself to somewhere)",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "îi merge gura (verb) [canonical]: to run one's mouth (talk a lot)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea scrie un e-mail. (a scrie)",
+   "he": "היא כותבת אימייל.",
+   "en": "She is writing an email.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "scrie",
+     "he": "היא כותבת",
+     "en": "she writes",
+     "base": "a scrie",
+     "dict": [
+      "scrie (verb): to write; (of something in/on which something is written) to indicate in written form, to say",
+      "scri (verb) [present singular third-person]: alternative form of scrie"
+     ],
+     "teacher": "לכתוב"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "e-mail",
+     "he": "אימייל",
+     "en": "email",
+     "base": "e-mail",
+     "dict": [
+      "e-mail (noun): e-mail"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "scrie",
+     "he": "לכתוב",
+     "en": "write",
+     "base": "a scrie",
+     "dict": [
+      "scrie (verb): to write; (of something in/on which something is written) to indicate in written form, to say",
+      "scri (verb) [present singular third-person]: alternative form of scrie"
+     ],
+     "teacher": "לכתוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sâmbăta facem cumpărături.",
+   "he": "בשבת אנחנו עושים קניות.",
+   "en": "On Saturdays we go shopping.",
+   "tokens": [
+    {
+     "w": "Sâmbăta",
+     "he": "בשבת (בכל שבת)",
+     "en": "on Saturdays",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun) [accusative definite nominative singular]: Saturday",
+      "sâmbăta (name): a commune of Bihor County, Romania; a village in Sâmbăta, Bihor County, Romania"
+     ]
+    },
+    {
+     "w": "facem",
+     "he": "אנחנו עושים",
+     "en": "we do",
+     "base": "a face",
+     "dict": [
+      "face (verb) [first-person indicative plural present]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [first-person indicative plural present]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [first-person indicative plural present]: to have sex"
+     ]
+    },
+    {
+     "w": "cumpărături",
+     "he": "קניות",
+     "en": "shopping (purchases)",
+     "base": "cumpărătură",
+     "dict": [
+      "cumpărătură (noun) [plural]: purchase, buy",
+      "merge la cumpărături (verb) [canonical]: to do the shopping, to do the shopping errands",
+      "listă de cumpărături (noun) [plural]: shopping list",
+      "coș de cumpărături (noun) [plural]: shopping basket"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu citesc ziarul dimineața.",
+   "he": "אני קורא/ת את העיתון בבוקר.",
+   "en": "I read the newspaper in the morning.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "citesc",
+     "he": "אני קורא/ת",
+     "en": "I read",
+     "base": "a citi",
+     "dict": [
+      "citi (verb) [first-person indicative present singular]: to read"
+     ]
+    },
+    {
+     "w": "ziarul",
+     "he": "העיתון",
+     "en": "the newspaper",
+     "base": "ziar",
+     "dict": [
+      "ziar (noun) [accusative definite nominative singular]: newspaper, gazette; journal"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi locuim în Haifa.",
+   "he": "אנחנו גרים בחיפה.",
+   "en": "We live in Haifa.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "locuim",
+     "he": "אנחנו גרים",
+     "en": "we live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative plural present]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Haifa",
+     "he": "חיפה",
+     "en": "Haifa",
+     "base": "Haifa"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vine mâine.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Vine",
+     "he": "הוא/היא בא/ה",
+     "en": "he/she comes",
+     "base": "a veni",
+     "dict": [
+      "vână (noun) [form-of plural]: vein, or blood vessel in general; sinew; also muscular or connective tissue of different kinds or in general, such as muscle, cartilage, ligament, tendon, etc.; shank, calf, lower leg (between the knee and ankle)",
+      "veni (verb) [form-of indicative present singular third-person]: to come",
+      "veni pe nepusă masă (verb) [present singular third-person]: to come unexpectedly",
+      "veni de hac (verb) [present singular third-person]: to overcome, to defeat"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Știți unde este consulatul?",
+   "he": "אתם יודעים איפה הקונסוליה? (פנייה מנומסת)",
+   "en": "Do you know where the consulate is? (formal)",
+   "tokens": [
+    {
+     "w": "Știți",
+     "he": "אתם יודעים",
+     "en": "you know (pl./formal)",
+     "base": "a ști",
+     "dict": [
+      "ști (verb) [indicative plural present second-person]: to know"
+     ]
+    },
+    {
+     "w": "unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצא/ת",
+     "en": "is (located)",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "consulatul",
+     "he": "הקונסוליה",
+     "en": "the consulate",
+     "base": "consulat",
+     "dict": [
+      "consulat (noun) [accusative definite nominative singular]: consulate"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fiul meu vorbește engleză foarte bine.",
+   "he": "הבן שלי מדבר אנגלית טוב מאוד.",
+   "en": "My son speaks English very well.",
+   "tokens": [
+    {
+     "w": "Fiul",
+     "he": "הבן",
+     "en": "the son",
+     "base": "fiu",
+     "dict": [
+      "fiu (noun) [accusative definite nominative singular]: son"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "vorbește",
+     "he": "הוא מדבר",
+     "en": "he speaks",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [present singular third-person]: to speak; to talk",
+      "vorbi de funie în casa spânzuratului (verb) [present singular third-person]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless",
+      "vorbi singur (verb) [present singular third-person]: to talk to oneself; to be ignored, talk to a brick wall"
+     ]
+    },
+    {
+     "w": "engleză",
+     "he": "אנגלית",
+     "en": "English",
+     "base": "engleză",
+     "dict": [
+      "engleză (noun): English (language)",
+      "englez (adj) [feminine singular]: English",
+      "englez (noun) [feminine]: an English man; Englishman"
+     ]
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vorbesc puțin românește.",
+   "he": "אני מדבר/ת קצת רומנית.",
+   "en": "I speak a little Romanian.",
+   "tokens": [
+    {
+     "w": "Vorbesc",
+     "he": "אני מדבר/ת",
+     "en": "I speak",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [first-person indicative present singular]: to speak; to talk"
+     ]
+    },
+    {
+     "w": "puțin",
+     "he": "קצת",
+     "en": "a little",
+     "base": "puțin",
+     "dict": [
+      "puțin (det): a little (not much); few (not many)",
+      "puțin (adv): a little, few, a small amount"
+     ]
+    },
+    {
+     "w": "românește",
+     "he": "רומנית",
+     "en": "Romanian (language)",
+     "base": "românește",
+     "dict": [
+      "românește (adv): Romanian (language)",
+      "români (verb) [present singular third-person]: to Romanianize"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tu vii cu mine? (a veni)",
+   "he": "אתה בא איתי?",
+   "en": "Are you coming with me?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה / את",
+     "en": "you (sg.)",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "vii",
+     "he": "אתה/את בא/ה",
+     "en": "you come (sg.)",
+     "base": "a veni",
+     "dict": [
+      "vie (noun) [plural]: vineyard; vine",
+      "vie (verb) [indicative present second-person singular]: alternative form of via (“to live”)",
+      "viu (adj) [feminine form-of masculine neuter plural]: alive",
+      "veni (verb) [form-of indicative present second-person singular]: to come",
+      "cadavru viu (phrase) [plural]: death warmed up"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "mine",
+     "he": "אני (אחרי מילת יחס)",
+     "en": "me",
+     "base": "eu",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "veni",
+     "he": "לבוא",
+     "en": "come",
+     "base": "a veni",
+     "dict": [
+      "veni (verb): to come",
+      "veni pe nepusă masă (verb) [canonical]: to come unexpectedly",
+      "veni de hac (verb) [canonical]: to overcome, to defeat"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "איתי",
+     "en": "with me"
+    }
+   ]
+  },
+  {
+   "ro": "Eu nu știu. (a ști)",
+   "he": "אני לא יודע/ת.",
+   "en": "I don't know.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "știu",
+     "he": "אני יודע/ת",
+     "en": "I know",
+     "base": "a ști",
+     "dict": [
+      "ști (verb) [first-person indicative present singular]: to know"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "ști",
+     "he": "לדעת",
+     "en": "know",
+     "base": "a ști",
+     "dict": [
+      "ști (verb): to know"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Coborâm la stația următoare.",
+   "he": "אנחנו יורדים בתחנה הבאה",
+   "en": "We get off at the next stop",
+   "tokens": [
+    {
+     "w": "Coborâm",
+     "he": "אנחנו יורדים",
+     "en": "we get off",
+     "base": "a coborî",
+     "dict": [
+      "coborî (verb) [first-person indicative plural present]: to descend, dismount, alight; to lower, reduce; to get off"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "stația",
+     "he": "התחנה",
+     "en": "the stop",
+     "base": "stație",
+     "dict": [
+      "stație (noun) [accusative definite nominative singular]: station; stop"
+     ]
+    },
+    {
+     "w": "următoare",
+     "he": "הבאה",
+     "en": "next (f.)",
+     "base": "următor",
+     "dict": [
+      "următor (adj) [feminine singular]: following, next; current"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Părinții mei locuiesc în Ierusalim.",
+   "he": "ההורים שלי גרים בירושלים.",
+   "en": "My parents live in Jerusalem.",
+   "tokens": [
+    {
+     "w": "Părinții",
+     "he": "ההורים",
+     "en": "the parents",
+     "base": "părinte",
+     "dict": [
+      "părinte (noun) [accusative definite nominative plural]: parent; term of respect for a priest or other religious individual, such as a cleric or monk; spiritual leader",
+      "părinție (noun) [dative genitive indefinite]: parenthood"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my (m. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "locuiesc",
+     "he": "הם גרים",
+     "en": "they live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Ierusalim",
+     "he": "ירושלים",
+     "en": "Jerusalem",
+     "base": "Ierusalim",
+     "dict": [
+      "ierusalim (name): Jerusalem (the claimed (and de-facto) capital city of Israel; the claimed capital city of Palestine)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sâmbăta, copiii dorm până la zece.",
+   "he": "בשבת הילדים ישנים עד עשר.",
+   "en": "On Saturdays the children sleep until ten.",
+   "tokens": [
+    {
+     "w": "Sâmbăta",
+     "he": "בשבת (בכל שבת)",
+     "en": "on Saturdays",
+     "base": "sâmbătă",
+     "dict": [
+      "sâmbătă (noun) [accusative definite nominative singular]: Saturday",
+      "sâmbăta (name): a commune of Bihor County, Romania; a village in Sâmbăta, Bihor County, Romania"
+     ]
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "dorm",
+     "he": "הם ישנים",
+     "en": "they sleep",
+     "base": "a dormi",
+     "dict": [
+      "dormi (verb) [first-person form-of indicative present singular subjunctive]: to sleep"
+     ]
+    },
+    {
+     "w": "până",
+     "he": "עד",
+     "en": "until",
+     "base": "până",
+     "dict": [
+      "până (adv): Optionally preceding și (“even”, adverb) for emphasis or clarification.",
+      "până (conj): until, till, up to",
+      "până (prep): until, till, up to; over to"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "עד",
+     "en": "until"
+    }
+   ]
+  },
+  {
+   "ro": "Locuim în Haifa de cinci ani.",
+   "he": "אנחנו גרים בחיפה כבר חמש שנים.",
+   "en": "We have been living in Haifa for five years.",
+   "tokens": [
+    {
+     "w": "Locuim",
+     "he": "אנחנו גרים",
+     "en": "we live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative plural present]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Haifa",
+     "he": "חיפה",
+     "en": "Haifa",
+     "base": "Haifa"
+    },
+    {
+     "w": "de",
+     "he": "כבר (מזה)",
+     "en": "for (time)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "כבר חמש שנים",
+     "en": "for five years"
+    }
+   ]
+  },
+  {
+   "ro": "Ce faci în weekend? (a face, tu)",
+   "he": "מה אתה עושה בסוף השבוע?",
+   "en": "What do you do at the weekend?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "faci",
+     "he": "אתה/את עושה",
+     "en": "you do (sg.)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative present second-person singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative present second-person singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative present second-person singular]: to have sex"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "weekend",
+     "he": "סוף שבוע",
+     "en": "weekend",
+     "base": "weekend",
+     "dict": [
+      "weekend (noun): weekend"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "face",
+     "he": "לעשות",
+     "en": "do",
+     "base": "a face",
+     "dict": [
+      "face (verb): to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face dragoste (verb) [canonical]: to make love, to have sex",
+      "face labă (verb) [canonical]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [canonical]: to have sex",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill"
+     ]
+    },
+    {
+     "w": "tu",
+     "he": "אתה / את",
+     "en": "you (sg.)",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vorbiți românește?",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Vorbiți",
+     "he": "אתם מדברים",
+     "en": "you speak (pl./formal)",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [indicative plural present second-person]: to speak; to talk",
+      "vorbit (adj) [masculine plural]: spoken, said"
+     ]
+    },
+    {
+     "w": "românește",
+     "he": "רומנית",
+     "en": "Romanian (language)",
+     "base": "românește",
+     "dict": [
+      "românește (adv): Romanian (language)",
+      "români (verb) [present singular third-person]: to Romanianize"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii mei citesc mult.",
+   "he": "הילדים שלי קוראים הרבה.",
+   "en": "My children read a lot.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my (m. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "citesc",
+     "he": "הם קוראים",
+     "en": "they read",
+     "base": "a citi",
+     "dict": [
+      "citi (verb) [first-person indicative present singular]: to read"
+     ]
+    },
+    {
+     "w": "mult",
+     "he": "הרבה",
+     "en": "a lot",
+     "base": "mult",
+     "dict": [
+      "mult (det): much; many; the large amount of",
+      "mult (adv): much",
+      "mai mult ca perfect (noun) [accusative indefinite nominative]: pluperfect"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Voi veniți mâine la noi?",
+   "he": "אתם באים אלינו מחר?",
+   "en": "Are you (pl.) coming to our place tomorrow?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "veniți",
+     "he": "אתם באים",
+     "en": "you come (pl.)",
+     "base": "a veni",
+     "dict": [
+      "veni (verb) [indicative plural present second-person]: to come",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "la",
+     "he": "אל",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "noi",
+     "he": "אנחנו (אותנו)",
+     "en": "us",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "אלינו",
+     "en": "to our place"
+    }
+   ]
+  },
+  {
+   "ro": "Unde locuiți acum?",
+   "he": "איפה אתם גרים עכשיו? (פנייה מנומסת)",
+   "en": "Where do you live now? (formal)",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "locuiți",
+     "he": "אתם גרים",
+     "en": "you live (pl./formal)",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [indicative plural present second-person]: to reside, to dwell",
+      "locuit (adj) [masculine plural]: inhabited"
+     ]
+    },
+    {
+     "w": "acum",
+     "he": "עכשיו",
+     "en": "now",
+     "base": "acum",
+     "dict": [
+      "acum (adv): now; right now; at present.; ago"
+     ],
+     "teacher": "עכשיו"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce spui tu? (a spune)",
+   "he": "מה אתה אומר?",
+   "en": "What are you saying?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "spui",
+     "he": "אתה/את אומר/ת",
+     "en": "you say (sg.)",
+     "base": "a spune",
+     "dict": [
+      "spune (verb) [indicative present second-person singular]: to say; to tell"
+     ]
+    },
+    {
+     "w": "tu",
+     "he": "אתה / את",
+     "en": "you (sg.)",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "spune",
+     "he": "לומר",
+     "en": "say",
+     "base": "a spune",
+     "dict": [
+      "spune (verb): to say; to tell",
+      "spune lucrurilor pe nume (verb) [canonical]: to tell it like it is"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Înțelegeți întrebarea? (a înțelege, voi)",
+   "he": "אתם מבינים את השאלה?",
+   "en": "Do you (pl.) understand the question?",
+   "tokens": [
+    {
+     "w": "Înțelegeți",
+     "he": "אתם מבינים",
+     "en": "you understand (pl.)",
+     "base": "a înțelege",
+     "dict": [
+      "înțelege (verb) [indicative plural present second-person]: to understand; to get along, to get on; to make an arrangement, a deal, to agree to something"
+     ]
+    },
+    {
+     "w": "întrebarea",
+     "he": "השאלה",
+     "en": "the question",
+     "base": "întrebare",
+     "dict": [
+      "întrebare (noun) [accusative definite nominative singular]: question"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "înțelege",
+     "he": "להבין",
+     "en": "understand",
+     "base": "a înțelege",
+     "dict": [
+      "înțelege (verb): to understand; to get along, to get on; to make an arrangement, a deal, to agree to something"
+     ]
+    },
+    {
+     "w": "voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce limbi vorbiți?",
+   "he": "אילו שפות אתם דוברים? (פנייה מנומסת)",
+   "en": "What languages do you speak? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "אילו",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "limbi",
+     "he": "שפות",
+     "en": "languages",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [plural]: tongue; language",
+      "limbă de programare (noun) [plural]: programming language",
+      "familie de limbi (noun) [plural]: language family",
+      "limbă naturală (noun) [plural]: natural language",
+      "limbă literară (noun) [plural]: literary language"
+     ]
+    },
+    {
+     "w": "vorbiți",
+     "he": "אתם מדברים",
+     "en": "you speak (pl./formal)",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [indicative plural present second-person]: to speak; to talk",
+      "vorbit (adj) [masculine plural]: spoken, said"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אילו שפות אתם מדברים?",
+     "en": "what languages do you speak?"
+    }
+   ]
+  },
+  {
+   "ro": "Vorbesc ebraică, engleză și puțin românește.",
+   "he": "אני מדבר/ת עברית, אנגלית וקצת רומנית.",
+   "en": "I speak Hebrew, English and a little Romanian.",
+   "tokens": [
+    {
+     "w": "Vorbesc",
+     "he": "אני מדבר/ת",
+     "en": "I speak",
+     "base": "a vorbi",
+     "dict": [
+      "vorbi (verb) [first-person indicative present singular]: to speak; to talk"
+     ]
+    },
+    {
+     "w": "ebraică",
+     "he": "עברית",
+     "en": "Hebrew",
+     "base": "ebraică",
+     "dict": [
+      "ebraică (noun): Hebrew (language)",
+      "ebraică (adj): feminine singular nominative-accusative of ebraic",
+      "ebraic (adj) [feminine singular]: Hebrew"
+     ]
+    },
+    {
+     "w": "engleză",
+     "he": "אנגלית",
+     "en": "English",
+     "base": "engleză",
+     "dict": [
+      "engleză (noun): English (language)",
+      "englez (adj) [feminine singular]: English",
+      "englez (noun) [feminine]: an English man; Englishman"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "puțin",
+     "he": "קצת",
+     "en": "a little",
+     "base": "puțin",
+     "dict": [
+      "puțin (det): a little (not much); few (not many)",
+      "puțin (adv): a little, few, a small amount"
+     ]
+    },
+    {
+     "w": "românește",
+     "he": "רומנית",
+     "en": "Romanian (language)",
+     "base": "românește",
+     "dict": [
+      "românește (adv): Romanian (language)",
+      "români (verb) [present singular third-person]: to Romanianize"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii merg la școală.",
+   "he": "הילדים הולכים לבית הספר.",
+   "en": "The children go to school.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "הם הולכים",
+     "en": "they go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu știu.",
+   "he": "אני לא יודע/ת.",
+   "en": "I don't know.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "știu",
+     "he": "אני יודע/ת",
+     "en": "I know",
+     "base": "a ști",
+     "dict": [
+      "ști (verb) [first-person indicative present singular]: to know"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vin din Israel.",
+   "he": "אני בא/ה מישראל.",
+   "en": "I come from Israel.",
+   "tokens": [
+    {
+     "w": "Vin",
+     "he": "אני בא/ה",
+     "en": "I come",
+     "base": "a veni",
+     "dict": [
+      "vin (noun): wine",
+      "veni (verb) [first-person form-of indicative present singular subjunctive]: to come"
+     ]
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bebelușul doarme.",
+   "he": "התינוק ישן.",
+   "en": "The baby is sleeping.",
+   "tokens": [
+    {
+     "w": "Bebelușul",
+     "he": "התינוק",
+     "en": "the baby",
+     "base": "bebeluș",
+     "dict": [
+      "bebeluș (noun) [accusative definite nominative singular]: infant (very young human being)"
+     ]
+    },
+    {
+     "w": "doarme",
+     "he": "הוא ישן",
+     "en": "he sleeps",
+     "base": "a dormi",
+     "dict": [
+      "dormi (verb) [present singular third-person]: to sleep",
+      "dormi ca valiza în gară (verb) [present singular third-person]: sleep like a log, sleep obliviously"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Iubesc România.",
+   "he": "אני אוהב/ת את רומניה.",
+   "en": "I love Romania.",
+   "tokens": [
+    {
+     "w": "Iubesc",
+     "he": "אני אוהב/ת",
+     "en": "I love",
+     "base": "a iubi",
+     "dict": [
+      "iubi (verb) [first-person indicative present singular]: to love"
+     ]
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Coborâm aici.",
+   "he": "אנחנו יורדים כאן.",
+   "en": "We get off here.",
+   "tokens": [
+    {
+     "w": "Coborâm",
+     "he": "אנחנו יורדים",
+     "en": "we get off",
+     "base": "a coborî",
+     "dict": [
+      "coborî (verb) [first-person indicative plural present]: to descend, dismount, alight; to lower, reduce; to get off"
+     ]
+    },
+    {
+     "w": "aici",
+     "he": "כאן",
+     "en": "here",
+     "base": "aici",
+     "dict": [
+      "aici (adv): here; hither, to here"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Hotărăsc mâine.",
+   "he": "אני מחליט/ה מחר.",
+   "en": "I'll decide tomorrow.",
+   "tokens": [
+    {
+     "w": "Hotărăsc",
+     "he": "אני מחליט/ה",
+     "en": "I decide",
+     "base": "a hotărî",
+     "dict": [
+      "hotărî (verb) [first-person indicative present singular]: to decide, to determine; to make up one's mind"
+     ]
+    },
+    {
+     "w": "mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

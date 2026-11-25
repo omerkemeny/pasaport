@@ -1,0 +1,2773 @@
+{
+ "unit": "gr-07",
+ "lessons": {
+  "gr-07-l1": {
+   "words": [
+    {
+     "ro": "primul",
+     "he": "ראשון",
+     "en": "first"
+    },
+    {
+     "ro": "al doilea",
+     "he": "שני",
+     "en": "second"
+    },
+    {
+     "ro": "al treilea",
+     "he": "שלישי",
+     "en": "third"
+    },
+    {
+     "ro": "al patrulea",
+     "he": "רביעי",
+     "en": "fourth"
+    },
+    {
+     "ro": "ultimul",
+     "he": "אחרון",
+     "en": "last"
+    },
+    {
+     "ro": "prima",
+     "he": "ראשונה",
+     "en": "first (f.)"
+    },
+    {
+     "ro": "a doua",
+     "he": "שנייה",
+     "en": "second (f.)"
+    },
+    {
+     "ro": "a treia",
+     "he": "שלישית",
+     "en": "third (f.)"
+    },
+    {
+     "ro": "ultima",
+     "he": "אחרונה",
+     "en": "last (f.)"
+    },
+    {
+     "ro": "a cincea",
+     "he": "חמישית",
+     "en": "fifth (f.)"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "gr-07-l2": {
+   "words": [
+    {
+     "ro": "prima dată",
+     "he": "בפעם הראשונה",
+     "en": "the first time"
+    },
+    {
+     "ro": "a doua oară",
+     "he": "בפעם השנייה",
+     "en": "the second time"
+    },
+    {
+     "ro": "ultima dată",
+     "he": "בפעם האחרונה",
+     "en": "the last time"
+    },
+    {
+     "ro": "clasa a doua",
+     "he": "כיתה ב'",
+     "en": "second grade"
+    },
+    {
+     "ro": "etajul al treilea",
+     "he": "הקומה השלישית",
+     "en": "the third floor"
+    },
+    {
+     "ro": "al cincilea",
+     "he": "חמישי",
+     "en": "fifth"
+    },
+    {
+     "ro": "primii",
+     "he": "ראשונים",
+     "en": "first (m. pl.)"
+    }
+   ],
+   "guide": [
+    3,
+    0
+   ]
+  },
+  "gr-07-l3": {
+   "words": [
+    {
+     "ro": "întâi decembrie",
+     "he": "1 בדצמבר",
+     "en": "1 December"
+    },
+    {
+     "ro": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate"
+    },
+    {
+     "ro": "Carol întâi",
+     "he": "קרול הראשון",
+     "en": "Carol I"
+    },
+    {
+     "ro": "clasa întâi",
+     "he": "כיתה א'",
+     "en": "first grade"
+    },
+    {
+     "ro": "etajul întâi",
+     "he": "הקומה הראשונה",
+     "en": "the first floor"
+    },
+    {
+     "ro": "premiul întâi",
+     "he": "פרס ראשון",
+     "en": "first prize"
+    },
+    {
+     "ro": "Ziua Copilului",
+     "he": "יום הילד",
+     "en": "Children's Day"
+    },
+    {
+     "ro": "rege",
+     "he": "מלך",
+     "en": "king"
+    },
+    {
+     "ro": "Ziua Națională",
+     "he": "היום הלאומי",
+     "en": "National Day"
+    },
+    {
+     "ro": "M-am născut",
+     "he": "נולדתי",
+     "en": "I was born"
+    }
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "prima",
+   "he": "ראשונה",
+   "en": "first (f.)",
+   "tokens": [
+    {
+     "w": "prima",
+     "he": "ראשונה",
+     "en": "first (f.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form feminine singular]: first; prime (first in degree or salience); prime",
+      "prima (verb): to prevail, to take precedent",
+      "primă (noun) [accusative definite nominative singular]: bonus",
+      "dragoste la prima vedere (noun) [plural]: love at first sight"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "al treilea",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "treilea",
+     "he": "שלישי",
+     "en": "third (m.)",
+     "base": "al treilea",
+     "dict": [
+      "treilea (adj): third",
+      "treia (adj) [masculine]: third",
+      "douăzeci și treilea (adj) [canonical masculine neuter]: twenty-third",
+      "treizeci și treilea (adj) [canonical masculine neuter]: thirty-third",
+      "patruzeci și treilea (adj) [canonical masculine neuter]: forty-third"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Andrei este al doilea copil din familie.",
+   "he": "אנדריי הוא הילד השני במשפחה.",
+   "en": "Andrei is the second child in the family.",
+   "tokens": [
+    {
+     "w": "Andrei",
+     "he": "אנדריי",
+     "en": "Andrei",
+     "base": "Andrei",
+     "dict": [
+      "andrei (name): a male given name from Ancient Greek, equivalent to English Andrew",
+      "andreea (name) [masculine]: a female given name from Ancient Greek, equivalent to English Andrea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "doilea",
+     "he": "שני",
+     "en": "second (m.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj): second",
+      "doua (adj) [masculine]: second",
+      "douăzeci și doilea (adj) [canonical masculine neuter]: twenty-second",
+      "treizeci și doilea (adj) [canonical masculine neuter]: thirty-second",
+      "patruzeci și doilea (adj) [canonical masculine neuter]: forty-second"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    },
+    {
+     "w": "din",
+     "he": "ב־ (מתוך)",
+     "en": "in (out of)",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "familie",
+     "he": "משפחה",
+     "en": "family",
+     "base": "familie",
+     "dict": [
+      "familie (noun): family",
+      "nume de familie (noun) [plural]: family name",
+      "reuniune de familie (noun) [plural]: family reunion"
+     ],
+     "teacher": "משפחה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Azi este prima zi de școală.",
+   "he": "היום הוא היום הראשון של הלימודים.",
+   "en": "Today is the first day of school.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "prima",
+     "he": "ראשונה",
+     "en": "first (f.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form feminine singular]: first; prime (first in degree or salience); prime",
+      "prima (verb): to prevail, to take precedent",
+      "primă (noun) [accusative definite nominative singular]: bonus",
+      "dragoste la prima vedere (noun) [plural]: love at first sight"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Primul an a fost greu.",
+   "he": "השנה הראשונה הייתה קשה.",
+   "en": "The first year was hard.",
+   "tokens": [
+    {
+     "w": "Primul",
+     "he": "ראשון",
+     "en": "first (m.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form masculine neuter singular]: first; prime (first in degree or salience); prime",
+      "prim (noun) [accusative definite nominative singular]: decorative clothes border trim"
+     ]
+    },
+    {
+     "w": "an",
+     "he": "שנה",
+     "en": "year",
+     "base": "an",
+     "dict": [
+      "an (noun): year",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "an tropic (noun) [plural]: tropical year"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לעבר: הוא/היא)",
+     "en": "(past auxiliary: it)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "הייתה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "greu",
+     "he": "קשה",
+     "en": "hard",
+     "base": "greu",
+     "dict": [
+      "greu (adj): heavy; hard, difficult; pregnant",
+      "greu (noun): difficulty or hardship"
+     ],
+     "teacher": "קשה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Azi este ultima zi.",
+   "he": "היום זה היום האחרון.",
+   "en": "Today is the last day.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ultima",
+     "he": "אחרונה",
+     "en": "last (f.)",
+     "base": "ultim",
+     "dict": [
+      "ultim (adj) [accusative definite feminine form-of nominative singular]: ultimate, final, last"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "a treia",
+   "he": "השלישית (נקבה)",
+   "en": "the third (feminine)",
+   "tokens": [
+    {
+     "w": "a",
+     "he": "(סימן הסודר, נ׳)",
+     "en": "(ordinal marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "treia",
+     "he": "שלישית",
+     "en": "third (f.)",
+     "base": "al treilea",
+     "dict": [
+      "treilea (adj) [feminine]: third",
+      "treia (adj): third",
+      "douăzeci și treilea (adj) [feminine]: twenty-third",
+      "treizeci și treilea (adj) [feminine]: thirty-third",
+      "patruzeci și treilea (adj) [feminine]: forty-third"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "al doilea",
+   "he": "השני (זכר)",
+   "en": "the second (masculine)",
+   "tokens": [
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "doilea",
+     "he": "שני",
+     "en": "second (m.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj): second",
+      "doua (adj) [masculine]: second",
+      "douăzeci și doilea (adj) [canonical masculine neuter]: twenty-second",
+      "treizeci și doilea (adj) [canonical masculine neuter]: thirty-second",
+      "patruzeci și doilea (adj) [canonical masculine neuter]: forty-second"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "prima dată",
+   "he": "בפעם הראשונה",
+   "en": "the first time",
+   "tokens": [
+    {
+     "w": "prima",
+     "he": "ראשונה",
+     "en": "first (f.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form feminine singular]: first; prime (first in degree or salience); prime",
+      "prima (verb): to prevail, to take precedent",
+      "primă (noun) [accusative definite nominative singular]: bonus",
+      "dragoste la prima vedere (noun) [plural]: love at first sight"
+     ]
+    },
+    {
+     "w": "dată",
+     "he": "פעם",
+     "en": "time (occasion)",
+     "base": "dată",
+     "dict": [
+      "dat (adj) [feminine singular]: given",
+      "data (verb) [indicative perfect singular third-person]: to date",
+      "dată (noun): an instance, occasion, time; destiny, fate; a date, a precise time",
+      "odată pentru totdeauna (adv) [alternative]: once and for all"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "בפעם הראשונה",
+     "en": "the first time"
+    }
+   ]
+  },
+  {
+   "ro": "Fiul meu este în clasa a doua.",
+   "he": "הבן שלי בכיתה ב'.",
+   "en": "My son is in second grade.",
+   "tokens": [
+    {
+     "w": "Fiul",
+     "he": "הבן",
+     "en": "the son",
+     "base": "fiu",
+     "dict": [
+      "fiu (noun) [accusative definite nominative singular]: son"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "clasa",
+     "he": "הכיתה",
+     "en": "the grade (class)",
+     "base": "clasă",
+     "dict": [
+      "clasă (noun) [accusative definite nominative singular]: class; grade, year (level or grade in school or college)",
+      "clasa (verb): to classify; to file"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(סימן הסודר, נ׳)",
+     "en": "(ordinal marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "doua",
+     "he": "שנייה (ב')",
+     "en": "second (f.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj) [feminine]: second",
+      "doua (adj): second",
+      "douăzeci și doilea (adj) [feminine]: twenty-second",
+      "treizeci și doilea (adj) [feminine]: thirty-second",
+      "patruzeci și doilea (adj) [feminine]: forty-second"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 6,
+     "he": "בכיתה ב'",
+     "en": "in second grade"
+    }
+   ]
+  },
+  {
+   "ro": "Locuim la etajul al patrulea.",
+   "he": "אנחנו גרים בקומה הרביעית.",
+   "en": "We live on the fourth floor.",
+   "tokens": [
+    {
+     "w": "Locuim",
+     "he": "אנחנו גרים",
+     "en": "we live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative plural present]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "on / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "etajul",
+     "he": "הקומה",
+     "en": "the floor",
+     "base": "etaj",
+     "dict": [
+      "etaj (noun) [accusative definite nominative singular]: floor (a storey/story of a building)"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "patrulea",
+     "he": "רביעי",
+     "en": "fourth (m.)",
+     "base": "al patrulea",
+     "dict": [
+      "patrulea (adj): fourth",
+      "patra (adj) [masculine]: fourth",
+      "douăzeci și patrulea (adj) [canonical masculine neuter]: twenty-fourth",
+      "treizeci și patrulea (adj) [canonical masculine neuter]: thirty-fourth",
+      "patruzeci și patrulea (adj) [canonical masculine neuter]: forty-fourth"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc la etajul al cincilea.",
+   "he": "אני גר בקומה החמישית.",
+   "en": "I live on the fifth floor.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר/ה",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "on / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "etajul",
+     "he": "הקומה",
+     "en": "the floor",
+     "base": "etaj",
+     "dict": [
+      "etaj (noun) [accusative definite nominative singular]: floor (a storey/story of a building)"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cincilea",
+     "he": "חמישי",
+     "en": "fifth (m.)",
+     "base": "al cincilea",
+     "dict": [
+      "cincilea (adj): fifth",
+      "cincea (adj) [masculine]: fifth",
+      "douăzeci și cincilea (adj) [canonical masculine neuter]: twenty-fifth",
+      "treizeci și cincilea (adj) [canonical masculine neuter]: thirty-fifth",
+      "patruzeci și cincilea (adj) [canonical masculine neuter]: forty-fifth"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mihai și Dan au ajuns primii la lecție.",
+   "he": "מיכאי ודן הגיעו ראשונים לשיעור.",
+   "en": "Mihai and Dan arrived first at the lesson.",
+   "tokens": [
+    {
+     "w": "Mihai",
+     "he": "מיכאי",
+     "en": "Mihai",
+     "base": "Mihai",
+     "dict": [
+      "mihai (name): a male given name comparable to Michael"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "Dan",
+     "he": "דן",
+     "en": "Dan",
+     "base": "Dan"
+    },
+    {
+     "w": "au",
+     "he": "(עזר לעבר: הם)",
+     "en": "(past auxiliary: they)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative plural present third-person]: to have; to stand; Used to form other tenses.",
+      "au (verb): au (modal auxiliary, third-person plural form of avea, used with past participles to form perfect compus tenses)",
+      "au (conj): or",
+      "au (adv): well?, (now) really?",
+      "avea dreptate (verb) [indicative plural present third-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "ajuns",
+     "he": "הגיעו",
+     "en": "arrived",
+     "base": "a ajunge",
+     "dict": [
+      "ajunge (verb) [participle past]: to overtake, to catch up; to arrive; to reach",
+      "ajuns (noun): upstart; nouveau riche",
+      "ajunge cuțitul la os (verb) [participle past]: for the situation to become critical",
+      "ajunge la sapă de lemn (verb) [participle past]: to become very poor"
+     ]
+    },
+    {
+     "w": "primii",
+     "he": "ראשונים",
+     "en": "first (m. pl.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form masculine plural]: first; prime (first in degree or salience); prime",
+      "primi (verb) [first-person indicative perfect singular]: to receive, to get; to accept, acquiesce; to welcome, receive someone",
+      "primii (verb): first-person singular simple perfect indicative of primi"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "at / to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "lecție",
+     "he": "שיעור",
+     "en": "lesson",
+     "base": "lecție",
+     "dict": [
+      "lecție (noun): lesson"
+     ],
+     "teacher": "שיעור"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fiica mea este în clasa a cincea.",
+   "he": "הבת שלי בכיתה ה'.",
+   "en": "My daughter is in fifth grade.",
+   "tokens": [
+    {
+     "w": "Fiica",
+     "he": "הבת",
+     "en": "the daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun) [accusative definite nominative singular]: daughter"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "clasa",
+     "he": "הכיתה",
+     "en": "the grade (class)",
+     "base": "clasă",
+     "dict": [
+      "clasă (noun) [accusative definite nominative singular]: class; grade, year (level or grade in school or college)",
+      "clasa (verb): to classify; to file"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(סימן הסודר, נ׳)",
+     "en": "(ordinal marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "cincea",
+     "he": "חמישית (ה')",
+     "en": "fifth (f.)",
+     "base": "al cincilea",
+     "dict": [
+      "cincilea (adj) [feminine]: fifth",
+      "cincea (adj): fifth",
+      "douăzeci și cincilea (adj) [feminine]: twenty-fifth",
+      "treizeci și cincilea (adj) [feminine]: thirty-fifth",
+      "patruzeci și cincilea (adj) [feminine]: forty-fifth"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 6,
+     "he": "בכיתה ה'",
+     "en": "in fifth grade"
+    }
+   ]
+  },
+  {
+   "ro": "Locuim la etajul al doilea.",
+   "he": "אנחנו גרים בקומה השנייה.",
+   "en": "We live on the second floor.",
+   "tokens": [
+    {
+     "w": "Locuim",
+     "he": "אנחנו גרים",
+     "en": "we live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative plural present]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "on / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "etajul",
+     "he": "הקומה",
+     "en": "the floor",
+     "base": "etaj",
+     "dict": [
+      "etaj (noun) [accusative definite nominative singular]: floor (a storey/story of a building)"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "doilea",
+     "he": "שני",
+     "en": "second (m.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj): second",
+      "doua (adj) [masculine]: second",
+      "douăzeci și doilea (adj) [canonical masculine neuter]: twenty-second",
+      "treizeci și doilea (adj) [canonical masculine neuter]: thirty-second",
+      "patruzeci și doilea (adj) [canonical masculine neuter]: forty-second"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "a doua oară",
+   "he": "בפעם השנייה",
+   "en": "the second time",
+   "tokens": [
+    {
+     "w": "a",
+     "he": "(סימן הסודר, נ׳)",
+     "en": "(ordinal marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "doua",
+     "he": "שנייה",
+     "en": "second (f.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj) [feminine]: second",
+      "doua (adj): second",
+      "douăzeci și doilea (adj) [feminine]: twenty-second",
+      "treizeci și doilea (adj) [feminine]: thirty-second",
+      "patruzeci și doilea (adj) [feminine]: forty-second"
+     ]
+    },
+    {
+     "w": "oară",
+     "he": "פעם",
+     "en": "time (occasion)",
+     "base": "oară",
+     "dict": [
+      "oară (noun): a time, instance; poultry"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "בפעם השנייה",
+     "en": "the second time"
+    }
+   ]
+  },
+  {
+   "ro": "1 decembrie",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "1",
+     "he": "1 (קוראים: întâi)",
+     "en": "1 (read: întâi)",
+     "base": "1"
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce sărbătorim pe întâi decembrie?",
+   "he": "את היום הלאומי של רומניה",
+   "en": "Romania's National Day (Ziua Națională)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "sărbătorim",
+     "he": "אנחנו חוגגים",
+     "en": "we celebrate",
+     "base": "a sărbători",
+     "dict": [
+      "sărbători (verb) [first-person indicative plural present]: to celebrate"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "întâi",
+     "he": "ראשון (1 בחודש)",
+     "en": "first (1st of the month)",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "ב־1 בדצמבר",
+     "en": "on 1 December"
+    }
+   ]
+  },
+  {
+   "ro": "Ziua Copilului este pe întâi iunie.",
+   "he": "יום הילד הוא ב-1 ביוני.",
+   "en": "Children's Day is on 1 June.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Copilului",
+     "he": "של הילד",
+     "en": "of the child",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [dative definite genitive singular]: child"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "întâi",
+     "he": "ראשון (1 בחודש)",
+     "en": "first (1st of the month)",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "iunie",
+     "he": "יוני",
+     "en": "June",
+     "base": "iunie",
+     "dict": [
+      "iunie (noun): June"
+     ],
+     "teacher": "יוני"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "יום הילד",
+     "en": "Children's Day"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "ב־1 ביוני",
+     "en": "on 1 June"
+    }
+   ]
+  },
+  {
+   "ro": "2 decembrie",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "2",
+     "he": "2",
+     "en": "2",
+     "base": "2"
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Carol întâi a fost primul rege al României.",
+   "he": "קרול הראשון היה המלך הראשון של רומניה.",
+   "en": "Carol I was the first king of Romania.",
+   "tokens": [
+    {
+     "w": "Carol",
+     "he": "קרול",
+     "en": "Carol",
+     "base": "Carol",
+     "dict": [
+      "carol (name): a male given name from Latin, equivalent to English Charles"
+     ]
+    },
+    {
+     "w": "întâi",
+     "he": "הראשון",
+     "en": "the First",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לעבר: הוא)",
+     "en": "(past auxiliary: he)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "היה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "primul",
+     "he": "הראשון",
+     "en": "the first (m.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form masculine neuter singular]: first; prime (first in degree or salience); prime",
+      "prim (noun) [accusative definite nominative singular]: decorative clothes border trim"
+     ]
+    },
+    {
+     "w": "rege",
+     "he": "מלך",
+     "en": "king",
+     "base": "rege",
+     "dict": [
+      "rege (noun): king",
+      "regină (noun) [masculine]: queen"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "של",
+     "en": "of (m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "רומניה",
+     "en": "Romania (genitive)",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "קרול הראשון",
+     "en": "Carol I"
+    }
+   ]
+  },
+  {
+   "ro": "Fiul meu are șapte ani și este în clasa întâi.",
+   "he": "הבן שלי בן שבע והוא בכיתה א'.",
+   "en": "My son is seven and he is in first grade.",
+   "tokens": [
+    {
+     "w": "Fiul",
+     "he": "הבן",
+     "en": "the son",
+     "base": "fiu",
+     "dict": [
+      "fiu (noun) [accusative definite nominative singular]: son"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "șapte",
+     "he": "שבע",
+     "en": "seven",
+     "base": "șapte",
+     "dict": [
+      "șapte (num): seven"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "clasa",
+     "he": "הכיתה",
+     "en": "the grade (class)",
+     "base": "clasă",
+     "dict": [
+      "clasă (noun) [accusative definite nominative singular]: class; grade, year (level or grade in school or college)",
+      "clasa (verb): to classify; to file"
+     ]
+    },
+    {
+     "w": "întâi",
+     "he": "א' (ראשונה)",
+     "en": "first",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "הוא בן שבע",
+     "en": "he is seven (years old)"
+    },
+    {
+     "from": 8,
+     "to": 9,
+     "he": "כיתה א'",
+     "en": "first grade"
+    }
+   ]
+  },
+  {
+   "ro": "Ziua Națională este pe întâi decembrie.",
+   "he": "היום הלאומי הוא ב-1 בדצמבר.",
+   "en": "The National Day is on 1 December.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Națională",
+     "he": "הלאומי",
+     "en": "national (f.)",
+     "base": "național",
+     "dict": [
+      "național (adj) [feminine singular]: national"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "întâi",
+     "he": "ראשון (1 בחודש)",
+     "en": "first (1st of the month)",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "היום הלאומי",
+     "en": "the National Day"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "ב־1 בדצמבר",
+     "en": "on 1 December"
+    }
+   ]
+  },
+  {
+   "ro": "Ziua Muncii este pe întâi mai. (1)",
+   "he": "יום העבודה הוא ב-1 במאי.",
+   "en": "Labour Day is on 1 May.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Muncii",
+     "he": "של העבודה",
+     "en": "of labour",
+     "base": "muncă",
+     "dict": [
+      "muncă (noun) [dative definite genitive singular]: work, labour",
+      "munci (verb) [first-person indicative perfect singular]: to work"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "întâi",
+     "he": "ראשון (1 בחודש)",
+     "en": "first (1st of the month)",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "מאי",
+     "en": "May",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "1",
+     "he": "1",
+     "en": "1",
+     "base": "1"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "יום העבודה",
+     "en": "Labour Day"
+    },
+    {
+     "from": 3,
+     "to": 5,
+     "he": "ב־1 במאי",
+     "en": "on 1 May"
+    }
+   ]
+  },
+  {
+   "ro": "doi decembrie",
+   "he": "‏2 בדצמבר",
+   "en": "2 December",
+   "tokens": [
+    {
+     "w": "doi",
+     "he": "שניים (2)",
+     "en": "two (2)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "2 בדצמבר",
+     "en": "2 December"
+    }
+   ]
+  },
+  {
+   "ro": "M-am născut pe întâi martie.",
+   "he": "נולדתי ב-1 במרץ.",
+   "en": "I was born on 1 March.",
+   "tokens": [
+    {
+     "w": "M-am",
+     "he": "(אני, חוזר + עבר)",
+     "en": "I (reflexive + past)",
+     "base": "m-am",
+     "dict": [
+      "m-am (contraction): contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)"
+     ]
+    },
+    {
+     "w": "născut",
+     "he": "נולד/ה",
+     "en": "born",
+     "base": "a naște",
+     "dict": [
+      "născut (adj): born",
+      "naște (verb) [form-of participle past]: to give birth to; to bear; to be born"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "întâi",
+     "he": "ראשון (1 בחודש)",
+     "en": "first (1st of the month)",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "martie",
+     "he": "מרץ",
+     "en": "March",
+     "base": "martie",
+     "dict": [
+      "martie (noun): March"
+     ],
+     "teacher": "מרץ"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "נולדתי",
+     "en": "I was born"
+    },
+    {
+     "from": 2,
+     "to": 4,
+     "he": "ב־1 במרץ",
+     "en": "on 1 March"
+    }
+   ]
+  },
+  {
+   "ro": "Când este Ziua Națională a României?",
+   "he": "מתי היום הלאומי של רומניה?",
+   "en": "When is Romania's National Day?",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Națională",
+     "he": "הלאומי",
+     "en": "national (f.)",
+     "base": "național",
+     "dict": [
+      "național (adj) [feminine singular]: national"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "של",
+     "en": "of (f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "רומניה",
+     "en": "Romania (genitive)",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "היום הלאומי של רומניה",
+     "en": "Romania's National Day"
+    }
+   ]
+  },
+  {
+   "ro": "Ziua Națională a României este pe întâi decembrie.",
+   "he": "היום הלאומי של רומניה הוא ב-1 בדצמבר.",
+   "en": "Romania's National Day is on 1 December.",
+   "tokens": [
+    {
+     "w": "Ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Națională",
+     "he": "הלאומי",
+     "en": "national (f.)",
+     "base": "național",
+     "dict": [
+      "național (adj) [feminine singular]: national"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "של",
+     "en": "of (f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "României",
+     "he": "רומניה",
+     "en": "Romania (genitive)",
+     "base": "România",
+     "dict": [
+      "românia (name) [dative genitive]: Romania (a country in Southeastern Europe)",
+      "românie (noun) [dative definite genitive]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pe",
+     "he": "ב־",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "întâi",
+     "he": "ראשון (1 בחודש)",
+     "en": "first (1st of the month)",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    },
+    {
+     "w": "decembrie",
+     "he": "דצמבר",
+     "en": "December",
+     "base": "decembrie",
+     "dict": [
+      "decembrie (noun): December"
+     ],
+     "teacher": "דצמבר"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "היום הלאומי של רומניה",
+     "en": "Romania's National Day"
+    },
+    {
+     "from": 5,
+     "to": 7,
+     "he": "ב־1 בדצמבר",
+     "en": "on 1 December"
+    }
+   ]
+  },
+  {
+   "ro": "Primul an în România a fost greu.",
+   "he": "השנה הראשונה ברומניה הייתה קשה.",
+   "en": "The first year in Romania was hard.",
+   "tokens": [
+    {
+     "w": "Primul",
+     "he": "ראשון",
+     "en": "first (m.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form masculine neuter singular]: first; prime (first in degree or salience); prime",
+      "prim (noun) [accusative definite nominative singular]: decorative clothes border trim"
+     ]
+    },
+    {
+     "w": "an",
+     "he": "שנה",
+     "en": "year",
+     "base": "an",
+     "dict": [
+      "an (noun): year",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "an-tan-te (phrase) [alternative]: eeny, meeny, miny, moe",
+      "an tropic (noun) [plural]: tropical year"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "(עזר לעבר: הוא/היא)",
+     "en": "(past auxiliary: it)",
+     "base": "a avea",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "fost",
+     "he": "הייתה",
+     "en": "was",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [participle past]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fost (adj): former",
+      "fost (noun): ex-boyfriend",
+      "fostă (noun) [masculine]: ex-girlfriend",
+      "fi chit (verb) [participle past]: be even (on equal moral terms)"
+     ]
+    },
+    {
+     "w": "greu",
+     "he": "קשה",
+     "en": "hard",
+     "base": "greu",
+     "dict": [
+      "greu (adj): heavy; hard, difficult; pregnant",
+      "greu (noun): difficulty or hardship"
+     ],
+     "teacher": "קשה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Azi este ultima zi de școală.",
+   "he": "היום הוא היום האחרון של בית הספר.",
+   "en": "Today is the last day of school.",
+   "tokens": [
+    {
+     "w": "Azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ultima",
+     "he": "אחרונה",
+     "en": "last (f.)",
+     "base": "ultim",
+     "dict": [
+      "ultim (adj) [accusative definite feminine form-of nominative singular]: ultimate, final, last"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este prima dată în România?",
+   "he": "זו הפעם הראשונה שלך ברומניה?",
+   "en": "Is it your first time in Romania?",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זו",
+     "en": "is it",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "prima",
+     "he": "ראשונה",
+     "en": "first (f.)",
+     "base": "prim",
+     "dict": [
+      "prim (adj) [definite error-unrecognized-form feminine singular]: first; prime (first in degree or salience); prime",
+      "prima (verb): to prevail, to take precedent",
+      "primă (noun) [accusative definite nominative singular]: bonus",
+      "dragoste la prima vedere (noun) [plural]: love at first sight"
+     ]
+    },
+    {
+     "w": "dată",
+     "he": "פעם",
+     "en": "time (occasion)",
+     "base": "dată",
+     "dict": [
+      "dat (adj) [feminine singular]: given",
+      "data (verb) [indicative perfect singular third-person]: to date",
+      "dată (noun): an instance, occasion, time; destiny, fate; a date, a precise time",
+      "odată pentru totdeauna (adv) [alternative]: once and for all"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "הפעם הראשונה",
+     "en": "the first time"
+    }
+   ]
+  },
+  {
+   "ro": "Andrei este al doilea copil.",
+   "he": "אנדריי הוא הילד השני.",
+   "en": "Andrei is the second child.",
+   "tokens": [
+    {
+     "w": "Andrei",
+     "he": "אנדריי",
+     "en": "Andrei",
+     "base": "Andrei",
+     "dict": [
+      "andrei (name): a male given name from Ancient Greek, equivalent to English Andrew",
+      "andreea (name) [masculine]: a female given name from Ancient Greek, equivalent to English Andrea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "doilea",
+     "he": "שני",
+     "en": "second (m.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj): second",
+      "doua (adj) [masculine]: second",
+      "douăzeci și doilea (adj) [canonical masculine neuter]: twenty-second",
+      "treizeci și doilea (adj) [canonical masculine neuter]: thirty-second",
+      "patruzeci și doilea (adj) [canonical masculine neuter]: forty-second"
+     ]
+    },
+    {
+     "w": "copil",
+     "he": "ילד",
+     "en": "child",
+     "base": "copil",
+     "dict": [
+      "copil (noun): child",
+      "copil (name): a surname",
+      "joacă de copii (noun) [alternative]: child's play"
+     ],
+     "teacher": "ילד / ילדה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ana este a treia fiică.",
+   "he": "אנה היא הבת השלישית.",
+   "en": "Ana is the third daughter.",
+   "tokens": [
+    {
+     "w": "Ana",
+     "he": "אנה",
+     "en": "Ana",
+     "base": "Ana",
+     "dict": [
+      "ana (name): Ana, a female given name, equivalent to English Ann, Anna, or Anne"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "a",
+     "he": "(סימן הסודר, נ׳)",
+     "en": "(ordinal marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "treia",
+     "he": "שלישית",
+     "en": "third (f.)",
+     "base": "al treilea",
+     "dict": [
+      "treilea (adj) [feminine]: third",
+      "treia (adj): third",
+      "douăzeci și treilea (adj) [feminine]: twenty-third",
+      "treizeci și treilea (adj) [feminine]: thirty-third",
+      "patruzeci și treilea (adj) [feminine]: forty-third"
+     ]
+    },
+    {
+     "w": "fiică",
+     "he": "בת",
+     "en": "daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun): daughter"
+     ],
+     "teacher": "בת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "A doua zi am plecat la Brașov.",
+   "he": "למחרת נסענו לברשוב.",
+   "en": "The next day we left for Brașov.",
+   "tokens": [
+    {
+     "w": "A",
+     "he": "(סימן הסודר, נ׳)",
+     "en": "(ordinal marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "doua",
+     "he": "שנייה",
+     "en": "second (f.)",
+     "base": "al doilea",
+     "dict": [
+      "doilea (adj) [feminine]: second",
+      "doua (adj): second",
+      "douăzeci și doilea (adj) [feminine]: twenty-second",
+      "treizeci și doilea (adj) [feminine]: thirty-second",
+      "patruzeci și doilea (adj) [feminine]: forty-second"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    },
+    {
+     "w": "am",
+     "he": "(עזר לעבר: אנחנו)",
+     "en": "(past auxiliary: we)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "plecat",
+     "he": "נסענו",
+     "en": "left",
+     "base": "a pleca",
+     "dict": [
+      "pleca (verb) [participle past]: to leave, depart; to bow",
+      "plecat (noun): gone, left"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "Brașov",
+     "he": "ברשוב",
+     "en": "Brașov",
+     "base": "Brașov",
+     "dict": [
+      "brașov (name): Brașov (the capital city of Brașov County in Transylvania, in central Romania); Brașov (a county in Transylvania, in central Romania)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "למחרת",
+     "en": "the next day"
+    }
+   ]
+  },
+  {
+   "ro": "Fiica mea este în clasa întâi.",
+   "he": "הבת שלי בכיתה א'.",
+   "en": "My daughter is in first grade.",
+   "tokens": [
+    {
+     "w": "Fiica",
+     "he": "הבת",
+     "en": "the daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun) [accusative definite nominative singular]: daughter"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "clasa",
+     "he": "הכיתה",
+     "en": "the grade (class)",
+     "base": "clasă",
+     "dict": [
+      "clasă (noun) [accusative definite nominative singular]: class; grade, year (level or grade in school or college)",
+      "clasa (verb): to classify; to file"
+     ]
+    },
+    {
+     "w": "întâi",
+     "he": "א' (ראשונה)",
+     "en": "first",
+     "base": "întâi",
+     "dict": [
+      "întâi (adj): first",
+      "întâi (adv): at first; firstly, first of all, first",
+      "întâi (noun): leader; people of old; beginning",
+      "ecuație de gradul întâi (noun) [plural]: linear equation",
+      "etaj întâi (noun) [plural]: ground floor"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 4,
+     "to": 5,
+     "he": "כיתה א'",
+     "en": "first grade"
+    }
+   ]
+  },
+  {
+   "ro": "La al câtelea etaj locuiți?",
+   "he": "באיזו קומה אתם גרים?",
+   "en": "Which floor do you live on?",
+   "tokens": [
+    {
+     "w": "La",
+     "he": "ב־",
+     "en": "on / at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "al",
+     "he": "(סימן הסודר, ז׳)",
+     "en": "(ordinal marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "câtelea",
+     "he": "איזה במספר",
+     "en": "which (in order)",
+     "base": "câtelea"
+    },
+    {
+     "w": "etaj",
+     "he": "קומה",
+     "en": "floor",
+     "base": "etaj",
+     "dict": [
+      "etaj (noun): floor (a storey/story of a building)"
+     ]
+    },
+    {
+     "w": "locuiți",
+     "he": "אתם גרים",
+     "en": "you live (pl./formal)",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [indicative plural present second-person]: to reside, to dwell",
+      "locuit (adj) [masculine plural]: inhabited"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 3,
+     "he": "באיזו קומה",
+     "en": "on which floor"
+    }
+   ]
+  }
+ ]
+}

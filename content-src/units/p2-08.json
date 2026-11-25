@@ -1,0 +1,359 @@
+{
+  "id": "p2-08",
+  "titleRo": "Clima și anotimpurile",
+  "title": {"he": "מזג אוויר ועונות השנה", "en": "Weather & seasons"},
+  "subtitle": {"he": "יורד גשם, ירד שלג, יהיה קר – כש־ וכי", "en": "It rains, it snowed, it'll be cold – when and because"},
+  "icon": "❄",
+  "stamp": "Năsăud",
+  "skills": [
+    {"id": "vocab.weather", "area": "vocab", "title": {"he": "מזג אוויר וטבע", "en": "Weather & nature"}},
+    {"id": "articles.definite", "area": "articles", "title": {"he": "יידוע בסוף המילה (‎-ul, -a, -le)", "en": "Definite article (-ul, -a, -le)"}},
+    {"id": "verbs.weather", "area": "verbs", "title": {"he": "פעלי מזג אוויר (plouă, ninge)", "en": "Weather verbs (plouă, ninge)"}},
+    {"id": "phrases.connectors-ca-sa", "area": "phrases", "title": {"he": "מילות קישור: că, să, când, pentru că", "en": "Connectors: că, să, când, pentru că"}},
+    {"id": "vocab.adverbs", "area": "vocab", "title": {"he": "תוארי פועל (bine, repede, încet…)", "en": "Adverbs (bine, repede, încet…)"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "עונות ומזג אוויר: עם יידוע ובלי", "en": "Seasons and weather: with and without the article"},
+      "body": {
+        "he": "היידוע בא בסוף המילה: ‎-ul ברוב הזכר והניטרלי (vântul, cerul), ‎-le אחרי ‎-e (soarele), ‎-a בנקבה (ploaia, iarna). עונה עם יידוע, לבדה, פירושה ׳ב…׳: Iarna ninge = בחורף יורד שלג. בביטוי E soare (שמשי) אין יידוע.",
+        "en": "The article goes at the end: -ul for most masculine and neuter words (vântul, cerul), -le after -e (soarele), -a for feminine (ploaia, iarna). A season with the article, on its own, means 'in…': Iarna ninge = In winter it snows. The phrase E soare (it's sunny) has no article."
+      },
+      "table": [
+        ["fără articol", "cu articol", "עברית / English"],
+        ["vânt", "vântul", "רוח / wind"],
+        ["soare", "soarele", "שמש / sun"],
+        ["ploaie", "ploaia", "גשם / rain"],
+        ["ninsoare", "ninsoarea", "שלג (יורד) / snowfall"],
+        ["cer", "cerul", "שמיים / sky"],
+        ["primăvară", "primăvara", "אביב / spring"],
+        ["vară", "vara", "קיץ / summer"],
+        ["toamnă", "toamna", "סתיו / autumn"],
+        ["iarnă", "iarna", "חורף / winter"]
+      ],
+      "examples": [
+        {"ro": "Iarna ninge și e frig.", "tr": {"he": "בחורף יורד שלג וקר.", "en": "In winter it snows and it's cold."}},
+        {"ro": "Vara e cald și mergem la mare.", "tr": {"he": "בקיץ חם ואנחנו נוסעים לים.", "en": "In summer it's hot and we go to the seaside."}},
+        {"ro": "Îmi place ploaia.", "tr": {"he": "אני אוהב/ת את הגשם.", "en": "I like the rain."}}
+      ]
+    },
+    {
+      "title": {"he": "פעלי מזג אוויר בשלושה זמנים", "en": "Weather verbs in three tenses"},
+      "body": {
+        "he": "כמו ׳יורד גשם׳ בעברית, plouă ו-ninge באים בלי נושא, רק בצורת el. עבר: a + צורת העבר (a plouat, a nins). עתיד: o să + צורה מיוחדת (o să plouă, o să ningă). ל-răsare ול-apune יש נושא: soarele. ועם a fi: e frig, a fost frig, o să fie frig.",
+        "en": "Like 'it rains', plouă and ninge have no real subject and use only the el form. Past: a + past form (a plouat, a nins). Future: o să + a special form (o să plouă, o să ningă). Răsare and apune have a subject: soarele. With a fi: e frig, a fost frig, o să fie frig."
+      },
+      "table": [
+        ["", "acum / now", "ieri / yesterday", "mâine / tomorrow"],
+        ["גשם / rain", "plouă", "a plouat", "o să plouă"],
+        ["שלג / snow", "ninge", "a nins", "o să ningă"],
+        ["רוח / wind", "bate vântul", "a bătut vântul", "o să bată vântul"],
+        ["זריחה / sunrise", "răsare", "a răsărit", "o să răsară"],
+        ["שקיעה / sunset", "apune", "a apus", "o să apună"],
+        ["קר / cold", "e frig", "a fost frig", "o să fie frig"]
+      ],
+      "examples": [
+        {"ro": "Azi plouă și bate vântul.", "tr": {"he": "היום יורד גשם ונושבת רוח.", "en": "Today it's raining and the wind is blowing."}},
+        {"ro": "Ieri a nins la munte.", "tr": {"he": "אתמול ירד שלג בהרים.", "en": "Yesterday it snowed in the mountains."}},
+        {"ro": "Soarele răsare dimineața și apune seara.", "tr": {"he": "השמש זורחת בבוקר ושוקעת בערב.", "en": "The sun rises in the morning and sets in the evening."}}
+      ]
+    },
+    {
+      "title": {"he": "când ו-pentru că", "en": "când and pentru că"},
+      "body": {
+        "he": "când = כש־ (זמן): Când plouă, stăm acasă. pentru că = כי (סיבה): Îmi place vara pentru că e cald. על השאלה De ce? (למה?) עונים Pentru că… כשמשפט ה-când בא ראשון, שמים אחריו פסיק.",
+        "en": "Când = when (time): Când plouă, stăm acasă. Pentru că = because (reason): Îmi place vara pentru că e cald. The question De ce? (why?) is answered with Pentru că… When the când clause comes first, put a comma after it."
+      },
+      "examples": [
+        {"ro": "Când ninge, copiii se joacă afară.", "tr": {"he": "כשיורד שלג, הילדים משחקים בחוץ.", "en": "When it snows, the children play outside."}},
+        {"ro": "— De ce stați acasă? — Pentru că plouă.", "tr": {"he": "— למה אתם נשארים בבית? — כי יורד גשם.", "en": "— Why are you staying at home? — Because it's raining."}},
+        {"ro": "Îmi place toamna pentru că nu e foarte cald.", "tr": {"he": "אני אוהב/ת את הסתיו כי לא חם מדי.", "en": "I like autumn because it's not too hot."}}
+      ]
+    },
+    {
+      "title": {"he": "מתי ואיך: תוארי פועל", "en": "When and how: adverbs"},
+      "body": {
+        "he": "תואר הפועל אומר מתי או איך קורה משהו, והוא לא משתנה אף פעם. niciodată (אף פעם) דורש nu לפני הפועל, בדיוק כמו ׳אף פעם לא׳ בעברית: Nu ninge niciodată în Eilat. מילת הזמן קובעת את זמן הפועל: ieri a plouat, mâine o să plouă.",
+        "en": "An adverb says when or how something happens, and it never changes form. Niciodată (never) needs nu before the verb, just as Hebrew says 'never not': Nu ninge niciodată în Eilat. The time word sets the tense: ieri a plouat, mâine o să plouă."
+      },
+      "table": [
+        ["מתי / when", "עברית / English", "איך / how", "עברית / English"],
+        ["azi", "היום / today", "bine", "טוב / well"],
+        ["mâine", "מחר / tomorrow", "frumos", "יפה / nicely"],
+        ["ieri", "אתמול / yesterday", "încet", "לאט / slowly"],
+        ["acum", "עכשיו / now", "repede", "מהר / quickly"],
+        ["deseori", "לעיתים קרובות / often", "tare", "חזק / hard"],
+        ["niciodată", "אף פעם / never", "ușor", "בקלות, קלות / easily, lightly"]
+      ],
+      "examples": [
+        {"ro": "Azi bate vântul tare.", "tr": {"he": "היום נושבת רוח חזקה.", "en": "Today the wind is blowing hard."}},
+        {"ro": "Toamna plouă deseori.", "tr": {"he": "בסתיו יורד גשם לעיתים קרובות.", "en": "In autumn it often rains."}},
+        {"ro": "Nu ninge niciodată în Eilat.", "tr": {"he": "באילת אף פעם לא יורד שלג.", "en": "It never snows in Eilat."}}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "p2-08-l1",
+      "title": {"he": "ארבע העונות", "en": "The four seasons"},
+      "exercises": [
+        {"id": "p2-08-l1-e01", "type": "match", "skill": "vocab.weather",
+         "pairs": [
+           {"ro": "primăvară", "tr": {"he": "אביב", "en": "spring"}},
+           {"ro": "vară", "tr": {"he": "קיץ", "en": "summer"}},
+           {"ro": "toamnă", "tr": {"he": "סתיו", "en": "autumn"}},
+           {"ro": "iarnă", "tr": {"he": "חורף", "en": "winter"}},
+           {"ro": "anotimp", "tr": {"he": "עונה", "en": "season"}}
+         ]},
+        {"id": "p2-08-l1-e02", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "מה פירוש המילה?", "en": "What does this mean?"},
+         "ro": "soarele",
+         "options": [{"he": "השמש", "en": "the sun"}, {"he": "השמיים", "en": "the sky"}, {"he": "הרוח", "en": "the wind"}],
+         "answer": "the sun",
+         "explain": {"he": "soare = שמש, ו-‎-le בסוף הוא היידוע: soarele = השמש. השמיים = cerul, הרוח = vântul.", "en": "Soare = sun, and the final -le is the article: soarele = the sun. The sky = cerul, the wind = vântul."}},
+        {"id": "p2-08-l1-e03", "type": "match", "skill": "vocab.weather",
+         "pairs": [
+           {"ro": "vânt", "tr": {"he": "רוח", "en": "wind"}},
+           {"ro": "soare", "tr": {"he": "שמש", "en": "sun"}},
+           {"ro": "ploaie", "tr": {"he": "גשם", "en": "rain"}},
+           {"ro": "ninsoare", "tr": {"he": "שלג (יורד)", "en": "snowfall"}},
+           {"ro": "cer", "tr": {"he": "שמיים", "en": "sky"}}
+         ]},
+        {"id": "p2-08-l1-e04", "type": "listen", "skill": "vocab.weather",
+         "ro": "Primăvara înfloresc pomii.",
+         "options": [
+           {"he": "באביב העצים פורחים", "en": "In spring the trees blossom"},
+           {"he": "בסתיו העלים נושרים", "en": "In autumn the leaves fall"},
+           {"he": "בחורף יורד שלג", "en": "In winter it snows"}
+         ],
+         "answer": "In spring the trees blossom",
+         "explain": {"he": "primăvara (עם ‎-a) = באביב. a înflori = לפרוח, pomii = העצים.", "en": "Primăvara (with -a) = in spring. A înflori = to blossom, pomii = the trees."}},
+        {"id": "p2-08-l1-e05", "type": "choice", "skill": "vocab.weather",
+         "prompt": {"he": "באיזו עונה מדובר?", "en": "Which season is this?"},
+         "ro": "Toamna cad frunzele.",
+         "options": [{"he": "סתיו", "en": "autumn"}, {"he": "אביב", "en": "spring"}, {"he": "קיץ", "en": "summer"}],
+         "answer": "autumn",
+         "explain": {"he": "toamna = בסתיו. cad frunzele = העלים נושרים (a cădea = ליפול).", "en": "Toamna = in autumn. Cad frunzele = the leaves fall (a cădea = to fall)."}},
+        {"id": "p2-08-l1-e06", "type": "choice", "skill": "vocab.weather",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this mean?"},
+         "ro": "E frig.",
+         "options": [{"he": "קר", "en": "It's cold"}, {"he": "חם", "en": "It's warm"}, {"he": "יורד גשם", "en": "It's raining"}],
+         "answer": "It's cold",
+         "explain": {"he": "E frig = קר (e = este). חם = E cald. בעברית אומרים רק ׳קר׳, ברומנית מוסיפים e.", "en": "E frig = it's cold (e = este). Warm = E cald. Hebrew just says 'cold'; Romanian adds e."}},
+        {"id": "p2-08-l1-e07", "type": "choice", "skill": "verbs.weather",
+         "prompt": {"he": "מה פירוש המילה?", "en": "What does this mean?"},
+         "ro": "Plouă.",
+         "options": [{"he": "יורד גשם", "en": "It's raining"}, {"he": "יורד שלג", "en": "It's snowing"}, {"he": "נושבת רוח", "en": "It's windy"}],
+         "answer": "It's raining",
+         "explain": {"he": "plouă (מ-a ploua) = יורד גשם, ובא בלי נושא, כמו בעברית. ׳יורד שלג׳ = ninge, והשם ׳גשם׳ = ploaie.", "en": "Plouă (from a ploua) = it's raining, with no subject, like Hebrew. 'It's snowing' = ninge, and the noun 'rain' = ploaie."}},
+        {"id": "p2-08-l1-e08", "type": "listen", "skill": "verbs.weather",
+         "ro": "Mâine o să fie soare.",
+         "options": [
+           {"he": "מחר יהיה שמשי", "en": "Tomorrow it will be sunny"},
+           {"he": "היום שמשי", "en": "Today it's sunny"},
+           {"he": "אתמול היה שמשי", "en": "Yesterday it was sunny"}
+         ],
+         "answer": "Tomorrow it will be sunny",
+         "explain": {"he": "mâine = מחר, ו-o să fie = יהיה (העתיד של a fi). ׳היום שמשי׳ = Azi e soare, ׳אתמול היה׳ = Ieri a fost soare.", "en": "Mâine = tomorrow, and o să fie = it will be (future of a fi). 'Today it's sunny' = Azi e soare, 'yesterday it was' = Ieri a fost soare."}},
+        {"id": "p2-08-l1-e09", "type": "cloze", "skill": "vocab.weather",
+         "ro": "Vara e ___ și mergem la mare.",
+         "options": ["cald", "frig", "ploaie"],
+         "answer": "cald",
+         "tr": {"he": "בקיץ חם ואנחנו נוסעים לים.", "en": "In summer it's hot and we go to the seaside."},
+         "explain": {"he": "vara = בקיץ, ובקיץ חם: cald. frig = קר. ploaie הוא שם עצם (גשם), לא תיאור.", "en": "Vara = in summer, and summer is hot: cald. Frig = cold. Ploaie is a noun (rain), not a description."}},
+        {"id": "p2-08-l1-e10", "type": "choice", "skill": "articles.definite",
+         "prompt": {"he": "איזו מילה פירושה ׳הגשם׳?", "en": "Which word means 'the rain'?"},
+         "options": ["ploaia", "ploaie", "o ploaie"],
+         "answer": "ploaia",
+         "explain": {"he": "ploaie היא נקבה; ביידוע ה-e שבסוף הופך ל-a: ploaia. o ploaie = גשם (סתמי, ׳גשם אחד׳).", "en": "Ploaie is feminine; with the article the final e becomes a: ploaia. O ploaie = a rain (indefinite)."}},
+        {"id": "p2-08-l1-e11", "type": "cloze", "skill": "vocab.weather",
+         "ro": "___ ninge și e frig.",
+         "options": ["Iarna", "Vara", "Primăvara"],
+         "answer": "Iarna",
+         "tr": {"he": "בחורף יורד שלג וקר.", "en": "In winter it snows and it's cold."},
+         "explain": {"he": "שלג וקור = חורף: iarna. עונה עם יידוע בראש המשפט פירושה ׳ב…׳: iarna = בחורף.", "en": "Snow and cold = winter: iarna. A season with the article at the start means 'in…': iarna = in winter."}},
+        {"id": "p2-08-l1-e12", "type": "build", "skill": "vocab.weather",
+         "tr": {"he": "היום שמשי וחם.", "en": "Today it's sunny and warm."},
+         "answer": "Azi e soare și cald.",
+         "accept": ["E soare și cald azi.", "Azi e cald și soare.", "E cald și soare azi."],
+         "distractors": ["soarele", "frig", "ploaia"],
+         "explain": {"he": "בביטוי e soare אין יידוע (לא e soarele). cald = חם, frig = קר.", "en": "The phrase e soare has no article (not e soarele). Cald = warm, frig = cold."}}
+      ]
+    },
+    {
+      "id": "p2-08-l2",
+      "title": {"he": "גשם ושלג בשלושה זמנים", "en": "Rain and snow in three tenses"},
+      "exercises": [
+        {"id": "p2-08-l2-e01", "type": "match", "skill": "verbs.weather",
+         "pairs": [
+           {"ro": "plouă", "tr": {"he": "יורד גשם", "en": "it's raining"}},
+           {"ro": "ninge", "tr": {"he": "יורד שלג", "en": "it's snowing"}},
+           {"ro": "bate vântul", "tr": {"he": "נושבת רוח", "en": "the wind is blowing"}},
+           {"ro": "soarele răsare", "tr": {"he": "השמש זורחת", "en": "the sun rises"}},
+           {"ro": "soarele apune", "tr": {"he": "השמש שוקעת", "en": "the sun sets"}}
+         ]},
+        {"id": "p2-08-l2-e02", "type": "choice", "skill": "verbs.weather",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Ieri a plouat.",
+         "options": [
+           {"he": "אתמול ירד גשם", "en": "It rained yesterday"},
+           {"he": "מחר יהיה גשם", "en": "It will rain tomorrow"},
+           {"he": "היום יורד גשם", "en": "It's raining today"}
+         ],
+         "answer": "It rained yesterday",
+         "explain": {"he": "a + plouat = עבר, כמו a mers. ieri = אתמול. בעתיד אומרים o să plouă.", "en": "A + plouat = past, like a mers. Ieri = yesterday. The future is o să plouă."}},
+        {"id": "p2-08-l2-e03", "type": "cloze", "skill": "verbs.weather",
+         "ro": "Mâine o să ___ la munte.",
+         "options": ["ningă", "ninge", "nins"],
+         "answer": "ningă",
+         "tr": {"he": "מחר יהיה שלג בהרים.", "en": "Tomorrow it will snow in the mountains."},
+         "explain": {"he": "אחרי o să באה צורה מיוחדת: ninge → o să ningă. nins שייך לעבר: a nins.", "en": "After o să comes a special form: ninge → o să ningă. Nins belongs to the past: a nins."}},
+        {"id": "p2-08-l2-e04", "type": "choice", "skill": "verbs.weather",
+         "prompt": {"he": "איזה משפט מספר על העבר?", "en": "Which sentence is about the past?"},
+         "options": ["A nins mult.", "Ninge mult.", "O să ningă mult."],
+         "answer": "A nins mult.",
+         "explain": {"he": "a + nins = ירד שלג (עבר). ninge = יורד עכשיו, o să ningă = עתיד.", "en": "A + nins = it snowed (past). Ninge = it's snowing now, o să ningă = future."}},
+        {"id": "p2-08-l2-e05", "type": "match", "skill": "vocab.adverbs",
+         "pairs": [
+           {"ro": "azi", "tr": {"he": "היום", "en": "today"}},
+           {"ro": "ieri", "tr": {"he": "אתמול", "en": "yesterday"}},
+           {"ro": "acum", "tr": {"he": "עכשיו", "en": "now"}},
+           {"ro": "deseori", "tr": {"he": "לעיתים קרובות", "en": "often"}},
+           {"ro": "niciodată", "tr": {"he": "אף פעם", "en": "never"}}
+         ]},
+        {"id": "p2-08-l2-e06", "type": "cloze", "skill": "verbs.weather",
+         "ro": "Ieri ___ toată ziua.",
+         "options": ["a plouat", "plouă", "o să plouă"],
+         "answer": "a plouat",
+         "tr": {"he": "אתמול ירד גשם כל היום.", "en": "Yesterday it rained all day."},
+         "explain": {"he": "ieri (אתמול) דורש עבר: a plouat. מילת הזמן מגלה איזה זמן צריך.", "en": "Ieri (yesterday) needs the past: a plouat. The time word tells you which tense to use."}},
+        {"id": "p2-08-l2-e07", "type": "listen", "skill": "verbs.weather",
+         "ro": "Soarele răsare la ora șase.",
+         "options": ["Soarele răsare la ora șase.", "Soarele apune la ora șase.", "Soarele a răsărit la ora șase."],
+         "answer": "Soarele răsare la ora șase.",
+         "explain": {"he": "răsare = זורחת, בהווה. apune = שוקעת, ו-a răsărit = זרחה (עבר).", "en": "Răsare = rises, present. Apune = sets, and a răsărit = rose (past)."}},
+        {"id": "p2-08-l2-e08", "type": "build", "skill": "verbs.weather",
+         "tr": {"he": "השמש שוקעת בשמונה.", "en": "The sun sets at eight."},
+         "answer": "Soarele apune la ora opt.",
+         "accept": ["La ora opt apune soarele.", "La ora opt soarele apune."],
+         "distractors": ["soare", "răsare", "apus"],
+         "explain": {"he": "soarele (עם יידוע) הוא הנושא של apune. apus היא צורת העבר: a apus = שקעה.", "en": "Soarele (with the article) is the subject of apune. Apus is the past form: a apus = it set."}},
+        {"id": "p2-08-l2-e09", "type": "choice", "skill": "vocab.adverbs",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Nu ninge niciodată.",
+         "options": [
+           {"he": "אף פעם לא יורד שלג", "en": "It never snows"},
+           {"he": "יורד שלג לעיתים קרובות", "en": "It often snows"},
+           {"he": "עכשיו לא יורד שלג", "en": "It isn't snowing now"}
+         ],
+         "answer": "It never snows",
+         "explain": {"he": "niciodată = אף פעם, ותמיד יחד עם nu, כמו ׳אף פעם לא׳ בעברית. ׳עכשיו לא׳ = Acum nu ninge.", "en": "Niciodată = never, always together with nu, like Hebrew 'never not'. 'Not now' = Acum nu ninge."}},
+        {"id": "p2-08-l2-e10", "type": "cloze", "skill": "articles.definite",
+         "ro": "___ este anotimpul meu preferat.",
+         "options": ["Iarna", "Iarnă", "O iarnă"],
+         "answer": "Iarna",
+         "tr": {"he": "החורף הוא העונה האהובה עליי.", "en": "Winter is my favourite season."},
+         "explain": {"he": "כשהעונה היא הנושא, צריך יידוע: iarna (החורף). anotimp = עונה, preferat = אהוב.", "en": "When the season is the subject, it needs the article: iarna (the winter). Anotimp = season, preferat = favourite."}},
+        {"id": "p2-08-l2-e11", "type": "type", "skill": "verbs.weather",
+         "prompt": {"he": "השלימו בזמן עתיד", "en": "Fill in, future tense"},
+         "ro": "Sâmbătă ___. (a ploua)",
+         "tr": {"he": "בשבת יהיה גשם.", "en": "On Saturday it will rain."},
+         "answer": "o să plouă",
+         "accept": ["va ploua"],
+         "hint": {"he": "עתיד עם o să", "en": "Future with o să"},
+         "explain": {"he": "o să + plouă. כאן הצורה אחרי o să זהה להווה (plouă), בניגוד ל-ninge → o să ningă.", "en": "O să + plouă. Here the form after o să is the same as the present (plouă), unlike ninge → o să ningă."}},
+        {"id": "p2-08-l2-e12", "type": "type", "skill": "verbs.weather",
+         "prompt": {"he": "השלימו בזמן עבר", "en": "Fill in, past tense"},
+         "ro": "Ieri ___ la munte. (a ninge)",
+         "tr": {"he": "אתמול ירד שלג בהרים.", "en": "Yesterday it snowed in the mountains."},
+         "answer": "a nins",
+         "explain": {"he": "עבר: a + nins. שימו לב: nins קצרה ובלי ‎-at, כמו mers מ-a merge.", "en": "Past: a + nins. Note: nins is short, with no -at, like mers from a merge."}}
+      ]
+    },
+    {
+      "id": "p2-08-l3",
+      "title": {"he": "כש־, כי ואף פעם לא", "en": "When, because and never"},
+      "exercises": [
+        {"id": "p2-08-l3-e01", "type": "match", "skill": "vocab.adverbs",
+         "pairs": [
+           {"ro": "frumos", "tr": {"he": "יפה", "en": "nicely"}},
+           {"ro": "încet", "tr": {"he": "לאט", "en": "slowly"}},
+           {"ro": "repede", "tr": {"he": "מהר", "en": "quickly"}},
+           {"ro": "tare", "tr": {"he": "חזק", "en": "hard"}},
+           {"ro": "ușor", "tr": {"he": "בקלות", "en": "easily"}}
+         ]},
+        {"id": "p2-08-l3-e02", "type": "choice", "skill": "phrases.connectors-ca-sa",
+         "prompt": {"he": "איזה משפט פירושו ׳כשיורד גשם, אנחנו נשארים בבית׳?", "en": "Which sentence means 'When it rains, we stay at home'?"},
+         "options": ["Când plouă, stăm acasă.", "Pentru că plouă, stăm acasă.", "Plouă când stăm acasă."],
+         "answer": "Când plouă, stăm acasă.",
+         "explain": {"he": "când = כש־ (זמן). Pentru că plouă = כי יורד גשם: זו סיבה, משפט אחר.", "en": "Când = when (time). Pentru că plouă = because it's raining: a reason, a different sentence."}},
+        {"id": "p2-08-l3-e03", "type": "cloze", "skill": "phrases.connectors-ca-sa",
+         "ro": "— De ce stați acasă? — ___ plouă.",
+         "options": ["Pentru că", "Când", "Dar"],
+         "answer": "Pentru că",
+         "tr": {"he": "— למה אתם נשארים בבית? — כי יורד גשם.", "en": "— Why are you staying at home? — Because it's raining."},
+         "explain": {"he": "על De ce? (למה?) עונים תמיד Pentru că… (כי…). când עונה על ׳מתי?׳.", "en": "De ce? (why?) is always answered with Pentru că… (because…). Când answers 'when?'."}},
+        {"id": "p2-08-l3-e04", "type": "cloze", "skill": "phrases.connectors-ca-sa",
+         "ro": "De fiecare dată ___ plouă, iau umbrela.",
+         "options": ["când", "pentru că", "dar"],
+         "answer": "când",
+         "tr": {"he": "בכל פעם שיורד גשם, אני לוקח/ת מטרייה.", "en": "Every time it rains, I take my umbrella."},
+         "explain": {"he": "de fiecare dată când = בכל פעם ש־. זה זמן, לא סיבה, ולכן când.", "en": "De fiecare dată când = every time that. It's about time, not reason, so când."}},
+        {"id": "p2-08-l3-e05", "type": "build", "skill": "phrases.connectors-ca-sa",
+         "tr": {"he": "אני אוהב/ת את החורף כי יורד שלג.", "en": "I like winter because it snows."},
+         "answer": "Îmi place iarna pentru că ninge.",
+         "accept": ["Iarna îmi place pentru că ninge.", "Pentru că ninge, îmi place iarna."],
+         "distractors": ["plac", "ningă", "dar"],
+         "explain": {"he": "pentru că מציג את הסיבה. iarna עם יידוע (את החורף), ו-place ביחיד. ningă באה רק אחרי o să.", "en": "Pentru că introduces the reason. Iarna takes the article (the winter), and place is singular. Ningă only comes after o să."}},
+        {"id": "p2-08-l3-e06", "type": "choice", "skill": "vocab.adverbs",
+         "prompt": {"he": "איך אומרים ׳באילת אף פעם לא יורד שלג׳?", "en": "How do you say 'It never snows in Eilat'?"},
+         "options": ["În Eilat nu ninge niciodată.", "În Eilat ninge niciodată.", "În Eilat nu niciodată ninge."],
+         "answer": "În Eilat nu ninge niciodată.",
+         "explain": {"he": "nu לפני הפועל ו-niciodată אחריו. בלי nu המשפט שגוי, בדיוק כמו ׳אף פעם יורד׳ בעברית.", "en": "Nu before the verb and niciodată after it. Without nu the sentence is wrong, just as Hebrew needs 'never not'."}},
+        {"id": "p2-08-l3-e07", "type": "cloze", "skill": "vocab.adverbs",
+         "ro": "Când e frig, mergem ___ acasă.",
+         "options": ["repede", "ieri", "niciodată"],
+         "answer": "repede",
+         "tr": {"he": "כשקר, אנחנו הולכים מהר הביתה.", "en": "When it's cold, we walk home quickly."},
+         "explain": {"he": "repede (מהר) מתאר איך הולכים. ieri לא מתאים להווה mergem, ו-niciodată דורש nu.", "en": "Repede (quickly) says how we walk. Ieri doesn't fit the present mergem, and niciodată needs nu."}},
+        {"id": "p2-08-l3-e08", "type": "cloze", "skill": "vocab.adverbs",
+         "ro": "___ a nins mult la munte.",
+         "options": ["Ieri", "Mâine", "Niciodată"],
+         "answer": "Ieri",
+         "tr": {"he": "אתמול ירד הרבה שלג בהרים.", "en": "Yesterday it snowed a lot in the mountains."},
+         "explain": {"he": "a nins הוא עבר, ולכן ieri. mâine דורש עתיד (o să ningă), ו-niciodată דורש nu.", "en": "A nins is past, so ieri. Mâine needs the future (o să ningă), and niciodată needs nu."}},
+        {"id": "p2-08-l3-e09", "type": "listen", "skill": "phrases.connectors-ca-sa",
+         "ro": "Când ninge, copiii se joacă afară.",
+         "options": [
+           {"he": "כשיורד שלג, הילדים משחקים בחוץ", "en": "When it snows, the children play outside"},
+           {"he": "כי יורד שלג, הילדים בבית", "en": "Because it's snowing, the children are at home"},
+           {"he": "כשיורד גשם, הילדים משחקים בבית", "en": "When it rains, the children play at home"}
+         ],
+         "answer": "When it snows, the children play outside",
+         "explain": {"he": "când = כש־, ninge = יורד שלג. se joacă = משחקים (a se juca), afară = בחוץ.", "en": "Când = when, ninge = it snows. Se joacă = they play (a se juca), afară = outside."}},
+        {"id": "p2-08-l3-e10", "type": "type", "skill": "verbs.weather",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "היום לא יורד גשם.", "en": "It isn't raining today."},
+         "answer": "Azi nu plouă.",
+         "accept": ["Nu plouă azi.", "Astăzi nu plouă.", "Nu plouă astăzi."],
+         "explain": {"he": "בשלילה nu בא מיד לפני הפועל: nu plouă. פועל מזג אוויר נשאר בלי נושא.", "en": "In the negative nu comes right before the verb: nu plouă. A weather verb still has no subject."}},
+        {"id": "p2-08-l3-e11", "type": "type", "skill": "verbs.weather",
+         "prompt": {"he": "השלימו בזמן עתיד", "en": "Fill in, future tense"},
+         "ro": "Mâine ___ frig. (a fi)",
+         "tr": {"he": "מחר יהיה קר.", "en": "Tomorrow it will be cold."},
+         "answer": "o să fie",
+         "accept": ["va fi"],
+         "hint": {"he": "העתיד של a fi אינו o să este: זו צורה מיוחדת שפגשתם בשיעור 1 (Mâine … soare).", "en": "The future of a fi is not o să este: it's a special form you met in lesson 1 (Mâine … soare)."},
+         "explain": {"he": "העתיד של a fi: o să fie (או va fi). e frig = קר עכשיו, a fost frig = היה קר.", "en": "The future of a fi: o să fie (or va fi). E frig = it's cold now, a fost frig = it was cold."}},
+        {"id": "p2-08-l3-e12", "type": "speak", "skill": "phrases.connectors-ca-sa",
+         "ro": "Care este anotimpul dumneavoastră preferat? De ce?",
+         "tr": {"he": "מהי העונה האהובה עליכם? למה? (פנייה מנומסת)", "en": "What is your favourite season? Why? (formal)"},
+         "model": "Anotimpul meu preferat este primăvara pentru că este soare și nu este foarte cald.",
+         "modelTr": {"he": "העונה האהובה עליי היא האביב, כי יש שמש ולא חם מדי.", "en": "My favourite season is spring, because it's sunny and not too hot."},
+         "keywords": [["pentru că", "fiindcă", "deoarece"], ["primăvara", "primăvară", "vara", "vară", "toamna", "toamnă", "iarna", "iarnă"]],
+         "hint": {"he": "התחילו ב-Anotimpul meu preferat este… pentru că…", "en": "Start with: Anotimpul meu preferat este… pentru că…"},
+         "explain": {"he": "השאלה בנימוס (dumneavoastră), ועונים על עצמכם: anotimpul meu preferat. על De ce? עונים ב-pentru că + סיבה של מזג אוויר.", "en": "The question is formal (dumneavoastră); answer about yourself: anotimpul meu preferat. Answer De ce? with pentru că + a weather reason."}}
+      ]
+    }
+  ]
+}

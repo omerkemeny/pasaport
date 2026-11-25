@@ -1,0 +1,1815 @@
+{
+ "unit": "vo-08",
+ "lessons": {
+  "vo-08-l1": {
+   "words": [
+    {
+     "ro": "cap",
+     "he": "ראש",
+     "en": "head"
+    },
+    {
+     "ro": "nas",
+     "he": "אף",
+     "en": "nose"
+    },
+    {
+     "ro": "mână",
+     "he": "יד",
+     "en": "hand"
+    },
+    {
+     "ro": "picior",
+     "he": "רגל",
+     "en": "leg, foot"
+    },
+    {
+     "ro": "ochi",
+     "he": "עין",
+     "en": "eye"
+    },
+    {
+     "ro": "ureche",
+     "he": "אוזן",
+     "en": "ear"
+    },
+    {
+     "ro": "inimă",
+     "he": "לב",
+     "en": "heart"
+    },
+    {
+     "ro": "boală",
+     "he": "מחלה",
+     "en": "illness"
+    },
+    {
+     "ro": "medicament",
+     "he": "תרופה",
+     "en": "medicine"
+    },
+    {
+     "ro": "febră",
+     "he": "חום",
+     "en": "fever"
+    },
+    {
+     "ro": "durere",
+     "he": "כאב",
+     "en": "pain"
+    },
+    {
+     "ro": "Mă doare",
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "vo-08-l2": {
+   "words": [
+    {
+     "ro": "Nu mă simt bine",
+     "he": "אני לא מרגיש טוב",
+     "en": "I don't feel well"
+    },
+    {
+     "ro": "Mă dor",
+     "he": "כואבים לי",
+     "en": "they hurt (me)"
+    },
+    {
+     "ro": "dinții",
+     "he": "השיניים",
+     "en": "the teeth"
+    },
+    {
+     "ro": "Sunt bolnav",
+     "he": "אני חולה",
+     "en": "I am sick"
+    },
+    {
+     "ro": "Am alergie",
+     "he": "יש לי אלרגיה",
+     "en": "I have an allergy"
+    },
+    {
+     "ro": "amețit",
+     "he": "מסוחרר",
+     "en": "dizzy"
+    },
+    {
+     "ro": "grav",
+     "he": "חמור",
+     "en": "serious"
+    },
+    {
+     "ro": "Am nevoie de",
+     "he": "אני צריך/ה",
+     "en": "I need"
+    },
+    {
+     "ro": "consultație",
+     "he": "בדיקה",
+     "en": "medical check-up"
+    },
+    {
+     "ro": "tuse",
+     "he": "שיעול",
+     "en": "cough"
+    },
+    {
+     "ro": "Trebuie să",
+     "he": "צריך ל־",
+     "en": "I have to"
+    }
+   ],
+   "guide": [
+    1,
+    0
+   ]
+  },
+  "vo-08-l3": {
+   "words": [
+    {
+     "ro": "Ajutor!",
+     "he": "עזרה! / הצילו!",
+     "en": "help!"
+    },
+    {
+     "ro": "urgență",
+     "he": "מקרה חירום",
+     "en": "emergency"
+    },
+    {
+     "ro": "Mă puteți ajuta?",
+     "he": "אתם יכולים לעזור לי?",
+     "en": "can you help me?"
+    },
+    {
+     "ro": "Chemați",
+     "he": "תקראו ל־ / תזמינו",
+     "en": "call! (pl./polite)"
+    },
+    {
+     "ro": "ambulanță",
+     "he": "אמבולנס",
+     "en": "ambulance"
+    },
+    {
+     "ro": "Aveți grijă!",
+     "he": "תיזהרו!",
+     "en": "be careful!"
+    },
+    {
+     "ro": "periculos",
+     "he": "מסוכן",
+     "en": "dangerous"
+    },
+    {
+     "ro": "rănit",
+     "he": "פצוע",
+     "en": "injured"
+    },
+    {
+     "ro": "Rămâneți aici",
+     "he": "תישארו כאן",
+     "en": "stay here"
+    },
+    {
+     "ro": "urgent",
+     "he": "דחוף",
+     "en": "urgent"
+    }
+   ],
+   "guide": [
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "ochi",
+   "he": "עין",
+   "en": "eye",
+   "tokens": [
+    {
+     "w": "ochi",
+     "he": "עין",
+     "en": "eye",
+     "base": "ochi",
+     "dict": [
+      "ochi (noun): eye; loop; ring in a hob",
+      "ochi (verb): to aim, take aim; to set eyes on, set sights on; to look intently at, stare at",
+      "ochi maro (noun) [plural]: brown eye (anus)",
+      "ochi vânăt (noun) [plural]: black eye",
+      "ou ochi (noun) [plural]: sunny side up, fried egg"
+     ],
+     "teacher": "עין"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "ureche",
+   "he": "אוזן",
+   "en": "ear",
+   "tokens": [
+    {
+     "w": "ureche",
+     "he": "אוזן",
+     "en": "ear",
+     "base": "ureche",
+     "dict": [
+      "ureche (noun): ear",
+      "ureche (name): a surname",
+      "urechea (verb) [indicative perfect singular third-person]: to ear (to hold by the ears)"
+     ],
+     "teacher": "אוזן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "inimă",
+   "he": "לב",
+   "en": "heart",
+   "tokens": [
+    {
+     "w": "inimă",
+     "he": "לב",
+     "en": "heart",
+     "base": "inimă",
+     "dict": [
+      "inimă (noun): heart; soul",
+      "prinde inimă (verb) [canonical]: to gather the courage to do something"
+     ],
+     "teacher": "לב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am două mâini.",
+   "he": "יש לי שתי ידיים.",
+   "en": "I have two hands.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתי",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "mâini",
+     "he": "ידיים",
+     "en": "hands",
+     "base": "mână",
+     "dict": [
+      "mână (noun) [plural]: hand",
+      "mână curentă (noun) [plural]: handrail",
+      "mână de fier (noun) [plural]: iron fist"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Auzim cu urechile.",
+   "he": "אנחנו שומעים עם האוזניים.",
+   "en": "We hear with our ears.",
+   "tokens": [
+    {
+     "w": "Auzim",
+     "he": "אנחנו שומעים",
+     "en": "we hear",
+     "base": "a auzi",
+     "dict": [
+      "auzi (verb) [first-person indicative plural present]: to hear (to perceive with the ear)"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "urechile",
+     "he": "האוזניים",
+     "en": "the ears",
+     "base": "ureche",
+     "dict": [
+      "ureche (noun) [accusative definite nominative plural]: ear"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă doare capul.",
+   "he": "כואב לי הראש.",
+   "en": "I have a headache.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "capul",
+     "he": "הראש",
+     "en": "the head",
+     "base": "cap",
+     "dict": [
+      "cap (noun) [accusative definite nominative singular]: head; cape (headland)",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "îi face capul calendar (verb) [canonical]: to make weary by talking too much",
+      "băga capul la cutie (verb) [canonical]: to hide, to shelter, to avoid retaliation",
+      "bate la cap (verb) [alternative]: to pester; synonym of i se urca la cap (“to go to one’s head”)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Copilul are febră.",
+   "he": "לילד יש חום.",
+   "en": "The child has a fever.",
+   "tokens": [
+    {
+     "w": "Copilul",
+     "he": "הילד",
+     "en": "the child",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative singular]: child"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă doare stomacul.",
+   "he": "כואבת לי הבטן.",
+   "en": "My stomach hurts.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואבת",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "stomacul",
+     "he": "הבטן",
+     "en": "the stomach",
+     "base": "stomac",
+     "dict": [
+      "stomac (noun) [accusative definite nominative singular]: stomach"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ]
+  },
+  {
+   "ro": "mână",
+   "he": "יד",
+   "en": "hand",
+   "tokens": [
+    {
+     "w": "mână",
+     "he": "יד",
+     "en": "hand",
+     "base": "mână",
+     "dict": [
+      "mână (noun): hand",
+      "mânea (verb) [form-of plural present singular subjunctive third-person]: to spend the night, take shelter (for the night), put up",
+      "mâna (verb) [present singular third-person]: to drive, goad, put into action (e.g. an animal, vehicle, etc); to chase away; to send",
+      "scris de mână (noun) [plural]: handwriting",
+      "scriere de mână (noun) [plural]: handwriting"
+     ],
+     "teacher": "יד"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Nu mă simt bine.",
+   "he": "אני לא מרגיש טוב.",
+   "en": "I don't feel well.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "simt",
+     "he": "אני מרגיש/ה",
+     "en": "I feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [first-person indicative present singular]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă dor dinții.",
+   "he": "כואבות לי השיניים.",
+   "en": "My teeth hurt.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "dor",
+     "he": "כואבות",
+     "en": "hurt (pl.)",
+     "base": "a durea",
+     "dict": [
+      "dor (noun): wistfulness, melancholy, nostalgia, longing; a feeling of missing someone or something",
+      "durea (verb) [form-of indicative plural present third-person]: to hurt, ache (cause pain)",
+      "doar (adv) [alternative archaic regional]: just, only, merely; only (exclusively); obviously, as is plain to see, after all"
+     ]
+    },
+    {
+     "w": "dinții",
+     "he": "השיניים",
+     "en": "the teeth",
+     "base": "dinte",
+     "dict": [
+      "dinte (noun) [accusative definite nominative plural]: tooth"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואבות לי",
+     "en": "they hurt (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă doare urechea.",
+   "he": "כואבת לי האוזן.",
+   "en": "My ear hurts.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואבת",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "urechea",
+     "he": "האוזן",
+     "en": "the ear",
+     "base": "ureche",
+     "dict": [
+      "ureche (noun) [accusative definite nominative singular]: ear",
+      "urechea (verb): to ear (to hold by the ears)",
+      "trage cu urechea (verb) [canonical]: to eavesdrop"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă doare piciorul.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואבת",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "piciorul",
+     "he": "הרגל",
+     "en": "the leg / foot",
+     "base": "picior",
+     "dict": [
+      "picior (noun) [accusative definite nominative singular]: leg; foot; leg of a table",
+      "pune piciorul în prag (verb) [canonical]: to put one's foot down",
+      "piciorul (name): a river in Neamț, Romania, tributary to the Dămuc"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Ea se simte bine azi.",
+   "he": "היא מרגישה טוב היום.",
+   "en": "She feels well today.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "simte",
+     "he": "מרגישה",
+     "en": "feels",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [present singular third-person]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "azi",
+     "he": "היום",
+     "en": "today",
+     "base": "azi",
+     "dict": [
+      "azi (adv): today"
+     ],
+     "teacher": "היום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am nevoie de un medicament.",
+   "he": "אני צריך תרופה.",
+   "en": "I need a medicine.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "nevoie",
+     "he": "צורך",
+     "en": "need",
+     "base": "nevoie",
+     "dict": [
+      "nevoie (noun): need, necessity",
+      "nevoie (name): a surname",
+      "avea nevoie de (verb) [canonical]: to need"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "ב־",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "medicament",
+     "he": "תרופה",
+     "en": "medicine",
+     "base": "medicament",
+     "dict": [
+      "medicament (noun): medicine, drug, medication"
+     ],
+     "teacher": "תרופה"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני צריך/ה",
+     "en": "I need"
+    }
+   ]
+  },
+  {
+   "ro": "consultație",
+   "he": "בדיקה אצל רופא",
+   "en": "medical check-up",
+   "tokens": [
+    {
+     "w": "consultație",
+     "he": "בדיקה (אצל רופא)",
+     "en": "medical check-up",
+     "base": "consultație",
+     "dict": [
+      "consultație (noun): consultation"
+     ],
+     "teacher": "בדיקה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copilul are febră și tuse. (a avea)",
+   "he": "לילד יש חום ושיעול.",
+   "en": "The child has a fever and a cough.",
+   "tokens": [
+    {
+     "w": "Copilul",
+     "he": "הילד",
+     "en": "the child",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative singular]: child"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "tuse",
+     "he": "שיעול",
+     "en": "cough",
+     "base": "tuse",
+     "dict": [
+      "tuse (noun): cough"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "avea",
+     "he": "יש / להיות בעל",
+     "en": "have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb): to have; to stand; Used to form other tenses.",
+      "avea grijă (verb) [canonical]: to take care of, look after; to be careful; to watch out, be wary, exercise caution",
+      "avea dreptate (verb) [canonical]: to be correct, be right",
+      "avea nevoie de (verb) [canonical]: to need",
+      "avea de gând (verb) [canonical]: to intend"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Trebuie să merg la doctor.",
+   "he": "אני צריך ללכת לרופא.",
+   "en": "I have to go to the doctor.",
+   "tokens": [
+    {
+     "w": "Trebuie",
+     "he": "צריך",
+     "en": "must, have to",
+     "base": "a trebui",
+     "dict": [
+      "trebui (verb) [present singular third-person]: to be necessary, to need to, to have to; to need, to be in need of"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "merg",
+     "he": "ללכת (אני)",
+     "en": "go (I)",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ajutor!",
+   "he": "הצילו! / עזרה!",
+   "en": "Help!",
+   "tokens": [
+    {
+     "w": "Ajutor",
+     "he": "עזרה! / הצילו!",
+     "en": "help!",
+     "base": "ajutor",
+     "dict": [
+      "ajutor (intj): help!",
+      "ajutor (noun): help, assistance; helper"
+     ],
+     "teacher": "עזרה!"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Este o urgență!",
+   "he": "זה מקרה חירום!",
+   "en": "It's an emergency!",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "urgență",
+     "he": "מקרה חירום",
+     "en": "emergency",
+     "base": "urgență",
+     "dict": [
+      "urgență (noun): emergency",
+      "serviciu medical de urgență (noun) [plural]: emergency medical service",
+      "ieșire de urgență (noun) [plural]: emergency exit",
+      "sală de urgență (noun) [plural]: emergency room"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am nevoie de ajutor!",
+   "he": "אני צריך עזרה!",
+   "en": "I need help!",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "nevoie",
+     "he": "צורך",
+     "en": "need",
+     "base": "nevoie",
+     "dict": [
+      "nevoie (noun): need, necessity",
+      "nevoie (name): a surname",
+      "avea nevoie de (verb) [canonical]: to need"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "ב־",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ajutor",
+     "he": "עזרה",
+     "en": "help",
+     "base": "ajutor",
+     "dict": [
+      "ajutor (intj): help!",
+      "ajutor (noun): help, assistance; helper"
+     ],
+     "teacher": "עזרה!"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני צריך/ה",
+     "en": "I need"
+    }
+   ]
+  },
+  {
+   "ro": "Chemați o ambulanță, vă rog!",
+   "he": "תזמינו אמבולנס, בבקשה!",
+   "en": "Call an ambulance, please!",
+   "tokens": [
+    {
+     "w": "Chemați",
+     "he": "תזמינו",
+     "en": "call! (pl./polite)",
+     "base": "a chema",
+     "dict": [
+      "chema (verb) [indicative plural present second-person]: to call",
+      "chemat (adj) [masculine plural]: called"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "ambulanță",
+     "he": "אמבולנס",
+     "en": "ambulance",
+     "base": "ambulanță",
+     "dict": [
+      "ambulanță (noun): ambulance"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "אתכם",
+     "en": "you (pl./polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "Unde este spitalul?",
+   "he": "איפה בית החולים?",
+   "en": "Where is the hospital?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "spitalul",
+     "he": "בית החולים",
+     "en": "the hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun) [accusative definite nominative singular]: hospital"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă doare aici, este urgent.",
+   "he": "כואב לי כאן, זה דחוף.",
+   "en": "It hurts here, it's urgent.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "aici",
+     "he": "כאן",
+     "en": "here",
+     "base": "aici",
+     "dict": [
+      "aici (adv): here; hither, to here"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "urgent",
+     "he": "דחוף",
+     "en": "urgent",
+     "base": "urgent",
+     "dict": [
+      "urgent (adj): urgent"
+     ],
+     "teacher": "דחוף"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Eu nu mă simt bine. (a se simți)",
+   "he": "אני לא מרגיש טוב.",
+   "en": "I don't feel well.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "simt",
+     "he": "אני מרגיש/ה",
+     "en": "I feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [first-person indicative present singular]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "se",
+     "he": "(חוזר)",
+     "en": "(reflexive)",
+     "base": "se",
+     "dict": [
+      "el (pron) [accusative error-unrecognized-form possessive]: he; him",
+      "se (pron): oneself, himself, herself, itself, themselves; each other, one another; pronoun used with verbs to form the passive voice or middle voice",
+      "ea (pron) [accusative error-unrecognized-form possessive]: she; her",
+      "ei (pron) [accusative error-unrecognized-form possessive]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form possessive]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "simți",
+     "he": "להרגיש",
+     "en": "feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb): to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Chemați un doctor!",
+   "he": "תקראו לרופא!",
+   "en": "Call a doctor!",
+   "tokens": [
+    {
+     "w": "Chemați",
+     "he": "תקראו ל־",
+     "en": "call! (pl./polite)",
+     "base": "a chema",
+     "dict": [
+      "chema (verb) [indicative plural present second-person]: to call",
+      "chemat (adj) [masculine plural]: called"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce vă doare?",
+   "he": "מה כואב לכם? (בנימוס)",
+   "en": "What hurts? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "vă",
+     "he": "לכם",
+     "en": "you (pl./polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mă doare capul și am febră.",
+   "he": "כואב לי הראש ויש לי חום.",
+   "en": "I have a headache and a fever.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "doare",
+     "he": "כואב",
+     "en": "hurts",
+     "base": "a durea",
+     "dict": [
+      "durea (verb) [present singular third-person]: to hurt, ache (cause pain)",
+      "îl durea mâna (verb) [present singular third-person]: to be unwilling or too lazy to do a simple task"
+     ]
+    },
+    {
+     "w": "capul",
+     "he": "הראש",
+     "en": "the head",
+     "base": "cap",
+     "dict": [
+      "cap (noun) [accusative definite nominative singular]: head; cape (headland)",
+      "capul verde (name) [accusative definite nominative]: Cape Verde (an archipelago and country in West Africa)",
+      "îi face capul calendar (verb) [canonical]: to make weary by talking too much",
+      "băga capul la cutie (verb) [canonical]: to hide, to shelter, to avoid retaliation",
+      "bate la cap (verb) [alternative]: to pester; synonym of i se urca la cap (“to go to one’s head”)"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואב לי",
+     "en": "it hurts (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă dor picioarele.",
+   "he": "כואבות לי הרגליים.",
+   "en": "My legs hurt.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "לי",
+     "en": "me",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "dor",
+     "he": "כואבות",
+     "en": "hurt (pl.)",
+     "base": "a durea",
+     "dict": [
+      "dor (noun): wistfulness, melancholy, nostalgia, longing; a feeling of missing someone or something",
+      "durea (verb) [form-of indicative plural present third-person]: to hurt, ache (cause pain)",
+      "doar (adv) [alternative archaic regional]: just, only, merely; only (exclusively); obviously, as is plain to see, after all"
+     ]
+    },
+    {
+     "w": "picioarele",
+     "he": "הרגליים",
+     "en": "the legs / feet",
+     "base": "picior",
+     "dict": [
+      "picior (noun) [accusative definite nominative plural]: leg; foot; leg of a table",
+      "își băga picioarele (verb) [canonical]: to not care, to stop making an effort, to give up on something, to not give a damn; to say “screw it”, to quit suddenly out of frustration, to abandon something on the spot"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כואבות לי",
+     "en": "they hurt (me)"
+    }
+   ]
+  },
+  {
+   "ro": "Nu mă simt bine, am febră.",
+   "he": "אני לא מרגיש טוב, יש לי חום.",
+   "en": "I don't feel well, I have a fever.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "mă",
+     "he": "את עצמי",
+     "en": "myself",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "simt",
+     "he": "אני מרגיש/ה",
+     "en": "I feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [first-person indicative present singular]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "febră",
+     "he": "חום",
+     "en": "fever",
+     "base": "febră",
+     "dict": [
+      "febră (noun): fever"
+     ],
+     "teacher": "חום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum vă simțiți?",
+   "he": "איך אתם מרגישים? (בנימוס)",
+   "en": "How do you feel? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "vă",
+     "he": "את עצמכם",
+     "en": "yourselves",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "simțiți",
+     "he": "אתם מרגישים",
+     "en": "you feel (pl./polite)",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [indicative plural present second-person]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)",
+      "simțit (adj) [masculine plural]: sensible; judicious; considerate, well-bred"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Chemați un doctor, vă rog!",
+   "he": "תקראו לרופא, בבקשה!",
+   "en": "Call a doctor, please!",
+   "tokens": [
+    {
+     "w": "Chemați",
+     "he": "תקראו ל־",
+     "en": "call! (pl./polite)",
+     "base": "a chema",
+     "dict": [
+      "chema (verb) [indicative plural present second-person]: to call",
+      "chemat (adj) [masculine plural]: called"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    },
+    {
+     "w": "vă",
+     "he": "אתכם",
+     "en": "you (pl./polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  }
+ ]
+}

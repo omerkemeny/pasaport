@@ -1,0 +1,2200 @@
+{
+ "unit": "p1-13",
+ "lessons": {
+  "p1-13-l1": {
+   "words": [
+    {
+     "ro": "când",
+     "he": "מתי",
+     "en": "when"
+    },
+    {
+     "ro": "de când",
+     "he": "ממתי / כמה זמן",
+     "en": "since when / how long"
+    },
+    {
+     "ro": "al cui",
+     "he": "של מי (ז׳)",
+     "en": "whose (m.)"
+    },
+    {
+     "ro": "diseară",
+     "he": "הערב",
+     "en": "tonight"
+    },
+    {
+     "ro": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant"
+    },
+    {
+     "ro": "a cui",
+     "he": "של מי (נ׳)",
+     "en": "whose (f.)"
+    },
+    {
+     "ro": "înveți",
+     "he": "אתה לומד",
+     "en": "you learn"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p1-13-l2": {
+   "words": [
+    {
+     "ro": "al meu",
+     "he": "שלי",
+     "en": "mine"
+    },
+    {
+     "ro": "al tău",
+     "he": "שלך",
+     "en": "yours"
+    },
+    {
+     "ro": "al lui",
+     "he": "שלו",
+     "en": "his"
+    },
+    {
+     "ro": "al ei",
+     "he": "שלה",
+     "en": "hers"
+    },
+    {
+     "ro": "al nostru",
+     "he": "שלנו",
+     "en": "ours"
+    },
+    {
+     "ro": "profesoara",
+     "he": "המורה (נ׳)",
+     "en": "the teacher (f.)"
+    },
+    {
+     "ro": "noștri",
+     "he": "שלנו (ז׳ ר׳)",
+     "en": "our (m. pl.)"
+    },
+    {
+     "ro": "ale cui",
+     "he": "של מי (ר׳)",
+     "en": "whose (pl.)"
+    },
+    {
+     "ro": "voastră",
+     "he": "שלכם",
+     "en": "your (pl.)"
+    },
+    {
+     "ro": "prietena",
+     "he": "החברה",
+     "en": "the (girl)friend"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  },
+  "p1-13-l3": {
+   "words": [
+    {
+     "ro": "tăi",
+     "he": "שלך (ז׳ ר׳)",
+     "en": "your (m. pl.)"
+    },
+    {
+     "ro": "ai cui",
+     "he": "של מי (ז׳ ר׳)",
+     "en": "whose (m. pl.)"
+    },
+    {
+     "ro": "de cinci ani",
+     "he": "כבר חמש שנים",
+     "en": "for five years"
+    },
+    {
+     "ro": "limba română",
+     "he": "השפה הרומנית",
+     "en": "the Romanian language"
+    },
+    {
+     "ro": "două luni",
+     "he": "חודשיים",
+     "en": "two months"
+    },
+    {
+     "ro": "al lor",
+     "he": "שלהם",
+     "en": "theirs"
+    },
+    {
+     "ro": "învățați",
+     "he": "אתם לומדים",
+     "en": "you learn (pl., polite)"
+    }
+   ],
+   "guide": [
+    0,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Când mergem la restaurant?",
+   "he": "מתי אנחנו הולכים למסעדה?",
+   "en": "When are we going to the restaurant?",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De când locuiești aici?",
+   "he": "כמה זמן אתה כבר גר כאן?",
+   "en": "How long have you been living here?",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "since, from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "locuiești",
+     "he": "אתה גר",
+     "en": "you live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [indicative present second-person singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "aici",
+     "he": "כאן",
+     "en": "here",
+     "base": "aici",
+     "dict": [
+      "aici (adv): here; hither, to here"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כמה זמן / ממתי",
+     "en": "how long / since when"
+    }
+   ]
+  },
+  {
+   "ro": "Al cui este telefonul?",
+   "he": "של מי הטלפון?",
+   "en": "Whose is the phone?",
+   "tokens": [
+    {
+     "w": "Al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "telefonul",
+     "he": "הטלפון",
+     "en": "the phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [accusative definite nominative singular]: telephone"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "A cui este cartea?",
+   "he": "של מי הספר?",
+   "en": "Whose is the book?",
+   "tokens": [
+    {
+     "w": "A",
+     "he": "(תווית שייכות, נ׳)",
+     "en": "(possessive marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "cartea",
+     "he": "הספר",
+     "en": "the book",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [accusative definite nominative singular]: book; card; a letter, missive"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aceasta este mama mea.",
+   "he": "זו אמא שלי.",
+   "en": "This is my mother.",
+   "tokens": [
+    {
+     "w": "Aceasta",
+     "he": "זו",
+     "en": "this one (f.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative feminine nominative singular]: this",
+      "acesta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mama",
+     "he": "אמא",
+     "en": "the mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când înveți română?",
+   "he": "מתי אתה לומד רומנית?",
+   "en": "When do you study Romanian?",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "înveți",
+     "he": "אתה לומד",
+     "en": "you learn",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [indicative present second-person singular]: to learn; to study (prepare oneself for an educational task); to teach"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "רומנית",
+     "en": "Romanian",
+     "base": "română",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când mergem la școală?",
+   "he": "מתי אנחנו הולכים לבית הספר?",
+   "en": "When are we going to school?",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "mama mea",
+   "he": "אמא שלי",
+   "en": "my mother",
+   "tokens": [
+    {
+     "w": "mama",
+     "he": "אמא",
+     "en": "the mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Acesta este fratele lui.",
+   "he": "זה האח שלו.",
+   "en": "This is his brother.",
+   "tokens": [
+    {
+     "w": "Acesta",
+     "he": "זה",
+     "en": "this one",
+     "base": "acesta",
+     "dict": [
+      "acesta (det): this",
+      "acesta (pron): this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "lui",
+     "he": "שלו",
+     "en": "his",
+     "base": "lui",
+     "dict": [
+      "june (name) [dative genitive]: a surname",
+      "el (pron) [dative stressed]: he; him",
+      "leon (name) [dative genitive]: a male given name from Latin",
+      "lui (pron): his; to him",
+      "lui (article): genitive/dative article for proper names designating people that morphologically don't permit a suffix"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aceștia sunt părinții noștri.",
+   "he": "אלה ההורים שלנו.",
+   "en": "These are our parents.",
+   "tokens": [
+    {
+     "w": "Aceștia",
+     "he": "אלה",
+     "en": "these (m.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative masculine nominative plural]: this",
+      "acesta (pron) [accusative form-of masculine nominative plural]: this one"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "părinții",
+     "he": "ההורים",
+     "en": "the parents",
+     "base": "părinte",
+     "dict": [
+      "părinte (noun) [accusative definite nominative plural]: parent; term of respect for a priest or other religious individual, such as a cleric or monk; spiritual leader",
+      "părinție (noun) [dative genitive indefinite]: parenthood"
+     ]
+    },
+    {
+     "w": "noștri",
+     "he": "שלנו",
+     "en": "our (m. pl.)",
+     "base": "nostru",
+     "dict": [
+      "noi (pron) [masculine plural possessive]: we; us",
+      "nostru (det) [masculine plural]: our",
+      "nostru (adj) [form-of masculine plural]: our"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ale cui sunt florile?",
+   "he": "של מי הפרחים?",
+   "en": "Whose are the flowers?",
+   "tokens": [
+    {
+     "w": "Ale",
+     "he": "(תווית שייכות, נ׳ ר׳)",
+     "en": "(possessive marker, pl.)",
+     "base": "al",
+     "dict": [
+      "al (article) [feminine neuter plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ale (article): of (feminine/neuter plural possessive article)",
+      "pungă a boașelor (noun) [plural]: ballsack",
+      "republica populară democratică a coreei (name) [dative definite genitive]: Democratic People's Republic of Korea (official name of North Korea: a country in East Asia)",
+      "ăl (det) [feminine neuter plural]: that"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "florile",
+     "he": "הפרחים",
+     "en": "the flowers",
+     "base": "floare",
+     "dict": [
+      "floare (noun) [accusative definite nominative plural]: flower",
+      "floarea soarelui (noun) [plural]: sunflower (flower)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Casa este a noastră.",
+   "he": "הבית הוא שלנו.",
+   "en": "The house is ours.",
+   "tokens": [
+    {
+     "w": "Casa",
+     "he": "הבית",
+     "en": "the house",
+     "base": "casă",
+     "dict": [
+      "casă (noun) [accusative definite form-of nominative singular]: house, dwelling; building (used for a specific purpose); till, checkout (in a shop)",
+      "casa (verb): to annul a court decision",
+      "vorbi de funie în casa spânzuratului (verb) [canonical]: to broach a sensitive topic in an inappropriate setting, where that topic is taboo; to be completely tactless"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "a",
+     "he": "(תווית שייכות, נ׳)",
+     "en": "(possessive marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "noastră",
+     "he": "שלנו",
+     "en": "ours",
+     "base": "nostru",
+     "dict": [
+      "noi (pron) [feminine possessive singular]: we; us",
+      "nostru (det) [feminine singular]: our",
+      "nostru (pron) [feminine form-of singular]: ours"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aceasta este mașina voastră.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Aceasta",
+     "he": "זו",
+     "en": "this one (f.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative feminine nominative singular]: this",
+      "acesta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mașina",
+     "he": "המכונית",
+     "en": "the car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [accusative definite nominative singular]: car; machine",
+      "mașina (verb): to machinate"
+     ]
+    },
+    {
+     "w": "voastră",
+     "he": "שלכם",
+     "en": "your (pl.)",
+     "base": "vostru",
+     "dict": [
+      "voi (pron) [feminine possessive singular]: you (group being addressed)",
+      "vostru (det) [feminine singular]: your (second-person plural)",
+      "voastră (pron): yours (that which belongs to you (plural- group being addressed))"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "— Când vine prietena ta? — Mâine dimineață.",
+   "he": "— מתי החברה שלך מגיעה? — מחר בבוקר.",
+   "en": "— When is your friend coming? — Tomorrow morning.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "vine",
+     "he": "מגיעה",
+     "en": "is coming",
+     "base": "a veni",
+     "dict": [
+      "vână (noun) [form-of plural]: vein, or blood vessel in general; sinew; also muscular or connective tissue of different kinds or in general, such as muscle, cartilage, ligament, tendon, etc.; shank, calf, lower leg (between the knee and ankle)",
+      "veni (verb) [form-of indicative present singular third-person]: to come",
+      "veni pe nepusă masă (verb) [present singular third-person]: to come unexpectedly",
+      "veni de hac (verb) [present singular third-person]: to overcome, to defeat"
+     ]
+    },
+    {
+     "w": "prietena",
+     "he": "החברה",
+     "en": "the (girl)friend",
+     "base": "prietenă",
+     "dict": [
+      "prietenă (noun) [accusative definite nominative singular]: friend; girlfriend"
+     ]
+    },
+    {
+     "w": "ta",
+     "he": "שלך",
+     "en": "your",
+     "base": "tău",
+     "dict": [
+      "tău (det) [feminine form-of singular]: your (singular)",
+      "ta (pron): yours (singular)",
+      "tu (pron) [feminine possessive singular]: you (singular), thou"
+     ]
+    },
+    {
+     "w": "Mâine",
+     "he": "מחר",
+     "en": "tomorrow",
+     "base": "mâine",
+     "dict": [
+      "mâine (adv): tomorrow"
+     ],
+     "teacher": "מחר"
+    },
+    {
+     "w": "dimineață",
+     "he": "בוקר",
+     "en": "morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun): morning"
+     ],
+     "teacher": "בוקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Al cui este acesta?",
+   "he": "של מי זה?",
+   "en": "Whose is this?",
+   "tokens": [
+    {
+     "w": "Al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "acesta",
+     "he": "זה",
+     "en": "this one",
+     "base": "acesta",
+     "dict": [
+      "acesta (det): this",
+      "acesta (pron): this one"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii mei sunt la școală.",
+   "he": "הילדים שלי בבית הספר.",
+   "en": "My children are at school.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "נמצאים",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "sora lui",
+   "he": "האחות שלו",
+   "en": "his sister",
+   "tokens": [
+    {
+     "w": "sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "lui",
+     "he": "שלו",
+     "en": "his",
+     "base": "lui",
+     "dict": [
+      "june (name) [dative genitive]: a surname",
+      "el (pron) [dative stressed]: he; him",
+      "leon (name) [dative genitive]: a male given name from Latin",
+      "lui (pron): his; to him",
+      "lui (article): genitive/dative article for proper names designating people that morphologically don't permit a suffix"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aceștia sunt copiii tăi.",
+   "he": "אלה הילדים שלך.",
+   "en": "These are your children.",
+   "tokens": [
+    {
+     "w": "Aceștia",
+     "he": "אלה",
+     "en": "these (m.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative masculine nominative plural]: this",
+      "acesta (pron) [accusative form-of masculine nominative plural]: this one"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "tăi",
+     "he": "שלך",
+     "en": "your (m. pl.)",
+     "base": "tău",
+     "dict": [
+      "tu (pron) [masculine plural possessive]: you (singular), thou",
+      "tău (det) [masculine plural]: your (singular)",
+      "tău (pron) [form-of masculine plural]: yours (singular)",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Locuiesc în Israel de cinci ani.",
+   "he": "אני גר בישראל כבר חמש שנים.",
+   "en": "I have lived in Israel for five years.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מזה",
+     "en": "for (time)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "cinci",
+     "he": "חמש",
+     "en": "five",
+     "base": "cinci",
+     "dict": [
+      "cinci (num): five",
+      "cinci (name): a surname"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De când ești în România?",
+   "he": "כמה זמן אתה כבר ברומניה?",
+   "en": "How long have you been in Romania?",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "since, from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "ești",
+     "he": "אתה נמצא",
+     "en": "you are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [indicative present second-person singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "România",
+     "he": "רומניה",
+     "en": "Romania",
+     "base": "România",
+     "dict": [
+      "românia (name): Romania (a country in Southeastern Europe)",
+      "românie (noun) [accusative definite nominative]: Romanian language; serfdom"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כמה זמן / ממתי",
+     "en": "how long / since when"
+    }
+   ]
+  },
+  {
+   "ro": "Învăț limba română de două luni.",
+   "he": "אני לומד רומנית כבר חודשיים.",
+   "en": "I have been learning Romanian for two months.",
+   "tokens": [
+    {
+     "w": "Învăț",
+     "he": "אני לומד",
+     "en": "I learn",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [first-person indicative present singular]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învăț (noun): vice; advice"
+     ]
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    },
+    {
+     "w": "de",
+     "he": "מזה",
+     "en": "for (time)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שניים",
+     "en": "two",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    },
+    {
+     "w": "luni",
+     "he": "חודשים",
+     "en": "months",
+     "base": "lună",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "— Al cui este copilul? — Este al lor.",
+   "he": "— של מי הילד? — הוא שלהם.",
+   "en": "— Whose is the child? — He's theirs.",
+   "tokens": [
+    {
+     "w": "Al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "copilul",
+     "he": "הילד",
+     "en": "the child",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative singular]: child"
+     ]
+    },
+    {
+     "w": "Este",
+     "he": "הוא (להיות)",
+     "en": "he is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "lor",
+     "he": "שלהם",
+     "en": "theirs",
+     "base": "lor",
+     "dict": [
+      "lui (pron) [plural]: his; to him",
+      "ei (pron) [dative stressed]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [dative stressed]: they (for a group composed completely of females); them (all-female group)",
+      "lor (pron): their; to them",
+      "entomostraceu (noun) [dative definite genitive plural]: entomostracean"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "— Al cui este telefonul? — Este al meu.",
+   "he": "— של מי הטלפון? — הוא שלי.",
+   "en": "— Whose is the phone? — It's mine.",
+   "tokens": [
+    {
+     "w": "Al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "telefonul",
+     "he": "הטלפון",
+     "en": "the phone",
+     "base": "telefon",
+     "dict": [
+      "telefon (noun) [accusative definite nominative singular]: telephone"
+     ]
+    },
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "mine",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De când învățați limba română?",
+   "he": "כמה זמן אתם כבר לומדים רומנית? (פנייה מנומסת)",
+   "en": "How long have you been learning Romanian? (formal)",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "since, from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "învățați",
+     "he": "אתם לומדים",
+     "en": "you learn (pl., polite)",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [indicative plural present second-person]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învățat (adj) [masculine plural]: learned, cultured, erudite, scholarly; accustomed (to something)",
+      "învățat (noun) [plural]: scholar"
+     ]
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כמה זמן / ממתי",
+     "en": "how long / since when"
+    }
+   ]
+  },
+  {
+   "ro": "Învăț limba română de șase luni.",
+   "he": "אני לומד/ת רומנית כבר שישה חודשים.",
+   "en": "I have been learning Romanian for six months.",
+   "tokens": [
+    {
+     "w": "Învăț",
+     "he": "אני לומד/ת",
+     "en": "I learn",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [first-person indicative present singular]: to learn; to study (prepare oneself for an educational task); to teach",
+      "învăț (noun): vice; advice"
+     ]
+    },
+    {
+     "w": "limba",
+     "he": "השפה",
+     "en": "the language",
+     "base": "limbă",
+     "dict": [
+      "limbă (noun) [accusative definite nominative singular]: tongue; language",
+      "limba-mielului (noun) [canonical feminine]: borage (herb)",
+      "limba (name): a village in Ciugud, Alba County, Romania"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "הרומנית",
+     "en": "Romanian",
+     "base": "român",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    },
+    {
+     "w": "de",
+     "he": "מזה",
+     "en": "for (time)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "șase",
+     "he": "שישה",
+     "en": "six",
+     "base": "șase",
+     "dict": [
+      "șase (num): six",
+      "sta de șase (verb) [canonical]: to watch"
+     ],
+     "teacher": "ארבע"
+    },
+    {
+     "w": "luni",
+     "he": "חודשים",
+     "en": "months",
+     "base": "lună",
+     "dict": [
+      "luni (noun): Monday",
+      "lună (noun) [form-of plural]: moon; month",
+      "lună nouă (noun) [plural]: new moon",
+      "lună calendaristică (noun) [plural]: calendar month",
+      "lună plină (noun) [plural]: full moon"
+     ],
+     "teacher": "שני"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când mergem la restaurant? — Diseară.",
+   "he": "מתי הולכים למסעדה? — הערב.",
+   "en": "When are we going to the restaurant? — Tonight.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    },
+    {
+     "w": "Diseară",
+     "he": "הערב",
+     "en": "tonight",
+     "base": "diseară",
+     "dict": [
+      "deseară (adv) [alternative]: tonight",
+      "diseară (adv): tonight"
+     ],
+     "teacher": "הערב / הערב הזה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Când înveți română? — În fiecare zi.",
+   "he": "מתי אתה לומד רומנית? — כל יום.",
+   "en": "When do you study Romanian? — Every day.",
+   "tokens": [
+    {
+     "w": "Când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "înveți",
+     "he": "אתה לומד",
+     "en": "you learn",
+     "base": "a învăța",
+     "dict": [
+      "învăța (verb) [indicative present second-person singular]: to learn; to study (prepare oneself for an educational task); to teach"
+     ]
+    },
+    {
+     "w": "română",
+     "he": "רומנית",
+     "en": "Romanian",
+     "base": "română",
+     "dict": [
+      "român (adj) [feminine singular]: Romanian",
+      "română (noun): The Romanian language.",
+      "valea lungă română (name) [canonical feminine]: a village in Coșteiu, Timiș County, Romania"
+     ],
+     "teacher": "Traducere (עברית)"
+    },
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "zi",
+     "he": "יום",
+     "en": "day",
+     "base": "zi",
+     "dict": [
+      "zi (noun): day",
+      "zice (verb) [form-of imperative second-person singular]: to say, tell; to call by a name; to tell on someone",
+      "cameră de zi (noun) [plural]: living room",
+      "зи (noun) [romanization]: Post-1930s Cyrillic spelling of zi."
+     ],
+     "teacher": "יום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "De când locuiți în Israel? — De zece ani.",
+   "he": "ממתי אתם גרים בישראל? — כבר עשר שנים.",
+   "en": "How long have you lived in Israel? — For ten years.",
+   "tokens": [
+    {
+     "w": "De",
+     "he": "מ־",
+     "en": "since, from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "când",
+     "he": "מתי",
+     "en": "when",
+     "base": "când",
+     "dict": [
+      "când (adv): when",
+      "când (conj): when",
+      "când o zbura porcul (adv) [alternative]: never, when pigs fly"
+     ],
+     "teacher": "מתי?"
+    },
+    {
+     "w": "locuiți",
+     "he": "אתם גרים",
+     "en": "you live (pl.)",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [indicative plural present second-person]: to reside, to dwell",
+      "locuit (adj) [masculine plural]: inhabited"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Israel",
+     "he": "ישראל",
+     "en": "Israel",
+     "base": "Israel",
+     "dict": [
+      "israel (name): Israel (a country in Western Asia in the Middle East, at the eastern shore of the Mediterranean)"
+     ]
+    },
+    {
+     "w": "De",
+     "he": "מזה",
+     "en": "for (time)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "zece",
+     "he": "עשר",
+     "en": "ten",
+     "base": "zece",
+     "dict": [
+      "zece (num): ten"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כמה זמן / ממתי",
+     "en": "how long / since when"
+    }
+   ]
+  },
+  {
+   "ro": "Al cui este câinele? — Al meu.",
+   "he": "של מי הכלב? — שלי.",
+   "en": "Whose is the dog? — Mine.",
+   "tokens": [
+    {
+     "w": "Al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "câinele",
+     "he": "הכלב",
+     "en": "the dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [accusative definite nominative singular]: dog",
+      "câine de apă (noun) [accusative definite nominative singular]: water dog",
+      "câinele (name): a river in Vâlcea, Romania, tributary to the Olănești"
+     ]
+    },
+    {
+     "w": "Al",
+     "he": "(תווית שייכות, ז׳)",
+     "en": "(possessive marker, m.)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "mine",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ale cui sunt florile? — Ale mele.",
+   "he": "של מי הפרחים? — שלי.",
+   "en": "Whose are the flowers? — Mine.",
+   "tokens": [
+    {
+     "w": "Ale",
+     "he": "(תווית שייכות, נ׳ ר׳)",
+     "en": "(possessive marker, pl.)",
+     "base": "al",
+     "dict": [
+      "al (article) [feminine neuter plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ale (article): of (feminine/neuter plural possessive article)",
+      "pungă a boașelor (noun) [plural]: ballsack",
+      "republica populară democratică a coreei (name) [dative definite genitive]: Democratic People's Republic of Korea (official name of North Korea: a country in East Asia)",
+      "ăl (det) [feminine neuter plural]: that"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "florile",
+     "he": "הפרחים",
+     "en": "the flowers",
+     "base": "floare",
+     "dict": [
+      "floare (noun) [accusative definite nominative plural]: flower",
+      "floarea soarelui (noun) [plural]: sunflower (flower)"
+     ]
+    },
+    {
+     "w": "Ale",
+     "he": "(תווית שייכות, נ׳ ר׳)",
+     "en": "(possessive marker, pl.)",
+     "base": "al",
+     "dict": [
+      "al (article) [feminine neuter plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ale (article): of (feminine/neuter plural possessive article)",
+      "pungă a boașelor (noun) [plural]: ballsack",
+      "republica populară democratică a coreei (name) [dative definite genitive]: Democratic People's Republic of Korea (official name of North Korea: a country in East Asia)",
+      "ăl (det) [feminine neuter plural]: that"
+     ]
+    },
+    {
+     "w": "mele",
+     "he": "שלי",
+     "en": "mine",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [neuter plural possessive]: I",
+      "meu (det) [feminine neuter plural]: my",
+      "meu (pron) [feminine form-of neuter plural]: mine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "A cui este mașina? — Este a mea.",
+   "he": "של מי המכונית? — היא שלי.",
+   "en": "Whose is the car? — It's mine.",
+   "tokens": [
+    {
+     "w": "A",
+     "he": "(תווית שייכות, נ׳)",
+     "en": "(possessive marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mașina",
+     "he": "המכונית",
+     "en": "the car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [accusative definite nominative singular]: car; machine",
+      "mașina (verb): to machinate"
+     ]
+    },
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "a",
+     "he": "(תווית שייכות, נ׳)",
+     "en": "(possessive marker, f.)",
+     "base": "al",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "mine",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aceștia sunt prietenii noștri.",
+   "he": "אלה החברים שלנו.",
+   "en": "These are our friends.",
+   "tokens": [
+    {
+     "w": "Aceștia",
+     "he": "אלה",
+     "en": "these (m.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative masculine nominative plural]: this",
+      "acesta (pron) [accusative form-of masculine nominative plural]: this one"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "prietenii",
+     "he": "החברים",
+     "en": "the friends",
+     "base": "prieten",
+     "dict": [
+      "prieten (noun) [accusative definite nominative plural]: friend; boyfriend",
+      "prietenie (noun) [plural]: friendship"
+     ]
+    },
+    {
+     "w": "noștri",
+     "he": "שלנו",
+     "en": "our (m. pl.)",
+     "base": "nostru",
+     "dict": [
+      "noi (pron) [masculine plural possessive]: we; us",
+      "nostru (det) [masculine plural]: our",
+      "nostru (adj) [form-of masculine plural]: our"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

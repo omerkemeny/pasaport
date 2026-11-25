@@ -1,0 +1,347 @@
+{
+  "id": "p1-21",
+  "titleRo": "Model de examen A1",
+  "title": {"he": "מבחן לדוגמה A1", "en": "Model exam A1"},
+  "subtitle": {"he": "פרטים אישיים, מודעות ודיאלוגים פשוטים", "en": "Personal details, notices and simple dialogues"},
+  "icon": "🎓",
+  "stamp": "Carei",
+  "skills": [
+    {"id": "vocab.personal-info", "area": "vocab", "title": {"he": "פרטים אישיים", "en": "Personal details"}},
+    {"id": "phrases.exam-tasks", "area": "phrases", "title": {"he": "משימות מבחן", "en": "Exam tasks"}},
+    {"id": "phrases.prepositions", "area": "phrases", "title": {"he": "מילות יחס (în, la, pe, cu…)", "en": "Prepositions (în, la, pe, cu…)"}},
+    {"id": "nouns.genitive", "area": "nouns", "title": {"he": "צורות 'של': ‎-ului / ‎-ei", "en": "Possessive forms -ului / -ei"}},
+    {"id": "pronouns.possessive", "area": "pronouns", "title": {"he": "כינויי שייכות (meu, mea…)", "en": "Possessives (meu, mea…)"}},
+    {"id": "phrases.appointments", "area": "phrases", "title": {"he": "קביעת פגישה", "en": "Setting a meeting"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "פרטים אישיים בטופס", "en": "Personal details on a form"},
+      "body": {
+        "he": "בחלק הכתוב ממלאים טופס: Nume (שם משפחה), Prenume (שם פרטי), Naționalitate (לאום), Vârstă (גיל), Ocupație (עיסוק). בחלק בעל פה שואלים את אותו הדבר בשאלה מלאה. על מקצוע עונים Sunt + המקצוע, בלי un או o: Sunt contabil. ועל גיל תמיד עם a avea: Am 40 de ani.",
+        "en": "In the written part you fill in a form: Nume (surname), Prenume (first name), Naționalitate (nationality), Vârstă (age), Ocupație (occupation). In the oral part the same things are asked as full questions. Answer a job question with Sunt + job, with no un or o: Sunt contabil. Age always takes a avea: Am 40 de ani."
+      },
+      "table": [
+        ["בטופס / on the form", "שאלה / question", "תשובה / answer"],
+        ["Nume, prenume", "Cum vă numiți?", "Mă numesc Dan Levi."],
+        ["Naționalitate", "Ce naționalitate aveți?", "Sunt israelian."],
+        ["Vârstă", "Câți ani aveți?", "Am 40 de ani."],
+        ["Ocupație", "Ce profesie aveți?", "Sunt contabil."]
+      ],
+      "examples": [
+        {"ro": "Sunt profesoară.", "tr": {"he": "אני מורה.", "en": "I am a teacher."}},
+        {"ro": "Soțul meu este inginer.", "tr": {"he": "בעלי מהנדס.", "en": "My husband is an engineer."}},
+        {"ro": "Ea este contabilă.", "tr": {"he": "היא מנהלת חשבונות.", "en": "She is an accountant."}}
+      ]
+    },
+    {
+      "title": {"he": "מודעות קצרות: la, de, în", "en": "Short notices: la, de, în"},
+      "body": {
+        "he": "מודעה עונה על מה, מתי, איפה וכמה. שלוש מילות יחס חוזרות בה: de אומר איזה סוג (curs de dans, lecția de azi). la אומר לאן או באיזו שעה (la muzeu, la film, la ora 18:00), וגם mă uit la televizor. în אומר בתוך, וגם בארץ, בעיר ובחודש (în parc, în Israel, în mai).",
+        "en": "A notice answers what, when, where and how much. Three prepositions keep coming back: de says what kind (curs de dans, lecția de azi). La says where to or at what time (la muzeu, la film, la ora 18:00), and also mă uit la televizor. În means inside, and also with a country, a city or a month (în parc, în Israel, în mai)."
+      },
+      "table": [
+        ["", "שאלה / question", "דוגמה / example"],
+        ["de", "איזה סוג? / what kind?", "curs de dans"],
+        ["la", "לאן? מתי? / where to? when?", "la muzeu, la ora 5"],
+        ["în", "בתוך? / inside?", "în parc, în Israel, în mai"]
+      ],
+      "examples": [
+        {"ro": "Curs de dans – marți și joi, ora 19:00.", "tr": {"he": "קורס ריקוד – שלישי וחמישי, בשעה 19:00.", "en": "Dance class – Tuesday and Thursday, 7 p.m."}},
+        {"ro": "Concert în parc – sâmbătă, ora 20:00. Intrare liberă.", "tr": {"he": "הופעה בפארק – שבת, בשעה 20:00. הכניסה חופשית.", "en": "Concert in the park – Saturday, 8 p.m. Free entry."}},
+        {"ro": "Expoziție de pictură la muzeu. Bilet: 15 lei.", "tr": {"he": "תערוכת ציור במוזיאון. כרטיס: 15 לאי.", "en": "Painting exhibition at the museum. Ticket: 15 lei."}}
+      ]
+    },
+    {
+      "title": {"he": "של מי? cartea lui David, cartea Sarei", "en": "Whose? cartea lui David, cartea Sarei"},
+      "body": {
+        "he": "'של' + שם של אדם: לפני שם של גבר באה המילה lui: cartea lui David. בשם של אישה שנגמר ב-a מחליפים את ה-a ב-‎-ei: Sara → cartea Sarei, Ana → mama Anei. אחרי este מוסיפים al או a לפי החפץ, כמו ב-al meu: Cartea este a Sarei. ועם כינוי: mama mea, cartea ta, casa voastră.",
+        "en": "'Of' + a person's name: before a man's name put lui: cartea lui David. For a woman's name ending in -a, replace the -a with -ei: Sara → cartea Sarei, Ana → mama Anei. After este add al or a to match the thing, as in al meu: Cartea este a Sarei. With a pronoun: mama mea, cartea ta, casa voastră."
+      },
+      "table": [
+        ["", "m./n. (telefonul)", "f. (cartea)"],
+        ["David", "telefonul lui David", "cartea lui David"],
+        ["Sara", "telefonul Sarei", "cartea Sarei"],
+        ["… este", "al lui David / al Sarei", "a lui David / a Sarei"]
+      ],
+      "examples": [
+        {"ro": "Mama mea este profesoară.", "tr": {"he": "אמא שלי מורה.", "en": "My mother is a teacher."}},
+        {"ro": "Casa voastră este foarte mare.", "tr": {"he": "הבית שלכם גדול מאוד.", "en": "Your house is very big."}},
+        {"ro": "A cui este cartea? — Este a Sarei.", "tr": {"he": "של מי הספר? — של שרה.", "en": "Whose is the book? — It's Sara's."}}
+      ]
+    },
+    {
+      "title": {"he": "בבית הקפה ובהזמנה לסרט", "en": "At the café and inviting a friend"},
+      "body": {
+        "he": "בדיאלוג של המבחן מזמינים משהו, שואלים כמה זה עולה ומשלמים, או מזמינים חבר לסרט וקובעים יום, שעה ואיך מגיעים. Vrei să…? = אתה רוצה ש…? (vreau = אני רוצה). על הזמנה עונים Sigur! (בטח!), ומשלמים cu cardul (בכרטיס) או în numerar (במזומן).",
+        "en": "The exam dialogue is ordering, asking the price and paying, or inviting a friend to a film and agreeing on the day, the time and how to get there. Vrei să…? = do you want to…? (vreau = I want). Accept with Sigur! (sure!), and pay cu cardul (by card) or în numerar (in cash)."
+      },
+      "table": [
+        ["română", "עברית", "English"],
+        ["Ce doriți?", "מה תרצו?", "What would you like?"],
+        ["Nota, vă rog.", "החשבון, בבקשה.", "The bill, please."],
+        ["Nimic.", "כלום.", "Nothing."],
+        ["Plătesc cu cardul.", "אשלם בכרטיס.", "I'll pay by card."],
+        ["Vrei să mergem la film?", "רוצה שנלך לסרט?", "Shall we go to a film?"],
+        ["Sigur! La ce oră?", "בטח! באיזו שעה?", "Sure! At what time?"],
+        ["Luăm un taxi.", "ניקח מונית.", "We'll take a taxi."]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "p1-21-l1",
+      "title": {"he": "פרטים אישיים ומודעות", "en": "Personal details and notices"},
+      "exercises": [
+        {"id": "p1-21-l1-e01", "type": "match", "skill": "vocab.personal-info",
+         "pairs": [
+           {"ro": "nume", "tr": {"he": "שם משפחה", "en": "surname"}},
+           {"ro": "prenume", "tr": {"he": "שם פרטי", "en": "first name"}},
+           {"ro": "naționalitate", "tr": {"he": "לאום", "en": "nationality"}},
+           {"ro": "vârstă", "tr": {"he": "גיל", "en": "age"}},
+           {"ro": "ocupație", "tr": {"he": "עיסוק", "en": "occupation"}}
+         ]},
+        {"id": "p1-21-l1-e02", "type": "choice", "skill": "vocab.personal-info",
+         "prompt": {"he": "בטופס כתוב Prenume. מה כותבים שם?", "en": "The form says Prenume. What do you write there?"},
+         "ro": "Prenume",
+         "options": [{"he": "את השם הפרטי שלכם", "en": "your first name"}, {"he": "את שם המשפחה שלכם", "en": "your surname"}, {"he": "את הגיל שלכם", "en": "your age"}],
+         "answer": "your first name",
+         "explain": {"he": "pre- = לפני: השם שבא לפני שם המשפחה, כלומר השם הפרטי. בטופס, Nume לבד הוא שם המשפחה.", "en": "Pre- = before: the name that comes before the surname, i.e. your first name. On a form, Nume alone is the surname."}},
+        {"id": "p1-21-l1-e03", "type": "choice", "skill": "vocab.personal-info",
+         "prompt": {"he": "הבוחנת שואלת: Ce profesie aveți? מה עונים?", "en": "The examiner asks: Ce profesie aveți? What do you answer?"},
+         "ro": "Ce profesie aveți?",
+         "options": ["Sunt contabil.", "Am 45 de ani.", "Sunt din Israel."],
+         "answer": "Sunt contabil.",
+         "explain": {"he": "profesie = מקצוע, ועונים Sunt + המקצוע, בלי un: Sunt contabil (מנהל חשבונות). Am 45 de ani עונה על Câți ani aveți?", "en": "Profesie = profession; answer Sunt + job, with no un: Sunt contabil (I'm an accountant). Am 45 de ani answers Câți ani aveți?"}},
+        {"id": "p1-21-l1-e04", "type": "listen", "skill": "vocab.personal-info",
+         "ro": "Mă numesc Ana Popescu și am treizeci de ani.",
+         "options": [
+           {"he": "קוראים לי אנה פופסקו ואני בת 30.", "en": "My name is Ana Popescu and I'm 30."},
+           {"he": "קוראים לי אנה פופסקו ואני בת 13.", "en": "My name is Ana Popescu and I'm 13."},
+           {"he": "קוראים לי אנה פופסקו ואני בת 20.", "en": "My name is Ana Popescu and I'm 20."}
+         ],
+         "answer": "My name is Ana Popescu and I'm 30.",
+         "explain": {"he": "treizeci = 30 (trei + zeci), ולכן בא אחריו de: treizeci de ani. 13 הוא treisprezece, עם ‎-sprezece.", "en": "Treizeci = 30 (trei + zeci), so de follows: treizeci de ani. 13 is treisprezece, with -sprezece."}},
+        {"id": "p1-21-l1-e05", "type": "cloze", "skill": "vocab.personal-info",
+         "ro": "— Câți ani aveți? — ___ 40 de ani.",
+         "options": ["Am", "Sunt", "Are"],
+         "answer": "Am",
+         "tr": {"he": "— בן כמה אתה? — אני בן 40.", "en": "— How old are you? — I'm 40."},
+         "explain": {"he": "ברומנית 'יש לי' שנים: Am 40 de ani. Sunt 40 de ani הוא תרגום מילולי מעברית ושגוי. Are = לו/לה יש.", "en": "In Romanian you 'have' years: Am 40 de ani. Sunt 40 de ani is a word-for-word calque and wrong. Are = he/she has."}},
+        {"id": "p1-21-l1-e06", "type": "choice", "skill": "vocab.personal-info",
+         "prompt": {"he": "בטופס של רות כתוב Ocupație: ingineră. מה אנחנו יודעים עליה?", "en": "Ruth's form says Ocupație: ingineră. What do we learn about her?"},
+         "ro": "Ocupație: ingineră",
+         "options": [{"he": "היא מהנדסת", "en": "She is an engineer"}, {"he": "היא בת 40", "en": "She is 40"}, {"he": "היא מישראל", "en": "She is from Israel"}],
+         "answer": "She is an engineer",
+         "explain": {"he": "Ocupație = עיסוק, מה האדם עושה בעבודה. ingineră = מהנדסת: הצורה של inginer בנקבה, עם ‎-ă.", "en": "Ocupație = occupation, what the person does for work. Ingineră = engineer (woman): inginer with the feminine -ă."}},
+        {"id": "p1-21-l1-e07", "type": "choice", "skill": "phrases.exam-tasks",
+         "prompt": {"he": "מתי הקורס?", "en": "When is the class?"},
+         "ro": "Curs de dans – marți și joi, ora 19:00.",
+         "options": [
+           {"he": "בימי שלישי וחמישי, בשבע בערב", "en": "Tuesdays and Thursdays, 7 p.m."},
+           {"he": "בימי שני ורביעי, בשבע בערב", "en": "Mondays and Wednesdays, 7 p.m."},
+           {"he": "בימי שלישי וחמישי, בתשע בערב", "en": "Tuesdays and Thursdays, 9 p.m."}
+         ],
+         "answer": "Tuesdays and Thursdays, 7 p.m.",
+         "explain": {"he": "marți = יום שלישי, joi = יום חמישי (luni = שני, miercuri = רביעי). ora 19:00 = ora șapte seara.", "en": "Marți = Tuesday, joi = Thursday (luni = Monday, miercuri = Wednesday). Ora 19:00 = ora șapte seara."}},
+        {"id": "p1-21-l1-e08", "type": "listen", "skill": "phrases.exam-tasks",
+         "ro": "Cursul de limba română este marți și joi, la ora cinci.",
+         "options": [
+           {"he": "בשלישי ובחמישי, בחמש", "en": "Tuesday and Thursday, at five"},
+           {"he": "בשני וברביעי, בחמש", "en": "Monday and Wednesday, at five"},
+           {"he": "בשלישי ובחמישי, בשבע", "en": "Tuesday and Thursday, at seven"}
+         ],
+         "answer": "Tuesday and Thursday, at five",
+         "explain": {"he": "marți = שלישי ו-joi = חמישי. cinci = חמש, ואילו שבע = șapte.", "en": "Marți = Tuesday and joi = Thursday. Cinci = five, while seven is șapte."}},
+        {"id": "p1-21-l1-e09", "type": "choice", "skill": "phrases.exam-tasks",
+         "prompt": {"he": "איזו מודעה מתאימה למשפט: 'אפשר לשמוע מוזיקה בלי לשלם'?", "en": "Which notice fits: 'You can hear music without paying'?"},
+         "options": [
+           "Concert în parc – sâmbătă, ora 20:00. Intrare liberă.",
+           "Expoziție de pictură – duminică, la muzeu. Bilet: 15 lei.",
+           "Curs de dans – vineri, ora 19:00. Preț: 30 de lei."
+         ],
+         "answer": "Concert în parc – sâmbătă, ora 20:00. Intrare liberă.",
+         "explain": {"he": "concert = הופעה של מוזיקה, ו-Intrare liberă = הכניסה חופשית, בחינם. בתערוכה (expoziție) רואים ציורים, ושם יש כרטיס.", "en": "Concert = a music performance, and Intrare liberă = free entry. At the expoziție (exhibition) you see paintings, and you need a ticket."}},
+        {"id": "p1-21-l1-e10", "type": "listen", "skill": "phrases.exam-tasks",
+         "ro": "Biletul costă cincisprezece lei.",
+         "options": [{"he": "הכרטיס עולה 15 לאי.", "en": "The ticket costs 15 lei."}, {"he": "הכרטיס עולה 5 לאי.", "en": "The ticket costs 5 lei."}, {"he": "הכרטיס עולה 50 לאי.", "en": "The ticket costs 50 lei."}],
+         "answer": "The ticket costs 15 lei.",
+         "explain": {"he": "cincisprezece = cinci + sprezece = 15. במודעה המחיר בא אחרי Bilet: או Preț:, והשעה אחרי ora – לא לבלבל ביניהם.", "en": "Cincisprezece = cinci + sprezece = 15. In a notice the price follows Bilet: or Preț:, and the time follows ora – don't mix them up."}},
+        {"id": "p1-21-l1-e11", "type": "cloze", "skill": "phrases.prepositions",
+         "ro": "Concertul este sâmbătă, ___ ora opt seara.",
+         "options": ["la", "în", "de"],
+         "answer": "la",
+         "tr": {"he": "ההופעה בשבת, בשמונה בערב.", "en": "The concert is on Saturday, at eight in the evening."},
+         "explain": {"he": "לפני שעה תמיד la: la ora opt. לפני יום אין מילת יחס בכלל: sâmbătă.", "en": "Before a clock time always use la: la ora opt. Before a day there is no preposition at all: sâmbătă."}},
+        {"id": "p1-21-l1-e12", "type": "build", "skill": "vocab.personal-info",
+         "tr": {"he": "קוראים לי דן ואני מנהל חשבונות.", "en": "My name is Dan and I'm an accountant."},
+         "answer": "Mă numesc Dan și sunt contabil.",
+         "accept": ["Sunt contabil și mă numesc Dan."],
+         "distractors": ["numești", "este", "o"],
+         "explain": {"he": "Mă numesc = קוראים לי (numești = לך). את המקצוע אומרים עם sunt, בלי un או o: sunt contabil.", "en": "Mă numesc = my name is (numești = yours). State the job with sunt, without un or o: sunt contabil."}}
+      ]
+    },
+    {
+      "id": "p1-21-l2",
+      "title": {"he": "la, de, în – ושל מי זה?", "en": "la, de, în – and whose is it?"},
+      "exercises": [
+        {"id": "p1-21-l2-e01", "type": "match", "skill": "nouns.genitive",
+         "pairs": [
+           {"ro": "cartea lui David", "tr": {"he": "הספר של דוד", "en": "David's book"}},
+           {"ro": "cartea Sarei", "tr": {"he": "הספר של שרה", "en": "Sara's book"}},
+           {"ro": "mama mea", "tr": {"he": "אמא שלי", "en": "my mother"}},
+           {"ro": "casa voastră", "tr": {"he": "הבית שלכם", "en": "your (pl.) house"}},
+           {"ro": "colegul tău", "tr": {"he": "החבר שלך לכיתה", "en": "your classmate"}}
+         ]},
+        {"id": "p1-21-l2-e02", "type": "cloze", "skill": "phrases.prepositions",
+         "ro": "Seara mă uit ___ televizor.",
+         "options": ["la", "în", "de"],
+         "answer": "la",
+         "tr": {"he": "בערב אני צופה בטלוויזיה.", "en": "In the evening I watch TV."},
+         "explain": {"he": "mă uit la = אני מסתכל על, צופה ב־. אחרי הפועל הזה תמיד la. בעברית 'בטלוויזיה', אבל în televizor = בתוך המכשיר.", "en": "Mă uit la = I look at, I watch. This verb is always followed by la. În televizor would mean inside the TV set."}},
+        {"id": "p1-21-l2-e03", "type": "cloze", "skill": "phrases.prepositions",
+         "ro": "Sâmbătă mergem ___ film.",
+         "options": ["la", "de", "în"],
+         "answer": "la",
+         "tr": {"he": "בשבת אנחנו הולכים לסרט.", "en": "On Saturday we're going to a film."},
+         "explain": {"he": "הולכים la + מקום או אירוע, בלי יידוע: la film, la muzeu, la concert.", "en": "You go la + a place or an event, without the article: la film, la muzeu, la concert."}},
+        {"id": "p1-21-l2-e04", "type": "cloze", "skill": "phrases.prepositions",
+         "ro": "Lecția ___ azi este la ora cinci.",
+         "options": ["de", "la", "în"],
+         "answer": "de",
+         "tr": {"he": "השיעור של היום בשעה חמש.", "en": "Today's lesson is at five."},
+         "explain": {"he": "de מחבר שם עצם למה שמתאר אותו: lecția de azi (השיעור של היום), curs de dans (קורס ריקוד).", "en": "De links a noun to what describes it: lecția de azi (today's lesson), curs de dans (a dance class)."}},
+        {"id": "p1-21-l2-e05", "type": "choice", "skill": "phrases.prepositions",
+         "prompt": {"he": "איזה משפט נכון?", "en": "Which sentence is correct?"},
+         "options": ["Locuim în Israel.", "Locuim la Israel.", "Locuim de Israel."],
+         "answer": "Locuim în Israel.",
+         "explain": {"he": "עם שם של ארץ משתמשים ב-în: în Israel, în România. la הולך עם מקום או אירוע: la muzeu, la film.", "en": "With a country use în: în Israel, în România. La goes with a place or an event: la muzeu, la film."}},
+        {"id": "p1-21-l2-e06", "type": "choice", "skill": "nouns.genitive",
+         "prompt": {"he": "איך אומרים 'הספר של שרה'?", "en": "How do you say 'Sara's book'?"},
+         "options": ["cartea Sarei", "cartea lui Sara", "cartea Sara"],
+         "answer": "cartea Sarei",
+         "explain": {"he": "שם של אישה שנגמר ב-a מקבל ‎-ei: Sara → Sarei. lui בא לפני שם של גבר: cartea lui David. בדיבור שומעים לפעמים lui Sara, אבל במבחן כותבים Sarei.", "en": "A woman's name ending in -a takes -ei: Sara → Sarei. Lui goes before a man's name: cartea lui David. You may hear lui Sara in speech, but in the exam write Sarei."}},
+        {"id": "p1-21-l2-e07", "type": "cloze", "skill": "nouns.genitive",
+         "ro": "Telefonul ___ David este nou.",
+         "options": ["lui", "a", "al"],
+         "answer": "lui",
+         "tr": {"he": "הטלפון של דוד חדש.", "en": "David's phone is new."},
+         "explain": {"he": "'של' לפני שם של גבר = lui: telefonul lui David. al ו-a באים אחרי este: Telefonul este al lui David.", "en": "'Of' before a man's name = lui: telefonul lui David. Al and a come after este: Telefonul este al lui David."}},
+        {"id": "p1-21-l2-e08", "type": "listen", "skill": "nouns.genitive",
+         "ro": "Aceasta este mașina Anei.",
+         "options": ["Aceasta este mașina Anei.", "Aceasta este mașina ei.", "Aceasta este mașina mea."],
+         "answer": "Aceasta este mașina Anei.",
+         "explain": {"he": "Anei = של אנה (Ana + ‎-ei). mașina ei = המכונית שלה, בלי שם, ו-mașina mea = המכונית שלי.", "en": "Anei = Ana's (Ana + -ei). Mașina ei = her car, with no name, and mașina mea = my car."}},
+        {"id": "p1-21-l2-e09", "type": "cloze", "skill": "pronouns.possessive",
+         "ro": "Mama ___ este profesoară.",
+         "options": ["mea", "meu", "mei"],
+         "answer": "mea",
+         "tr": {"he": "אמא שלי מורה.", "en": "My mother is a teacher."},
+         "explain": {"he": "הכינוי מתאים לדבר שבבעלות: mama היא נקבה, ולכן mea. meu בא עם זכר (tatăl meu), mei עם זכר ברבים.", "en": "The possessive matches the thing owned: mama is feminine, so mea. Meu goes with a masculine noun (tatăl meu), mei with masculine plural."}},
+        {"id": "p1-21-l2-e10", "type": "choice", "skill": "nouns.genitive",
+         "prompt": {"he": "A cui este cartea? (התשובה: של שרה)", "en": "A cui este cartea? (the answer: Sara's)"},
+         "ro": "A cui este cartea?",
+         "options": ["Este a Sarei.", "Este al Sarei.", "Este lui Sarei."],
+         "answer": "Este a Sarei.",
+         "explain": {"he": "אחרי este מוסיפים a או al לפי החפץ: cartea היא נקבה → a Sarei. עם telefonul (ניטרלי) אומרים al Sarei.", "en": "After este add a or al to match the thing: cartea is feminine → a Sarei. With telefonul (neuter) you say al Sarei."}},
+        {"id": "p1-21-l2-e11", "type": "build", "skill": "pronouns.possessive",
+         "tr": {"he": "הבית שלכם גדול מאוד.", "en": "Your (pl.) house is very big."},
+         "answer": "Casa voastră este foarte mare.",
+         "distractors": ["vostru", "voștri", "sunt"],
+         "explain": {"he": "casa היא נקבה ביחיד, ולכן voastră. vostru בא עם זכר או ניטרלי (orașul vostru), voștri עם זכר ברבים.", "en": "Casa is feminine singular, so voastră. Vostru goes with masculine or neuter (orașul vostru), voștri with masculine plural."}},
+        {"id": "p1-21-l2-e12", "type": "type", "skill": "pronouns.possessive",
+         "ro": "Colegul ___ este aici. (tu)",
+         "answer": "tău",
+         "tr": {"he": "החבר שלך לכיתה כאן.", "en": "Your classmate is here."},
+         "explain": {"he": "coleg הוא זכר, ולכן tău. עם נקבה אומרים ta: cartea ta, colega ta.", "en": "Coleg is masculine, so tău. With a feminine noun use ta: cartea ta, colega ta."}}
+      ]
+    },
+    {
+      "id": "p1-21-l3",
+      "title": {"he": "דיאלוגים: בבית הקפה ובהזמנה לסרט", "en": "Dialogues: at the café, inviting a friend"},
+      "exercises": [
+        {"id": "p1-21-l3-e01", "type": "match", "skill": "phrases.exam-tasks",
+         "pairs": [
+           {"ro": "Nota, vă rog.", "tr": {"he": "החשבון, בבקשה.", "en": "The bill, please."}},
+           {"ro": "Plătesc cu cardul.", "tr": {"he": "אשלם בכרטיס.", "en": "I'll pay by card."}},
+           {"ro": "o plăcintă cu mere", "tr": {"he": "פאי תפוחים", "en": "an apple pie"}},
+           {"ro": "Sigur!", "tr": {"he": "בטח!", "en": "Sure!"}},
+           {"ro": "Te invit la film.", "tr": {"he": "אני מזמין/ה אותך לסרט.", "en": "I'm inviting you to a film."}}
+         ]},
+        {"id": "p1-21-l3-e02", "type": "choice", "skill": "phrases.exam-tasks",
+         "prompt": {"he": "המלצר שואל: Ce doriți? מה עונים?", "en": "The waiter asks: Ce doriți? What do you answer?"},
+         "ro": "Ce doriți?",
+         "options": ["O limonadă și o plăcintă, vă rog.", "Plătesc cu cardul.", "La ora cinci."],
+         "answer": "O limonadă și o plăcintă, vă rog.",
+         "explain": {"he": "Ce doriți? = מה תרצו? עונים במה שרוצים + vă rog. את Plătesc cu cardul אומרים רק בסוף, כשמשלמים.", "en": "Ce doriți? = What would you like? Answer with what you want + vă rog. Plătesc cu cardul comes at the end, when you pay."}},
+        {"id": "p1-21-l3-e03", "type": "listen", "skill": "phrases.exam-tasks",
+         "ro": "O cafea și o plăcintă cu brânză, vă rog.",
+         "options": [
+           {"he": "קפה ופאי גבינה, בבקשה.", "en": "A coffee and a cheese pie, please."},
+           {"he": "תה ופאי גבינה, בבקשה.", "en": "A tea and a cheese pie, please."},
+           {"he": "קפה ופאי תפוחים, בבקשה.", "en": "A coffee and an apple pie, please."}
+         ],
+         "answer": "A coffee and a cheese pie, please.",
+         "explain": {"he": "cafea = קפה, ceai = תה. plăcintă cu brânză = עם גבינה, plăcintă cu mere = עם תפוחים.", "en": "Cafea = coffee, ceai = tea. Plăcintă cu brânză = with cheese, plăcintă cu mere = with apples."}},
+        {"id": "p1-21-l3-e04", "type": "cloze", "skill": "phrases.exam-tasks",
+         "ro": "— Cât costă? — Optsprezece lei. — Plătesc ___ cardul.",
+         "options": ["cu", "la", "de"],
+         "answer": "cu",
+         "tr": {"he": "— כמה זה עולה? — 18 לאי. — אשלם בכרטיס.", "en": "— How much is it? — Eighteen lei. — I'll pay by card."},
+         "explain": {"he": "משלמים cu (עם) + יידוע: cu cardul, בדיוק כמו cu autobuzul. במזומן = în numerar.", "en": "You pay cu (with) + the article: cu cardul, just like cu autobuzul. In cash = în numerar."}},
+        {"id": "p1-21-l3-e05", "type": "choice", "skill": "phrases.exam-tasks",
+         "prompt": {"he": "מה נכון לפי הדיאלוג?", "en": "What is true according to the dialogue?"},
+         "ro": "— Nota, vă rog. — Poftim, douăzeci de lei. — Plătesc cu cardul.",
+         "options": [
+           {"he": "הלקוח משלם 20 לאי בכרטיס.", "en": "The customer pays 20 lei by card."},
+           {"he": "הלקוח משלם 20 לאי במזומן.", "en": "The customer pays 20 lei in cash."},
+           {"he": "הלקוח משלם 12 לאי בכרטיס.", "en": "The customer pays 12 lei by card."}
+         ],
+         "answer": "The customer pays 20 lei by card.",
+         "explain": {"he": "douăzeci de lei = 20 לאי (12 = doisprezece), ו-Plătesc cu cardul = בכרטיס. במזומן היה Plătesc în numerar.", "en": "Douăzeci de lei = 20 lei (12 = doisprezece), and Plătesc cu cardul = by card. In cash would be Plătesc în numerar."}},
+        {"id": "p1-21-l3-e06", "type": "cloze", "skill": "phrases.appointments",
+         "ro": "— Ce faci sâmbătă? — ___. Vrei să mergem la film?",
+         "options": ["Nimic", "Sigur", "Poftim"],
+         "answer": "Nimic",
+         "tr": {"he": "— מה אתה עושה בשבת? — כלום. רוצה שנלך לסרט?", "en": "— What are you doing on Saturday? — Nothing. Shall we go to a film?"},
+         "explain": {"he": "Nimic = כלום, שום דבר: אני פנוי, אז אני מציע סרט. Sigur עונה על הזמנה, ו-Poftim אומרים כשנותנים משהו.", "en": "Nimic = nothing: I'm free, so I suggest a film. Sigur answers an invitation, and Poftim is said when handing something over."}},
+        {"id": "p1-21-l3-e07", "type": "choice", "skill": "phrases.appointments",
+         "prompt": {"he": "חברה שואלת: Vrei să mergem la film? איך מסכימים?", "en": "A friend asks: Vrei să mergem la film? How do you accept?"},
+         "ro": "Vrei să mergem la film?",
+         "options": ["Sigur! La ce oră?", "Nota, vă rog.", "Am treizeci de ani."],
+         "answer": "Sigur! La ce oră?",
+         "explain": {"he": "Vrei să…? = רוצה ש…? (vrei = אתה רוצה, vreau = אני רוצה). מסכימים ב-Sigur! ומיד קובעים שעה: La ce oră?", "en": "Vrei să…? = do you want to…? (vrei = you want, vreau = I want). Accept with Sigur! and set the time straight away: La ce oră?"}},
+        {"id": "p1-21-l3-e08", "type": "listen", "skill": "phrases.appointments",
+         "ro": "Ne vedem sâmbătă la ora șase.",
+         "answer": "Ne vedem sâmbătă la ora șase.",
+         "tr": {"he": "נתראה בשבת בשש.", "en": "See you on Saturday at six."},
+         "explain": {"he": "Ne vedem = נתראה. היום בא בלי מילת יחס (sâmbătă), והשעה עם la: la ora șase.", "en": "Ne vedem = see you. The day has no preposition (sâmbătă), the time takes la: la ora șase."}},
+        {"id": "p1-21-l3-e09", "type": "choice", "skill": "phrases.appointments",
+         "prompt": {"he": "איזו תשובה מתאימה לשאלה?", "en": "Which answer fits the question?"},
+         "ro": "Cum ajungem la cinema?",
+         "options": ["Luăm un taxi.", "La ora șase.", "Un film de comedie."],
+         "answer": "Luăm un taxi.",
+         "explain": {"he": "Cum = איך, ולכן עונים בדרך: Luăm un taxi (ניקח מונית) או Mergem cu autobuzul. La ora șase עונה על La ce oră?", "en": "Cum = how, so answer with the way: Luăm un taxi (we'll take a taxi) or Mergem cu autobuzul. La ora șase answers La ce oră?"}},
+        {"id": "p1-21-l3-e10", "type": "build", "skill": "phrases.appointments",
+         "tr": {"he": "רוצה שנלך לסרט בשבת?", "en": "Do you want to go to a film on Saturday?"},
+         "answer": "Vrei să mergem la film sâmbătă?",
+         "accept": ["Vrei să mergem sâmbătă la film?"],
+         "distractors": ["vreau", "merg", "în"],
+         "explain": {"he": "Vrei să mergem = אתה רוצה שנלך: vrei (אתה) + să + mergem (אנחנו). לסרט = la film.", "en": "Vrei să mergem = do you want us to go: vrei (you) + să + mergem (we). To a film = la film."}},
+        {"id": "p1-21-l3-e11", "type": "type", "skill": "phrases.exam-tasks",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "החשבון, בבקשה.", "en": "The bill, please."},
+         "answer": "Nota, vă rog.",
+         "accept": ["Nota de plată, vă rog.", "Vă rog nota."],
+         "explain": {"he": "nota = החשבון (במסעדה או בבית קפה), ו-vă rog = בבקשה בפנייה מנומסת.", "en": "Nota = the bill (in a restaurant or café), and vă rog = please, in polite address."}},
+        {"id": "p1-21-l3-e12", "type": "speak", "skill": "vocab.personal-info",
+         "ro": "Cum vă numiți, câți ani aveți și ce profesie aveți?",
+         "tr": {"he": "איך קוראים לכם, בני כמה אתם ומה המקצוע שלכם? (פנייה מנומסת)", "en": "What is your name, how old are you and what do you do? (formal)"},
+         "model": "Mă numesc Dan Levi, am 45 de ani și sunt inginer.",
+         "modelTr": {"he": "קוראים לי דן לוי, אני בן 45 ואני מהנדס.", "en": "My name is Dan Levi, I'm 45 and I'm an engineer."},
+         "keywords": [["numesc", "cheamă", "nume*"], ["ani"], ["sunt", "lucrez"]],
+         "hint": {"he": "שלושה חלקים: Mă numesc… am … de ani… sunt…", "en": "Three parts: Mă numesc… am … de ani… sunt…"},
+         "explain": {"he": "זה חלק א׳ של המבחן בעל פה. עונים בגוף ראשון: Mă numesc…, Am … de ani, Sunt + מקצוע (בלי un/o). מי שלא עובד: Sunt pensionar / pensionară.", "en": "This is part A of the oral exam. Answer in the first person: Mă numesc…, Am … de ani, Sunt + job (no un/o). If you don't work: Sunt pensionar / pensionară."}}
+      ]
+    }
+  ]
+}

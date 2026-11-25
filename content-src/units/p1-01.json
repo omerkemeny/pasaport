@@ -1,0 +1,1116 @@
+{
+ "id": "p1-01",
+ "titleRo": "Saluturi",
+ "title": {
+  "he": "ברכות ונימוסים",
+  "en": "Greetings & manners"
+ },
+ "subtitle": {
+  "he": "שלום, תודה, סליחה — ו-tu מול dumneavoastră",
+  "en": "Hello, thanks, sorry — and tu vs dumneavoastră"
+ },
+ "icon": "👋",
+ "stamp": "Timișoara",
+ "skills": [
+  {
+   "id": "vocab.greetings",
+   "area": "vocab",
+   "title": {
+    "he": "ברכות לפי שעות היום",
+    "en": "Greetings by time of day"
+   }
+  },
+  {
+   "id": "phrases.politeness",
+   "area": "phrases",
+   "title": {
+    "he": "ביטויי נימוס",
+    "en": "Polite phrases"
+   }
+  },
+  {
+   "id": "pronouns.formal-address",
+   "area": "pronouns",
+   "title": {
+    "he": "פנייה: tu מול dumneavoastră",
+    "en": "Address: tu vs dumneavoastră"
+   }
+  },
+  {
+   "id": "nouns.gender",
+   "area": "nouns",
+   "title": {
+    "he": "מין שם העצם",
+    "en": "Noun gender"
+   }
+  }
+ ],
+ "guide": [
+  {
+   "title": {
+    "he": "שלום לפי שעות היום",
+    "en": "Hello by time of day"
+   },
+   "body": {
+    "he": "ברומנית בוחרים ברכה לפי השעה. Bună ziua מתאים לרוב שעות היום ולכל מצב רשמי, למשל בקונסוליה. Salut הוא \"היי\" לחברים בלבד. Noapte bună אומרים רק לפני השינה או כשנפרדים מאוחר בלילה.",
+    "en": "In Romanian you pick the greeting by the hour. Bună ziua fits most of the day and every formal situation, such as the consulate. Salut is a casual \"hi\" for friends only. Noapte bună is said only before sleep or when parting late at night."
+   },
+   "examples": [
+    {
+     "ro": "Bună dimineața!",
+     "tr": {
+      "he": "בוקר טוב!",
+      "en": "Good morning!"
+     }
+    },
+    {
+     "ro": "Bună ziua!",
+     "tr": {
+      "he": "יום טוב! / שלום!",
+      "en": "Good day! / Hello!"
+     }
+    },
+    {
+     "ro": "Bună seara!",
+     "tr": {
+      "he": "ערב טוב!",
+      "en": "Good evening!"
+     }
+    },
+    {
+     "ro": "La revedere!",
+     "tr": {
+      "he": "להתראות!",
+      "en": "Goodbye!"
+     }
+    }
+   ],
+   "table": [
+    [
+     "",
+     "Română",
+     "עברית / English"
+    ],
+    [
+     "☀️",
+     "Bună dimineața",
+     "בוקר טוב / Good morning"
+    ],
+    [
+     "🏛️",
+     "Bună ziua",
+     "יום טוב / Good day"
+    ],
+    [
+     "🌆",
+     "Bună seara",
+     "ערב טוב / Good evening"
+    ],
+    [
+     "🌙",
+     "Noapte bună",
+     "לילה טוב / Good night"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "מילות נימוס",
+    "en": "Polite words"
+   },
+   "body": {
+    "he": "Mulțumesc זה תודה; Mulțumesc mult או Mulțumesc frumos — תודה רבה. Poftim אומרים כשמגישים משהו. Îmi pare rău מביע צער (אני מצטער/ת), ו-Scuză-mă משמש כדי לפנות למישהו או לעבור. Pe curând — נתראה בקרוב.",
+    "en": "Mulțumesc means thank you; Mulțumesc mult or Mulțumesc frumos is thanks a lot. Poftim is said when handing something over. Îmi pare rău expresses regret (I'm sorry), while Scuză-mă is for getting attention or squeezing past. Pe curând — see you soon."
+   },
+   "examples": [
+    {
+     "ro": "Mulțumesc mult!",
+     "tr": {
+      "he": "תודה רבה!",
+      "en": "Thanks a lot!"
+     }
+    },
+    {
+     "ro": "Poftim, ia loc.",
+     "tr": {
+      "he": "בבקשה, שב/י.",
+      "en": "Here you go, take a seat."
+     }
+    },
+    {
+     "ro": "Îmi pare rău.",
+     "tr": {
+      "he": "אני מצטער/ת.",
+      "en": "I'm sorry."
+     }
+    },
+    {
+     "ro": "Drum bun!",
+     "tr": {
+      "he": "נסיעה טובה!",
+      "en": "Have a good trip!"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "he": "tu או dumneavoastră?",
+    "en": "tu or dumneavoastră?"
+   },
+   "body": {
+    "he": "ברומנית יש שתי דרכים לפנות לאדם אחד. tu — לחברים, למשפחה ולילדים. dumneavoastră — פנייה מנומסת לאדם מבוגר, לזר או לפקיד. גם הפועל משתנה: Ce faci? מול Ce faceți?. בראיון האזרחות פונים אליכם תמיד ב-dumneavoastră.",
+    "en": "Romanian has two ways to address one person. tu is for friends, family and children. dumneavoastră is the polite form for older people, strangers and officials. The verb changes too: Ce faci? vs Ce faceți?. In the citizenship interview you are always addressed with dumneavoastră."
+   },
+   "table": [
+    [
+     "",
+     "tu",
+     "dumneavoastră"
+    ],
+    [
+     "מה שלומך? / How are you?",
+     "Ce faci?",
+     "Ce faceți?"
+    ],
+    [
+     "סליחה / Excuse me",
+     "Scuză-mă",
+     "Scuzați-mă"
+    ],
+    [
+     "בבקשה / Please",
+     "te rog",
+     "vă rog"
+    ]
+   ]
+  },
+  {
+   "title": {
+    "he": "הצצה ראשונה: un או o",
+    "en": "First look: un or o"
+   },
+   "body": {
+    "he": "לכל שם עצם ברומנית יש מין: זכר, נקבה או ניטרלי. לפני זכר וניטרלי אומרים un (\"אחד\", \"איזה\"), ולפני נקבה — o. סימן עוזר: מילה שמסתיימת ב-ă היא בדרך כלל נקבה; מילה שמסתיימת בעיצור היא בדרך כלל זכר או ניטרלי.",
+    "en": "Every Romanian noun has a gender: masculine, feminine or neuter. Before masculine and neuter nouns you say un (\"a\"), before feminine nouns o. A handy sign: a word ending in ă is usually feminine; a word ending in a consonant is usually masculine or neuter."
+   },
+   "table": [
+    [
+     "מין / Gender",
+     "un / o",
+     "עברית / English"
+    ],
+    [
+     "m.",
+     "un băiat",
+     "נער / a boy"
+    ],
+    [
+     "f.",
+     "o fată",
+     "נערה / a girl"
+    ],
+    [
+     "f.",
+     "o floare",
+     "פרח / a flower"
+    ],
+    [
+     "n.",
+     "un telefon",
+     "טלפון / a phone"
+    ]
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "p1-01-l1",
+   "title": {
+    "he": "שלום ולהתראות",
+    "en": "Hello and goodbye"
+   },
+   "exercises": [
+    {
+     "id": "p1-01-l1-e01",
+     "type": "choice",
+     "skill": "vocab.greetings",
+     "prompt": {
+      "he": "מה פירוש הברכה?",
+      "en": "What does this greeting mean?"
+     },
+     "ro": "Bună!",
+     "options": [
+      {
+       "he": "שלום!",
+       "en": "Hello!"
+      },
+      {
+       "he": "לילה טוב!",
+       "en": "Good night!"
+      },
+      {
+       "he": "תודה!",
+       "en": "Thank you!"
+      }
+     ],
+     "answer": "Hello!",
+     "explain": {
+      "he": "Bună פירושו מילולית \"טובה\" — קיצור של Bună ziua / Bună seara. מתאים לבוקר, לצהריים ולערב.",
+      "en": "Bună literally means \"good\" — short for Bună ziua / Bună seara. It works morning, noon and evening."
+     }
+    },
+    {
+     "id": "p1-01-l1-e02",
+     "type": "choice",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "Mulțumesc",
+     "options": [
+      {
+       "he": "תודה",
+       "en": "Thank you"
+      },
+      {
+       "he": "להתראות",
+       "en": "Goodbye"
+      },
+      {
+       "he": "בוקר טוב",
+       "en": "Good morning"
+      }
+     ],
+     "answer": "Thank you",
+     "explain": {
+      "he": "Mulțumesc = תודה. טריק לזכירה: \"מול-צו-מסק\" — אומרים אותו מול כל מי שעזר לכם.",
+      "en": "Mulțumesc = thank you. Say it \"mool-tsoo-mesk\"; you will use it every day."
+     }
+    },
+    {
+     "id": "p1-01-l1-e03",
+     "type": "listen",
+     "skill": "vocab.greetings",
+     "ro": "Bună dimineața!",
+     "options": [
+      {
+       "he": "בוקר טוב!",
+       "en": "Good morning!"
+      },
+      {
+       "he": "ערב טוב!",
+       "en": "Good evening!"
+      },
+      {
+       "he": "לילה טוב!",
+       "en": "Good night!"
+      }
+     ],
+     "answer": "Good morning!",
+     "explain": {
+      "he": "dimineața = הבוקר. ערב טוב היה נשמע Bună seara.",
+      "en": "dimineața = the morning. Good evening would sound like Bună seara."
+     }
+    },
+    {
+     "id": "p1-01-l1-e04",
+     "type": "choice",
+     "skill": "vocab.greetings",
+     "prompt": {
+      "he": "מה פירוש המילה?",
+      "en": "What does this word mean?"
+     },
+     "ro": "Salut!",
+     "options": [
+      {
+       "he": "היי!",
+       "en": "Hi!"
+      },
+      {
+       "he": "תודה!",
+       "en": "Thanks!"
+      },
+      {
+       "he": "סליחה!",
+       "en": "Sorry!"
+      }
+     ],
+     "answer": "Hi!",
+     "explain": {
+      "he": "Salut הוא \"היי\" לא רשמי — לחברים ולמשפחה. לפקיד אומרים Bună ziua.",
+      "en": "Salut is an informal \"hi\" for friends and family. To an official you say Bună ziua."
+     }
+    },
+    {
+     "id": "p1-01-l1-e05",
+     "type": "match",
+     "skill": "vocab.greetings",
+     "pairs": [
+      {
+       "ro": "Bună ziua",
+       "tr": {
+        "he": "יום טוב",
+        "en": "Good day"
+       }
+      },
+      {
+       "ro": "Bună seara",
+       "tr": {
+        "he": "ערב טוב",
+        "en": "Good evening"
+       }
+      },
+      {
+       "ro": "Noapte bună",
+       "tr": {
+        "he": "לילה טוב",
+        "en": "Good night"
+       }
+      },
+      {
+       "ro": "Mulțumesc",
+       "tr": {
+        "he": "תודה",
+        "en": "Thank you"
+       }
+      },
+      {
+       "ro": "La revedere",
+       "tr": {
+        "he": "להתראות",
+        "en": "Goodbye"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-01-l1-e06",
+     "type": "listen",
+     "skill": "vocab.greetings",
+     "ro": "Bună seara!",
+     "options": [
+      {
+       "he": "ערב טוב!",
+       "en": "Good evening!"
+      },
+      {
+       "he": "יום טוב!",
+       "en": "Good day!"
+      },
+      {
+       "he": "בוקר טוב!",
+       "en": "Good morning!"
+      }
+     ],
+     "answer": "Good evening!",
+     "explain": {
+      "he": "seara = הערב. שימו לב: Bună seara (ערב) — לא Bună ziua (יום).",
+      "en": "seara = the evening. Note: Bună seara (evening), not Bună ziua (day)."
+     }
+    },
+    {
+     "id": "p1-01-l1-e07",
+     "type": "choice",
+     "skill": "vocab.greetings",
+     "prompt": {
+      "he": "איך אומרים \"להתראות\"?",
+      "en": "How do you say \"goodbye\"?"
+     },
+     "options": [
+      "La revedere!",
+      "Bună seara!",
+      "Mulțumesc!"
+     ],
+     "answer": "La revedere!",
+     "explain": {
+      "he": "La revedere = עד הפגישה הבאה, כלומר להתראות. Bună seara היא ברכת פגישה, לא פרידה.",
+      "en": "La revedere = until we meet again, i.e. goodbye. Bună seara is a greeting on arrival, not a farewell."
+     }
+    },
+    {
+     "id": "p1-01-l1-e08",
+     "type": "choice",
+     "skill": "vocab.greetings",
+     "prompt": {
+      "he": "השעה 23:00 ואתם הולכים לישון. מה אומרים?",
+      "en": "It's 11 p.m. and you're going to bed. What do you say?"
+     },
+     "options": [
+      "Noapte bună!",
+      "Bună dimineața!",
+      "Bună ziua!"
+     ],
+     "answer": "Noapte bună!",
+     "explain": {
+      "he": "Noapte bună (לילה טוב) נאמר רק בפרידה לפני השינה. שימו לב לסדר ההפוך: קודם noapte (לילה), אחר כך bună.",
+      "en": "Noapte bună (good night) is only for parting before sleep. Note the reversed order: noapte (night) first, then bună."
+     }
+    },
+    {
+     "id": "p1-01-l1-e09",
+     "type": "cloze",
+     "skill": "vocab.greetings",
+     "ro": "Bună ___!",
+     "options": [
+      "dimineața",
+      "seara",
+      "ziua"
+     ],
+     "answer": "dimineața",
+     "tr": {
+      "he": "בוקר טוב!",
+      "en": "Good morning!"
+     },
+     "explain": {
+      "he": "בוקר = dimineața. seara זה ערב ו-ziua זה יום.",
+      "en": "Morning = dimineața. seara is evening and ziua is day."
+     }
+    },
+    {
+     "id": "p1-01-l1-e10",
+     "type": "choice",
+     "skill": "vocab.greetings",
+     "prompt": {
+      "he": "נכנסתם בצהריים לפקיד בקונסוליה. איך תגידו שלום?",
+      "en": "You walk up to an official at the consulate at noon. How do you say hello?"
+     },
+     "options": [
+      "Bună ziua!",
+      "Salut!",
+      "Noapte bună!"
+     ],
+     "answer": "Bună ziua!",
+     "explain": {
+      "he": "מול פקיד משתמשים בברכה רשמית: Bună ziua. Salut חברי מדי, ו-Noapte bună היא פרידה לפני השינה.",
+      "en": "With an official you use the formal Bună ziua. Salut is too casual, and Noapte bună is a bedtime farewell."
+     }
+    },
+    {
+     "id": "p1-01-l1-e11",
+     "type": "type",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "תודה",
+      "en": "Thank you"
+     },
+     "answer": "Mulțumesc",
+     "accept": [
+      "Mersi"
+     ],
+     "explain": {
+      "he": "Mulțumesc = תודה. ההתחלה Mul- והסוף -esc; ț נשמעת כמו צ.",
+      "en": "Mulțumesc = thank you: Mul- + țu + -mesc; ț sounds like \"ts\"."
+     }
+    },
+    {
+     "id": "p1-01-l1-e12",
+     "type": "build",
+     "skill": "vocab.greetings",
+     "tr": {
+      "he": "תודה! להתראות!",
+      "en": "Thank you! Goodbye!"
+     },
+     "answer": "Mulțumesc! La revedere!",
+     "distractors": [
+      "bună",
+      "seara"
+     ],
+     "explain": {
+      "he": "להתראות הוא שתי מילים: La revedere. bună ו-seara שייכות לברכה של פגישה בערב.",
+      "en": "Goodbye is two words: La revedere. bună and seara belong to an evening greeting on arrival."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-01-l2",
+   "title": {
+    "he": "מה שלומך? תודה, סליחה",
+    "en": "How are you? Thanks, sorry"
+   },
+   "exercises": [
+    {
+     "id": "p1-01-l2-e01",
+     "type": "choice",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "מה פירוש הביטוי?",
+      "en": "What does this phrase mean?"
+     },
+     "ro": "Îmi pare rău.",
+     "options": [
+      {
+       "he": "אני מצטער/ת.",
+       "en": "I'm sorry."
+      },
+      {
+       "he": "תודה רבה.",
+       "en": "Thanks a lot."
+      },
+      {
+       "he": "נתראה בקרוב.",
+       "en": "See you soon."
+      }
+     ],
+     "answer": "I'm sorry.",
+     "explain": {
+      "he": "rău = רע. מילולית: \"רע לי (על זה)\" — כך מביעים צער או התנצלות.",
+      "en": "rău = bad. Literally \"it seems bad to me\" — the way to express regret or apologise."
+     }
+    },
+    {
+     "id": "p1-01-l2-e02",
+     "type": "choice",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "המלצר מגיש לכם קפה ואומר Poftim! מה הוא אומר?",
+      "en": "The waiter hands you a coffee and says Poftim! What does he mean?"
+     },
+     "ro": "Poftim!",
+     "options": [
+      {
+       "he": "בבקשה (הנה).",
+       "en": "Here you go."
+      },
+      {
+       "he": "תודה רבה.",
+       "en": "Thank you very much."
+      },
+      {
+       "he": "לחיים!",
+       "en": "Cheers!"
+      }
+     ],
+     "answer": "Here you go.",
+     "explain": {
+      "he": "Poftim הוא ה\"בבקשה\" של מי שמגיש או מזמין: הנה, תתכבד/י. מי שמקבל עונה Mulțumesc.",
+      "en": "Poftim is the \"please\" of the one offering: here you are, help yourself. The receiver answers Mulțumesc."
+     }
+    },
+    {
+     "id": "p1-01-l2-e03",
+     "type": "match",
+     "skill": "phrases.politeness",
+     "pairs": [
+      {
+       "ro": "Drum bun!",
+       "tr": {
+        "he": "נסיעה טובה!",
+        "en": "Have a good trip!"
+       }
+      },
+      {
+       "ro": "Noroc!",
+       "tr": {
+        "he": "לחיים!",
+        "en": "Cheers!"
+       }
+      },
+      {
+       "ro": "Pe curând!",
+       "tr": {
+        "he": "נתראה בקרוב!",
+        "en": "See you soon!"
+       }
+      },
+      {
+       "ro": "Îmi pare rău.",
+       "tr": {
+        "he": "אני מצטער/ת.",
+        "en": "I'm sorry."
+       }
+      },
+      {
+       "ro": "Mulțumesc mult!",
+       "tr": {
+        "he": "תודה רבה!",
+        "en": "Thanks a lot!"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-01-l2-e04",
+     "type": "listen",
+     "skill": "phrases.politeness",
+     "ro": "Ce faci?",
+     "options": [
+      {
+       "he": "מה שלומך?",
+       "en": "How are you?"
+      },
+      {
+       "he": "מאיפה את/ה?",
+       "en": "Where are you from?"
+      },
+      {
+       "he": "איך קוראים לך?",
+       "en": "What's your name?"
+      }
+     ],
+     "answer": "How are you?",
+     "explain": {
+      "he": "Ce faci? = מילולית \"מה את/ה עושה?\", אבל משמעותו מה שלומך / מה נשמע. זו הפנייה לחבר (tu).",
+      "en": "Ce faci? literally means \"what are you doing?\" but is used as how are you. It is the friendly tu form."
+     }
+    },
+    {
+     "id": "p1-01-l2-e05",
+     "type": "choice",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "חבר שואל: Ce faci? מה עונים?",
+      "en": "A friend asks: Ce faci? What do you answer?"
+     },
+     "options": [
+      "Bine, mulțumesc.",
+      "Noapte bună.",
+      "Drum bun!"
+     ],
+     "answer": "Bine, mulțumesc.",
+     "explain": {
+      "he": "bine = טוב (מצב). התשובה הטבעית: Bine, mulțumesc — טוב, תודה. השאר הן ברכות פרידה.",
+      "en": "bine = well/fine. The natural reply is Bine, mulțumesc. The others are farewells."
+     }
+    },
+    {
+     "id": "p1-01-l2-e06",
+     "type": "choice",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "חברה טסה מחר לרומניה. מה תאחלו לה?",
+      "en": "A friend is flying to Romania tomorrow. What do you wish her?"
+     },
+     "options": [
+      "Drum bun!",
+      "Noroc!",
+      "Îmi pare rău."
+     ],
+     "answer": "Drum bun!",
+     "explain": {
+      "he": "drum = דרך, bun = טוב: \"דרך טובה\" = נסיעה טובה. Noroc אומרים כשמרימים כוסית.",
+      "en": "drum = road, bun = good: \"good road\" = have a good trip. Noroc is for raising a glass."
+     }
+    },
+    {
+     "id": "p1-01-l2-e07",
+     "type": "cloze",
+     "skill": "phrases.politeness",
+     "ro": "Mulțumesc ___!",
+     "options": [
+      "mult",
+      "bine",
+      "bun"
+     ],
+     "answer": "mult",
+     "tr": {
+      "he": "תודה רבה!",
+      "en": "Thanks a lot!"
+     },
+     "explain": {
+      "he": "mult = הרבה, ולכן Mulțumesc mult = תודה רבה. bine (טוב) עונה על \"מה שלומך?\".",
+      "en": "mult = a lot, so Mulțumesc mult = thanks a lot. bine (well) answers \"how are you?\"."
+     }
+    },
+    {
+     "id": "p1-01-l2-e08",
+     "type": "listen",
+     "skill": "phrases.politeness",
+     "ro": "Pe curând!",
+     "answer": "Pe curând!",
+     "tr": {
+      "he": "נתראה בקרוב!",
+      "en": "See you soon!"
+     },
+     "explain": {
+      "he": "curând = בקרוב. â היא תנועה עמומה מהגרון — אין לה מקבילה בעברית.",
+      "en": "curând = soon. â is a dull vowel from the throat, with no English equivalent."
+     }
+    },
+    {
+     "id": "p1-01-l2-e09",
+     "type": "choice",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "אתם רוצים לעבור ליד חבר באוטובוס צפוף. מה אומרים?",
+      "en": "You want to squeeze past a friend on a crowded bus. What do you say?"
+     },
+     "options": [
+      "Scuză-mă!",
+      "Noroc!",
+      "Pe curând!"
+     ],
+     "answer": "Scuză-mă!",
+     "explain": {
+      "he": "Scuză-mă = סלח/י לי — כדי לפנות או לעבור. Noroc זה לחיים ו-Pe curând זה נתראה בקרוב.",
+      "en": "Scuză-mă = excuse me, to get attention or pass. Noroc is cheers and Pe curând is see you soon."
+     }
+    },
+    {
+     "id": "p1-01-l2-e10",
+     "type": "build",
+     "skill": "phrases.politeness",
+     "tr": {
+      "he": "מה שלומך? טוב, תודה.",
+      "en": "How are you? Fine, thanks."
+     },
+     "answer": "Ce faci? Bine, mulțumesc.",
+     "distractors": [
+      "rău",
+      "noroc"
+     ],
+     "explain": {
+      "he": "השאלה Ce faci והתשובה Bine, mulțumesc הן זוג קבוע. rău (רע) הוא ההפך מ-bine.",
+      "en": "Ce faci and Bine, mulțumesc are a fixed pair. rău (bad) is the opposite of bine."
+     }
+    },
+    {
+     "id": "p1-01-l2-e11",
+     "type": "type",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "תודה רבה",
+      "en": "Thanks a lot"
+     },
+     "answer": "Mulțumesc mult",
+     "accept": [
+      "Mulțumesc frumos",
+      "Mersi mult",
+      "Mersi frumos",
+      "Mulțumesc foarte mult"
+     ],
+     "explain": {
+      "he": "Mulțumesc + mult (הרבה). אפשר גם Mulțumesc frumos — מילולית \"תודה יפה\".",
+      "en": "Mulțumesc + mult (a lot). Mulțumesc frumos (literally \"thank you nicely\") also works."
+     }
+    },
+    {
+     "id": "p1-01-l2-e12",
+     "type": "type",
+     "skill": "phrases.politeness",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "אני מצטער/ת.",
+      "en": "I'm sorry."
+     },
+     "answer": "Îmi pare rău",
+     "hint": {
+      "he": "שלוש מילים; האחרונה פירושה \"רע\".",
+      "en": "Three words; the last one means \"bad\"."
+     },
+     "explain": {
+      "he": "Îmi pare rău — אותה צורה לגבר ולאישה (בעברית: מצטער / מצטערת). אל תבלבלו עם Scuză-mă (סליחה, כדי לפנות).",
+      "en": "Îmi pare rău — the same form for men and women. Don't confuse it with Scuză-mă (excuse me, to get attention)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "p1-01-l3",
+   "title": {
+    "he": "tu, dumneavoastră ו-un/o",
+    "en": "tu, dumneavoastră and un/o"
+   },
+   "exercises": [
+    {
+     "id": "p1-01-l3-e01",
+     "type": "choice",
+     "skill": "pronouns.formal-address",
+     "prompt": {
+      "he": "למי מתאים לשאול Ce faceți?",
+      "en": "Whom would you ask Ce faceți?"
+     },
+     "ro": "Ce faceți?",
+     "options": [
+      {
+       "he": "לפקיד או לאדם מבוגר",
+       "en": "An official or an older person"
+      },
+      {
+       "he": "לחבר הכי טוב",
+       "en": "Your best friend"
+      },
+      {
+       "he": "לאח הקטן",
+       "en": "Your little brother"
+      }
+     ],
+     "answer": "An official or an older person",
+     "explain": {
+      "he": "הסיומת ‎-ți שייכת לפנייה המנומסת dumneavoastră. לחבר ולאח שואלים Ce faci?.",
+      "en": "The ending -ți belongs to the polite dumneavoastră. A friend or brother gets Ce faci?."
+     }
+    },
+    {
+     "id": "p1-01-l3-e02",
+     "type": "choice",
+     "skill": "pronouns.formal-address",
+     "prompt": {
+      "he": "פגשתם חבר בגילכם. איך תשאלו מה שלומו?",
+      "en": "You meet a friend your age. How do you ask how he is?"
+     },
+     "options": [
+      "Ce faci?",
+      "Ce faceți?",
+      "Noapte bună!"
+     ],
+     "answer": "Ce faci?",
+     "explain": {
+      "he": "לחבר פונים ב-tu, ולכן Ce faci?. Ce faceți? נשמע רשמי ומרוחק מול חבר.",
+      "en": "A friend gets tu, so Ce faci?. Ce faceți? sounds formal and distant with a friend."
+     }
+    },
+    {
+     "id": "p1-01-l3-e03",
+     "type": "match",
+     "skill": "nouns.gender",
+     "pairs": [
+      {
+       "ro": "un băiat",
+       "tr": {
+        "he": "נער / בן",
+        "en": "a boy"
+       }
+      },
+      {
+       "ro": "o fată",
+       "tr": {
+        "he": "נערה / בת",
+        "en": "a girl"
+       }
+      },
+      {
+       "ro": "o floare",
+       "tr": {
+        "he": "פרח",
+        "en": "a flower"
+       }
+      },
+      {
+       "ro": "un scaun",
+       "tr": {
+        "he": "כיסא",
+        "en": "a chair"
+       }
+      },
+      {
+       "ro": "un telefon",
+       "tr": {
+        "he": "טלפון",
+        "en": "a phone"
+       }
+      }
+     ]
+    },
+    {
+     "id": "p1-01-l3-e04",
+     "type": "cloze",
+     "skill": "nouns.gender",
+     "ro": "___ fată",
+     "options": [
+      "o",
+      "un",
+      "doi"
+     ],
+     "answer": "o",
+     "tr": {
+      "he": "נערה (אחת)",
+      "en": "a girl"
+     },
+     "explain": {
+      "he": "fată מסתיימת ב-ă — סימן של נקבה, ולכן o. un בא לפני זכר וניטרלי.",
+      "en": "fată ends in ă, a feminine sign, so o. un goes before masculine and neuter nouns."
+     }
+    },
+    {
+     "id": "p1-01-l3-e05",
+     "type": "cloze",
+     "skill": "nouns.gender",
+     "ro": "___ băiat",
+     "options": [
+      "un",
+      "o",
+      "două"
+     ],
+     "answer": "un",
+     "tr": {
+      "he": "נער (אחד)",
+      "en": "a boy"
+     },
+     "explain": {
+      "he": "băiat מסתיים בעיצור והוא זכר, ולכן un. o שמור לנקבה.",
+      "en": "băiat ends in a consonant and is masculine, so un. o is for feminine nouns."
+     }
+    },
+    {
+     "id": "p1-01-l3-e06",
+     "type": "choice",
+     "skill": "nouns.gender",
+     "prompt": {
+      "he": "un scaun — două scaune. מה המין של scaun (כיסא)?",
+      "en": "un scaun — două scaune. What gender is scaun (chair)?"
+     },
+     "options": [
+      {
+       "he": "ניטרלי",
+       "en": "Neuter"
+      },
+      {
+       "he": "זכר",
+       "en": "Masculine"
+      },
+      {
+       "he": "נקבה",
+       "en": "Feminine"
+      }
+     ],
+     "answer": "Neuter",
+     "explain": {
+      "he": "ניטרלי מתנהג כמו זכר ביחיד (un) וכמו נקבה ברבים (două). זכר היה מקבל doi.",
+      "en": "Neuter acts masculine in the singular (un) and feminine in the plural (două). A masculine noun would take doi."
+     }
+    },
+    {
+     "id": "p1-01-l3-e07",
+     "type": "choice",
+     "skill": "pronouns.formal-address",
+     "prompt": {
+      "he": "מה הגרסה המנומסת של Scuză-mă, te rog?",
+      "en": "What is the polite version of Scuză-mă, te rog?"
+     },
+     "options": [
+      "Scuzați-mă, vă rog.",
+      "Scuză-mă, vă rog.",
+      "Scuzați-mă, te rog."
+     ],
+     "answer": "Scuzați-mă, vă rog.",
+     "explain": {
+      "he": "בפנייה מנומסת משנים את שני החלקים: Scuză → Scuzați ו-te rog → vă rog. אי אפשר לערבב tu עם dumneavoastră.",
+      "en": "Polite address changes both parts: Scuză → Scuzați and te rog → vă rog. Don't mix tu and dumneavoastră forms."
+     }
+    },
+    {
+     "id": "p1-01-l3-e08",
+     "type": "listen",
+     "skill": "pronouns.formal-address",
+     "ro": "Ce faceți?",
+     "options": [
+      "Ce faceți?",
+      "Ce faci?",
+      "Pe curând!"
+     ],
+     "answer": "Ce faceți?",
+     "explain": {
+      "he": "שמעתם את הסיומת ‎-ți (\"צי\") בסוף: faceți — הפנייה המנומסת. Ce faci נגמר בצליל \"צ'\".",
+      "en": "You heard the ending -ți (\"tsi\"): faceți, the polite form. Ce faci ends in a \"ch\" sound."
+     }
+    },
+    {
+     "id": "p1-01-l3-e09",
+     "type": "cloze",
+     "skill": "pronouns.formal-address",
+     "ro": "Scuzați-mă, ___ rog.",
+     "options": [
+      "vă",
+      "te",
+      "mă"
+     ],
+     "answer": "vă",
+     "tr": {
+      "he": "סליחה, בבקשה (בפנייה מנומסת).",
+      "en": "Excuse me, please (polite)."
+     },
+     "explain": {
+      "he": "Scuzați הוא צורת dumneavoastră, ולכן גם vă rog. te rog שייך ל-tu.",
+      "en": "Scuzați is the dumneavoastră form, so it pairs with vă rog. te rog belongs to tu."
+     }
+    },
+    {
+     "id": "p1-01-l3-e10",
+     "type": "build",
+     "skill": "pronouns.formal-address",
+     "tr": {
+      "he": "יום טוב! מה שלומך? (בפנייה מנומסת)",
+      "en": "Good day! How are you? (polite)"
+     },
+     "answer": "Bună ziua! Ce faceți?",
+     "distractors": [
+      "faci",
+      "seara"
+     ],
+     "explain": {
+      "he": "בפנייה מנומסת: Bună ziua ואחריו Ce faceți?. faci מתאים רק לחברים.",
+      "en": "Politely: Bună ziua followed by Ce faceți?. faci is only for friends."
+     }
+    },
+    {
+     "id": "p1-01-l3-e11",
+     "type": "type",
+     "skill": "pronouns.formal-address",
+     "prompt": {
+      "he": "כתבו ברומנית",
+      "en": "Write in Romanian"
+     },
+     "tr": {
+      "he": "מה שלומך? (לאדם מבוגר, בנימוס)",
+      "en": "How are you? (to an older person, politely)"
+     },
+     "answer": "Ce faceți?",
+     "accept": [
+      "Ce mai faceți?"
+     ],
+     "explain": {
+      "he": "לאדם מבוגר פונים ב-dumneavoastră, והפועל מקבל ‎-ți: faceți. Ce faci? מתאים לחברים.",
+      "en": "An older person gets dumneavoastră, and the verb takes -ți: faceți. Ce faci? is for friends."
+     }
+    },
+    {
+     "id": "p1-01-l3-e12",
+     "type": "speak",
+     "skill": "phrases.politeness",
+     "ro": "Bună ziua! Ce faceți?",
+     "tr": {
+      "he": "יום טוב! מה שלומך? (בפנייה מנומסת)",
+      "en": "Good day! How are you? (polite)"
+     },
+     "model": "Bună ziua! Bine, mulțumesc.",
+     "modelTr": {
+      "he": "יום טוב! טוב, תודה.",
+      "en": "Good day! Fine, thank you."
+     },
+     "keywords": [
+      [
+       "bine"
+      ],
+      [
+       "mulțumesc",
+       "mersi",
+       "mulțumim"
+      ]
+     ],
+     "hint": {
+      "he": "החזירו ברכה, ואז: Bine, mulțumesc.",
+      "en": "Greet back, then: Bine, mulțumesc."
+     },
+     "explain": {
+      "he": "כך נפתח כל ראיון: הפקיד מברך ושואל בנימוס, ואתם עונים בקצרה — טוב, תודה.",
+      "en": "Every interview opens like this: the official greets you politely and you answer briefly — fine, thank you."
+     }
+    }
+   ]
+  }
+ ]
+}

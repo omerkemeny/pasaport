@@ -1,0 +1,2291 @@
+{
+ "unit": "vo-01",
+ "lessons": {
+  "vo-01-l1": {
+   "words": [
+    {
+     "ro": "mamă",
+     "he": "אמא",
+     "en": "mother"
+    },
+    {
+     "ro": "tată",
+     "he": "אבא",
+     "en": "father"
+    },
+    {
+     "ro": "frate",
+     "he": "אח",
+     "en": "brother"
+    },
+    {
+     "ro": "soră",
+     "he": "אחות",
+     "en": "sister"
+    },
+    {
+     "ro": "copil",
+     "he": "ילד / ילדה",
+     "en": "child"
+    },
+    {
+     "ro": "bunică",
+     "he": "סבתא",
+     "en": "grandmother"
+    },
+    {
+     "ro": "fiu",
+     "he": "בן",
+     "en": "son"
+    },
+    {
+     "ro": "fiică",
+     "he": "בת",
+     "en": "daughter"
+    },
+    {
+     "ro": "soț",
+     "he": "בעל",
+     "en": "husband"
+    },
+    {
+     "ro": "soție",
+     "he": "אישה (רעיה)",
+     "en": "wife"
+    },
+    {
+     "ro": "fericit",
+     "he": "שמח, מאושר",
+     "en": "happy"
+    },
+    {
+     "ro": "obosit",
+     "he": "עייף",
+     "en": "tired"
+    }
+   ],
+   "guide": [
+    0,
+    2
+   ]
+  },
+  "vo-01-l2": {
+   "words": [
+    {
+     "ro": "bucuros",
+     "he": "שמח",
+     "en": "glad"
+    },
+    {
+     "ro": "stresat",
+     "he": "לחוץ",
+     "en": "stressed"
+    },
+    {
+     "ro": "relaxat",
+     "he": "רגוע",
+     "en": "relaxed"
+    },
+    {
+     "ro": "gelos",
+     "he": "מקנא",
+     "en": "jealous"
+    },
+    {
+     "ro": "mândru",
+     "he": "גאה",
+     "en": "proud"
+    },
+    {
+     "ro": "îngrijorat",
+     "he": "מודאג",
+     "en": "worried"
+    },
+    {
+     "ro": "emoționat",
+     "he": "נרגש",
+     "en": "excited, jittery"
+    },
+    {
+     "ro": "speriat",
+     "he": "מפוחד",
+     "en": "scared"
+    },
+    {
+     "ro": "Încântat de cunoștință",
+     "he": "נעים מאוד",
+     "en": "nice to meet you"
+    },
+    {
+     "ro": "singur",
+     "he": "לבד",
+     "en": "alone"
+    },
+    {
+     "ro": "confuz",
+     "he": "מבולבל",
+     "en": "confused"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  },
+  "vo-01-l3": {
+   "words": [
+    {
+     "ro": "obosită",
+     "he": "עייפה",
+     "en": "tired (f.)"
+    },
+    {
+     "ro": "sănătoasă",
+     "he": "בריאה",
+     "en": "healthy (f.)"
+    },
+    {
+     "ro": "fericiți",
+     "he": "שמחים",
+     "en": "happy (pl.)"
+    },
+    {
+     "ro": "nervoasă",
+     "he": "עצבנית",
+     "en": "irritable (f.)"
+    },
+    {
+     "ro": "supărată",
+     "he": "כועסת",
+     "en": "angry (f.)"
+    },
+    {
+     "ro": "îngrijorați",
+     "he": "מודאגים",
+     "en": "worried (pl.)"
+    },
+    {
+     "ro": "relaxate",
+     "he": "רגועות",
+     "en": "relaxed (f. pl.)"
+    },
+    {
+     "ro": "frați",
+     "he": "אחים",
+     "en": "brothers"
+    },
+    {
+     "ro": "surori",
+     "he": "אחיות",
+     "en": "sisters"
+    },
+    {
+     "ro": "Cum vă simțiți?",
+     "he": "איך אתם מרגישים?",
+     "en": "how do you feel?"
+    }
+   ],
+   "guide": [
+    2,
+    0
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "Bunicul meu este din Iași.",
+   "he": "סבא שלי מיאשי.",
+   "en": "My grandfather is from Iași.",
+   "tokens": [
+    {
+     "w": "Bunicul",
+     "he": "הסבא",
+     "en": "the grandfather",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative singular]: grandfather; grandparents"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Iași",
+     "he": "יאשי",
+     "en": "Iași",
+     "base": "Iași",
+     "dict": [
+      "iași (name): Iasi (the capital and largest city of Iași County, Moldavia, in northeastern Romania); a county of Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copilul este trist.",
+   "he": "הילד עצוב.",
+   "en": "The child is sad.",
+   "tokens": [
+    {
+     "w": "Copilul",
+     "he": "הילד",
+     "en": "the child",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative singular]: child"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "trist",
+     "he": "עצוב",
+     "en": "sad",
+     "base": "trist",
+     "dict": [
+      "trist (adj): sad"
+     ],
+     "teacher": "עצוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sora mea are un fiu și o fiică.",
+   "he": "לאחותי יש בן ובת.",
+   "en": "My sister has a son and a daughter.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "בן",
+     "en": "son",
+     "base": "fiu",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "fiică",
+     "he": "בת",
+     "en": "daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun): daughter"
+     ],
+     "teacher": "בת"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ana este foarte obosită astăzi.",
+   "he": "אנה עייפה מאוד היום.",
+   "en": "Ana is very tired today.",
+   "tokens": [
+    {
+     "w": "Ana",
+     "he": "אנה",
+     "en": "Ana",
+     "base": "Ana",
+     "dict": [
+      "ana (name): Ana, a female given name, equivalent to English Ann, Anna, or Anne"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "obosită",
+     "he": "עייפה",
+     "en": "tired (f.)",
+     "base": "obosit",
+     "dict": [
+      "obosit (adj) [feminine singular]: tired, weary, fatigued"
+     ]
+    },
+    {
+     "w": "astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt îngrijorat pentru mama mea.",
+   "he": "אני דואג לאמא שלי.",
+   "en": "I am worried about my mother.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "îngrijorat",
+     "he": "מודאג",
+     "en": "worried",
+     "base": "îngrijorat",
+     "dict": [
+      "îngrijora (verb) [participle past]: to worry about, to be anxious",
+      "îngrijorat (adj): worried"
+     ],
+     "teacher": "מודאג"
+    },
+    {
+     "w": "pentru",
+     "he": "ל־ / בשביל",
+     "en": "for / about",
+     "base": "pentru",
+     "dict": [
+      "pentru (prep): for",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)"
+     ],
+     "teacher": "בשביל / עבור"
+    },
+    {
+     "w": "mama",
+     "he": "האמא",
+     "en": "the mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copilul este speriat.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Copilul",
+     "he": "הילד",
+     "en": "the child",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative singular]: child"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "speriat",
+     "he": "מפוחד",
+     "en": "scared",
+     "base": "speriat",
+     "dict": [
+      "speria (verb) [participle past]: to scare, to frighten; to get scared, have a scare",
+      "speriat (adj): frightened, scared; frightening",
+      "speriat (noun): scare; panic; ghoul, frightening apparition"
+     ],
+     "teacher": "מפוחד"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Încântat de cunoștință!",
+   "he": "כשמכירים מישהו חדש",
+   "en": "When meeting someone new",
+   "tokens": [
+    {
+     "w": "Încântat",
+     "he": "מוקסם / שמח",
+     "en": "delighted (m.)",
+     "base": "încântat",
+     "dict": [
+      "încânta (verb) [participle past]: to charm, seduce, enchant; to deceive, delude",
+      "încântat (adj): delighted"
+     ],
+     "teacher": "נרגש"
+    },
+    {
+     "w": "de",
+     "he": "מ־ / של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "cunoștință",
+     "he": "היכרות",
+     "en": "acquaintance",
+     "base": "cunoștință",
+     "dict": [
+      "cunoștință (noun): awareness; acquaintance"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "נעים מאוד (גבר מדבר)",
+     "en": "nice to meet you (a man speaking)"
+    }
+   ]
+  },
+  {
+   "ro": "Locuiesc singur într-un apartament mic.",
+   "he": "אני גר לבד בדירה קטנה.",
+   "en": "I live alone in a small apartment.",
+   "tokens": [
+    {
+     "w": "Locuiesc",
+     "he": "אני גר",
+     "en": "I live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "singur",
+     "he": "לבד",
+     "en": "alone",
+     "base": "singur",
+     "dict": [
+      "singur (adj): single, only, sole; alone, solitary; single (not in a relationship)",
+      "vorbi singur (verb) [canonical]: to talk to oneself; to be ignored, talk to a brick wall",
+      "își fura singur căciula (verb) [canonical]: to cut off one's nose to spite one's face"
+     ],
+     "teacher": "בודד"
+    },
+    {
+     "w": "într-un",
+     "he": "ב־ (+ סתמי)",
+     "en": "in a",
+     "base": "într-un",
+     "dict": [
+      "într-un (contraction): contraction of în + un: in a; into a"
+     ]
+    },
+    {
+     "w": "apartament",
+     "he": "דירה",
+     "en": "apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun): apartment"
+     ],
+     "teacher": "דירה"
+    },
+    {
+     "w": "mic",
+     "he": "קטן",
+     "en": "small",
+     "base": "mic",
+     "dict": [
+      "mic (adj): little, small",
+      "mic (noun): little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "nimic (adv) [alternative regional syncope]: synonym of deloc (“not at all”)",
+      "nimic (noun) [alternative regional syncope]: nothingness; trifle, nothing, bagatelle",
+      "nimic (pron) [alternative regional syncope]: nothing"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Fratele meu are doi copii.",
+   "he": "לאח שלי יש שני ילדים.",
+   "en": "My brother has two children.",
+   "tokens": [
+    {
+     "w": "Fratele",
+     "he": "האח",
+     "en": "the brother",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative singular]: brother; dude"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לו",
+     "en": "he has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שני",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "אחת עשרה"
+    },
+    {
+     "w": "copii",
+     "he": "ילדים",
+     "en": "children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [plural]: child",
+      "copie (noun) [plural]: copy",
+      "copil din flori (noun) [plural]: love child",
+      "grădină de copii (noun) [plural]: kindergarten",
+      "grădiniță de copii (noun) [plural]: kindergarten"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt confuz. Nu înțeleg întrebarea.",
+   "he": "אני מבולבל. אני לא מבין את השאלה.",
+   "en": "I'm confused. I don't understand the question.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "confuz",
+     "he": "מבולבל",
+     "en": "confused",
+     "base": "confuz",
+     "dict": [
+      "confuz (adj): confused, mixed up; dim, abstruse; chagrined",
+      "confuz (adv): confusedly"
+     ],
+     "teacher": "מבולבל"
+    },
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "înțeleg",
+     "he": "אני מבין",
+     "en": "I understand",
+     "base": "a înțelege",
+     "dict": [
+      "înțelege (verb) [first-person indicative present singular]: to understand; to get along, to get on; to make an arrangement, a deal, to agree to something"
+     ],
+     "teacher": "אני מבין"
+    },
+    {
+     "w": "întrebarea",
+     "he": "השאלה",
+     "en": "the question",
+     "base": "întrebare",
+     "dict": [
+      "întrebare (noun) [accusative definite nominative singular]: question"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt mândru de copiii mei.",
+   "he": "אני גאה בילדים שלי. (גבר מדבר)",
+   "en": "I am proud of my children. (a man speaking)",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "mândru",
+     "he": "גאה",
+     "en": "proud",
+     "base": "mândru",
+     "dict": [
+      "mândru (adj): proud, haughty",
+      "mândru (adv): proudly",
+      "mândru (noun): sweetheart",
+      "mândru (name): a surname"
+     ],
+     "teacher": "גאה"
+    },
+    {
+     "w": "de",
+     "he": "ב־",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "גאה ב־",
+     "en": "proud of"
+    }
+   ]
+  },
+  {
+   "ro": "Familia mea este mică, dar fericită.",
+   "he": "המשפחה שלי קטנה, אבל מאושרת.",
+   "en": "My family is small but happy.",
+   "tokens": [
+    {
+     "w": "Familia",
+     "he": "המשפחה",
+     "en": "the family",
+     "base": "familie",
+     "dict": [
+      "familie (noun) [accusative definite feminine form-of nominative singular]: family"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mică",
+     "he": "קטנה",
+     "en": "small (f.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [feminine singular]: little, small",
+      "mic (noun) [feminine]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun): fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "bozânta mică (name) [alternative]: a village in Recea, Maramureș County, Romania",
+      "bârcea mică (name) [alternative]: a village in Deva, Hunedoara County, Romania"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "fericită",
+     "he": "מאושרת",
+     "en": "happy (f.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [feminine singular]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "fericit (noun) [feminine form-of]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "fericita (verb) [present singular third-person]: alternative form of felicita"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt stresată.",
+   "he": "אני לחוצה.",
+   "en": "I am stressed.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "stresată",
+     "he": "לחוצה",
+     "en": "stressed (f.)",
+     "base": "stresat"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Soția mea și fiul meu sunt acasă.",
+   "he": "אשתי והבן שלי בבית.",
+   "en": "My wife and my son are at home.",
+   "tokens": [
+    {
+     "w": "Soția",
+     "he": "האישה (הרעיה)",
+     "en": "the wife",
+     "base": "soție",
+     "dict": [
+      "soție (noun) [accusative definite nominative singular]: wife"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "fiul",
+     "he": "הבן",
+     "en": "the son",
+     "base": "fiu",
+     "dict": [
+      "fiu (noun) [accusative definite nominative singular]: son"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunica mea are 90 de ani, dar este sănătoasă.",
+   "he": "סבתא שלי בת 90, אבל היא בריאה.",
+   "en": "My grandmother is 90, but she is healthy.",
+   "tokens": [
+    {
+     "w": "Bunica",
+     "he": "הסבתא",
+     "en": "the grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "90",
+     "he": "90",
+     "en": "90",
+     "base": "90"
+    },
+    {
+     "w": "de",
+     "he": "(מקשר אחרי מספר)",
+     "en": "(link after a number)",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "ani",
+     "he": "שנים",
+     "en": "years",
+     "base": "an",
+     "dict": [
+      "an (noun) [plural]: year",
+      "la mulți ani (intj) [canonical]: A common expression used on a variety of holidays and other occasions, corresponding, depending on the case, to happy New Year, happy birthday, congratulations, etc.",
+      "an bisect (noun) [plural]: leap year",
+      "an de studiu (noun) [plural]: academic year",
+      "an fiscal (noun) [plural]: fiscal year"
+     ]
+    },
+    {
+     "w": "dar",
+     "he": "אבל",
+     "en": "but",
+     "base": "dar",
+     "dict": [
+      "dar (conj): but",
+      "dar (noun): gift"
+     ],
+     "teacher": "אבל"
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "sănătoasă",
+     "he": "בריאה",
+     "en": "healthy (f.)",
+     "base": "sănătos",
+     "dict": [
+      "sănătos (adj) [feminine singular]: healthy",
+      "sănătoasă (noun): running"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 5,
+     "he": "היא בת 90",
+     "en": "she is 90 years old"
+    }
+   ]
+  },
+  {
+   "ro": "Copiii sunt fericiți astăzi.",
+   "he": "הילדים שמחים היום.",
+   "en": "The children are happy today.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "fericiți",
+     "he": "שמחים",
+     "en": "happy (pl.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [masculine plural]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [indicative plural present second-person]: to make happy; to congratulate",
+      "fericita (verb) [indicative present second-person singular]: alternative form of felicita"
+     ]
+    },
+    {
+     "w": "astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tatăl meu este calm.",
+   "he": "אבא שלי רגוע.",
+   "en": "My father is calm.",
+   "tokens": [
+    {
+     "w": "Tatăl",
+     "he": "האבא",
+     "en": "the father",
+     "base": "tată",
+     "dict": [
+      "tată (noun) [accusative definite nominative singular]: father"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "calm",
+     "he": "רגוע",
+     "en": "calm",
+     "base": "calm",
+     "dict": [
+      "calm (noun): composure (calmness of mind or matter, self-possession)"
+     ],
+     "teacher": "רגוע"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sora mea este supărată pe mine. (supărat)",
+   "he": "אחותי כועסת עליי.",
+   "en": "My sister is angry at me.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "supărată",
+     "he": "כועסת",
+     "en": "angry (f.)",
+     "base": "supărat",
+     "dict": [
+      "supărat (adj) [feminine singular]: angry"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "at / on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "mine",
+     "he": "אותי",
+     "en": "me",
+     "base": "mine",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    },
+    {
+     "w": "supărat",
+     "he": "כועס (צורת המילון)",
+     "en": "angry (dictionary form)",
+     "base": "supărat",
+     "dict": [
+      "supăra (verb) [participle past]: to upset; to irritate, annoy; to make sad",
+      "supărat (adj): angry"
+     ],
+     "teacher": "כועס"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 5,
+     "he": "כועסת עליי",
+     "en": "angry at me"
+    }
+   ]
+  },
+  {
+   "ro": "Frații mei sunt îngrijorați. (îngrijorat)",
+   "he": "האחים שלי מודאגים.",
+   "en": "My brothers are worried.",
+   "tokens": [
+    {
+     "w": "Frații",
+     "he": "האחים",
+     "en": "the brothers",
+     "base": "frate",
+     "dict": [
+      "frate (noun) [accusative definite nominative plural]: brother; dude"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "îngrijorați",
+     "he": "מודאגים",
+     "en": "worried (pl.)",
+     "base": "îngrijorat",
+     "dict": [
+      "îngrijora (verb) [indicative plural present second-person]: to worry about, to be anxious",
+      "îngrijorat (adj) [masculine plural]: worried"
+     ]
+    },
+    {
+     "w": "îngrijorat",
+     "he": "מודאג (צורת המילון)",
+     "en": "worried (dictionary form)",
+     "base": "îngrijorat",
+     "dict": [
+      "îngrijora (verb) [participle past]: to worry about, to be anxious",
+      "îngrijorat (adj): worried"
+     ],
+     "teacher": "מודאג"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama mea și sora mea sunt relaxate.",
+   "he": "אמא שלי ואחותי רגועות.",
+   "en": "My mother and my sister are relaxed.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "האמא",
+     "en": "the mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "relaxate",
+     "he": "רגועות",
+     "en": "relaxed (f. pl.)",
+     "base": "relaxat",
+     "dict": [
+      "relaxat (adj) [feminine neuter plural]: relaxed"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Prietena mea este geloasă.",
+   "he": "החברה שלי מקנאה.",
+   "en": "My (female) friend is jealous.",
+   "tokens": [
+    {
+     "w": "Prietena",
+     "he": "החברה",
+     "en": "the (female) friend",
+     "base": "prietenă",
+     "dict": [
+      "prietenă (noun) [accusative definite nominative singular]: friend; girlfriend"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "geloasă",
+     "he": "מקנאה",
+     "en": "jealous (f.)",
+     "base": "gelos",
+     "dict": [
+      "gelos (adj) [feminine singular]: jealous"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Cum vă simțiți astăzi?",
+   "he": "איך אתם מרגישים היום? (בנימוס)",
+   "en": "How do you feel today? (formal)",
+   "tokens": [
+    {
+     "w": "Cum",
+     "he": "איך",
+     "en": "how",
+     "base": "cum",
+     "dict": [
+      "cum (adv): how",
+      "cum (conj): how; as, since, seeing that; synonym of de cum (“as soon as”)"
+     ],
+     "teacher": "איך?"
+    },
+    {
+     "w": "vă",
+     "he": "את עצמכם (חוזר)",
+     "en": "yourselves (reflexive)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "simțiți",
+     "he": "אתם מרגישים",
+     "en": "you feel (pl. / formal)",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [indicative plural present second-person]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)",
+      "simțit (adj) [masculine plural]: sensible; judicious; considerate, well-bred"
+     ]
+    },
+    {
+     "w": "astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אתם מרגישים / אתה מרגיש (מנומס)",
+     "en": "you feel (pl. / formal)"
+    }
+   ]
+  },
+  {
+   "ro": "Mă simt bine, mulțumesc. Sunt puțin emoționat.",
+   "he": "אני מרגיש טוב, תודה. אני קצת מתרגש.",
+   "en": "I feel good, thanks. I'm a little jittery.",
+   "tokens": [
+    {
+     "w": "Mă",
+     "he": "את עצמי (חוזר)",
+     "en": "myself (reflexive)",
+     "base": "mă",
+     "dict": [
+      "eu (pron) [accusative error-unrecognized-form]: I",
+      "mă (pron): me (accusative); myself",
+      "mă (intj): A term of address towards a recipient irrespective of gender, showing equal or, rarely, a more superior standing"
+     ]
+    },
+    {
+     "w": "simt",
+     "he": "אני מרגיש",
+     "en": "I feel",
+     "base": "a se simți",
+     "dict": [
+      "simți (verb) [first-person indicative present singular]: to feel (of both tangibles and intangibles); to feel, to be feeling; to sense, to notice (to perceive with the sense organs)"
+     ]
+    },
+    {
+     "w": "bine",
+     "he": "טוב",
+     "en": "well",
+     "base": "bine",
+     "dict": [
+      "bine (adv): well",
+      "bine (adj): handsome",
+      "bine (noun): good; wellbeing",
+      "voitor de bine (noun) [plural]: well-wisher",
+      "face bine (verb) [canonical]: to do well to, to better, to be advised to; Used other than figuratively or idiomatically: see face, bine."
+     ],
+     "teacher": "טוב"
+    },
+    {
+     "w": "mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "mulțumesc",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    },
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "puțin",
+     "he": "קצת",
+     "en": "a little",
+     "base": "puțin",
+     "dict": [
+      "puțin (det): a little (not much); few (not many)",
+      "puțin (adv): a little, few, a small amount"
+     ]
+    },
+    {
+     "w": "emoționat",
+     "he": "נרגש",
+     "en": "nervous, excited",
+     "base": "emoționat",
+     "dict": [
+      "emoționa (verb) [participle past]: to move emotionally; to be overwhelmed by emotion",
+      "emoționat (adj): emotional (moved, overcome with emotion); nervous, afflicted with anxiety about one’s performance"
+     ],
+     "teacher": "נרגש"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני מרגיש",
+     "en": "I feel"
+    }
+   ]
+  },
+  {
+   "ro": "Bunicul și bunica locuiesc în Haifa.",
+   "he": "סבא וסבתא גרים בחיפה.",
+   "en": "Grandpa and grandma live in Haifa.",
+   "tokens": [
+    {
+     "w": "Bunicul",
+     "he": "הסבא",
+     "en": "the grandfather",
+     "base": "bunic",
+     "dict": [
+      "bunic (noun) [accusative definite nominative singular]: grandfather; grandparents"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "bunica",
+     "he": "הסבתא",
+     "en": "the grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "locuiesc",
+     "he": "הם גרים",
+     "en": "they live",
+     "base": "a locui",
+     "dict": [
+      "locui (verb) [first-person indicative present singular]: to reside, to dwell"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "Haifa",
+     "he": "חיפה",
+     "en": "Haifa",
+     "base": "Haifa"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tatăl meu este din Iași.",
+   "he": "אבא שלי מיאשי.",
+   "en": "My father is from Iași.",
+   "tokens": [
+    {
+     "w": "Tatăl",
+     "he": "האבא",
+     "en": "the father",
+     "base": "tată",
+     "dict": [
+      "tată (noun) [accusative definite nominative singular]: father"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "din",
+     "he": "מ־",
+     "en": "from",
+     "base": "din",
+     "dict": [
+      "din (prep): on, on top of; from, out of",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession",
+      "face din țânțar armăsar (verb) [canonical]: to make a mountain out of a mole hill",
+      "de la sine (adv) [alternative obsolete]: by oneself, by itself (without external influence or cause)",
+      "copil din flori (noun) [plural]: love child"
+     ]
+    },
+    {
+     "w": "Iași",
+     "he": "יאשי",
+     "en": "Iași",
+     "base": "Iași",
+     "dict": [
+      "iași (name): Iasi (the capital and largest city of Iași County, Moldavia, in northeastern Romania); a county of Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama mea este sănătoasă.",
+   "he": "אמא שלי בריאה.",
+   "en": "My mother is healthy.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "האמא",
+     "en": "the mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "sănătoasă",
+     "he": "בריאה",
+     "en": "healthy (f.)",
+     "base": "sănătos",
+     "dict": [
+      "sănătos (adj) [feminine singular]: healthy",
+      "sănătoasă (noun): running"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sora mea are un fiu.",
+   "he": "לאחותי יש בן.",
+   "en": "My sister has a son.",
+   "tokens": [
+    {
+     "w": "Sora",
+     "he": "האחות",
+     "en": "the sister",
+     "base": "soră",
+     "dict": [
+      "soră (noun) [accusative definite feminine form-of nominative singular]: sister"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "fiu",
+     "he": "בן",
+     "en": "son",
+     "base": "fiu",
+     "dict": [
+      "fi (verb) [first-person present singular subjunctive]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "fiu (noun): son",
+      "fiu (name): a surname"
+     ],
+     "teacher": "בן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt obosit. / Sunt obosită.",
+   "he": "אני עייף. / אני עייפה.",
+   "en": "I am tired. (man / woman)",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "obosit",
+     "he": "עייף",
+     "en": "tired (m.)",
+     "base": "obosit",
+     "dict": [
+      "obosit (adj): tired, weary, fatigued",
+      "obosi (verb) [form-of participle past]: to tire, tire oneself, become tired or fatigued, weary"
+     ],
+     "teacher": "עייף"
+    },
+    {
+     "w": "/",
+     "he": "(או)",
+     "en": "(or)",
+     "base": "/"
+    },
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "obosită",
+     "he": "עייפה",
+     "en": "tired (f.)",
+     "base": "obosit",
+     "dict": [
+      "obosit (adj) [feminine singular]: tired, weary, fatigued"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bunica este bucuroasă.",
+   "he": "סבתא שמחה.",
+   "en": "Grandma is glad.",
+   "tokens": [
+    {
+     "w": "Bunica",
+     "he": "הסבתא",
+     "en": "the grandmother",
+     "base": "bunică",
+     "dict": [
+      "bunică (noun) [accusative definite nominative singular]: grandmother",
+      "bunica (name): a surname"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "bucuroasă",
+     "he": "שמחה",
+     "en": "glad (f.)",
+     "base": "bucuros",
+     "dict": [
+      "bucuros (adj) [feminine singular]: glad"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Copiii sunt fericiți.",
+   "he": "הילדים מאושרים.",
+   "en": "The children are happy.",
+   "tokens": [
+    {
+     "w": "Copiii",
+     "he": "הילדים",
+     "en": "the children",
+     "base": "copil",
+     "dict": [
+      "copil (noun) [accusative definite nominative plural]: child"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "fericiți",
+     "he": "שמחים",
+     "en": "happy (pl.)",
+     "base": "fericit",
+     "dict": [
+      "fericit (adj) [masculine plural]: happy (enjoying peace, comfort, etc; contented, joyous)",
+      "ferici (verb) [indicative plural present second-person]: to make happy; to congratulate",
+      "fericita (verb) [indicative present second-person singular]: alternative form of felicita"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt emoționat înainte de interviu.",
+   "he": "אני מתרגש לפני הראיון.",
+   "en": "I'm jittery before the interview.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "emoționat",
+     "he": "נרגש",
+     "en": "nervous, excited",
+     "base": "emoționat",
+     "dict": [
+      "emoționa (verb) [participle past]: to move emotionally; to be overwhelmed by emotion",
+      "emoționat (adj): emotional (moved, overcome with emotion); nervous, afflicted with anxiety about one’s performance"
+     ],
+     "teacher": "נרגש"
+    },
+    {
+     "w": "înainte",
+     "he": "לפני",
+     "en": "before",
+     "base": "înainte",
+     "dict": [
+      "înainte (adv): before; in front, forward, onward"
+     ],
+     "teacher": "לפני"
+    },
+    {
+     "w": "de",
+     "he": "של / מ־",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "interviu",
+     "he": "ראיון",
+     "en": "interview",
+     "base": "interviu",
+     "dict": [
+      "interviu (noun): interview"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "לפני",
+     "en": "before"
+    }
+   ]
+  },
+  {
+   "ro": "Încântată de cunoștință!",
+   "he": "נעים מאוד! (אישה מדברת)",
+   "en": "Nice to meet you! (a woman speaking)",
+   "tokens": [
+    {
+     "w": "Încântată",
+     "he": "מוקסמת / שמחה",
+     "en": "delighted (f.)",
+     "base": "încântat",
+     "dict": [
+      "încântat (adj) [feminine singular]: delighted"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "מ־ / של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "cunoștință",
+     "he": "היכרות",
+     "en": "acquaintance",
+     "base": "cunoștință",
+     "dict": [
+      "cunoștință (noun): awareness; acquaintance"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "נעים מאוד (אישה מדברת)",
+     "en": "nice to meet you (a woman speaking)"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt mândru de fiica mea.",
+   "he": "אני גאה בבת שלי.",
+   "en": "I am proud of my daughter.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "mândru",
+     "he": "גאה",
+     "en": "proud",
+     "base": "mândru",
+     "dict": [
+      "mândru (adj): proud, haughty",
+      "mândru (adv): proudly",
+      "mândru (noun): sweetheart",
+      "mândru (name): a surname"
+     ],
+     "teacher": "גאה"
+    },
+    {
+     "w": "de",
+     "he": "ב־",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "fiica",
+     "he": "הבת",
+     "en": "the daughter",
+     "base": "fiică",
+     "dict": [
+      "fiică (noun) [accusative definite nominative singular]: daughter"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "גאה ב־",
+     "en": "proud of"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "p2-07",
+  "titleRo": "Timp liber și hobby-uri",
+  "title": {"he": "זמן פנוי ותחביבים", "en": "Free time & hobbies"},
+  "subtitle": {"he": "טיילתי, אטייל: פעלים חוזרים בעבר ובעתיד", "en": "I walked, I'll walk: reflexive verbs in past and future"},
+  "icon": "🎭",
+  "stamp": "Reghin",
+  "skills": [
+    {"id": "vocab.hobbies", "area": "vocab", "title": {"he": "תחביבים ופנאי", "en": "Hobbies and leisure"}},
+    {"id": "verbs.imi-place", "area": "verbs", "title": {"he": "אוהב/ת: îmi place / îmi plac", "en": "Liking: îmi place / îmi plac"}},
+    {"id": "verbs.reflexive", "area": "verbs", "title": {"he": "פעלים חוזרים (mă, te, se)", "en": "Reflexive verbs (mă, te, se)"}},
+    {"id": "verbs.reflexive-tenses", "area": "verbs", "title": {"he": "פעלים חוזרים בעבר ובעתיד", "en": "Reflexive verbs in past and future"}},
+    {"id": "verbs.perfect-compus", "area": "verbs", "title": {"he": "זמן עבר (perfectul compus)", "en": "Past tense (perfectul compus)"}},
+    {"id": "interview.hobbies", "area": "interview", "title": {"he": "זמן פנוי ותחביבים", "en": "Free time and hobbies"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "תחביבים ו-îmi place", "en": "Hobbies and îmi place"},
+      "body": {
+        "he": "Ce faci în timpul liber? = מה אתה עושה בזמן הפנוי? עונים Îmi place să + פועל בגוף eu: Îmi place să citesc, să gătesc, să dansez. עם שם עצם מוסיפים יידוע: Îmi place muzica. שם עצם ברבים מקבל plac, כמו ׳מוצאים חן בעיניי׳: Îmi plac filmele.",
+        "en": "Ce faci în timpul liber? = What do you do in your free time? Answer Îmi place să + verb in the eu form: Îmi place să citesc, să gătesc, să dansez. With a noun, add the article: Îmi place muzica. A plural noun takes plac: Îmi plac filmele."
+      },
+      "table": [
+        ["", "רבים / plural", "עברית / English"],
+        ["un film", "filme", "סרט / film"],
+        ["o plimbare", "plimbări", "הליכה, טיול רגלי / walk"],
+        ["o carte", "cărți", "ספר / book"],
+        ["o fotografie", "fotografii", "תמונה, צילום / photo"],
+        ["un desen", "desene", "ציור / drawing"],
+        ["o excursie", "excursii", "טיול / trip"],
+        ["un dans", "dansuri", "ריקוד / dance"],
+        ["un joc video", "jocuri video", "משחק וידאו / video game"],
+        ["muzica, gătitul", "—", "מוזיקה, בישול / music, cooking"]
+      ],
+      "examples": [
+        {"ro": "Îmi place să citesc cărți.", "tr": {"he": "אני אוהב/ת לקרוא ספרים.", "en": "I like reading books."}},
+        {"ro": "Ascult muzică seara.", "tr": {"he": "אני שומע/ת מוזיקה בערב.", "en": "I listen to music in the evening."}},
+        {"ro": "Îmi plac filmele.", "tr": {"he": "אני אוהב/ת סרטים.", "en": "I like films."}}
+      ]
+    },
+    {
+      "title": {"he": "פעלים חוזרים: mă plimb", "en": "Reflexive verbs: mă plimb"},
+      "body": {
+        "he": "כמו בבניין התפעל (להתהלך, להשתעשע), הפעולה חוזרת אל העושה. ברומנית זו מילה קטנה לפני הפועל: mă, te, se, ne, vă, se. את a se întâlni כבר פגשתם: mă întâlnesc. היא נשארת גם אחרי să: Îmi place să mă plimb. a se uita la = לצפות ב־: Mă uit la un film.",
+        "en": "As in Hebrew hitpael verbs (to stroll, to amuse oneself), the action turns back to the doer. Romanian adds a small word before the verb: mă, te, se, ne, vă, se. You have met a se întâlni: mă întâlnesc. It stays after să too: Îmi place să mă plimb. A se uita la = to watch: Mă uit la un film."
+      },
+      "table": [
+        ["", "a se plimba", "a se juca", "a se distra"],
+        ["eu", "mă plimb", "mă joc", "mă distrez"],
+        ["tu", "te plimbi", "te joci", "te distrezi"],
+        ["el / ea", "se plimbă", "se joacă", "se distrează"],
+        ["noi", "ne plimbăm", "ne jucăm", "ne distrăm"],
+        ["voi", "vă plimbați", "vă jucați", "vă distrați"],
+        ["ei / ele", "se plimbă", "se joacă", "se distrează"]
+      ],
+      "examples": [
+        {"ro": "Mă plimb în parc.", "tr": {"he": "אני מטייל/ת בפארק.", "en": "I go for a walk in the park."}},
+        {"ro": "Copiii se joacă afară.", "tr": {"he": "הילדים משחקים בחוץ.", "en": "The children are playing outside."}},
+        {"ro": "Ne distrăm la concert.", "tr": {"he": "אנחנו נהנים בקונצרט.", "en": "We're having fun at the concert."}}
+      ]
+    },
+    {
+      "title": {"he": "עבר: m-am plimbat", "en": "Past: m-am plimbat"},
+      "body": {
+        "he": "בעבר: a avea + צורת העבר (plimbat, jucat, distrat, uitat), כמו am mers. המילה הקטנה נצמדת לעזר במקף: mă + am = m-am, se + a = s-a. היא תמיד לפני הפועל. בשלילה nu בא ראשון: Nu m-am plimbat.",
+        "en": "Past: a avea + the past form (plimbat, jucat, distrat, uitat), like am mers. The small word joins the auxiliary with a hyphen: mă + am = m-am, se + a = s-a. It always comes before the verb. In the negative nu comes first: Nu m-am plimbat."
+      },
+      "table": [
+        ["", "mă + a avea", "עבר / past"],
+        ["eu", "mă + am", "m-am plimbat"],
+        ["tu", "te + ai", "te-ai plimbat"],
+        ["el / ea", "se + a", "s-a plimbat"],
+        ["noi", "ne + am", "ne-am plimbat"],
+        ["voi", "vă + ați", "v-ați plimbat"],
+        ["ei / ele", "se + au", "s-au plimbat"]
+      ],
+      "examples": [
+        {"ro": "Ieri m-am plimbat în parc.", "tr": {"he": "אתמול טיילתי בפארק.", "en": "Yesterday I went for a walk in the park."}},
+        {"ro": "Ne-am distrat foarte bine!", "tr": {"he": "נהנינו מאוד!", "en": "We had a great time!"}},
+        {"ro": "Copiii s-au jucat toată ziua.", "tr": {"he": "הילדים שיחקו כל היום.", "en": "The children played all day."}}
+      ]
+    },
+    {
+      "title": {"he": "עתיד: o să mă plimb", "en": "Future: o să mă plimb"},
+      "body": {
+        "he": "בעתיד: o să + המילה הקטנה + הפועל, בדיוק כמו אחרי să: o să mă plimb, o să ne distrăm. אצל el/ea ו-ei/ele הסוף משתנה: o să se plimbe, o să se joace. עם voi / vom המילה הקטנה באה לפני העזר: mă voi plimba, ne vom distra.",
+        "en": "Future: o să + the small word + the verb, exactly as after să: o să mă plimb, o să ne distrăm. For el/ea and ei/ele the ending changes: o să se plimbe, o să se joace. With voi / vom the small word goes before the auxiliary: mă voi plimba, ne vom distra."
+      },
+      "table": [
+        ["", "a se plimba", "a se distra"],
+        ["eu", "o să mă plimb", "o să mă distrez"],
+        ["tu", "o să te plimbi", "o să te distrezi"],
+        ["el / ea", "o să se plimbe", "o să se distreze"],
+        ["noi", "o să ne plimbăm", "o să ne distrăm"],
+        ["voi", "o să vă plimbați", "o să vă distrați"],
+        ["ei / ele", "o să se plimbe", "o să se distreze"]
+      ],
+      "examples": [
+        {"ro": "Sâmbătă o să ne distrăm la concert.", "tr": {"he": "בשבת ניהנה בקונצרט.", "en": "On Saturday we'll have fun at the concert."}},
+        {"ro": "O să te joci cu copiii?", "tr": {"he": "תשחק עם הילדים?", "en": "Will you play with the children?"}},
+        {"ro": "Vrei să mergem la un film?", "tr": {"he": "רוצה שנלך לסרט?", "en": "Do you want to go to a film?"}}
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "p2-07-l1",
+      "title": {"he": "מה עושים בזמן הפנוי?", "en": "What do you do in your free time?"},
+      "exercises": [
+        {"id": "p2-07-l1-e01", "type": "match", "skill": "vocab.hobbies",
+         "pairs": [
+           {"ro": "film", "tr": {"he": "סרט", "en": "film"}},
+           {"ro": "muzică", "tr": {"he": "מוזיקה", "en": "music"}},
+           {"ro": "carte", "tr": {"he": "ספר", "en": "book"}},
+           {"ro": "excursie", "tr": {"he": "טיול", "en": "trip"}},
+           {"ro": "desen", "tr": {"he": "ציור", "en": "drawing"}}
+         ]},
+        {"id": "p2-07-l1-e02", "type": "choice", "skill": "vocab.hobbies",
+         "prompt": {"he": "מה פירוש המילה?", "en": "What does this mean?"},
+         "ro": "o plimbare",
+         "options": [{"he": "הליכה, טיול רגלי", "en": "a walk"}, {"he": "ריקוד", "en": "a dance"}, {"he": "ציור", "en": "a drawing"}],
+         "answer": "a walk",
+         "explain": {"he": "plimbare = הליכה נינוחה, בפארק או ברחוב. טיול רחוק יותר, מחוץ לעיר, הוא excursie.", "en": "Plimbare = a leisurely walk, in the park or the street. A longer trip out of town is an excursie."}},
+        {"id": "p2-07-l1-e03", "type": "listen", "skill": "vocab.hobbies",
+         "ro": "Ascult muzică seara.",
+         "options": [
+           {"he": "אני שומע/ת מוזיקה בערב", "en": "I listen to music in the evening"},
+           {"he": "אני רואה סרט בערב", "en": "I watch a film in the evening"},
+           {"he": "אני קורא/ת ספר בערב", "en": "I read a book in the evening"}
+         ],
+         "answer": "I listen to music in the evening",
+         "explain": {"he": "a asculta = להקשיב, לשמוע: ascult muzică. seara = בערב, כמו dimineața = בבוקר.", "en": "A asculta = to listen: ascult muzică. Seara = in the evening, like dimineața = in the morning."}},
+        {"id": "p2-07-l1-e04", "type": "match", "skill": "vocab.hobbies",
+         "pairs": [
+           {"ro": "fotografie", "tr": {"he": "צילום, תמונה", "en": "photo"}},
+           {"ro": "dans", "tr": {"he": "ריקוד", "en": "dance"}},
+           {"ro": "gătit", "tr": {"he": "בישול", "en": "cooking"}},
+           {"ro": "joc video", "tr": {"he": "משחק וידאו", "en": "video game"}},
+           {"ro": "plimbare", "tr": {"he": "הליכה", "en": "walk"}}
+         ]},
+        {"id": "p2-07-l1-e05", "type": "choice", "skill": "vocab.hobbies",
+         "prompt": {"he": "מה פירוש השאלה?", "en": "What does this question mean?"},
+         "ro": "Ce faci în timpul liber?",
+         "options": [
+           {"he": "מה אתה עושה בזמן הפנוי?", "en": "What do you do in your free time?"},
+           {"he": "איפה אתה עובד?", "en": "Where do you work?"},
+           {"he": "מה עשית אתמול?", "en": "What did you do yesterday?"}
+         ],
+         "answer": "What do you do in your free time?",
+         "explain": {"he": "timp liber = זמן פנוי (liber = פנוי, חופשי). ce faci = מה אתה עושה, בהווה. ׳מה עשית׳ = Ce ai făcut?", "en": "Timp liber = free time (liber = free). Ce faci = what do you do, in the present. 'What did you do' = Ce ai făcut?"}},
+        {"id": "p2-07-l1-e06", "type": "cloze", "skill": "vocab.hobbies",
+         "ro": "Îmi place să ___ cărți.",
+         "options": ["citesc", "gătesc", "dansez"],
+         "answer": "citesc",
+         "tr": {"he": "אני אוהב/ת לקרוא ספרים.", "en": "I like reading books."},
+         "explain": {"he": "cărți = ספרים (רבים של carte), ואת ספרים קוראים: a citi → citesc. gătesc = אני מבשל/ת, dansez = אני רוקד/ת.", "en": "Cărți = books (plural of carte), and books are read: a citi → citesc. Gătesc = I cook, dansez = I dance."}},
+        {"id": "p2-07-l1-e07", "type": "choice", "skill": "vocab.hobbies",
+         "prompt": {"he": "על איזה תחביב מדובר?", "en": "Which hobby is this about?"},
+         "ro": "O să gătesc în weekend pentru familie.",
+         "options": [{"he": "בישול", "en": "cooking"}, {"he": "צילום", "en": "photography"}, {"he": "ריקוד", "en": "dancing"}],
+         "answer": "cooking",
+         "explain": {"he": "a găti = לבשל, ומכאן gătit = בישול. o să gătesc = אני אבשל, בעתיד שכבר למדתם.", "en": "A găti = to cook, hence gătit = cooking. O să gătesc = I will cook, the future you already know."}},
+        {"id": "p2-07-l1-e08", "type": "cloze", "skill": "verbs.imi-place",
+         "ro": "Îmi ___ filmele și cărțile.",
+         "options": ["plac", "place", "plăcut"],
+         "answer": "plac",
+         "tr": {"he": "אני אוהב/ת סרטים וספרים.", "en": "I like films and books."},
+         "explain": {"he": "ברומנית הדבר שאוהבים הוא הנושא, כמו ׳מוצא חן בעיניי׳. filmele ו-cărțile ברבים, ולכן plac (׳מוצאים חן׳). place מתאים ליחיד.", "en": "In Romanian the liked thing is the subject, as in 'it pleases me'. Filmele and cărțile are plural, so plac. Place is for one thing."}},
+        {"id": "p2-07-l1-e09", "type": "listen", "skill": "vocab.hobbies",
+         "ro": "Îmi place să dansez.",
+         "options": ["Îmi place să dansez.", "Îmi place să desenez.", "Îmi place să gătesc."],
+         "answer": "Îmi place să dansez.",
+         "explain": {"he": "dansez (רוקד/ת) ו-desenez (מצייר/ת) נשמעות דומות: dan-SEZ מול de-se-NEZ. לשתיהן סיומת ‎-ez של eu.", "en": "Dansez (I dance) and desenez (I draw) sound alike: dan-SEZ versus de-se-NEZ. Both have the eu ending -ez."}},
+        {"id": "p2-07-l1-e10", "type": "choice", "skill": "verbs.imi-place",
+         "prompt": {"he": "איך אומרים ׳אני אוהב/ת מוזיקה׳?", "en": "How do you say 'I like music'?"},
+         "options": ["Îmi place muzica.", "Îmi plac muzica.", "Eu place muzica."],
+         "answer": "Îmi place muzica.",
+         "explain": {"he": "muzica ביחיד, ולכן place. אומרים îmi (לי) ולא eu, כי המוזיקה ׳מוצאת חן בעיניי׳. ושימו לב ליידוע: muzica, אף שבעברית אומרים ׳מוזיקה׳ בלי ה׳.", "en": "Muzica is singular, so place. Say îmi (to me), not eu: the music 'pleases me'. Note the article too: muzica, although English just says 'music'."}},
+        {"id": "p2-07-l1-e11", "type": "listen", "skill": "vocab.hobbies",
+         "ro": "Fac fotografii în natură.",
+         "options": [
+           {"he": "אני מצלם/ת בטבע", "en": "I take photos in nature"},
+           {"he": "אני מצייר/ת בטבע", "en": "I draw in nature"},
+           {"he": "אני מטייל/ת בטבע", "en": "I walk in nature"}
+         ],
+         "answer": "I take photos in nature",
+         "explain": {"he": "a face fotografii = לצלם (מילולית: לעשות תמונות). ברבים fotografie → fotografii. לצייר = a desena.", "en": "A face fotografii = to take photos (literally 'make photos'). Plural: fotografie → fotografii. To draw = a desena."}},
+        {"id": "p2-07-l1-e12", "type": "build", "skill": "verbs.imi-place",
+         "tr": {"he": "אני אוהב/ת לשמוע מוזיקה.", "en": "I like listening to music."},
+         "answer": "Îmi place să ascult muzică.",
+         "distractors": ["plac", "ascultă", "eu"],
+         "explain": {"he": "אחרי îmi place să בא הפועל בגוף eu: să ascult. ascultă = הוא/היא שומע/ת, ו-plac רק כשמה שאוהבים ברבים.", "en": "After îmi place să the verb is in the eu form: să ascult. Ascultă = he/she listens, and plac is only for plural things you like."}}
+      ]
+    },
+    {
+      "id": "p2-07-l2",
+      "title": {"he": "mă plimb, mă joc: פעלים חוזרים", "en": "Mă plimb, mă joc: reflexive verbs"},
+      "exercises": [
+        {"id": "p2-07-l2-e01", "type": "match", "skill": "verbs.reflexive",
+         "pairs": [
+           {"ro": "a se plimba", "tr": {"he": "לטייל, להתהלך", "en": "to go for a walk"}},
+           {"ro": "a se juca", "tr": {"he": "לשחק", "en": "to play"}},
+           {"ro": "a se distra", "tr": {"he": "ליהנות, לבלות", "en": "to have fun"}},
+           {"ro": "a se uita la", "tr": {"he": "לצפות ב־", "en": "to watch"}},
+           {"ro": "a se întâlni", "tr": {"he": "להיפגש", "en": "to meet"}}
+         ]},
+        {"id": "p2-07-l2-e02", "type": "cloze", "skill": "verbs.reflexive",
+         "ro": "Eu ___ plimb în parc.",
+         "options": ["mă", "te", "se"],
+         "answer": "mă",
+         "tr": {"he": "אני מטייל/ת בפארק.", "en": "I go for a walk in the park."},
+         "explain": {"he": "eu → mă (בערך ׳את עצמי׳). te שייך ל-tu, ו-se ל-el/ea או ei/ele.", "en": "Eu → mă (roughly 'myself'). Te belongs to tu, and se to el/ea or ei/ele."}},
+        {"id": "p2-07-l2-e03", "type": "choice", "skill": "verbs.reflexive",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Copiii se joacă în parc.",
+         "options": [
+           {"he": "הילדים משחקים בפארק", "en": "The children play in the park"},
+           {"he": "הילדים מטיילים בפארק", "en": "The children walk in the park"},
+           {"he": "הילדים רוקדים בפארק", "en": "The children dance in the park"}
+         ],
+         "answer": "The children play in the park",
+         "explain": {"he": "se joacă בא מ-a se juca (לשחק). copiii = הם, ולכן se. ׳מטיילים׳ = se plimbă, ׳רוקדים׳ = dansează.", "en": "Se joacă comes from a se juca (to play). Copiii = they, hence se. 'Walk' = se plimbă, 'dance' = dansează."}},
+        {"id": "p2-07-l2-e04", "type": "cloze", "skill": "verbs.reflexive",
+         "ro": "Noi ___ distrăm la concert.",
+         "options": ["ne", "vă", "se"],
+         "answer": "ne",
+         "tr": {"he": "אנחנו נהנים בקונצרט.", "en": "We're having fun at the concert."},
+         "explain": {"he": "noi → ne, והסיומת ‎-ăm מאשרת: ne distrăm. vă שייך ל-voi: vă distrați.", "en": "Noi → ne, and the ending -ăm confirms it: ne distrăm. Vă belongs to voi: vă distrați."}},
+        {"id": "p2-07-l2-e05", "type": "listen", "skill": "verbs.reflexive",
+         "ro": "Te plimbi în parc?",
+         "options": ["Te plimbi în parc?", "Se plimbă în parc?", "Ne plimbăm în parc?"],
+         "answer": "Te plimbi în parc?",
+         "explain": {"he": "שמעתם te ו-‎-i בסוף: te plimbi = אתה מטייל? se plimbă = הוא/היא, ne plimbăm = אנחנו.", "en": "You heard te and a final -i: te plimbi = are you walking? Se plimbă = he/she, ne plimbăm = we."}},
+        {"id": "p2-07-l2-e06", "type": "choice", "skill": "verbs.reflexive",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Mă uit la un film.",
+         "options": [
+           {"he": "אני צופה בסרט", "en": "I'm watching a film"},
+           {"he": "אני הולך/ת לסרט", "en": "I'm going to a film"},
+           {"he": "אני עושה סרט", "en": "I'm making a film"}
+         ],
+         "answer": "I'm watching a film",
+         "explain": {"he": "a se uita la = להסתכל על, לצפות ב־, ותמיד עם la: mă uit la un film. ׳הולך לסרט׳ = merg la film.", "en": "A se uita la = to look at, to watch, always with la: mă uit la un film. 'Going to a film' = merg la film."}},
+        {"id": "p2-07-l2-e07", "type": "cloze", "skill": "verbs.reflexive",
+         "ro": "Ei ___ joacă pe calculator.",
+         "options": ["se", "ne", "mă"],
+         "answer": "se",
+         "tr": {"he": "הם משחקים במחשב.", "en": "They play on the computer."},
+         "explain": {"he": "ei/ele → se, אותה מילה כמו אצל el/ea: se joacă. רק ההקשר מגלה אם זה הוא או הם.", "en": "Ei/ele → se, the same word as for el/ea: se joacă. Only the context tells you whether it's he or they."}},
+        {"id": "p2-07-l2-e08", "type": "choice", "skill": "verbs.reflexive-tenses",
+         "prompt": {"he": "איזה משפט מספר על העבר?", "en": "Which sentence is about the past?"},
+         "options": ["M-am plimbat în parc.", "Mă plimb în parc.", "O să mă plimb în parc."],
+         "answer": "M-am plimbat în parc.",
+         "explain": {"he": "m-am = mă + am: העזר am של העבר, כמו am mers. mă plimb = הווה, o să mă plimb = עתיד.", "en": "M-am = mă + am: the past auxiliary am, as in am mers. Mă plimb = present, o să mă plimb = future."}},
+        {"id": "p2-07-l2-e09", "type": "choice", "skill": "verbs.reflexive-tenses",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Ne-am distrat foarte bine!",
+         "options": [
+           {"he": "נהנינו מאוד!", "en": "We had a great time!"},
+           {"he": "אנחנו נהנים מאוד!", "en": "We're having a great time!"},
+           {"he": "אנחנו ניהנה מאוד!", "en": "We'll have a great time!"}
+         ],
+         "answer": "We had a great time!",
+         "explain": {"he": "ne-am = ne + am, ובסוף distrat: זה עבר. בהווה אומרים ne distrăm, ובעתיד o să ne distrăm.", "en": "Ne-am = ne + am, with distrat at the end: past tense. Present is ne distrăm, future o să ne distrăm."}},
+        {"id": "p2-07-l2-e10", "type": "cloze", "skill": "verbs.reflexive",
+         "ro": "Îmi place să ___ plimb seara.",
+         "options": ["mă", "te", "se"],
+         "answer": "mă",
+         "tr": {"he": "אני אוהב/ת לטייל בערב.", "en": "I like going for a walk in the evening."},
+         "explain": {"he": "גם אחרי să המילה הקטנה מתאימה לגוף: ׳אני אוהב׳ → să mă plimb. ׳אתה אוהב׳ = Îți place să te plimbi.", "en": "After să the small word still matches the person: 'I like' → să mă plimb. 'You like' = Îți place să te plimbi."}},
+        {"id": "p2-07-l2-e11", "type": "build", "skill": "verbs.reflexive",
+         "tr": {"he": "בשבתות אנחנו מטיילים בפארק.", "en": "On Saturdays we go for a walk in the park."},
+         "answer": "Sâmbăta ne plimbăm în parc.",
+         "accept": ["Ne plimbăm în parc sâmbăta.", "Ne plimbăm sâmbăta în parc."],
+         "distractors": ["se", "plimbă", "mă"],
+         "explain": {"he": "noi → ne plimbăm (‎-ăm). sâmbăta עם ‎-a = בכל שבת; sâmbătă בלי יידוע = בשבת הקרובה.", "en": "Noi → ne plimbăm (-ăm). Sâmbăta with -a = every Saturday; sâmbătă without it = this coming Saturday."}},
+        {"id": "p2-07-l2-e12", "type": "type", "skill": "verbs.reflexive",
+         "prompt": {"he": "השלימו את הפועל", "en": "Fill in the verb"},
+         "ro": "Tu ___ cu copiii? (a se juca)",
+         "tr": {"he": "אתה משחק עם הילדים?", "en": "Do you play with the children?"},
+         "answer": "te joci",
+         "explain": {"he": "tu → te, והפועל מקבל ‎-i: te joci, כמו te plimbi. mă joc = אני, se joacă = הוא/היא.", "en": "Tu → te, and the verb takes -i: te joci, like te plimbi. Mă joc = I, se joacă = he/she."}}
+      ]
+    },
+    {
+      "id": "p2-07-l3",
+      "title": {"he": "עבר, עתיד והזמנה", "en": "Past, future and an invitation"},
+      "exercises": [
+        {"id": "p2-07-l3-e01", "type": "choice", "skill": "verbs.reflexive-tenses",
+         "prompt": {"he": "איך אומרים ׳טיילתי׳?", "en": "How do you say 'I went for a walk'?"},
+         "options": ["m-am plimbat", "mă am plimbat", "am mă plimbat"],
+         "answer": "m-am plimbat",
+         "explain": {"he": "mă + am מתחברים במקף: m-am, ואחריהם plimbat. המילה הקטנה באה לפני העזר, לא אחריו.", "en": "Mă + am join with a hyphen: m-am, then plimbat. The small word comes before the auxiliary, not after it."}},
+        {"id": "p2-07-l3-e02", "type": "cloze", "skill": "verbs.reflexive-tenses",
+         "ro": "Ieri prietenii mei ___ distrat la concert.",
+         "options": ["s-au", "s-a", "ne-am"],
+         "answer": "s-au",
+         "tr": {"he": "אתמול החברים שלי נהנו בקונצרט.", "en": "Yesterday my friends had fun at the concert."},
+         "explain": {"he": "prietenii mei = הם, והעזר של ei הוא au: se + au = s-au. s-a מתאים ליחיד (el/ea).", "en": "Prietenii mei = they, and the auxiliary for ei is au: se + au = s-au. S-a is for one person (el/ea)."}},
+        {"id": "p2-07-l3-e03", "type": "listen", "skill": "verbs.reflexive-tenses",
+         "ro": "Sâmbătă o să ne distrăm!",
+         "options": [
+           {"he": "בשבת ניהנה!", "en": "On Saturday we'll have fun!"},
+           {"he": "בשבת נהנינו!", "en": "On Saturday we had fun!"},
+           {"he": "בכל שבת אנחנו נהנים!", "en": "We have fun every Saturday!"}
+         ],
+         "answer": "On Saturday we'll have fun!",
+         "explain": {"he": "o să = עתיד. sâmbătă בלי יידוע = בשבת הקרובה; ׳בכל שבת׳ = sâmbăta. ׳נהנינו׳ = ne-am distrat.", "en": "O să = future. Sâmbătă without the article = this Saturday; 'every Saturday' = sâmbăta. 'We had fun' = ne-am distrat."}},
+        {"id": "p2-07-l3-e04", "type": "cloze", "skill": "verbs.reflexive-tenses",
+         "ro": "Mâine o să ___ plimbăm în parc.",
+         "options": ["ne", "vă", "se"],
+         "answer": "ne",
+         "tr": {"he": "מחר נטייל בפארק.", "en": "Tomorrow we'll go for a walk in the park."},
+         "explain": {"he": "בעתיד: o să + מילה קטנה + פועל. plimbăm היא צורת noi, ולכן ne.", "en": "Future: o să + small word + verb. Plimbăm is the noi form, so ne."}},
+        {"id": "p2-07-l3-e05", "type": "type", "skill": "verbs.reflexive-tenses",
+         "prompt": {"he": "השלימו בזמן עבר", "en": "Fill in, past tense"},
+         "ro": "Ieri eu ___ în parc. (a se plimba)",
+         "tr": {"he": "אתמול טיילתי בפארק.", "en": "Yesterday I went for a walk in the park."},
+         "answer": "m-am plimbat",
+         "hint": {"he": "חברו את mă ואת am", "en": "Join mă and am"},
+         "explain": {"he": "עבר: mă + am → m-am, ואחריו plimbat. לא כותבים mă am בנפרד.", "en": "Past: mă + am → m-am, then plimbat. Don't write mă am as two words."}},
+        {"id": "p2-07-l3-e06", "type": "choice", "skill": "verbs.reflexive-tenses",
+         "prompt": {"he": "איך אומרים ׳תשחק עם הילדים?׳", "en": "How do you say 'Will you play with the children?'"},
+         "options": ["O să te joci cu copiii?", "Te o să joci cu copiii?", "O să joci te cu copiii?"],
+         "answer": "O să te joci cu copiii?",
+         "explain": {"he": "הסדר קבוע: o să + te + פועל. המילה הקטנה צמודה לפועל ובאה תמיד לפניו.", "en": "The order is fixed: o să + te + verb. The small word sticks to the verb and always comes right before it."}},
+        {"id": "p2-07-l3-e07", "type": "cloze", "skill": "verbs.reflexive-tenses",
+         "ro": "Voi unde ___ plimbat ieri?",
+         "options": ["v-ați", "ne-am", "s-au"],
+         "answer": "v-ați",
+         "tr": {"he": "איפה טיילתם אתמול?", "en": "Where did you (pl.) go for a walk yesterday?"},
+         "explain": {"he": "voi → vă, והעזר הוא ați: vă + ați = v-ați. ne-am = אנחנו, s-au = הם.", "en": "Voi → vă, and the auxiliary is ați: vă + ați = v-ați. Ne-am = we, s-au = they."}},
+        {"id": "p2-07-l3-e08", "type": "type", "skill": "verbs.reflexive-tenses",
+         "prompt": {"he": "השלימו בזמן עתיד", "en": "Fill in, future tense"},
+         "ro": "Mâine noi ___ la mare. (a se distra)",
+         "tr": {"he": "מחר ניהנה בים.", "en": "Tomorrow we'll have fun at the seaside."},
+         "answer": "o să ne distrăm",
+         "accept": ["ne vom distra"],
+         "hint": {"he": "עתיד עם o să", "en": "Future with o să"},
+         "explain": {"he": "o să + ne + distrăm (צורת noi). נכון גם ne vom distra: עם vom המילה הקטנה באה ראשונה.", "en": "O să + ne + distrăm (the noi form). Ne vom distra is also right: with vom the small word comes first."}},
+        {"id": "p2-07-l3-e09", "type": "build", "skill": "verbs.perfect-compus",
+         "tr": {"he": "בסוף השבוע שעבר עשיתי טיול להרים.", "en": "Last weekend I went on a trip to the mountains."},
+         "answer": "Weekendul trecut am făcut o excursie la munte.",
+         "accept": ["Am făcut o excursie la munte weekendul trecut."],
+         "distractors": ["fac", "un", "au"],
+         "explain": {"he": "פועל רגיל בעבר: am + făcut, בלי מילה קטנה. excursie היא נקבה, ולכן o excursie.", "en": "An ordinary verb in the past: am + făcut, no small word. Excursie is feminine, so o excursie."}},
+        {"id": "p2-07-l3-e10", "type": "choice", "skill": "interview.hobbies",
+         "prompt": {"he": "חבר שואל: ״Vrei să mergem la un concert sâmbătă?״ מה עונים?", "en": "A friend asks: 'Vrei să mergem la un concert sâmbătă?' What do you answer?"},
+         "options": ["Da, cu plăcere! La ce oră?", "Da, ne-am distrat la concert.", "Concertul a fost frumos."],
+         "answer": "Da, cu plăcere! La ce oră?",
+         "explain": {"he": "זו הזמנה לעתיד, ולכן עונים בהסכמה ושואלים מתי: Da, cu plăcere! (כן, בשמחה). ne-am distrat ו-a fost מדברים על העבר.", "en": "It's an invitation for the future, so accept and ask when: Da, cu plăcere! (Yes, gladly). Ne-am distrat and a fost talk about the past."}},
+        {"id": "p2-07-l3-e11", "type": "build", "skill": "interview.hobbies",
+         "tr": {"he": "רוצה שנלך לסרט בשבת?", "en": "Do you want to go to a film on Saturday?"},
+         "answer": "Vrei să mergem la un film sâmbătă?",
+         "accept": ["Vrei să mergem sâmbătă la un film?"],
+         "distractors": ["merge", "vreau", "o"],
+         "explain": {"he": "Vrei să mergem…? = רוצה שנלך…? כך מזמינים בפשטות. אחרי să בא mergem (אנחנו), כי הולכים יחד.", "en": "Vrei să mergem…? = do you want us to go…? A simple way to invite. After să comes mergem (we), since you go together."}},
+        {"id": "p2-07-l3-e12", "type": "speak", "skill": "interview.hobbies",
+         "ro": "Ce ați făcut weekendul trecut?",
+         "tr": {"he": "מה עשיתם בסוף השבוע שעבר? (פנייה מנומסת)", "en": "What did you do last weekend? (formal)"},
+         "model": "M-am plimbat în parc și m-am uitat la un film.",
+         "modelTr": {"he": "טיילתי בפארק וצפיתי בסרט.", "en": "I went for a walk in the park and watched a film."},
+         "keywords": [["am", "m-am", "ne-am"]],
+         "hint": {"he": "ענו בעבר: Am fost… או M-am plimbat…", "en": "Answer in the past: Am fost… or M-am plimbat…"},
+         "explain": {"he": "השאלה בעבר (ați făcut), ועונים בגוף ראשון בעבר: Am fost la…, Am gătit…, M-am plimbat… ובפעלים חוזרים: m-am, ne-am.", "en": "The question is in the past (ați făcut); answer in the first person past: Am fost la…, Am gătit…, M-am plimbat… With reflexive verbs: m-am, ne-am."}}
+      ]
+    }
+  ]
+}

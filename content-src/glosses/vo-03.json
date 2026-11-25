@@ -1,0 +1,1981 @@
+{
+ "unit": "vo-03",
+ "lessons": {
+  "vo-03-l1": {
+   "words": [
+    {
+     "ro": "apă",
+     "he": "מים",
+     "en": "water"
+    },
+    {
+     "ro": "pâine",
+     "he": "לחם",
+     "en": "bread"
+    },
+    {
+     "ro": "lapte",
+     "he": "חלב",
+     "en": "milk"
+    },
+    {
+     "ro": "carne",
+     "he": "בשר",
+     "en": "meat"
+    },
+    {
+     "ro": "cafea",
+     "he": "קפה",
+     "en": "coffee"
+    },
+    {
+     "ro": "ceai",
+     "he": "תה",
+     "en": "tea"
+    },
+    {
+     "ro": "mâncare",
+     "he": "אוכל",
+     "en": "food"
+    },
+    {
+     "ro": "fruct",
+     "he": "פרי",
+     "en": "fruit"
+    },
+    {
+     "ro": "legume",
+     "he": "ירקות",
+     "en": "vegetables"
+    },
+    {
+     "ro": "mere",
+     "he": "תפוחים",
+     "en": "apples"
+    },
+    {
+     "ro": "Mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat"
+    },
+    {
+     "ro": "Beau",
+     "he": "אני שותה",
+     "en": "I drink"
+    }
+   ],
+   "guide": [
+    0
+   ]
+  },
+  "vo-03-l2": {
+   "words": [
+    {
+     "ro": "bani",
+     "he": "כסף",
+     "en": "money"
+    },
+    {
+     "ro": "preț",
+     "he": "מחיר",
+     "en": "price"
+    },
+    {
+     "ro": "magazin",
+     "he": "חנות",
+     "en": "shop"
+    },
+    {
+     "ro": "reducere",
+     "he": "הנחה",
+     "en": "discount"
+    },
+    {
+     "ro": "numerar",
+     "he": "מזומן",
+     "en": "cash"
+    },
+    {
+     "ro": "scump",
+     "he": "יקר",
+     "en": "expensive"
+    },
+    {
+     "ro": "ieftină",
+     "he": "זול/ה",
+     "en": "cheap (f.)"
+    },
+    {
+     "ro": "Plătesc",
+     "he": "אני משלם/ת",
+     "en": "I pay"
+    },
+    {
+     "ro": "cardul",
+     "he": "הכרטיס",
+     "en": "the card"
+    },
+    {
+     "ro": "Vând",
+     "he": "אני מוכר/ת",
+     "en": "I sell"
+    },
+    {
+     "ro": "cumpăr",
+     "he": "אני קונה",
+     "en": "I buy"
+    },
+    {
+     "ro": "Cât costă?",
+     "he": "כמה זה עולה?",
+     "en": "how much is it?"
+    }
+   ],
+   "guide": [
+    1,
+    2
+   ]
+  },
+  "vo-03-l3": {
+   "words": [
+    {
+     "ro": "Este prea scump.",
+     "he": "זה יקר מדי",
+     "en": "it's too expensive"
+    },
+    {
+     "ro": "Unde plătesc?",
+     "he": "איפה משלמים?",
+     "en": "where do I pay?"
+    },
+    {
+     "ro": "Pot returna?",
+     "he": "אפשר להחזיר?",
+     "en": "can I return it?"
+    },
+    {
+     "ro": "Este în stoc?",
+     "he": "זה במלאי?",
+     "en": "is it in stock?"
+    },
+    {
+     "ro": "Acceptați numerar?",
+     "he": "אתם מקבלים מזומן?",
+     "en": "do you take cash?"
+    },
+    {
+     "ro": "bon",
+     "he": "קבלה",
+     "en": "receipt"
+    },
+    {
+     "ro": "suficient",
+     "he": "מספיק",
+     "en": "enough"
+    },
+    {
+     "ro": "Caut",
+     "he": "אני מחפש/ת",
+     "en": "I'm looking for"
+    },
+    {
+     "ro": "mai ieftin",
+     "he": "יותר זול",
+     "en": "cheaper"
+    },
+    {
+     "ro": "de calitate",
+     "he": "איכותי",
+     "en": "good quality"
+    },
+    {
+     "ro": "asta",
+     "he": "זה / את זה",
+     "en": "this"
+    }
+   ],
+   "guide": [
+    3,
+    2
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "ceai",
+   "he": "תה",
+   "en": "tea",
+   "tokens": [
+    {
+     "w": "ceai",
+     "he": "תה",
+     "en": "tea",
+     "base": "ceai",
+     "dict": [
+      "ceai (noun): tea bush; tea; tea time"
+     ],
+     "teacher": "תה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vreau o cafea cu lapte.",
+   "he": "אני רוצה קפה עם חלב.",
+   "en": "I want a coffee with milk.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "cafea",
+     "he": "קפה",
+     "en": "coffee",
+     "base": "cafea",
+     "dict": [
+      "cafea (noun): coffee; serving of coffee",
+      "arbore de cafea (noun) [plural]: coffee (plant)"
+     ],
+     "teacher": "קפה"
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "lapte",
+     "he": "חלב",
+     "en": "milk",
+     "base": "lapte",
+     "dict": [
+      "lapte (noun): milk; type of milk",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth",
+      "lapte (name): a surname",
+      "soră de lapte (noun) [plural]: milk sister",
+      "frate de lapte (noun) [plural]: milk brother"
+     ],
+     "teacher": "חלב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Beau un pahar de apă.",
+   "he": "אני שותה כוס מים.",
+   "en": "I drink a glass of water.",
+   "tokens": [
+    {
+     "w": "Beau",
+     "he": "אני שותה",
+     "en": "I drink",
+     "base": "a bea",
+     "dict": [
+      "bea (verb) [first-person form-of indicative present singular subjunctive]: to drink"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "pahar",
+     "he": "כוס",
+     "en": "glass",
+     "base": "pahar",
+     "dict": [
+      "pahar (noun): glass (drinking vessel)"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "apă",
+     "he": "מים",
+     "en": "water",
+     "base": "apă",
+     "dict": [
+      "apă (noun): water",
+      "câine de apă (noun) [plural]: water dog",
+      "picătură de apă (noun) [plural]: water drop",
+      "moară de apă (noun) [plural]: watermill",
+      "apă (name): a surname"
+     ],
+     "teacher": "מים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mănânc multe fructe și legume.",
+   "he": "אני אוכל הרבה פירות וירקות.",
+   "en": "I eat a lot of fruit and vegetables.",
+   "tokens": [
+    {
+     "w": "Mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative present singular]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "multe",
+     "he": "הרבה",
+     "en": "many (f. pl.)",
+     "base": "mult",
+     "dict": [
+      "mult (det) [feminine neuter plural]: much; many; the large amount of",
+      "mult (adj) [feminine form-of plural]: much; many; the large amount of"
+     ]
+    },
+    {
+     "w": "fructe",
+     "he": "פירות",
+     "en": "fruit (pl.)",
+     "base": "fruct",
+     "dict": [
+      "fruct (noun) [plural]: fruit (part of plant)",
+      "fructă (noun) [plural]: alternative form of fruct",
+      "salată de fructe (noun) [plural]: fruit salad",
+      "fruct compus (noun) [plural]: collective fruit"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "legume",
+     "he": "ירקות",
+     "en": "vegetables",
+     "base": "legumă",
+     "dict": [
+      "legumă (noun) [feminine form-of plural]: vegetable",
+      "grădină de legume (noun) [plural]: vegetable garden",
+      "supă de legume (noun) [plural]: vegetable soup"
+     ],
+     "teacher": "ירקות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mănânc pâine și carne.",
+   "he": "אני אוכל לחם ובשר.",
+   "en": "I eat bread and meat.",
+   "tokens": [
+    {
+     "w": "Mănânc",
+     "he": "אני אוכל/ת",
+     "en": "I eat",
+     "base": "a mânca",
+     "dict": [
+      "mânca (verb) [first-person indicative present singular]: to eat; to eat away at, corrode; also to bite/sting (of insects); to itch"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "carne",
+     "he": "בשר",
+     "en": "meat",
+     "base": "carne",
+     "dict": [
+      "carne (noun): meat (of an animal); flesh (of a human); pulp (of a fruit)",
+      "muscă de carne (noun) [plural]: flesh fly"
+     ],
+     "teacher": "בשר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mâncarea este foarte bună.",
+   "he": "האוכל טעים מאוד.",
+   "en": "The food is very good.",
+   "tokens": [
+    {
+     "w": "Mâncarea",
+     "he": "האוכל",
+     "en": "the food",
+     "base": "mâncare",
+     "dict": [
+      "mâncare (noun) [accusative definite nominative singular]: food; the act of eating"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "foarte",
+     "he": "מאוד",
+     "en": "very",
+     "base": "foarte",
+     "dict": [
+      "foarte (adv): very"
+     ]
+    },
+    {
+     "w": "bună",
+     "he": "טובה / טעים",
+     "en": "good (f.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merele sunt în frigider.",
+   "he": "התפוחים במקרר.",
+   "en": "The apples are in the fridge.",
+   "tokens": [
+    {
+     "w": "Merele",
+     "he": "התפוחים",
+     "en": "the apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [accusative definite nominative plural]: apple; apple tree",
+      "mară (noun) [accusative definite nominative plural]: apple"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "נמצאים",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "בתוך"
+    },
+    {
+     "w": "frigider",
+     "he": "מקרר",
+     "en": "fridge",
+     "base": "frigider",
+     "dict": [
+      "frigider (noun): refrigerator"
+     ],
+     "teacher": "מקרר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "scump",
+   "he": "יקר",
+   "en": "expensive",
+   "tokens": [
+    {
+     "w": "scump",
+     "he": "יקר",
+     "en": "expensive",
+     "base": "scump",
+     "dict": [
+      "scump (adj): expensive"
+     ],
+     "teacher": "יקר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Plătesc cu cardul.",
+   "he": "אני משלם בכרטיס.",
+   "en": "I pay by card.",
+   "tokens": [
+    {
+     "w": "Plătesc",
+     "he": "אני משלם/ת",
+     "en": "I pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb) [first-person indicative present singular]: to pay"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם / ב־",
+     "en": "with / by",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "בכרטיס (אשראי)",
+     "en": "by card"
+    }
+   ]
+  },
+  {
+   "ro": "Vând apartamentul.",
+   "he": "אני מוכר את הדירה.",
+   "en": "I am selling the apartment.",
+   "tokens": [
+    {
+     "w": "Vând",
+     "he": "אני מוכר/ת",
+     "en": "I sell",
+     "base": "a vinde",
+     "dict": [
+      "vinde (verb) [first-person indicative present singular]: to sell"
+     ]
+    },
+    {
+     "w": "apartamentul",
+     "he": "(את) הדירה",
+     "en": "the apartment",
+     "base": "apartament",
+     "dict": [
+      "apartament (noun) [accusative definite nominative singular]: apartment"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Banii sunt pe masă.",
+   "he": "הכסף על השולחן.",
+   "en": "The money is on the table.",
+   "tokens": [
+    {
+     "w": "Banii",
+     "he": "הכסף (ברבים)",
+     "en": "the money (pl.)",
+     "base": "ban",
+     "dict": [
+      "ban (noun) [accusative definite nominative plural]: money; coin; ban (unit of currency, one hundredth of a leu)"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "נמצאים (רבים)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "pe",
+     "he": "על",
+     "en": "on",
+     "base": "pe",
+     "dict": [
+      "pe (prep): on; on (some time during the day of); on (a website)",
+      "se duce pe apa sâmbetei (verb) [canonical]: to go down the drain",
+      "într-o rână (prep_phrase) [alternative]: lying on one's side; tilted to a side",
+      "orientat pe obiecte (adj) [feminine singular]: object-oriented",
+      "impozit pe venit (noun) [plural]: income tax"
+     ],
+     "teacher": "על"
+    },
+    {
+     "w": "masă",
+     "he": "שולחן",
+     "en": "table",
+     "base": "masă",
+     "dict": [
+      "masa (verb) [indicative perfect singular third-person]: to massage",
+      "masă (noun): table; meal; mass",
+      "sărut mâna pentru masă (phrase) [alternative]: it was delicious (phrase to express gratitude after a meal)",
+      "spectrograf de masă (noun) [plural]: mass spectrograph",
+      "față de masă (noun) [plural]: tablecloth"
+     ],
+     "teacher": "שולחן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu cumpăr pâine de la magazin.",
+   "he": "אני קונה לחם בחנות.",
+   "en": "I buy bread at the shop.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "cumpăr",
+     "he": "אני קונה",
+     "en": "I buy",
+     "base": "a cumpăra",
+     "dict": [
+      "cumpăra (verb) [first-person indicative present singular]: to buy, purchase"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "de",
+     "he": "מ־",
+     "en": "from",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־ / אל",
+     "en": "at / to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 3,
+     "to": 4,
+     "he": "מ־",
+     "en": "from"
+    }
+   ]
+  },
+  {
+   "ro": "Pâinea este ieftină și carnea este scumpă.",
+   "he": "הלחם זול והבשר יקר.",
+   "en": "The bread is cheap and the meat is expensive.",
+   "tokens": [
+    {
+     "w": "Pâinea",
+     "he": "הלחם",
+     "en": "the bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun) [accusative definite nominative singular]: bread; loaf of bread",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes",
+      "lua pâinea de la gură (verb) [canonical]: to deprive someone of their livelihood"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "ieftină",
+     "he": "זול",
+     "en": "cheap (f.)",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj) [feminine singular]: cheap"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "carnea",
+     "he": "הבשר",
+     "en": "the meat",
+     "base": "carne",
+     "dict": [
+      "carne (noun) [accusative definite nominative singular]: meat (of an animal); flesh (of a human); pulp (of a fruit)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "scumpă",
+     "he": "יקר",
+     "en": "expensive (f.)",
+     "base": "scump",
+     "dict": [
+      "scump (adj) [feminine singular]: expensive"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "preț",
+   "he": "מחיר",
+   "en": "price",
+   "tokens": [
+    {
+     "w": "preț",
+     "he": "מחיר",
+     "en": "price",
+     "base": "preț",
+     "dict": [
+      "preț (noun): price"
+     ],
+     "teacher": "מחיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde este magazinul?",
+   "he": "איפה החנות?",
+   "en": "Where is the shop?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצאת",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "magazinul",
+     "he": "החנות",
+     "en": "the shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun) [accusative definite nominative singular]: shop, supermarket; magazine (periodical)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu vând mașina. (a vinde)",
+   "he": "אני מוכר את המכונית.",
+   "en": "I am selling the car.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "vând",
+     "he": "אני מוכר/ת",
+     "en": "I sell",
+     "base": "a vinde",
+     "dict": [
+      "vinde (verb) [first-person indicative present singular]: to sell"
+     ]
+    },
+    {
+     "w": "mașina",
+     "he": "(את) המכונית",
+     "en": "the car",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [accusative definite nominative singular]: car; machine",
+      "mașina (verb): to machinate"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "vinde",
+     "he": "למכור",
+     "en": "sell",
+     "base": "a vinde",
+     "dict": [
+      "vinde (verb): to sell",
+      "vinde castraveți grădinarului (verb) [canonical]: to teach grandma how to suck eggs",
+      "se vinde ca pâinea cea caldă (noun) [canonical]: to sell like hot cakes",
+      "își vinde sufletul (verb) [canonical]: to sell one's soul",
+      "vinde gogoși (verb) [canonical]: to sell someone a bill of goods"
+     ],
+     "teacher": "למכור"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am nevoie de bon, vă rog.",
+   "he": "אני צריך קבלה, בבקשה.",
+   "en": "I need a receipt, please.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "nevoie",
+     "he": "צורך",
+     "en": "need",
+     "base": "nevoie",
+     "dict": [
+      "nevoie (noun): need, necessity",
+      "nevoie (name): a surname",
+      "avea nevoie de (verb) [canonical]: to need"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "ב־ / של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "bon",
+     "he": "קבלה",
+     "en": "receipt",
+     "base": "bon",
+     "dict": [
+      "bon (noun): voucher, ticket, coupon"
+     ]
+    },
+    {
+     "w": "vă",
+     "he": "אתכם (מנומס)",
+     "en": "you (formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני צריך/ה",
+     "en": "I need"
+    },
+    {
+     "from": 4,
+     "to": 5,
+     "he": "בבקשה",
+     "en": "please"
+    }
+   ]
+  },
+  {
+   "ro": "Este suficient, mulțumesc.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "suficient",
+     "he": "מספיק",
+     "en": "enough",
+     "base": "suficient",
+     "dict": [
+      "suficient (adj): sufficient",
+      "suficient (adv): sufficiently"
+     ]
+    },
+    {
+     "w": "mulțumesc",
+     "he": "תודה",
+     "en": "thank you",
+     "base": "mulțumesc",
+     "dict": [
+      "mulțumi (verb) [first-person form-of indicative present singular subjunctive]: to satisfy, to make content, to gratify; to thank; to be content",
+      "mulțumesc (intj): thank you"
+     ],
+     "teacher": "תודה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pot plăti cu cardul?",
+   "he": "אפשר לשלם בכרטיס?",
+   "en": "Can I pay by card?",
+   "tokens": [
+    {
+     "w": "Pot",
+     "he": "אני יכול/ה",
+     "en": "I can",
+     "base": "a putea",
+     "dict": [
+      "pot (noun): pot",
+      "putea (verb) [first-person form-of indicative present singular]: to be able to; can, could, may; to be possible, to be conceivable, to be a possibility"
+     ]
+    },
+    {
+     "w": "plăti",
+     "he": "לשלם",
+     "en": "pay",
+     "base": "a plăti",
+     "dict": [
+      "plăti (verb): to pay",
+      "plăti nemțește (verb) [canonical]: to go Dutch"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם / ב־",
+     "en": "with / by",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "cardul",
+     "he": "הכרטיס",
+     "en": "the card",
+     "base": "card",
+     "dict": [
+      "card (noun) [accusative definite nominative singular]: card (a payment, gift, loyalty, or memory card)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "בכרטיס (אשראי)",
+     "en": "by card"
+    }
+   ]
+  },
+  {
+   "ro": "Nu vreau asta. Nu este de calitate.",
+   "he": "אני לא רוצה את זה. זה לא איכותי.",
+   "en": "I don't want this. It isn't good quality.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "asta",
+     "he": "את זה",
+     "en": "this",
+     "base": "asta",
+     "dict": [
+      "ăsta (det) [accusative feminine form-of nominative singular]: this",
+      "ăsta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    },
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "calitate",
+     "he": "איכות",
+     "en": "quality",
+     "base": "calitate",
+     "dict": [
+      "calitate (noun): quality"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 5,
+     "to": 6,
+     "he": "איכותי",
+     "en": "good quality"
+    }
+   ]
+  },
+  {
+   "ro": "Caut ceva mai ieftin.",
+   "he": "אני מחפש משהו יותר זול.",
+   "en": "I'm looking for something cheaper.",
+   "tokens": [
+    {
+     "w": "Caut",
+     "he": "אני מחפש/ת",
+     "en": "I'm looking for",
+     "base": "a căuta",
+     "dict": [
+      "căuta (verb) [first-person indicative present singular]: to search (for), seek; to have any business"
+     ]
+    },
+    {
+     "w": "ceva",
+     "he": "משהו",
+     "en": "something",
+     "base": "ceva",
+     "dict": [
+      "ceva (pron): something"
+     ]
+    },
+    {
+     "w": "mai",
+     "he": "יותר",
+     "en": "more",
+     "base": "mai",
+     "dict": [
+      "mai (noun): May; mallet, maul, sledgehammer, rammer, club; liver",
+      "mai (adv): more; anymore; again",
+      "mai (contraction): misspelling of m-ai",
+      "m-ai (contraction) [alternative misspelling pronunciation-spelling]: contraction of mă + ai",
+      "cea mai veche profesie din lume (noun) [accusative definite nominative]: the world's oldest profession"
+     ],
+     "teacher": "מאי"
+    },
+    {
+     "w": "ieftin",
+     "he": "זול",
+     "en": "cheap",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj): cheap"
+     ],
+     "teacher": "זול"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "יותר זול",
+     "en": "cheaper"
+    }
+   ]
+  },
+  {
+   "ro": "Vreau asta.",
+   "he": "אני רוצה את זה.",
+   "en": "I want this.",
+   "tokens": [
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "asta",
+     "he": "את זה",
+     "en": "this",
+     "base": "asta",
+     "dict": [
+      "ăsta (det) [accusative feminine form-of nominative singular]: this",
+      "ăsta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aveți asta? Vreau două.",
+   "he": "יש לכם את זה? אני רוצה שתיים.",
+   "en": "Do you have this? I want two.",
+   "tokens": [
+    {
+     "w": "Aveți",
+     "he": "יש לכם",
+     "en": "you have (pl. / formal)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "asta",
+     "he": "את זה",
+     "en": "this",
+     "base": "asta",
+     "dict": [
+      "ăsta (det) [accusative feminine form-of nominative singular]: this",
+      "ăsta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    },
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "două",
+     "he": "שתיים",
+     "en": "two (f.)",
+     "base": "doi",
+     "dict": [
+      "doi (num) [feminine neuter]: two",
+      "două (num): two",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "cincizeci și două (num) [canonical neuter]: fifty-two",
+      "treizeci și două (num) [canonical neuter]: thirty-two"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Merele sunt ieftine astăzi. (ieftin)",
+   "he": "התפוחים זולים היום.",
+   "en": "The apples are cheap today.",
+   "tokens": [
+    {
+     "w": "Merele",
+     "he": "התפוחים",
+     "en": "the apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [accusative definite nominative plural]: apple; apple tree",
+      "mară (noun) [accusative definite nominative plural]: apple"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "ieftine",
+     "he": "זולים",
+     "en": "cheap (pl.)",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj) [feminine neuter plural]: cheap"
+     ]
+    },
+    {
+     "w": "astăzi",
+     "he": "היום",
+     "en": "today",
+     "base": "astăzi",
+     "dict": [
+      "astăzi (adv): today"
+     ],
+     "teacher": "היום"
+    },
+    {
+     "w": "ieftin",
+     "he": "זול (צורת המילון)",
+     "en": "cheap (dictionary form)",
+     "base": "ieftin",
+     "dict": [
+      "ieftin (adj): cheap"
+     ],
+     "teacher": "זול"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Bună ziua! Ce doriți?",
+   "he": "שלום! מה תרצו? (בקשו משהו ושאלו כמה זה עולה)",
+   "en": "Hello! What would you like? (ask for something and ask the price)",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טובה",
+     "en": "good (f.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "doriți",
+     "he": "אתם רוצים (מנומס)",
+     "en": "you wish (formal)",
+     "base": "a dori",
+     "dict": [
+      "dori (verb) [indicative plural present second-person]: to want, to wish (to feel a need for); to wish (to bestow a thought or gesture); to desire (to feel sexual attraction)",
+      "dorit (adj) [masculine plural]: desired"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום (רשמי)",
+     "en": "hello (formal)"
+    },
+    {
+     "from": 2,
+     "to": 3,
+     "he": "מה תרצו?",
+     "en": "what would you like?"
+    }
+   ]
+  },
+  {
+   "ro": "Bună ziua! Vreau o pâine și un litru de lapte, vă rog. Cât costă?",
+   "he": "שלום! אני רוצה לחם וליטר חלב, בבקשה. כמה זה עולה?",
+   "en": "Hello! I'd like a loaf of bread and a litre of milk, please. How much is it?",
+   "tokens": [
+    {
+     "w": "Bună",
+     "he": "טובה",
+     "en": "good (f.)",
+     "base": "bun",
+     "dict": [
+      "bun (adj) [feminine singular]: good",
+      "bun (noun) [feminine]: good, asset, possession; grandfather",
+      "bună (intj): hey! hi!",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed",
+      "muri de moarte bună (verb) [canonical]: to die of natural causes"
+     ],
+     "teacher": "שלום"
+    },
+    {
+     "w": "ziua",
+     "he": "ה־יום",
+     "en": "the day",
+     "base": "zi",
+     "dict": [
+      "zi (noun) [accusative definite nominative singular]: day",
+      "ziua (adv): during the daytime",
+      "ziuă (noun) [accusative definite nominative singular]: alternative form of zi",
+      "lăsa loc de bună ziua (verb) [canonical]: to hide one's hard feelings for someone after having an argument or breaking up with him/her/them, in order to be able to greet or have a small talk with him/her/them if needed"
+     ]
+    },
+    {
+     "w": "Vreau",
+     "he": "אני רוצה",
+     "en": "I want",
+     "base": "a vrea",
+     "dict": [
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "pâine",
+     "he": "לחם",
+     "en": "bread",
+     "base": "pâine",
+     "dict": [
+      "pâine (noun): bread; loaf of bread",
+      "colț de pâine (noun) [plural]: piece of bread",
+      "arbore de pâine (noun) [plural]: breadfruit",
+      "prăjitor de pâine (noun) [plural]: toaster"
+     ],
+     "teacher": "לחם"
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an (m.)",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "litru",
+     "he": "ליטר",
+     "en": "litre",
+     "base": "litru",
+     "dict": [
+      "litru (noun): liter, litre"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "lapte",
+     "he": "חלב",
+     "en": "milk",
+     "base": "lapte",
+     "dict": [
+      "lapte (noun): milk; type of milk",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth",
+      "lapte (name): a surname",
+      "soră de lapte (noun) [plural]: milk sister",
+      "frate de lapte (noun) [plural]: milk brother"
+     ],
+     "teacher": "חלב"
+    },
+    {
+     "w": "vă",
+     "he": "אתכם (מנומס)",
+     "en": "you (formal)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "rog",
+     "he": "אני מבקש/ת",
+     "en": "I ask",
+     "base": "a ruga",
+     "dict": [
+      "ruga (verb) [first-person form-of indicative present singular subjunctive]: to ask politely, to say please; to pray; to insistently, repeatedly or demeaningly ask, beg"
+     ]
+    },
+    {
+     "w": "Cât",
+     "he": "כמה",
+     "en": "how much",
+     "base": "cât",
+     "dict": [
+      "cât (pron): how much",
+      "cât (det): how much",
+      "cât (adv): how much",
+      "cât (noun): quotient"
+     ],
+     "teacher": "כמה? (זכר יחיד / כמות כללית)"
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "שלום (רשמי)",
+     "en": "hello (formal)"
+    },
+    {
+     "from": 10,
+     "to": 11,
+     "he": "בבקשה",
+     "en": "please"
+    },
+    {
+     "from": 12,
+     "to": 13,
+     "he": "כמה זה עולה?",
+     "en": "how much is it?"
+    }
+   ]
+  },
+  {
+   "ro": "Nu am bani la mine.",
+   "he": "אין לי כסף עליי.",
+   "en": "I have no money on me.",
+   "tokens": [
+    {
+     "w": "Nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "bani",
+     "he": "כסף",
+     "en": "money",
+     "base": "ban",
+     "dict": [
+      "ban (noun) [plural]: money; coin; ban (unit of currency, one hundredth of a leu)",
+      "spălare de bani (noun) [plural]: money laundering",
+      "scoate bani din piatră seacă (verb) [canonical]: to be able to obtain a profit in difficult conditions",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ],
+     "teacher": "כסף"
+    },
+    {
+     "w": "la",
+     "he": "אצל / על",
+     "en": "at / on",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "mine",
+     "he": "אני / אותי",
+     "en": "me",
+     "base": "mine",
+     "dict": [
+      "mine (pron): me",
+      "mină (noun) [form-of indefinite plural]: mine (place from which ore is extracted)",
+      "eu (pron) [accusative stressed]: I",
+      "mină de aur (noun) [plural]: gold mine",
+      "mină de argint (noun) [plural]: silver mine"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אין לי",
+     "en": "I don't have"
+    },
+    {
+     "from": 3,
+     "to": 4,
+     "he": "עליי / אצלי",
+     "en": "on me"
+    }
+   ]
+  },
+  {
+   "ro": "Cât costă merele?",
+   "he": "כמה עולים התפוחים?",
+   "en": "How much are the apples?",
+   "tokens": [
+    {
+     "w": "Cât",
+     "he": "כמה",
+     "en": "how much",
+     "base": "cât",
+     "dict": [
+      "cât (pron): how much",
+      "cât (det): how much",
+      "cât (adv): how much",
+      "cât (noun): quotient"
+     ],
+     "teacher": "כמה? (זכר יחיד / כמות כללית)"
+    },
+    {
+     "w": "costă",
+     "he": "עולה",
+     "en": "costs",
+     "base": "a costa",
+     "dict": [
+      "costa (verb) [present singular third-person]: to cost"
+     ]
+    },
+    {
+     "w": "merele",
+     "he": "התפוחים",
+     "en": "the apples",
+     "base": "măr",
+     "dict": [
+      "măr (noun) [accusative definite nominative plural]: apple; apple tree",
+      "mară (noun) [accusative definite nominative plural]: apple"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "כמה עולה / עולים?",
+     "en": "how much is / are?"
+    }
+   ]
+  },
+  {
+   "ro": "Acceptați numerar?",
+   "he": "אתם מקבלים מזומן?",
+   "en": "Do you take cash?",
+   "tokens": [
+    {
+     "w": "Acceptați",
+     "he": "אתם מקבלים",
+     "en": "you accept (pl. / formal)",
+     "base": "a accepta",
+     "dict": [
+      "accepta (verb) [indicative plural present second-person]: to accept"
+     ]
+    },
+    {
+     "w": "numerar",
+     "he": "מזומן",
+     "en": "cash",
+     "base": "numerar",
+     "dict": [
+      "numerar (noun): cash"
+     ],
+     "teacher": "מזומן"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am nevoie de bon.",
+   "he": "אני צריך קבלה.",
+   "en": "I need a receipt.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "nevoie",
+     "he": "צורך",
+     "en": "need",
+     "base": "nevoie",
+     "dict": [
+      "nevoie (noun): need, necessity",
+      "nevoie (name): a surname",
+      "avea nevoie de (verb) [canonical]: to need"
+     ]
+    },
+    {
+     "w": "de",
+     "he": "ב־ / של",
+     "en": "of",
+     "base": "de",
+     "dict": [
+      "de (conj): if; if only; that (to the effect that)",
+      "de (prep): of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron): Relative pronoun: who, whom, to whom.",
+      "deget de la picior (noun) [plural]: toe",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth"
+     ]
+    },
+    {
+     "w": "bon",
+     "he": "קבלה",
+     "en": "receipt",
+     "base": "bon",
+     "dict": [
+      "bon (noun): voucher, ticket, coupon"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "אני צריך/ה",
+     "en": "I need"
+    }
+   ]
+  }
+ ]
+}
