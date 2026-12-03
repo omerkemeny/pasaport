@@ -1,0 +1,351 @@
+{
+  "id": "p1-20",
+  "titleRo": "Negarea",
+  "title": {"he": "שלילה", "en": "Negation"},
+  "subtitle": {"he": "לא, שום דבר, אף פעם — ו-a ști, a putea", "en": "No, nothing, never — plus a ști and a putea"},
+  "icon": "🚫",
+  "stamp": "Tășnad",
+  "skills": [
+    {"id": "phrases.negation", "area": "phrases", "title": {"he": "שלילה (nu, nimic, niciodată, niciun)", "en": "Negation (nu, nimic, niciodată, niciun)"}},
+    {"id": "verbs.vrea-putea-sti", "area": "verbs", "title": {"he": "הפעלים a vrea, a putea, a ști", "en": "Verbs a vrea, a putea, a ști"}},
+    {"id": "vocab.frequency", "area": "vocab", "title": {"he": "תדירות ומתי", "en": "Frequency & timing"}},
+    {"id": "interview.origin-home", "area": "interview", "title": {"he": "מוצא, לאום ומגורים", "en": "Origin, nationality and home"}}
+  ],
+  "guide": [
+    {
+      "title": {"he": "nu — תמיד לפני הפועל", "en": "nu — always before the verb"},
+      "body": {
+        "he": "כדי לשלול משפט שמים nu ממש לפני הפועל: Eu merg → Eu nu merg. כינוי הגוף (eu, tu) נשאר לפני nu. אם לפני הפועל יש מילה קטנה כמו îmi או mă, ה-nu בא לפני שתיהן: Nu îmi place. Nu mă doare. שאלה בשלילה היא אותו משפט עם סימן שאלה: Nu vrei? Nu mergi?",
+        "en": "To make a sentence negative, put nu right before the verb: Eu merg → Eu nu merg. The pronoun (eu, tu) stays before nu. If a small word like îmi or mă comes before the verb, nu goes before both: Nu îmi place. Nu mă doare. A negative question is the same sentence with a question mark: Nu vrei? Nu mergi?"
+      },
+      "table": [
+        ["חיובי / positive", "שלילי / negative"],
+        ["Eu merg la școală.", "Eu nu merg la școală."],
+        ["Lucrez azi.", "Nu lucrez azi."],
+        ["Vreau să merg.", "Nu vreau să merg."],
+        ["Îmi place filmul.", "Nu îmi place filmul."],
+        ["Mă doare capul.", "Nu mă doare capul."]
+      ],
+      "examples": [
+        {"ro": "Vrei să mergi? — Nu, nu vreau.", "tr": {"he": "אתה רוצה ללכת? — לא, אני לא רוצה.", "en": "Do you want to go? — No, I don't."}},
+        {"ro": "Nu mergi azi?", "tr": {"he": "אתה לא הולך היום?", "en": "Aren't you going today?"}}
+      ]
+    },
+    {
+      "title": {"he": "nimic, niciodată — שלילה כפולה", "en": "nimic, niciodată — double negation"},
+      "body": {
+        "he": "nimic = שום דבר, כלום. niciodată = אף פעם. גם איתן nu נשאר לפני הפועל, בדיוק כמו בעברית: ׳אני לא יודע שום דבר׳ = Eu nu știu nimic. (באנגלית I know nothing, בלי not — ברומנית זו טעות.) ההפך של nimic הוא ceva (משהו). תשובה קצרה: Da (כן) או Nu (לא).",
+        "en": "Nimic = nothing. Niciodată = never. With them nu still stays before the verb, just as in Hebrew: Eu nu știu nimic (literally 'I don't know nothing'). English says 'I know nothing' without not; in Romanian that is a mistake. The opposite of nimic is ceva (something). Short answers: Da (yes), Nu (no)."
+      },
+      "table": [
+        ["חיובי / positive", "שלילי / negative"],
+        ["Am ceva.", "Nu am nimic."],
+        ["Văd ceva.", "Nu văd nimic."],
+        ["Merg acolo în fiecare zi.", "Nu merg niciodată acolo."]
+      ],
+      "examples": [
+        {"ro": "Ai ceva de mâncare? — Nu, nu am nimic.", "tr": {"he": "יש לך משהו לאכול? — לא, אין לי כלום.", "en": "Do you have something to eat? — No, I have nothing."}},
+        {"ro": "Ei nu vin niciodată.", "tr": {"he": "הם אף פעם לא באים.", "en": "They never come."}},
+        {"ro": "Noi nu vedem nimic.", "tr": {"he": "אנחנו לא רואים שום דבר.", "en": "We don't see anything."}}
+      ]
+    },
+    {
+      "title": {"he": "niciun / nicio — אף… אחד", "en": "niciun / nicio — not a single…"},
+      "body": {
+        "he": "niciun / nicio = אף (לא אחד). הטריק: nici + un, nici + o. שם עצם שמקבל un (זכר, וגם ניטרלי ביחיד) — niciun. שם עצם שמקבל o (נקבה) — nicio. שם העצם נשאר ביחיד ובלי יידוע, nu נשאר לפני הפועל, וכותבים במילה אחת: niciun, nicio.",
+        "en": "Niciun / nicio = not a single, no… at all. The trick: nici + un, nici + o. A noun that takes un (masculine, and neuter in the singular) gets niciun; a noun that takes o (feminine) gets nicio. The noun stays singular with no article, nu stays before the verb, and it is written as one word."
+      },
+      "table": [
+        ["un / o", "niciun / nicio", "עברית / English"],
+        ["un prieten", "niciun prieten", "אף חבר / no friend"],
+        ["un câine", "niciun câine", "אף כלב / no dog"],
+        ["un hobby", "niciun hobby", "אף תחביב / no hobby"],
+        ["o carte", "nicio carte", "אף ספר / no book"],
+        ["o pisică", "nicio pisică", "אף חתול / no cat"]
+      ],
+      "examples": [
+        {"ro": "Nu am niciun prieten aici.", "tr": {"he": "אין לי אף חבר כאן.", "en": "I don't have a single friend here."}},
+        {"ro": "Nu văd nicio fată.", "tr": {"he": "אני לא רואה אף ילדה.", "en": "I don't see any girl."}},
+        {"ro": "Nicio problemă!", "tr": {"he": "אין בעיה!", "en": "No problem!"}}
+      ]
+    },
+    {
+      "title": {"he": "a ști (לדעת) ו-a putea (להיות מסוגל)", "en": "a ști (to know) and a putea (can)"},
+      "body": {
+        "he": "a ști = לדעת, a putea = להיות מסוגל, יכול. בשני הפעלים הצורה של eu ושל ei זהה: știu, pot. אחרי pot בא פועל באותו גוף עם să (Pot să vin?), או פועל בלי a ובלי să (Nu putem merge.). אחרי știu באה לרוב מילת שאלה: Nu știu unde este.",
+        "en": "A ști = to know, a putea = to be able, can. In both verbs eu and ei share one form: știu, pot. After pot comes a verb in the same person with să (Pot să vin?), or the bare verb without a or să (Nu putem merge.). After știu a question word often follows: Nu știu unde este."
+      },
+      "table": [
+        ["", "a ști", "a putea"],
+        ["eu", "știu", "pot"],
+        ["tu", "știi", "poți"],
+        ["el / ea", "știe", "poate"],
+        ["noi", "știm", "putem"],
+        ["voi", "știți", "puteți"],
+        ["ei / ele", "știu", "pot"]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "p1-20-l1",
+      "title": {"he": "לא, כלום, אף פעם", "en": "No, nothing, never"},
+      "exercises": [
+        {"id": "p1-20-l1-e01", "type": "match", "skill": "phrases.negation",
+         "pairs": [
+           {"ro": "nu", "tr": {"he": "לא", "en": "no / not"}},
+           {"ro": "da", "tr": {"he": "כן", "en": "yes"}},
+           {"ro": "nimic", "tr": {"he": "שום דבר, כלום", "en": "nothing"}},
+           {"ro": "ceva", "tr": {"he": "משהו", "en": "something"}},
+           {"ro": "niciodată", "tr": {"he": "אף פעם", "en": "never"}}
+         ]},
+        {"id": "p1-20-l1-e02", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Eu nu merg la școală.",
+         "options": [
+           {"he": "אני לא הולך לבית הספר.", "en": "I don't go to school."},
+           {"he": "אני הולך לבית הספר.", "en": "I go to school."},
+           {"he": "אני לא בבית הספר.", "en": "I am not at school."}
+         ],
+         "answer": "I don't go to school.",
+         "explain": {"he": "nu לפני הפועל merg הופך אותו ל׳לא הולך׳. ׳אני לא בבית הספר׳ היה Eu nu sunt la școală.", "en": "Nu before the verb merg makes it 'don't go'. 'I am not at school' would be Eu nu sunt la școală."}},
+        {"id": "p1-20-l1-e03", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "איך הופכים את המשפט לשלילה?", "en": "How do you make this sentence negative?"},
+         "ro": "Eu beau cafea.",
+         "options": ["Eu nu beau cafea.", "Eu beau nu cafea.", "Eu beau cafea nu."],
+         "answer": "Eu nu beau cafea.",
+         "explain": {"he": "nu בא תמיד ממש לפני הפועל: eu → nu → beau. לא בסוף המשפט ולא אחרי הפועל.", "en": "Nu always goes right before the verb: eu → nu → beau. Not at the end and not after the verb."}},
+        {"id": "p1-20-l1-e04", "type": "listen", "skill": "phrases.negation",
+         "ro": "Nu, nu am nimic.",
+         "options": [
+           {"he": "לא, אין לי כלום.", "en": "No, I have nothing."},
+           {"he": "כן, יש לי משהו.", "en": "Yes, I have something."},
+           {"he": "לא, אני לא יודע.", "en": "No, I don't know."}
+         ],
+         "answer": "No, I have nothing.",
+         "explain": {"he": "nu am = אין לי, nimic = כלום. ה-Nu הראשון הוא התשובה ׳לא׳, השני שולל את הפועל.", "en": "Nu am = I don't have, nimic = nothing. The first Nu is the answer 'no'; the second negates the verb."}},
+        {"id": "p1-20-l1-e05", "type": "choice", "skill": "vocab.frequency",
+         "prompt": {"he": "מה פירוש המילה?", "en": "What does this word mean?"},
+         "ro": "niciodată",
+         "options": [{"he": "אף פעם", "en": "never"}, {"he": "תמיד", "en": "always"}, {"he": "היום", "en": "today"}],
+         "answer": "never",
+         "explain": {"he": "niciodată = אף פעם. מילות השלילה מתחילות ב-ni: nimic, niciodată, niciun. ׳היום׳ = azi.", "en": "Niciodată = never. The negative words start with ni-: nimic, niciodată, niciun. 'Today' = azi."}},
+        {"id": "p1-20-l1-e06", "type": "cloze", "skill": "phrases.negation",
+         "ro": "— Ai ceva? — Nu, nu am ___.",
+         "options": ["nimic", "ceva", "niciodată"],
+         "answer": "nimic",
+         "tr": {"he": "— יש לך משהו? — לא, אין לי כלום.", "en": "— Do you have something? — No, I have nothing."},
+         "explain": {"he": "בשאלה ceva (משהו), בתשובה השלילית nimic (כלום). niciodată הוא ׳אף פעם׳, לא ׳כלום׳.", "en": "The question has ceva (something); the negative answer has nimic (nothing). Niciodată means 'never', not 'nothing'."}},
+        {"id": "p1-20-l1-e07", "type": "listen", "skill": "vocab.frequency",
+         "ro": "Ei nu vin niciodată.",
+         "options": [
+           {"he": "הם אף פעם לא באים.", "en": "They never come."},
+           {"he": "הם באים כל יום.", "en": "They come every day."},
+           {"he": "הם לא באים היום.", "en": "They aren't coming today."}
+         ],
+         "answer": "They never come.",
+         "explain": {"he": "niciodată = אף פעם, ו-nu נשאר לפני vin, כמו ׳לא׳ בעברית. ׳היום׳ היה azi.", "en": "Niciodată = never, and nu stays before vin, like Hebrew lo. 'Today' would be azi."}},
+        {"id": "p1-20-l1-e08", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "שואלים אתכם: ״Vrei să mergi?״ איך עונים ׳לא׳?", "en": "You are asked: 'Vrei să mergi?' How do you say no?"},
+         "options": ["Nu vreau.", "Da, vreau.", "Nu vrei."],
+         "answer": "Nu vreau.",
+         "explain": {"he": "השאלה ב-tu (vrei), והתשובה בגוף ראשון: Nu vreau = אני לא רוצה. Nu vrei = אתה לא רוצה.", "en": "The question uses tu (vrei); answer in the first person: Nu vreau = I don't want to. Nu vrei = you don't want to."}},
+        {"id": "p1-20-l1-e09", "type": "choice", "skill": "verbs.vrea-putea-sti",
+         "prompt": {"he": "מה פירוש המשפט?", "en": "What does this sentence mean?"},
+         "ro": "Eu nu știu.",
+         "options": [
+           {"he": "אני לא יודע.", "en": "I don't know."},
+           {"he": "אני לא יכול.", "en": "I can't."},
+           {"he": "אני לא רוצה.", "en": "I don't want to."}
+         ],
+         "answer": "I don't know.",
+         "explain": {"he": "a ști = לדעת, ו-știu = אני יודע. ׳אני לא יכול׳ = Nu pot, ׳אני לא רוצה׳ = Nu vreau.", "en": "A ști = to know, and știu = I know. 'I can't' = Nu pot, 'I don't want to' = Nu vreau."}},
+        {"id": "p1-20-l1-e10", "type": "cloze", "skill": "phrases.negation",
+         "ro": "Eu ___ știu unde este gara.",
+         "options": ["nu", "da", "nimic"],
+         "answer": "nu",
+         "tr": {"he": "אני לא יודע איפה התחנה.", "en": "I don't know where the station is."},
+         "explain": {"he": "לפני הפועל știu צריך את מילת השלילה nu. nimic (כלום) לא מחליף את nu, ו-da הוא ׳כן׳.", "en": "Before the verb știu you need the negative word nu. Nimic (nothing) can't replace nu, and da means yes."}},
+        {"id": "p1-20-l1-e11", "type": "listen", "skill": "verbs.vrea-putea-sti",
+         "ro": "Pot să vin?",
+         "options": [
+           {"he": "אני יכול לבוא?", "en": "Can I come?"},
+           {"he": "אתה יכול לבוא?", "en": "Can you come?"},
+           {"he": "אני רוצה לבוא.", "en": "I want to come."}
+         ],
+         "answer": "Can I come?",
+         "explain": {"he": "pot = אני יכול (a putea), ו-vin = אני בא. ׳אתה יכול לבוא?׳ = Poți să vii? ׳אני רוצה׳ = vreau.", "en": "Pot = I can (a putea), and vin = I come. 'Can you come?' = Poți să vii? 'I want' = vreau."}},
+        {"id": "p1-20-l1-e12", "type": "build", "skill": "phrases.negation",
+         "tr": {"he": "אני לא יודע כלום.", "en": "I don't know anything."},
+         "answer": "Eu nu știu nimic.",
+         "accept": ["Nu știu nimic."],
+         "distractors": ["ceva", "știi", "niciun"],
+         "explain": {"he": "בדיוק כמו בעברית: ׳לא יודע׳ + ׳כלום׳ = nu știu + nimic. știi שייך ל-tu.", "en": "Just like Hebrew: 'don't know' + 'nothing' = nu știu + nimic. Știi goes with tu."}}
+      ]
+    },
+    {
+      "id": "p1-20-l2",
+      "title": {"he": "niciun, nicio — אף אחד, אף אחת", "en": "niciun, nicio — not a single one"},
+      "exercises": [
+        {"id": "p1-20-l2-e01", "type": "match", "skill": "phrases.negation",
+         "pairs": [
+           {"ro": "niciun prieten", "tr": {"he": "אף חבר", "en": "not a single friend"}},
+           {"ro": "nicio carte", "tr": {"he": "אף ספר", "en": "not a single book"}},
+           {"ro": "Nicio problemă!", "tr": {"he": "אין בעיה!", "en": "No problem!"}},
+           {"ro": "ceva de mâncare", "tr": {"he": "משהו לאכול", "en": "something to eat"}},
+           {"ro": "împreună", "tr": {"he": "ביחד", "en": "together"}}
+         ]},
+        {"id": "p1-20-l2-e02", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "איך אומרים: ״אין לי אף חבר.״", "en": "How do you say: 'I don't have a single friend.'"},
+         "options": ["Nu am niciun prieten.", "Nu am nicio prieten.", "Am niciun prieten."],
+         "answer": "Nu am niciun prieten.",
+         "explain": {"he": "un prieten (זכר) → niciun prieten. ו-nu נשאר לפני am גם כשיש niciun.", "en": "Un prieten (masculine) → niciun prieten. And nu stays before am even with niciun."}},
+        {"id": "p1-20-l2-e03", "type": "cloze", "skill": "phrases.negation",
+         "ro": "Nu am ___ carte.",
+         "options": ["nicio", "niciun", "nimic"],
+         "answer": "nicio",
+         "tr": {"he": "אין לי אף ספר.", "en": "I don't have a single book."},
+         "explain": {"he": "o carte (נקבה) → nicio carte: nici + o. נוח לזכור: איפה שיש o, יש nicio.", "en": "O carte (feminine) → nicio carte: nici + o. Easy to remember: where there's o, there's nicio."}},
+        {"id": "p1-20-l2-e04", "type": "listen", "skill": "phrases.negation",
+         "ro": "Nu văd nicio fată.",
+         "options": [
+           {"he": "אני לא רואה אף ילדה.", "en": "I don't see any girl."},
+           {"he": "אני רואה ילדה אחת.", "en": "I see one girl."},
+           {"he": "אני לא רואה אף ילד.", "en": "I don't see any boy."}
+         ],
+         "answer": "I don't see any girl.",
+         "explain": {"he": "nu văd = אני לא רואה, nicio fată = אף ילדה (o fată, נקבה). ילד היה niciun băiat.", "en": "Nu văd = I don't see, nicio fată = no girl (o fată, feminine). A boy would be niciun băiat."}},
+        {"id": "p1-20-l2-e05", "type": "cloze", "skill": "phrases.negation",
+         "ro": "Nu avem ___ câine.",
+         "options": ["niciun", "nicio", "nimic"],
+         "answer": "niciun",
+         "tr": {"he": "אין לנו אף כלב.", "en": "We don't have a single dog."},
+         "explain": {"he": "un câine (זכר) → niciun câine. nicio מתאים רק לנקבה, כמו nicio pisică.", "en": "Un câine (masculine) → niciun câine. Nicio fits only feminine nouns, like nicio pisică."}},
+        {"id": "p1-20-l2-e06", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "איזה משפט נכון? (׳אנחנו לא רואים שום דבר׳)", "en": "Which sentence is correct? ('We don't see anything')"},
+         "options": ["Noi nu vedem nimic.", "Noi vedem nimic.", "Noi nimic vedem."],
+         "answer": "Noi nu vedem nimic.",
+         "explain": {"he": "שלילה כפולה, כמו בעברית ׳לא רואים שום דבר׳: nu לפני הפועל ו-nimic אחריו. בלי nu המשפט שגוי.", "en": "Double negation, as in Hebrew: nu before the verb and nimic after it. Without nu the sentence is wrong."}},
+        {"id": "p1-20-l2-e07", "type": "cloze", "skill": "vocab.frequency",
+         "ro": "Eu nu beau ___ cafea seara.",
+         "options": ["niciodată", "nimic", "niciun"],
+         "answer": "niciodată",
+         "tr": {"he": "אני אף פעם לא שותה קפה בערב.", "en": "I never drink coffee in the evening."},
+         "explain": {"he": "niciodată = אף פעם, ובא אחרי הפועל, כש-nu לפניו. niciun לא מתאים: cafea היא נקבה (o cafea).", "en": "Niciodată = never; it comes after the verb, with nu before it. Niciun doesn't fit: cafea is feminine (o cafea)."}},
+        {"id": "p1-20-l2-e08", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "מה פירוש השאלה?", "en": "What does this question mean?"},
+         "ro": "Nu vrei să mergi?",
+         "options": [
+           {"he": "אתה לא רוצה ללכת?", "en": "Don't you want to go?"},
+           {"he": "אני לא רוצה ללכת.", "en": "I don't want to go."},
+           {"he": "אתה רוצה ללכת?", "en": "Do you want to go?"}
+         ],
+         "answer": "Don't you want to go?",
+         "explain": {"he": "שאלה בשלילה = משפט שלילי עם סימן שאלה. vrei ו-mergi הם צורות של tu, לכן ׳אתה׳.", "en": "A negative question = a negative sentence with a question mark. Vrei and mergi are tu forms, so 'you'."}},
+        {"id": "p1-20-l2-e09", "type": "build", "skill": "vocab.frequency",
+         "tr": {"he": "הם אף פעם לא באים.", "en": "They never come."},
+         "answer": "Ei nu vin niciodată.",
+         "accept": ["Nu vin niciodată.", "Ei niciodată nu vin.", "Niciodată nu vin.", "Niciodată ei nu vin."],
+         "distractors": ["nimic", "vine", "nicio"],
+         "explain": {"he": "nu לפני הפועל, niciodată אחריו. ei → vin; vine הוא ׳הוא בא׳.", "en": "Nu before the verb, niciodată after it. Ei → vin; vine means 'he comes'."}},
+        {"id": "p1-20-l2-e10", "type": "cloze", "skill": "phrases.negation",
+         "ro": "— Vrei să mergem împreună? — ___, nu vreau.",
+         "options": ["Nu", "Da", "Nimic"],
+         "answer": "Nu",
+         "tr": {"he": "— רוצה שנלך ביחד? — לא, אני לא רוצה.", "en": "— Do you want us to go together? — No, I don't."},
+         "explain": {"he": "התשובה הקצרה ׳לא׳ היא Nu, ואחריה עוד nu לפני הפועל. ׳Da, nu vreau׳ סותר את עצמו.", "en": "The short answer 'no' is Nu, then another nu before the verb. 'Da, nu vreau' contradicts itself."}},
+        {"id": "p1-20-l2-e11", "type": "type", "skill": "phrases.negation",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "אין לי שום דבר.", "en": "I have nothing."},
+         "answer": "Nu am nimic.",
+         "accept": ["Eu nu am nimic.", "N-am nimic.", "Eu n-am nimic."],
+         "explain": {"he": "׳אין לי׳ = nu am (השלילה של am), ו׳שום דבר׳ = nimic. שתי מילות שלילה, בדיוק כמו בעברית.", "en": "'I don't have' = nu am (am negated), and 'nothing' = nimic. Two negative words, just like Hebrew."}},
+        {"id": "p1-20-l2-e12", "type": "build", "skill": "phrases.negation",
+         "tr": {"he": "אין לי אף חבר כאן.", "en": "I don't have a single friend here."},
+         "answer": "Nu am niciun prieten aici.",
+         "accept": ["Aici nu am niciun prieten.", "Eu nu am niciun prieten aici."],
+         "distractors": ["nicio", "nimic", "are", "eu"],
+         "explain": {"he": "prieten זכר, ולכן niciun. am = יש לי; are = יש לו.", "en": "Prieten is masculine, so niciun. Am = I have; are = he has."}}
+      ]
+    },
+    {
+      "id": "p1-20-l3",
+      "title": {"he": "a ști, a putea — ותשובה מלאה", "en": "a ști, a putea — and a full answer"},
+      "exercises": [
+        {"id": "p1-20-l3-e01", "type": "match", "skill": "verbs.vrea-putea-sti",
+         "pairs": [
+           {"ro": "știu", "tr": {"he": "אני יודע", "en": "I know"}},
+           {"ro": "știi", "tr": {"he": "אתה יודע", "en": "you know"}},
+           {"ro": "pot", "tr": {"he": "אני יכול", "en": "I can"}},
+           {"ro": "poți", "tr": {"he": "אתה יכול", "en": "you can"}},
+           {"ro": "putem", "tr": {"he": "אנחנו יכולים", "en": "we can"}}
+         ]},
+        {"id": "p1-20-l3-e02", "type": "cloze", "skill": "verbs.vrea-putea-sti",
+         "ro": "Tu ___ unde este farmacia?",
+         "options": ["știi", "știu", "știe"],
+         "answer": "știi",
+         "tr": {"he": "אתה יודע איפה בית המרקחת?", "en": "Do you know where the pharmacy is?"},
+         "explain": {"he": "tu → știi, עם שתי i בסוף. știu = אני (או הם), știe = הוא / היא.", "en": "Tu → știi, with two i's at the end. Știu = I (or they), știe = he / she."}},
+        {"id": "p1-20-l3-e03", "type": "cloze", "skill": "verbs.vrea-putea-sti",
+         "ro": "Noi nu ___ merge azi.",
+         "options": ["putem", "pot", "poate"],
+         "answer": "putem",
+         "tr": {"he": "אנחנו לא יכולים ללכת היום.", "en": "We can't go today."},
+         "explain": {"he": "noi → putem (כמו vedem). pot = אני / הם, poate = הוא / היא. אחרי a putea הפועל יכול לבוא ישר: putem merge.", "en": "Noi → putem (like vedem). Pot = I / they, poate = he / she. After a putea the next verb can follow directly: putem merge."}},
+        {"id": "p1-20-l3-e04", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "מישהו אומר לכם: ״Scuzați, nu știu unde este gara.״ מה עונים?", "en": "Someone tells you: 'Scuzați, nu știu unde este gara.' What do you reply?"},
+         "options": ["Nicio problemă!", "Niciun problemă!", "Nimic problemă!"],
+         "answer": "Nicio problemă!",
+         "explain": {"he": "problemă היא נקבה (o problemă), ולכן nicio problemă = אין בעיה. ביטוי קבוע ושימושי מאוד.", "en": "Problemă is feminine (o problemă), so nicio problemă = no problem. A fixed, very common phrase."}},
+        {"id": "p1-20-l3-e05", "type": "listen", "skill": "verbs.vrea-putea-sti",
+         "ro": "Nu pot să vin azi.",
+         "answer": "Nu pot să vin azi.",
+         "tr": {"he": "אני לא יכול לבוא היום.", "en": "I can't come today."},
+         "explain": {"he": "nu pot = אני לא יכול. אחרי pot să בא הפועל באותו גוף: pot să vin (אני… אני בא).", "en": "Nu pot = I can't. After pot să the verb is in the same person: pot să vin (I can… I come)."}},
+        {"id": "p1-20-l3-e06", "type": "type", "skill": "verbs.vrea-putea-sti",
+         "prompt": {"he": "השלימו את הפועל", "en": "Fill in the verb"},
+         "ro": "Ea nu ___ unde este școala. (a ști)",
+         "tr": {"he": "היא לא יודעת איפה בית הספר.", "en": "She doesn't know where the school is."},
+         "answer": "știe",
+         "explain": {"he": "el / ea → știe. זהירות: știi (שתי i) הוא tu, ו-știu הוא eu או ei.", "en": "El / ea → știe. Careful: știi (two i's) is tu, and știu is eu or ei."}},
+        {"id": "p1-20-l3-e07", "type": "choice", "skill": "vocab.frequency",
+         "prompt": {"he": "״Mergi la teatru?״ — מה התשובה הנכונה בשלילה?", "en": "'Mergi la teatru?' — Which negative answer is correct?"},
+         "options": ["Nu, nu merg niciodată la teatru.", "Nu, merg niciodată la teatru.", "Nu, nu merg nimic la teatru."],
+         "answer": "Nu, nu merg niciodată la teatru.",
+         "explain": {"he": "עם niciodată חייבים גם nu לפני הפועל: nu merg niciodată. nimic = כלום, ולא מתאים לפועל ׳ללכת׳.", "en": "With niciodată you still need nu before the verb: nu merg niciodată. Nimic = nothing, which doesn't fit 'go'."}},
+        {"id": "p1-20-l3-e08", "type": "build", "skill": "phrases.negation",
+         "tr": {"he": "לא, אין לי שום דבר לאכול.", "en": "No, I don't have anything to eat."},
+         "answer": "Nu, nu am nimic de mâncare.",
+         "accept": ["Nu, eu nu am nimic de mâncare."],
+         "distractors": ["nicio", "niciun", "are", "eu"],
+         "explain": {"he": "תשובה מלאה: Nu, + nu am + nimic. ׳משהו לאכול׳ = ceva de mâncare, ובשלילה nimic de mâncare.", "en": "A full answer: Nu, + nu am + nimic. 'Something to eat' = ceva de mâncare; negated, nimic de mâncare."}},
+        {"id": "p1-20-l3-e09", "type": "type", "skill": "verbs.vrea-putea-sti",
+         "prompt": {"he": "כתבו ברומנית", "en": "Write in Romanian"},
+         "tr": {"he": "אני לא יודע איפה זה.", "en": "I don't know where it is."},
+         "answer": "Nu știu unde este.",
+         "accept": ["Eu nu știu unde este.", "Nu știu unde e.", "Eu nu știu unde e."],
+         "explain": {"he": "nu + știu, ואחריו מילת השאלה unde (איפה) + este. משפט שימושי מאוד בראיון ובעיר.", "en": "Nu + știu, then the question word unde (where) + este. A very useful sentence in town and in the interview."}},
+        {"id": "p1-20-l3-e10", "type": "choice", "skill": "phrases.negation",
+         "prompt": {"he": "הרופא שואל: ״Vă doare ceva?״ איך עונים ׳לא, שום דבר לא כואב לי׳?", "en": "The doctor asks: 'Vă doare ceva?' How do you say 'No, nothing hurts'?"},
+         "options": ["Nu, nu mă doare nimic.", "Nu, mă doare nimic.", "Nu, mă nu doare nimic."],
+         "answer": "Nu, nu mă doare nimic.",
+         "explain": {"he": "nu בא לפני המילה הקטנה mă: nu mă doare. ועם nimic חייבים nu, כמו בעברית ׳לא כואב לי שום דבר׳.", "en": "Nu goes before the small word mă: nu mă doare. And nimic needs nu, as in Hebrew."}},
+        {"id": "p1-20-l3-e11", "type": "type", "skill": "verbs.vrea-putea-sti",
+         "prompt": {"he": "השלימו את התשובה", "en": "Complete the answer"},
+         "ro": "— Pot să vin? — Da, ___!",
+         "tr": {"he": "— אני יכול לבוא? — כן, אתה יכול!", "en": "— Can I come? — Yes, you can!"},
+         "answer": "poți",
+         "accept": ["poți să vii"],
+         "explain": {"he": "שואלים ב-eu (pot), ועונים לאותו אדם ב-tu: poți = אתה יכול.", "en": "The question uses eu (pot); you answer that person with tu: poți = you can."}},
+        {"id": "p1-20-l3-e12", "type": "speak", "skill": "interview.origin-home",
+         "ro": "Locuiți în România?",
+         "tr": {"he": "אתם גרים ברומניה? (פנייה מנומסת)", "en": "Do you live in Romania? (formal)"},
+         "model": "Nu, nu locuiesc în România. Locuiesc în Israel.",
+         "modelTr": {"he": "לא, אני לא גר ברומניה. אני גר בישראל.", "en": "No, I don't live in Romania. I live in Israel."},
+         "keywords": [["locuiesc", "locuim"]],
+         "hint": {"he": "ענו בשלילה במשפט מלא: Nu, nu locuiesc…", "en": "Answer in the negative with a full sentence: Nu, nu locuiesc…"},
+         "explain": {"he": "השאלה בלשון מנומסת (locuiți), והתשובה בגוף ראשון: Nu, nu locuiesc… ואחר כך אומרים איפה כן: Locuiesc în…", "en": "The question is formal (locuiți); answer in the first person: Nu, nu locuiesc… then say where you do live: Locuiesc în…"}}
+      ]
+    }
+  ]
+}

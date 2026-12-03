@@ -25,7 +25,7 @@ enum Glyphs {
         "⚖": "scalemass.fill", "🎻": "music.note", "🥚": "gift.fill", "🏆": "trophy.fill",
         "🏷": "tag.fill", "🏙": "signpost.right.fill", "💊": "pills.fill", "🛏": "bed.double.fill",
         "👷": "wrench.and.screwdriver.fill", "🚆": "tram.fill", "🎭": "theatermasks.fill", "❄": "snowflake",
-        "💇": "comb.fill", "😊": "face.smiling.inverse", "🏖": "beach.umbrella.fill",
+        "💇": "comb.fill", "😊": "face.smiling.inverse", "🏖": "beach.umbrella.fill", "🚫": "nosign",
         // Sections
         "🚶": "figure.walk", "🧩": "puzzlepiece.fill", "📚": "books.vertical.fill", "🎤": "mic.fill",
         "🇷🇴": "globe.europe.africa.fill",

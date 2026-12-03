@@ -278,8 +278,15 @@ extension ContentStore {
             words.append(contentsOf: (other.distractors ?? []).flatMap { AnswerChecker.tiles(for: $0) })
             if let answer = other.answer { words.append(contentsOf: tileWords(of: answer)) }
         }
-        return words.filter { !isProperNoun($0) && $0.first?.isUppercase != true }
+        return words.filter {
+            !isProperNoun($0) && $0.first?.isUppercase != true && !ContentStore.subjectPronouns.contains($0.lowercased())
+        }
     }
+
+    /// Romanian drops the subject pronoun, so a stray "eu" or "noi" tile can be added to almost any
+    /// sentence and still give a correct one ("Eu nu am niciun prieten") that the exercise would mark
+    /// wrong. They are never lent out as extra tiles.
+    static let subjectPronouns: Set<String> = ["eu", "tu", "el", "ea", "noi", "voi", "ei", "ele", "dumneavoastră"]
 
     /// Capitalised words that also appear capitalised in the middle of sentences are proper nouns
     /// (România, Maria, București…) and keep their capital on word tiles.

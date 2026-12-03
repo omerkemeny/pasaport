@@ -484,6 +484,10 @@ struct RouteLayout {
                 CGPoint(x: p.x + r + w + 3, y: p.y), CGPoint(x: p.x - r - w - 3, y: p.y),
                 CGPoint(x: p.x + r * 0.6 + w, y: p.y + r * 0.8 + h), CGPoint(x: p.x - r * 0.6 - w, y: p.y + r * 0.8 + h),
                 CGPoint(x: p.x + r * 0.6 + w, y: p.y - r * 0.8 - h), CGPoint(x: p.x - r * 0.6 - w, y: p.y - r * 0.8 - h),
+                // A crowded corner of the map: a name tucked under or over the marker's shoulder
+                // still reads as belonging to it, and is better than no name at all.
+                CGPoint(x: p.x + r + w * 0.5, y: p.y + r + h), CGPoint(x: p.x - r - w * 0.5, y: p.y + r + h),
+                CGPoint(x: p.x + r + w * 0.5, y: p.y - r - h), CGPoint(x: p.x - r - w * 0.5, y: p.y - r - h),
             ]
             var best: (rect: CGRect, cost: CGFloat, clash: CGFloat)?
             for (k, c) in centres.enumerated() {

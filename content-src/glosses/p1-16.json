@@ -1,0 +1,1410 @@
+{
+ "unit": "p1-16",
+ "lessons": {
+  "p1-16-l1": {
+   "words": [
+    {
+     "ro": "profesor",
+     "he": "מורה",
+     "en": "teacher"
+    },
+    {
+     "ro": "doctor",
+     "he": "רופא",
+     "en": "doctor"
+    },
+    {
+     "ro": "avocat",
+     "he": "עורך דין",
+     "en": "lawyer"
+    },
+    {
+     "ro": "polițist",
+     "he": "שוטר",
+     "en": "police officer"
+    },
+    {
+     "ro": "vânzător",
+     "he": "מוכר",
+     "en": "shop assistant"
+    },
+    {
+     "ro": "o asistentă",
+     "he": "אחות",
+     "en": "a nurse"
+    },
+    {
+     "ro": "o profesoară",
+     "he": "מורה (נ׳)",
+     "en": "a teacher (f.)"
+    },
+    {
+     "ro": "o doctoriță",
+     "he": "רופאה",
+     "en": "a doctor (f.)"
+    },
+    {
+     "ro": "vânzătoare",
+     "he": "מוכרת",
+     "en": "shop assistant (f.)"
+    },
+    {
+     "ro": "Ce meserie ai?",
+     "he": "מה המקצוע שלך?",
+     "en": "what is your job?"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p1-16-l2": {
+   "words": [
+    {
+     "ro": "spital",
+     "he": "בית חולים",
+     "en": "hospital"
+    },
+    {
+     "ro": "birou",
+     "he": "משרד",
+     "en": "office"
+    },
+    {
+     "ro": "stradă",
+     "he": "רחוב",
+     "en": "street"
+    },
+    {
+     "ro": "școală",
+     "he": "בית ספר",
+     "en": "school"
+    },
+    {
+     "ro": "a lucra",
+     "he": "לעבוד",
+     "en": "to work"
+    },
+    {
+     "ro": "Unde lucrezi?",
+     "he": "איפה את/ה עובד/ת?",
+     "en": "where do you work?"
+    },
+    {
+     "ro": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work"
+    },
+    {
+     "ro": "aparate medicale",
+     "he": "מכשירים רפואיים",
+     "en": "medical equipment"
+    },
+    {
+     "ro": "lucrează",
+     "he": "הוא/היא עובד/ת",
+     "en": "he / she works"
+    }
+   ],
+   "guide": [
+    3,
+    2
+   ]
+  },
+  "p1-16-l3": {
+   "words": [
+    {
+     "ro": "lucrăm",
+     "he": "אנחנו עובדים",
+     "en": "we work"
+    },
+    {
+     "ro": "lucrați",
+     "he": "אתם עובדים",
+     "en": "you work (pl.)"
+    },
+    {
+     "ro": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant"
+    },
+    {
+     "ro": "două profesoare",
+     "he": "שתי מורות",
+     "en": "two (women) teachers"
+    },
+    {
+     "ro": "Ce meserie aveți?",
+     "he": "מה המקצוע שלך? (מנומס)",
+     "en": "what is your job? (polite)"
+    },
+    {
+     "ro": "mecanicul",
+     "he": "המכונאי",
+     "en": "the mechanic"
+    },
+    {
+     "ro": "mașini",
+     "he": "מכוניות",
+     "en": "cars"
+    },
+    {
+     "ro": "tatăl tău",
+     "he": "אבא שלך",
+     "en": "your father"
+    }
+   ],
+   "guide": [
+    2,
+    0
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "o asistentă",
+   "he": "אחות",
+   "en": "a nurse",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "asistentă",
+     "he": "אחות",
+     "en": "nurse",
+     "base": "asistentă",
+     "dict": [
+      "asistent (noun) [feminine]: assistant (person who assists or helps someone else); wizard (program or script used to simplify complex operations)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o profesoară",
+   "he": "מורה (אישה)",
+   "en": "a teacher (woman)",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "profesoară",
+     "he": "מורה (נ׳)",
+     "en": "teacher (f.)",
+     "base": "profesoară",
+     "dict": [
+      "profesor (noun) [feminine]: professor; teacher"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu sunt doctor.",
+   "he": "אני רופא.",
+   "en": "I am a doctor.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea este avocată.",
+   "he": "היא עורכת דין.",
+   "en": "She is a lawyer.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "avocată",
+     "he": "עורכת דין",
+     "en": "lawyer (f.)",
+     "base": "avocată",
+     "dict": [
+      "avocat (noun) [feminine]: lawyer, attorney, barrister"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce meserie ai?",
+   "he": "מה המקצוע שלך?",
+   "en": "What is your job?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "meserie",
+     "he": "מקצוע",
+     "en": "job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun): profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה המקצוע שלך?",
+     "en": "what is your job?"
+    }
+   ]
+  },
+  {
+   "ro": "Tu ești profesor?",
+   "he": "אתה מורה?",
+   "en": "Are you a teacher?",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "ești",
+     "he": "אתה (להיות)",
+     "en": "you are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [indicative present second-person singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "profesor",
+     "he": "מורה",
+     "en": "teacher",
+     "base": "profesor",
+     "dict": [
+      "profesor (noun): professor; teacher"
+     ],
+     "teacher": "מורה"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde lucrezi?",
+   "he": "איפה את/ה עובד/ת?",
+   "en": "Where do you work?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "lucrezi",
+     "he": "את/ה עובד/ת",
+     "en": "you work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [indicative present second-person singular]: to work"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lucrez la spital.",
+   "he": "אני עובד/ת בבית חולים.",
+   "en": "I work at the hospital.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu lucrez la birou.",
+   "he": "אני עובד/ת במשרד.",
+   "en": "I work at the office.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "birou",
+     "he": "משרד",
+     "en": "office",
+     "base": "birou",
+     "dict": [
+      "birou (noun): bureau; desk; office"
+     ],
+     "teacher": "משרד"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vânzătorul este la magazin.",
+   "he": "המוכר בחנות.",
+   "en": "The shop assistant is at the shop.",
+   "tokens": [
+    {
+     "w": "Vânzătorul",
+     "he": "המוכר",
+     "en": "the shop assistant",
+     "base": "vânzător",
+     "dict": [
+      "vânzător (noun) [accusative definite nominative singular]: seller, vendor, salesman; traitor"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "magazin",
+     "he": "חנות",
+     "en": "shop",
+     "base": "magazin",
+     "dict": [
+      "magazin (noun): shop, supermarket; magazine (periodical)"
+     ],
+     "teacher": "חנות"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Polițistul este în stradă.",
+   "he": "השוטר ברחוב.",
+   "en": "The police officer is in the street.",
+   "tokens": [
+    {
+     "w": "Polițistul",
+     "he": "השוטר",
+     "en": "the police officer",
+     "base": "polițist",
+     "dict": [
+      "polițist (noun) [accusative definite nominative singular]: policeman"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "stradă",
+     "he": "רחוב",
+     "en": "street",
+     "base": "stradă",
+     "dict": [
+      "stradă (noun): street",
+      "artist de stradă (noun) [plural]: street artist"
+     ],
+     "teacher": "רחוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lucrez cu aparate medicale.",
+   "he": "אני עובד/ת עם מכשירים רפואיים.",
+   "en": "I work with medical equipment.",
+   "tokens": [
+    {
+     "w": "Lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "aparate",
+     "he": "מכשירים",
+     "en": "devices",
+     "base": "aparat",
+     "dict": [
+      "aparat (noun) [plural]: device; system (set of organs); apparatus (bureaucratic system)",
+      "aparat foto (noun) [plural]: photo camera",
+      "aparat fotografic (noun) [plural]: camera",
+      "aparat auditiv (noun) [plural]: hearing aid",
+      "aparat de fotografiat (noun) [plural]: camera (for still pictures)"
+     ]
+    },
+    {
+     "w": "medicale",
+     "he": "רפואיים",
+     "en": "medical",
+     "base": "medical",
+     "dict": [
+      "medical (adj) [feminine neuter plural]: medical",
+      "serviciu medical de urgență (noun) [plural]: emergency medical service",
+      "concediu medical (noun) [plural]: sick leave",
+      "adeverință medicală (noun) [plural]: medical certificate",
+      "consult medical (noun) [plural]: examination (medical)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Asistenta lucrează la spital.",
+   "he": "האחות עובדת בבית החולים.",
+   "en": "The nurse works at the hospital.",
+   "tokens": [
+    {
+     "w": "Asistenta",
+     "he": "האחות",
+     "en": "the nurse",
+     "base": "asistentă"
+    },
+    {
+     "w": "lucrează",
+     "he": "היא עובדת",
+     "en": "she works",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [present singular third-person]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "spital",
+     "he": "בית חולים",
+     "en": "hospital",
+     "base": "spital",
+     "dict": [
+      "spital (noun): hospital"
+     ],
+     "teacher": "בית חולים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu lucrez la școală.",
+   "he": "אני עובד/ת בבית ספר.",
+   "en": "I work at a school.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "lucrez",
+     "he": "אני עובד/ת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ei lucrează la restaurant.",
+   "he": "הם עובדים במסעדה.",
+   "en": "They work at a restaurant.",
+   "tokens": [
+    {
+     "w": "Ei",
+     "he": "הם",
+     "en": "they",
+     "base": "ei",
+     "dict": [
+      "el (pron) [plural]: he; him",
+      "lui (pron) [feminine]: his; to him",
+      "ea (pron) [dative stressed]: she; her",
+      "ei (pron): they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [masculine]: they (for a group composed completely of females); them (all-female group)"
+     ]
+    },
+    {
+     "w": "lucrează",
+     "he": "הם עובדים",
+     "en": "they work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [present singular third-person]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "restaurant",
+     "he": "מסעדה",
+     "en": "restaurant",
+     "base": "restaurant",
+     "dict": [
+      "restaurant (noun): restaurant",
+      "vagon restaurant (noun) [plural]: dining car"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mergem la doctor.",
+   "he": "אנחנו הולכים לרופא.",
+   "en": "We are going to the doctor.",
+   "tokens": [
+    {
+     "w": "Mergem",
+     "he": "אנחנו הולכים",
+     "en": "we go",
+     "base": "a merge",
+     "dict": [
+      "merge (verb) [first-person indicative plural present]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־ / אל",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Voi lucrați la birou? (a lucra)",
+   "he": "אתם עובדים במשרד?",
+   "en": "Do you (plural) work at the office?",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "lucrați",
+     "he": "אתם עובדים",
+     "en": "you work (pl.)",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [indicative plural present second-person]: to work",
+      "lucrat (adj) [form-of masculine plural]: worked"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "birou",
+     "he": "משרד",
+     "en": "office",
+     "base": "birou",
+     "dict": [
+      "birou (noun): bureau; desk; office"
+     ],
+     "teacher": "משרד"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "lucra",
+     "he": "לעבוד",
+     "en": "work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb): to work"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mecanicul lucrează cu mașini.",
+   "he": "המכונאי עובד עם מכוניות.",
+   "en": "The mechanic works with cars.",
+   "tokens": [
+    {
+     "w": "Mecanicul",
+     "he": "המכונאי",
+     "en": "the mechanic",
+     "base": "mecanic",
+     "dict": [
+      "mecanic (adj) [definite error-unrecognized-form masculine neuter singular]: mechanical",
+      "mecanic (noun) [accusative definite nominative singular]: mechanic"
+     ]
+    },
+    {
+     "w": "lucrează",
+     "he": "הוא עובד",
+     "en": "he works",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [present singular third-person]: to work"
+     ]
+    },
+    {
+     "w": "cu",
+     "he": "עם",
+     "en": "with",
+     "base": "cu",
+     "dict": [
+      "cu (prep): with; with (in the instrumental sense)",
+      "ploua cu găleata (verb) [canonical]: to rain buckets",
+      "motor cu combustie internă (noun) [plural]: internal combustion engine",
+      "balenă cu cocoașă (noun) [plural]: humpback whale",
+      "promite marea cu sarea (verb) [canonical]: to make wildly exaggerated, unrealistic promises"
+     ],
+     "teacher": "עם"
+    },
+    {
+     "w": "mașini",
+     "he": "מכוניות",
+     "en": "cars",
+     "base": "mașină",
+     "dict": [
+      "mașină (noun) [plural]: car; machine",
+      "mașină de spălat (noun) [plural]: washing machine",
+      "mașină de cusut (noun) [plural]: sewing machine",
+      "mașină de frezat (noun) [plural]: milling machine",
+      "mașină de muls (noun) [plural]: milking machine"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "doctoriță",
+   "he": "רופאה",
+   "en": "a (woman) doctor",
+   "tokens": [
+    {
+     "w": "doctoriță",
+     "he": "רופאה",
+     "en": "doctor (f.)",
+     "base": "doctoriță",
+     "dict": [
+      "doctor (noun) [feminine]: doctor",
+      "doctoriță (noun): female doctor"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Sunt doctor.",
+   "he": "אני רופא.",
+   "en": "I am a doctor.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde lucrează tatăl tău?",
+   "he": "איפה אבא שלך עובד?",
+   "en": "Where does your father work?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "lucrează",
+     "he": "הוא עובד",
+     "en": "he works",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [present singular third-person]: to work"
+     ]
+    },
+    {
+     "w": "tatăl",
+     "he": "האבא",
+     "en": "the father",
+     "base": "tată",
+     "dict": [
+      "tată (noun) [accusative definite nominative singular]: father"
+     ]
+    },
+    {
+     "w": "tău",
+     "he": "שלך",
+     "en": "your",
+     "base": "tău",
+     "dict": [
+      "tu (pron) [masculine possessive singular]: you (singular), thou",
+      "tău (det): your (singular)",
+      "tău (pron): yours (singular)",
+      "tău (noun): pond, mountain lake",
+      "tău (name): a village in Roșia de Secaș, Alba County, Romania; a village in Zau de Câmpie, Mureș County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce meserie aveți și unde lucrați?",
+   "he": "מה המקצוע שלך ואיפה את/ה עובד/ת? (בנימוס)",
+   "en": "What is your job and where do you work? (formal)",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "meserie",
+     "he": "מקצוע",
+     "en": "job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun): profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "lucrați",
+     "he": "את/ה עובד/ת (מנומס)",
+     "en": "you work (polite)",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [indicative plural present second-person]: to work",
+      "lucrat (adj) [form-of masculine plural]: worked"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה המקצוע שלך? (מנומס)",
+     "en": "what is your job? (polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Sunt profesoară. Lucrez la școală.",
+   "he": "אני מורה. אני עובדת בבית ספר.",
+   "en": "I am a teacher. I work at a school.",
+   "tokens": [
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "profesoară",
+     "he": "מורה (נ׳)",
+     "en": "teacher (f.)",
+     "base": "profesoară",
+     "dict": [
+      "profesor (noun) [feminine]: professor; teacher"
+     ]
+    },
+    {
+     "w": "Lucrez",
+     "he": "אני עובדת",
+     "en": "I work",
+     "base": "a lucra",
+     "dict": [
+      "lucra (verb) [first-person indicative present singular]: to work"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ב־",
+     "en": "at",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "școală",
+     "he": "בית ספר",
+     "en": "school",
+     "base": "școală",
+     "dict": [
+      "școală (noun): school"
+     ],
+     "teacher": "בית ספר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce meserie ai? — Sunt doctor.",
+   "he": "מה המקצוע שלך? — אני רופא.",
+   "en": "What is your job? — I'm a doctor.",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "meserie",
+     "he": "מקצוע",
+     "en": "job",
+     "base": "meserie",
+     "dict": [
+      "meserie (noun): profession, handicraft, trade"
+     ]
+    },
+    {
+     "w": "ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "Sunt",
+     "he": "אני (להיות)",
+     "en": "I am",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "doctor",
+     "he": "רופא",
+     "en": "doctor",
+     "base": "doctor",
+     "dict": [
+      "doctor (noun): doctor",
+      "доктор (noun) [romanization]: Post-1930s Cyrillic spelling of doctor."
+     ],
+     "teacher": "רופא"
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "מה המקצוע שלך?",
+     "en": "what is your job?"
+    }
+   ]
+  },
+  {
+   "ro": "Ea este profesoară.",
+   "he": "היא מורה.",
+   "en": "She is a teacher.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "profesoară",
+     "he": "מורה (נ׳)",
+     "en": "teacher (f.)",
+     "base": "profesoară",
+     "dict": [
+      "profesor (noun) [feminine]: professor; teacher"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Mama mea este asistentă.",
+   "he": "אמא שלי אחות.",
+   "en": "My mother is a nurse.",
+   "tokens": [
+    {
+     "w": "Mama",
+     "he": "אמא",
+     "en": "mother",
+     "base": "mamă",
+     "dict": [
+      "mamă (noun) [accusative definite form-of nominative singular]: mum, mom, mother; A term of address used by a mother for her children; dear; A term of address used between family members or close friends"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "asistentă",
+     "he": "אחות",
+     "en": "nurse",
+     "base": "asistentă",
+     "dict": [
+      "asistent (noun) [feminine]: assistant (person who assists or helps someone else); wizard (program or script used to simplify complex operations)"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

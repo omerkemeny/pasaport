@@ -60,6 +60,10 @@ SHARED_SKILLS = {
     "phrases.signs": ("שלטים והוראות", "Signs and notices"),
     "phrases.exam-tasks": ("משימות מבחן", "Exam tasks"),
     "phrases.hotel": ("במלון", "At the hotel"),
+    # Added with lessons 16–20 of "Primii pași".
+    "vocab.animals": ("בעלי חיים", "Animals"),
+    "verbs.a-durea": ("כואב לי: mă doare / mă dor", "It hurts: mă doare / mă dor"),
+    "phrases.negation": ("שלילה (nu, nimic, niciodată, niciun)", "Negation (nu, nimic, niciodată, niciun)"),
 }
 
 AREAS = {"vocab", "verbs", "nouns", "articles", "adjectives", "numerals", "questions",

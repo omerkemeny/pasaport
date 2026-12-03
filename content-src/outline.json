@@ -3,7 +3,7 @@
     {
       "id": "p1", "titleRo": "Primii pași", "color": "blue", "icon": "🚶",
       "title": {"he": "צעדים ראשונים", "en": "First steps"},
-      "subtitle": {"he": "שיעורים 1–15 של הקורס, ומבחנים לדוגמה", "en": "Course lessons 1–15, plus practice exams"},
+      "subtitle": {"he": "שיעורים 1–22 של הקורס, כולל מבחנים לדוגמה", "en": "Course lessons 1–22, including practice exams"},
       "units": [
         {"id": "p1-01", "titleRo": "Saluturi", "icon": "👋", "stamp": "Timișoara", "lessons": 3},
         {"id": "p1-02", "titleRo": "Prezentare personală", "icon": "🙋", "stamp": "Arad", "lessons": 3},
@@ -20,6 +20,11 @@
         {"id": "p1-13", "titleRo": "Când? Al cui?", "icon": "🕵️", "stamp": "Bistrița", "lessons": 3},
         {"id": "p1-14", "titleRo": "Locuința", "icon": "🏠", "stamp": "Baia Mare", "lessons": 3},
         {"id": "p1-15", "titleRo": "Magazine și cumpărături", "icon": "🛒", "stamp": "Satu Mare", "lessons": 3},
+        {"id": "p1-16", "titleRo": "Meserii și profesii", "icon": "🧑‍💼", "stamp": "Jibou", "lessons": 3},
+        {"id": "p1-17", "titleRo": "Timp liber și hobby-uri", "icon": "🎧", "stamp": "Huedin", "lessons": 3},
+        {"id": "p1-18", "titleRo": "Animale domestice și sălbatice", "icon": "🐾", "stamp": "Câmpeni", "lessons": 3},
+        {"id": "p1-19", "titleRo": "Părțile corpului", "icon": "💪", "stamp": "Beiuș", "lessons": 3},
+        {"id": "p1-20", "titleRo": "Negarea", "icon": "🚫", "stamp": "Tășnad", "lessons": 3},
         {"id": "p1-21", "titleRo": "Model de examen A1", "icon": "🎓", "stamp": "Carei", "lessons": 3},
         {"id": "p1-22", "titleRo": "Model de examen A2", "icon": "📝", "stamp": "Marghita", "lessons": 3}
       ]

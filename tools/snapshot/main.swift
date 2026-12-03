@@ -276,6 +276,21 @@ func runAll() {
             render("18f-unit-sheet-p2-03-he", state: fresh, size: CGSize(width: 393, height: 820)) { UnitSheet(unit: unit) }
         }
     }
+    do {
+        // Lessons 16–20 of "Primii pași": opening pages, one question of each new grammar point, a unit sheet.
+        for (name, lessonId, st) in [("19a-primer-p1-16-he", "p1-16-l1", fresh), ("19b-primer-p1-19-l3-he", "p1-19-l3", fresh),
+                                     ("19c-primer-p1-20-en", "p1-20-l2", makeState(lang: .en, lessons: 0))] {
+            if let lesson = content.lessonIndex[lessonId], let unit = content.unitOfLesson[lessonId], let teach = content.glosses.teach(forLesson: lessonId) {
+                render(name, state: st) { LessonPrimer(lesson: lesson, unit: unit, teach: teach, onStart: {}, onClose: {}) }
+            } else { print("no primer for \(lessonId)") }
+        }
+        exerciseShot("19d-hurts-cloze-he", content.lessonIndex["p1-19-l3"]?.exercises.first { $0.type == .cloze }, state: fresh)
+        exerciseShot("19e-negation-build-he", content.lessonIndex["p1-20-l2"]?.exercises.last { $0.type == .build }, state: fresh, decoys: 5)
+        exerciseShot("19f-like-choice-en", content.lessonIndex["p1-17-l1"]?.exercises.first { $0.type == .choice }, state: makeState(lang: .en, lessons: 0))
+        if let unit = content.course.allUnits.first(where: { $0.id == "p1-18" }) {
+            render("19g-unit-sheet-p1-18-he", state: fresh, size: CGSize(width: 393, height: 820)) { UnitSheet(unit: unit) }
+        }
+    }
     render("13a-lesson-intro-he", state: mid, settle: 1.3) { LessonIntro(plan: SessionBuilder.lesson(content.orderedLessons[16])).screenBackground() }
     render("13b-lesson-intro-en-dark", state: midEn, dark: true, settle: 1.3) { LessonIntro(plan: SessionBuilder.weakSpots(state: midEn)).screenBackground() }
     exerciseShot("13c-listen-he", firstExercise(.listen, skip: 1), state: mid)

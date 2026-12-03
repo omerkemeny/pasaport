@@ -9,15 +9,15 @@ The app is in TestFlight beta.
 
 ## What it does
 
-- **A route across Romania.** Six sections, 65 cities, 195 lessons, about 2,400 questions. Each city is
+- **A route across Romania.** Six sections, 70 cities, 210 lessons, about 2,550 questions. Each city is
   one topic (greetings, the clock, at the doctor, the past tense, interview questions, civics).
 - **Seven kinds of question:** match pairs, multiple choice, fill the gap, build a sentence from word
   tiles, type the answer, listen, and speak.
 - **Teach before asking.** Every lesson opens with a "Before you start" page listing its new words and
   the rule it practises. Any Romanian word in a question can be tapped for its meaning *in that
-  sentence* (about 10,500 hand-written notes), and a word seen for the first time has its meaning
+  sentence* (about 11,000 hand-written notes), and a word seen for the first time has its meaning
   printed under it.
-- **Audio without a network.** Around 6,000 pre-recorded clips from an offline neural voice, packed
+- **Audio without a network.** Around 6,500 pre-recorded clips from an offline neural voice, packed
   into one file with an index.
 - **Forgiving answer checking.** Missing diacritics and small spelling slips count as "almost right"
   and show the correct spelling.
@@ -38,7 +38,7 @@ The app is in TestFlight beta.
 | Content build | Python script that validates every exercise and bundles the lessons | `tools/build_content.py` |
 | Word notes | Per-sentence meanings, checked and merged by a Python tool | `content-src/glosses/`, `tools/glosses.py` |
 | Voice | Batch text-to-speech into a single pack file | `tools/make_voice.py` |
-| Tests | A Swift test program that compiles the engine and runs about 31,000 checks | `tools/tests/` |
+| Tests | A Swift test program that compiles the engine and runs about 33,000 checks | `tools/tests/` |
 | Screenshots | Off-screen renders of every screen for visual review | `tools/snapshot/` |
 
 Lessons are data, not code. The app only reads the bundled JSON, so a lesson can be added or fixed

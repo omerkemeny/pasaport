@@ -1,0 +1,1862 @@
+{
+ "unit": "p1-18",
+ "lessons": {
+  "p1-18-l1": {
+   "words": [
+    {
+     "ro": "câine",
+     "he": "כלב",
+     "en": "dog"
+    },
+    {
+     "ro": "pisică",
+     "he": "חתול",
+     "en": "cat"
+    },
+    {
+     "ro": "cal",
+     "he": "סוס",
+     "en": "horse"
+    },
+    {
+     "ro": "pește",
+     "he": "דג",
+     "en": "fish"
+    },
+    {
+     "ro": "pasăre",
+     "he": "ציפור",
+     "en": "bird"
+    },
+    {
+     "ro": "un urs",
+     "he": "דוב",
+     "en": "a bear"
+    },
+    {
+     "ro": "un lup",
+     "he": "זאב",
+     "en": "a wolf"
+    },
+    {
+     "ro": "vacă",
+     "he": "פרה",
+     "en": "cow"
+    },
+    {
+     "ro": "vulpe",
+     "he": "שועל",
+     "en": "fox"
+    },
+    {
+     "ro": "leu",
+     "he": "אריה",
+     "en": "lion"
+    },
+    {
+     "ro": "sălbatic",
+     "he": "פראי (של בר)",
+     "en": "wild"
+    },
+    {
+     "ro": "domestic",
+     "he": "ביתי",
+     "en": "domestic"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p1-18-l2": {
+   "words": [
+    {
+     "ro": "mare",
+     "he": "גדול",
+     "en": "big"
+    },
+    {
+     "ro": "mic",
+     "he": "קטן",
+     "en": "small"
+    },
+    {
+     "ro": "rapid",
+     "he": "מהיר",
+     "en": "fast"
+    },
+    {
+     "ro": "lent",
+     "he": "איטי",
+     "en": "slow"
+    },
+    {
+     "ro": "periculos",
+     "he": "מסוכן",
+     "en": "dangerous"
+    },
+    {
+     "ro": "mică",
+     "he": "קטנה",
+     "en": "small (f.)"
+    },
+    {
+     "ro": "blând",
+     "he": "עדין",
+     "en": "gentle"
+    },
+    {
+     "ro": "frumos",
+     "he": "יפה",
+     "en": "beautiful"
+    },
+    {
+     "ro": "urât",
+     "he": "מכוער",
+     "en": "ugly"
+    },
+    {
+     "ro": "frumoși",
+     "he": "יפים",
+     "en": "beautiful (m. pl.)"
+    }
+   ],
+   "guide": [
+    2
+   ]
+  },
+  "p1-18-l3": {
+   "words": [
+    {
+     "ro": "Acesta",
+     "he": "זה",
+     "en": "this (m.)"
+    },
+    {
+     "ro": "Aceasta",
+     "he": "זו",
+     "en": "this (f.)"
+    },
+    {
+     "ro": "Acestea",
+     "he": "אלה (נ׳)",
+     "en": "these (f.)"
+    },
+    {
+     "ro": "două animale",
+     "he": "שתי חיות",
+     "en": "two animals"
+    },
+    {
+     "ro": "Aceștia",
+     "he": "אלה (ז׳)",
+     "en": "these (m.)"
+    },
+    {
+     "ro": "Al cui",
+     "he": "של מי",
+     "en": "whose"
+    },
+    {
+     "ro": "al meu",
+     "he": "שלי (ז׳)",
+     "en": "mine (m.)"
+    },
+    {
+     "ro": "a mea",
+     "he": "שלי (נ׳)",
+     "en": "mine (f.)"
+    },
+    {
+     "ro": "ale mele",
+     "he": "שלי (נ׳ ר׳)",
+     "en": "mine (f. pl.)"
+    },
+    {
+     "ro": "ai mei",
+     "he": "שלי (ז׳ ר׳)",
+     "en": "mine (m. pl.)"
+    }
+   ],
+   "guide": [
+    3,
+    1
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "un urs",
+   "he": "דוב",
+   "en": "a bear",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "urs",
+     "he": "דוב",
+     "en": "bear",
+     "base": "urs",
+     "dict": [
+      "urs (noun): bear",
+      "urs (name): a surname",
+      "ursă (noun) [masculine]: she-bear (a female bear)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "un lup",
+   "he": "זאב",
+   "en": "a wolf",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "lup",
+     "he": "זאב",
+     "en": "wolf",
+     "base": "lup",
+     "dict": [
+      "lup (noun): wolf",
+      "lup (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Lupul este un animal sălbatic.",
+   "he": "הזאב הוא חיית בר.",
+   "en": "The wolf is a wild animal.",
+   "tokens": [
+    {
+     "w": "Lupul",
+     "he": "הזאב",
+     "en": "the wolf",
+     "base": "lup",
+     "dict": [
+      "lup (noun) [accusative definite nominative singular]: wolf",
+      "lupul (name): a river in Galați, Romania, tributary to the Bârlad; a river in Vâlcea, Romania, tributary to the Călinești; a river in Harghita, Romania, tributary to the Dămuc"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "animal",
+     "he": "חיה",
+     "en": "animal",
+     "base": "animal",
+     "dict": [
+      "animal (adj): animal, animalistic; brutal",
+      "animal (adv): brutally",
+      "animal (noun): animal"
+     ]
+    },
+    {
+     "w": "sălbatic",
+     "he": "פראי (של בר)",
+     "en": "wild",
+     "base": "sălbatic",
+     "dict": [
+      "sălbatic (adj): feral, wild, untamed; animal, savage (unhindered by social codes); wild, fierce"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ea are o pisică.",
+   "he": "יש לה חתול.",
+   "en": "She has a cat.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "are",
+     "he": "יש לה",
+     "en": "she has",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [form-of indicative present singular third-person]: to have; to stand; Used to form other tenses.",
+      "ara (verb) [form-of plural present singular subjunctive third-person]: to plough",
+      "arie (noun) [alternative dated]: threshing floor; area, surface, zone; melody, tune",
+      "iar (adv) [alternative obsolete]: again; also",
+      "iar (conj) [alternative obsolete]: and; but"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "pisică",
+     "he": "חתול",
+     "en": "cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun): cat",
+      "pisică (name): a surname",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place pisica.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "pisica",
+     "he": "החתול",
+     "en": "the cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [accusative definite nominative singular]: cat",
+      "pisica (name): a surname",
+      "se uita ca pisica în calendar (verb) [canonical]: to not understand anything"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Vaca dă lapte.",
+   "he": "הפרה נותנת חלב.",
+   "en": "The cow gives milk.",
+   "tokens": [
+    {
+     "w": "Vaca",
+     "he": "הפרה",
+     "en": "the cow",
+     "base": "vacă",
+     "dict": [
+      "vacă (noun) [accusative definite nominative singular]: cow; beef; a fat, lazy, and/or stupid woman"
+     ]
+    },
+    {
+     "w": "dă",
+     "he": "נותנת",
+     "en": "gives",
+     "base": "a da",
+     "dict": [
+      "de (conj) [alternative dialectal]: if; if only; that (to the effect that)",
+      "de (prep) [alternative dialectal]: of; Indicates source of motion: from.; Indicates source of origin: from.",
+      "de (pron) [alternative dialectal]: Relative pronoun: who, whom, to whom.",
+      "da (verb) [present singular third-person]: to give; to hit; to jam",
+      "dă (intj): alternative form of de"
+     ]
+    },
+    {
+     "w": "lapte",
+     "he": "חלב",
+     "en": "milk",
+     "base": "lapte",
+     "dict": [
+      "lapte (noun): milk; type of milk",
+      "dinte de lapte (noun) [plural]: baby tooth, milk tooth",
+      "lapte (name): a surname",
+      "soră de lapte (noun) [plural]: milk sister",
+      "frate de lapte (noun) [plural]: milk brother"
+     ],
+     "teacher": "חלב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Câinele este un animal domestic.",
+   "he": "הכלב הוא חיית בית.",
+   "en": "The dog is a domestic animal.",
+   "tokens": [
+    {
+     "w": "Câinele",
+     "he": "הכלב",
+     "en": "the dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [accusative definite nominative singular]: dog",
+      "câine de apă (noun) [accusative definite nominative singular]: water dog",
+      "câinele (name): a river in Vâlcea, Romania, tributary to the Olănești"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "animal",
+     "he": "חיה",
+     "en": "animal",
+     "base": "animal",
+     "dict": [
+      "animal (adj): animal, animalistic; brutal",
+      "animal (adv): brutally",
+      "animal (noun): animal"
+     ]
+    },
+    {
+     "w": "domestic",
+     "he": "ביתי",
+     "en": "domestic",
+     "base": "domestic",
+     "dict": [
+      "domestic (adj): domestic (of or relating to the home); domestic"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aici sunt doi lei și un elefant.",
+   "he": "שני אריות ופיל",
+   "en": "two lions and an elephant",
+   "tokens": [
+    {
+     "w": "Aici",
+     "he": "כאן",
+     "en": "here",
+     "base": "aici",
+     "dict": [
+      "aici (adv): here; hither, to here"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "נמצאים",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "doi",
+     "he": "שני",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ]
+    },
+    {
+     "w": "lei",
+     "he": "אריות",
+     "en": "lions",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [form-of masculine plural]: lion; leu (Romanian and Moldovan unit of currency)",
+      "leu asiatic (noun) [plural]: Asian lion",
+      "leu berber (noun) [plural]: Barbary lion"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "elefant",
+     "he": "פיל",
+     "en": "elephant",
+     "base": "elefant",
+     "dict": [
+      "elefant (noun): elephant (mammal)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu am un câine acasă.",
+   "he": "יש לי כלב בבית.",
+   "en": "I have a dog at home.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "câine",
+     "he": "כלב",
+     "en": "dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun): dog",
+      "cățea (noun) [masculine]: female dog; bitch; bitch",
+      "câine de apă (noun) [accusative indefinite nominative singular]: water dog"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Calul este rapid.",
+   "he": "הסוס מהיר.",
+   "en": "The horse is fast.",
+   "tokens": [
+    {
+     "w": "Calul",
+     "he": "הסוס",
+     "en": "the horse",
+     "base": "cal",
+     "dict": [
+      "cal (noun) [accusative definite nominative singular]: horse; knight",
+      "calul (name): a river in Neamț, Romania, tributary to the Bistrița; a river in Suceava, Romania, tributary to the Neagra Șarului; a river in Vâlcea, Romania, tributary to the Priboiașa",
+      "sări peste cal (verb) [present singular third-person]: to exaggerate"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "rapid",
+     "he": "מהיר",
+     "en": "fast",
+     "base": "rapid",
+     "dict": [
+      "rapid (adj): fast, quick, rapid, swift, speedy, prompt, expeditious",
+      "rapid (adv): quickly, rapidly, swiftly, speedily, promptly, expeditiously"
+     ],
+     "teacher": "מהיר"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Pisica mea este mică.",
+   "he": "החתולה שלי קטנה.",
+   "en": "My cat is small.",
+   "tokens": [
+    {
+     "w": "Pisica",
+     "he": "החתולה",
+     "en": "the cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [accusative definite nominative singular]: cat",
+      "pisica (name): a surname",
+      "se uita ca pisica în calendar (verb) [canonical]: to not understand anything"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mică",
+     "he": "קטנה",
+     "en": "small (f.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [feminine singular]: little, small",
+      "mic (noun) [feminine]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun): fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "bozânta mică (name) [alternative]: a village in Recea, Maramureș County, Romania",
+      "bârcea mică (name) [alternative]: a village in Deva, Hunedoara County, Romania"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Unde este câinele?",
+   "he": "איפה הכלב?",
+   "en": "Where is the dog?",
+   "tokens": [
+    {
+     "w": "Unde",
+     "he": "איפה",
+     "en": "where",
+     "base": "unde",
+     "dict": [
+      "unde (adv): where",
+      "undă (noun) [plural]: wave",
+      "undă sonoră (noun) [plural]: sound wave",
+      "undă seismică (noun) [plural]: seismic wave",
+      "undă mijlocie (noun) [plural]: medium wave"
+     ],
+     "teacher": "איפה?"
+    },
+    {
+     "w": "este",
+     "he": "נמצא",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "câinele",
+     "he": "הכלב",
+     "en": "the dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [accusative definite nominative singular]: dog",
+      "câine de apă (noun) [accusative definite nominative singular]: water dog",
+      "câinele (name): a river in Vâlcea, Romania, tributary to the Olănești"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Câinii mei sunt frumoși.",
+   "he": "הכלבים שלי יפים.",
+   "en": "My dogs are beautiful.",
+   "tokens": [
+    {
+     "w": "Câinii",
+     "he": "הכלבים",
+     "en": "the dogs",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [accusative definite nominative plural]: dog",
+      "câine de apă (noun) [accusative definite nominative plural]: water dog",
+      "câinie (noun) [dative genitive indefinite]: hardheartedness"
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "frumoși",
+     "he": "יפים",
+     "en": "beautiful (m. pl.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [masculine plural]: beautiful; handsome"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ursul este mare.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Ursul",
+     "he": "הדוב",
+     "en": "the bear",
+     "base": "urs",
+     "dict": [
+      "urs (noun) [accusative definite nominative singular]: bear",
+      "ursul (name): a river in Maramureș, Romania, tributary to the Țibău"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mare",
+     "he": "גדול",
+     "en": "big",
+     "base": "mare",
+     "dict": [
+      "mare (adj): big, large, great; great, mighty",
+      "mare (noun): sea",
+      "mare (name): a surname",
+      "căluț de mare (noun) [plural]: sea horse",
+      "stea de mare (noun) [plural]: starfish"
+     ],
+     "teacher": "ים"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Leul este un animal periculos.",
+   "he": "האריה הוא חיה מסוכנת.",
+   "en": "The lion is a dangerous animal.",
+   "tokens": [
+    {
+     "w": "Leul",
+     "he": "האריה",
+     "en": "the lion",
+     "base": "leu",
+     "dict": [
+      "leu (noun) [accusative definite nominative singular]: lion; leu (Romanian and Moldovan unit of currency)"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "animal",
+     "he": "חיה",
+     "en": "animal",
+     "base": "animal",
+     "dict": [
+      "animal (adj): animal, animalistic; brutal",
+      "animal (adv): brutally",
+      "animal (noun): animal"
+     ]
+    },
+    {
+     "w": "periculos",
+     "he": "מסוכן (ז׳)",
+     "en": "dangerous (m.)",
+     "base": "periculos",
+     "dict": [
+      "periculos (adj): dangerous (full of danger), hazardous, perilous",
+      "periculos (adv): dangerously"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Vaca este lentă. (lent)",
+   "he": "הפרה איטית.",
+   "en": "The cow is slow.",
+   "tokens": [
+    {
+     "w": "Vaca",
+     "he": "הפרה",
+     "en": "the cow",
+     "base": "vacă",
+     "dict": [
+      "vacă (noun) [accusative definite nominative singular]: cow; beef; a fat, lazy, and/or stupid woman"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "lentă",
+     "he": "איטית",
+     "en": "slow (f.)",
+     "base": "lent",
+     "dict": [
+      "lent (adj) [feminine singular]: slow",
+      "lentă (noun): ribbon, band"
+     ]
+    },
+    {
+     "w": "lent",
+     "he": "איטי",
+     "en": "slow",
+     "base": "lent",
+     "dict": [
+      "lent (adj): slow"
+     ],
+     "teacher": "איטי"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Eu nu am pisică.",
+   "he": "אין לי חתול.",
+   "en": "I don't have a cat.",
+   "tokens": [
+    {
+     "w": "Eu",
+     "he": "אני",
+     "en": "I",
+     "base": "eu",
+     "dict": [
+      "eu (pron): I",
+      "eu (noun): ego"
+     ]
+    },
+    {
+     "w": "nu",
+     "he": "לא",
+     "en": "not",
+     "base": "nu",
+     "dict": [
+      "abate (verb) [imperative negative second-person singular]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "nu (adv): no; not",
+      "pupa (verb) [imperative negative second-person singular]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [imperative negative second-person singular]: to marinate",
+      "replica (verb) [imperative negative second-person singular]: to replicate"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "pisică",
+     "he": "חתול",
+     "en": "cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun): cat",
+      "pisică (name): a surname",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "אין לי",
+     "en": "I don't have"
+    }
+   ]
+  },
+  {
+   "ro": "Acesta este un elefant.",
+   "he": "זה פיל.",
+   "en": "This is an elephant.",
+   "tokens": [
+    {
+     "w": "Acesta",
+     "he": "זה",
+     "en": "this (m.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det): this",
+      "acesta (pron): this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "elefant",
+     "he": "פיל",
+     "en": "elephant",
+     "base": "elefant",
+     "dict": [
+      "elefant (noun): elephant (mammal)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Acestea sunt pisici.",
+   "he": "אלה חתולים.",
+   "en": "These are cats.",
+   "tokens": [
+    {
+     "w": "Acestea",
+     "he": "אלה (נ׳)",
+     "en": "these (f.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative feminine neuter nominative plural]: this",
+      "acesta (pron) [accusative feminine form-of neuter nominative plural]: this one"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "pisici",
+     "he": "חתולים",
+     "en": "cats",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [plural]: cat",
+      "pisică sălbatică (noun) [plural]: wildcat (Felis silvestris, a common small Old World wild cat)",
+      "pisic (noun) [plural]: kitten; cat, tomcat",
+      "pisici (verb): to act like a cat",
+      "pisică domestică (noun) [plural]: domestic cat"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "— Al cui este câinele? — Este al meu.",
+   "he": "— של מי הכלב? — הוא שלי.",
+   "en": "— Whose is the dog? — It's mine.",
+   "tokens": [
+    {
+     "w": "Al",
+     "he": "(מילית שייכות)",
+     "en": "(possessive marker)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "cui",
+     "he": "של מי",
+     "en": "whose",
+     "base": "cui",
+     "dict": [
+      "cui (noun): nail (metal fastener), pin; marijuana cigarette",
+      "cui (pron): whose; to whom",
+      "cine (pron) [dative genitive]: who"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "câinele",
+     "he": "הכלב",
+     "en": "the dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [accusative definite nominative singular]: dog",
+      "câine de apă (noun) [accusative definite nominative singular]: water dog",
+      "câinele (name): a river in Vâlcea, Romania, tributary to the Olănești"
+     ]
+    },
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "al",
+     "he": "(מילית שייכות)",
+     "en": "(possessive marker)",
+     "base": "al",
+     "dict": [
+      "al (article): of (masculine/neuter singular possessive or genitive article)",
+      "opta (adj) [masculine]: eighth",
+      "șaselea (adj) [canonical masculine neuter]: sixth",
+      "cincilea (adj) [canonical masculine neuter]: fifth",
+      "cincea (adj) [masculine]: fifth"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "mine (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "של מי",
+     "en": "whose"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "שלי (ז׳)",
+     "en": "mine (m.)"
+    }
+   ]
+  },
+  {
+   "ro": "Pisicile sunt ale mele.",
+   "he": "החתולים הם שלי.",
+   "en": "The cats are mine.",
+   "tokens": [
+    {
+     "w": "Pisicile",
+     "he": "החתולים",
+     "en": "the cats",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [accusative definite nominative plural]: cat"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "ale",
+     "he": "(מילית שייכות)",
+     "en": "(possessive marker)",
+     "base": "al",
+     "dict": [
+      "al (article) [feminine neuter plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ale (article): of (feminine/neuter plural possessive article)",
+      "pungă a boașelor (noun) [plural]: ballsack",
+      "republica populară democratică a coreei (name) [dative definite genitive]: Democratic People's Republic of Korea (official name of North Korea: a country in East Asia)",
+      "ăl (det) [feminine neuter plural]: that"
+     ]
+    },
+    {
+     "w": "mele",
+     "he": "שלי (נ׳ ר׳)",
+     "en": "mine (f. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [neuter plural possessive]: I",
+      "meu (det) [feminine neuter plural]: my",
+      "meu (pron) [feminine form-of neuter plural]: mine"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "שלי (נ׳ ר׳)",
+     "en": "mine (f. pl.)"
+    }
+   ]
+  },
+  {
+   "ro": "Caii sunt ai mei.",
+   "he": "הסוסים הם שלי.",
+   "en": "The horses are mine.",
+   "tokens": [
+    {
+     "w": "Caii",
+     "he": "הסוסים",
+     "en": "the horses",
+     "base": "cal",
+     "dict": [
+      "cal (noun) [accusative definite nominative plural]: horse; knight",
+      "calu' bălan (noun) [plural]: penis - the blond horse"
+     ]
+    },
+    {
+     "w": "sunt",
+     "he": "הם/הן (להיות)",
+     "en": "are",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [first-person indicative present singular]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "ai",
+     "he": "(מילית שייכות)",
+     "en": "(possessive marker)",
+     "base": "al",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    },
+    {
+     "w": "mei",
+     "he": "שלי (ז׳ ר׳)",
+     "en": "mine (m. pl.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine plural possessive]: I",
+      "meu (det) [masculine plural]: my",
+      "mei (noun): millet",
+      "în morții mă-sii (intj) [alternative]: for fuck's sake; used as an intensifier",
+      "morții mă-sii (adv) [alternative]: the fuck (used as an intensifier after interrogative pronouns)"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 3,
+     "he": "שלי (ז׳ ר׳)",
+     "en": "mine (m. pl.)"
+    }
+   ]
+  },
+  {
+   "ro": "Aceasta este pisica mea.",
+   "he": "זו החתולה שלי.",
+   "en": "This is my cat.",
+   "tokens": [
+    {
+     "w": "Aceasta",
+     "he": "זו",
+     "en": "this (f.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative feminine nominative singular]: this",
+      "acesta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "pisica",
+     "he": "החתולה",
+     "en": "the cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [accusative definite nominative singular]: cat",
+      "pisica (name): a surname",
+      "se uita ca pisica în calendar (verb) [canonical]: to not understand anything"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי (נ׳)",
+     "en": "my (f.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aceasta este o vulpe.",
+   "he": "זה שועל.",
+   "en": "This is a fox.",
+   "tokens": [
+    {
+     "w": "Aceasta",
+     "he": "זו",
+     "en": "this (f.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det) [accusative feminine nominative singular]: this",
+      "acesta (pron) [accusative feminine form-of nominative singular]: this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "vulpe",
+     "he": "שועל",
+     "en": "fox",
+     "base": "vulpe",
+     "dict": [
+      "vulpe (noun): fox",
+      "vulpe (name): a surname"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Câinele meu este mic.",
+   "he": "הכלב שלי קטן.",
+   "en": "My dog is small.",
+   "tokens": [
+    {
+     "w": "Câinele",
+     "he": "הכלב",
+     "en": "the dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun) [accusative definite nominative singular]: dog",
+      "câine de apă (noun) [accusative definite nominative singular]: water dog",
+      "câinele (name): a river in Vâlcea, Romania, tributary to the Olănești"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי (ז׳)",
+     "en": "my (m.)",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mic",
+     "he": "קטן",
+     "en": "small",
+     "base": "mic",
+     "dict": [
+      "mic (adj): little, small",
+      "mic (noun): little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "nimic (adv) [alternative regional syncope]: synonym of deloc (“not at all”)",
+      "nimic (noun) [alternative regional syncope]: nothingness; trifle, nothing, bagatelle",
+      "nimic (pron) [alternative regional syncope]: nothing"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Aveți animale acasă?",
+   "he": "יש לכם חיות בבית? (פנייה מנומסת)",
+   "en": "Do you have animals at home? (formal)",
+   "tokens": [
+    {
+     "w": "Aveți",
+     "he": "יש לך (מנומס)",
+     "en": "you have (polite)",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [indicative plural present second-person]: to have; to stand; Used to form other tenses.",
+      "avea dreptate (verb) [indicative plural present second-person]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "animale",
+     "he": "חיות",
+     "en": "animals",
+     "base": "animal",
+     "dict": [
+      "animal (adj) [feminine neuter plural]: animal, animalistic; brutal",
+      "animal (noun) [plural]: animal",
+      "animal de companie (noun) [plural]: pet",
+      "animal de povară (noun) [plural]: beast of burden"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Da, am o pisică și doi pești. Pisica mea este mică și blândă.",
+   "he": "כן, יש לי חתולה ושני דגים. החתולה שלי קטנה ועדינה.",
+   "en": "Yes, I have a cat and two fish. My cat is small and gentle.",
+   "tokens": [
+    {
+     "w": "Da",
+     "he": "כן",
+     "en": "yes",
+     "base": "da",
+     "dict": [
+      "dar (conj) [alternative]: but",
+      "da (intj): yes",
+      "da (verb): to give; to hit; to jam",
+      "da (conj): apocopic form of dar (“but”)",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)"
+     ]
+    },
+    {
+     "w": "am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "pisică",
+     "he": "חתולה",
+     "en": "cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun): cat",
+      "pisică (name): a surname",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "doi",
+     "he": "שני",
+     "en": "two (m.)",
+     "base": "doi",
+     "dict": [
+      "do (noun) [accusative definite nominative plural]: do (musical note)",
+      "doi (num): two",
+      "două (num) [masculine]: two",
+      "împușca doi iepuri dintr-un foc (verb) [canonical]: to kill two birds with one stone",
+      "da doi bani (verb) [canonical]: to hold a modicum of care or regard for something"
+     ]
+    },
+    {
+     "w": "pești",
+     "he": "דגים",
+     "en": "fish (pl.)",
+     "base": "pește",
+     "dict": [
+      "pește (noun) [plural]: fish; pimp",
+      "pești (name): Pisces (constellation); Pisces (star sign)",
+      "pește clovn (noun) [plural]: clownfish",
+      "pește ferăstrău (noun) [plural]: sawfish",
+      "pește pilot (noun) [plural]: pilot fish"
+     ]
+    },
+    {
+     "w": "Pisica",
+     "he": "החתולה",
+     "en": "the cat",
+     "base": "pisică",
+     "dict": [
+      "pisică (noun) [accusative definite nominative singular]: cat",
+      "pisica (name): a surname",
+      "se uita ca pisica în calendar (verb) [canonical]: to not understand anything"
+     ]
+    },
+    {
+     "w": "mea",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [feminine possessive singular]: I",
+      "meu (det) [feminine singular]: my",
+      "mea (pron): mine",
+      "du-te-n pula mea (intj) [canonical]: syncopic form of du-te în pula mea",
+      "dă-te-n pula mea (intj) [canonical]: syncopic form of dă-te în pula mea"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "mică",
+     "he": "קטנה",
+     "en": "small (f.)",
+     "base": "mic",
+     "dict": [
+      "mic (adj) [feminine singular]: little, small",
+      "mic (noun) [feminine]: little boy, child, toddler, tyke, baby; a dish from Romanian cuisine, consisting of a grilled ground meat roll in cylindrical shape made from a mixture of beef, lamb and pork with spices",
+      "mică (noun): fragment, crumb, morsel, small part; mica (hydrous aluminosilicate minerals)",
+      "bozânta mică (name) [alternative]: a village in Recea, Maramureș County, Romania",
+      "bârcea mică (name) [alternative]: a village in Deva, Hunedoara County, Romania"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "blândă",
+     "he": "עדינה",
+     "en": "gentle (f.)",
+     "base": "blând",
+     "dict": [
+      "blând (adj) [feminine singular]: mild; tame; gentle, harmless, kind",
+      "blândă (noun): hives, urticaria, nettle-rash",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Acesta este un câine.",
+   "he": "זה כלב.",
+   "en": "This is a dog.",
+   "tokens": [
+    {
+     "w": "Acesta",
+     "he": "זה",
+     "en": "this (m.)",
+     "base": "acesta",
+     "dict": [
+      "acesta (det): this",
+      "acesta (pron): this one"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "câine",
+     "he": "כלב",
+     "en": "dog",
+     "base": "câine",
+     "dict": [
+      "câine (noun): dog",
+      "cățea (noun) [masculine]: female dog; bitch; bitch",
+      "câine de apă (noun) [accusative indefinite nominative singular]: water dog"
+     ]
+    }
+   ],
+   "phrases": []
+  }
+ ]
+}

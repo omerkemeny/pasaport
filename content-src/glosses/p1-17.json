@@ -1,0 +1,1669 @@
+{
+ "unit": "p1-17",
+ "lessons": {
+  "p1-17-l1": {
+   "words": [
+    {
+     "ro": "dans",
+     "he": "ריקוד",
+     "en": "dance"
+    },
+    {
+     "ro": "carte",
+     "he": "ספר",
+     "en": "book"
+    },
+    {
+     "ro": "joc",
+     "he": "משחק",
+     "en": "game"
+    },
+    {
+     "ro": "un hobby",
+     "he": "תחביב",
+     "en": "a hobby"
+    },
+    {
+     "ro": "o plimbare",
+     "he": "טיול",
+     "en": "a walk"
+    },
+    {
+     "ro": "melodie",
+     "he": "שיר",
+     "en": "song"
+    },
+    {
+     "ro": "desen",
+     "he": "ציור",
+     "en": "drawing"
+    },
+    {
+     "ro": "piesă de teatru",
+     "he": "הצגת תיאטרון",
+     "en": "play (theatre)"
+    },
+    {
+     "ro": "hobby-uri",
+     "he": "תחביבים",
+     "en": "hobbies"
+    },
+    {
+     "ro": "Îmi place",
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    },
+    {
+     "ro": "Îmi plac",
+     "he": "אני אוהב/ת (כמה דברים)",
+     "en": "I like (several things)"
+    }
+   ],
+   "guide": [
+    0,
+    1
+   ]
+  },
+  "p1-17-l2": {
+   "words": [
+    {
+     "ro": "a dansa",
+     "he": "לרקוד",
+     "en": "to dance"
+    },
+    {
+     "ro": "a citi",
+     "he": "לקרוא",
+     "en": "to read"
+    },
+    {
+     "ro": "a desena",
+     "he": "לצייר",
+     "en": "to draw"
+    },
+    {
+     "ro": "a asculta muzică",
+     "he": "לשמוע מוזיקה",
+     "en": "to listen to music"
+    },
+    {
+     "ro": "a face sport",
+     "he": "לעשות ספורט",
+     "en": "to do sport"
+    },
+    {
+     "ro": "în timpul liber",
+     "he": "בזמן הפנוי",
+     "en": "in your free time"
+    },
+    {
+     "ro": "Îmi place să",
+     "he": "אני אוהב/ת ל־",
+     "en": "I like to"
+    },
+    {
+     "ro": "șah",
+     "he": "שחמט",
+     "en": "chess"
+    },
+    {
+     "ro": "Mă plimb",
+     "he": "אני מטייל/ת",
+     "en": "I go for a walk"
+    },
+    {
+     "ro": "scriu",
+     "he": "אני כותב/ת",
+     "en": "I write"
+    },
+    {
+     "ro": "poezii",
+     "he": "שירים",
+     "en": "poems"
+    }
+   ],
+   "guide": [
+    3,
+    1
+   ]
+  },
+  "p1-17-l3": {
+   "words": [
+    {
+     "ro": "îți place",
+     "he": "את/ה אוהב/ת",
+     "en": "you like"
+    },
+    {
+     "ro": "îi place",
+     "he": "הוא/היא אוהב/ת",
+     "en": "he / she likes"
+    },
+    {
+     "ro": "ne place",
+     "he": "אנחנו אוהבים",
+     "en": "we like"
+    },
+    {
+     "ro": "le place",
+     "he": "הם אוהבים",
+     "en": "they like"
+    },
+    {
+     "ro": "lui",
+     "he": "לו (בהדגשה)",
+     "en": "to him (stressed)"
+    },
+    {
+     "ro": "Vă place",
+     "he": "אתם אוהבים / את/ה אוהב/ת (מנומס)",
+     "en": "you like (pl. / polite)"
+    },
+    {
+     "ro": "Hobby-ul meu",
+     "he": "התחביב שלי",
+     "en": "my hobby"
+    },
+    {
+     "ro": "cu plăcere",
+     "he": "בשמחה",
+     "en": "gladly"
+    }
+   ],
+   "guide": [
+    2,
+    3
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "ro": "un hobby",
+   "he": "תחביב",
+   "en": "a hobby",
+   "tokens": [
+    {
+     "w": "un",
+     "he": "(תווית סתמית, ז׳)",
+     "en": "a / an",
+     "base": "un",
+     "dict": [
+      "un (article): a, an (indefinite article)",
+      "ун (article) [romanization]: Cyrillic spelling of un.",
+      "un an nou fericit (intj) [alternative]: happy New Year",
+      "niciun (det) [alternative]: no, none of, not any",
+      "blând ca un miel (adj) [feminine singular]: very gentle"
+     ]
+    },
+    {
+     "w": "hobby",
+     "he": "תחביב",
+     "en": "hobby",
+     "base": "hobby",
+     "dict": [
+      "hobby (noun): hobby"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "o plimbare în parc",
+   "he": "טיול בפארק",
+   "en": "a walk in the park",
+   "tokens": [
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "plimbare",
+     "he": "טיול",
+     "en": "walk",
+     "base": "plimbare",
+     "dict": [
+      "plimbare (noun): the action of walking; a walk, stroll, amble, drive"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Am multe hobby-uri.",
+   "he": "יש לי הרבה תחביבים.",
+   "en": "I have many hobbies.",
+   "tokens": [
+    {
+     "w": "Am",
+     "he": "יש לי",
+     "en": "I have",
+     "base": "a avea",
+     "dict": [
+      "avea (verb) [first-person form-of indicative present singular]: to have; to stand; Used to form other tenses.",
+      "am (verb): am (modal auxiliary, first-person singular form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with past participles to form perfect compus tenses); am (modal auxiliary, first-person plural form of avea, used with infinitives to form conditional tenses)",
+      "m-am (contraction) [alternative Internet]: contraction of mă (“me”, first person singular accusative or reflexive pronoun) + am (“have”, first person singular auxiliary verb forming the compund perfect)",
+      "mi-am (contraction) [alternative Internet]: contraction of îmi + am",
+      "avea dreptate (verb) [first-person indicative present singular]: to be correct, be right"
+     ]
+    },
+    {
+     "w": "multe",
+     "he": "הרבה",
+     "en": "many",
+     "base": "mult",
+     "dict": [
+      "mult (det) [feminine neuter plural]: much; many; the large amount of",
+      "mult (adj) [feminine form-of plural]: much; many; the large amount of"
+     ]
+    },
+    {
+     "w": "hobby-uri",
+     "he": "תחביבים",
+     "en": "hobbies",
+     "base": "hobby",
+     "dict": [
+      "hobby (noun) [plural]: hobby"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place sportul.",
+   "he": "אני אוהב/ת ספורט.",
+   "en": "I like sport.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "sportul",
+     "he": "הספורט",
+     "en": "the sport",
+     "base": "sport",
+     "dict": [
+      "sport (noun) [accusative definite nominative singular]: sport"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi plac cărțile.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "cărțile",
+     "he": "הספרים",
+     "en": "the books",
+     "base": "carte",
+     "dict": [
+      "carte (noun) [accusative definite nominative plural]: book; card; a letter, missive"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like (several things)"
+    }
+   ]
+  },
+  {
+   "ro": "Merg la film în weekend.",
+   "he": "אני הולך/ת לסרט בסוף השבוע.",
+   "en": "I go to the cinema at the weekend.",
+   "tokens": [
+    {
+     "w": "Merg",
+     "he": "אני הולך/ת",
+     "en": "I go",
+     "base": "a merge",
+     "dict": [
+      "mere (verb) [first-person indicative present singular]: alternative form of merge (“to walk; to go; to function”)",
+      "merge (verb) [first-person indicative present singular]: to walk; to move; to go (take oneself to somewhere)"
+     ]
+    },
+    {
+     "w": "la",
+     "he": "ל־",
+     "en": "to",
+     "base": "la",
+     "dict": [
+      "la (prep): at, in; to, towards",
+      "la (verb): to wash (especially the head)",
+      "deget de la picior (noun) [plural]: toe",
+      "da la muie (verb) [canonical]: to receive a blowjob (fellatio)",
+      "da la labă (verb) [canonical]: synonym of da laba (“to jerk off”)"
+     ]
+    },
+    {
+     "w": "film",
+     "he": "סרט",
+     "en": "film (cinema)",
+     "base": "film",
+     "dict": [
+      "film (noun): movie, film",
+      "regizor de film (noun) [plural]: film director"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "at",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "weekend",
+     "he": "סוף שבוע",
+     "en": "weekend",
+     "base": "weekend",
+     "dict": [
+      "weekend (noun): weekend"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Ce hobby ai?",
+   "he": "איזה תחביב יש לך?",
+   "en": "What hobby do you have?",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "איזה",
+     "en": "what / which",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "hobby",
+     "he": "תחביב",
+     "en": "hobby",
+     "base": "hobby",
+     "dict": [
+      "hobby (noun): hobby"
+     ]
+    },
+    {
+     "w": "ai",
+     "he": "יש לך",
+     "en": "you have",
+     "base": "a avea",
+     "dict": [
+      "an (noun) [obsolete plural]: year",
+      "al (article) [masculine plural]: of (masculine/neuter singular possessive or genitive article)",
+      "ai (article): of",
+      "ai (noun): garlic",
+      "avea (verb) [form-of indicative present second-person singular]: to have; to stand; Used to form other tenses."
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place să joc șah.",
+   "he": "אני אוהב/ת לשחק שחמט.",
+   "en": "I like playing chess.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "joc",
+     "he": "לשחק (אני)",
+     "en": "play (I)",
+     "base": "a juca",
+     "dict": [
+      "joc (noun): game, play; dance",
+      "juca (verb) [first-person form-of indicative present singular subjunctive]: to play; to gamble; to dance",
+      "carte de joc (noun) [plural]: playing card"
+     ]
+    },
+    {
+     "w": "șah",
+     "he": "שחמט",
+     "en": "chess",
+     "base": "șah",
+     "dict": [
+      "șah (noun): chess; chess set; check",
+      "figură de șah (noun) [plural]: chess piece.",
+      "set de șah (noun) [plural]: chess set",
+      "piesă de șah (noun) [plural]: chess piece",
+      "jucător de șah (noun) [plural]: chess player"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Ea dansează în fiecare vineri.",
+   "he": "היא רוקדת כל יום שישי.",
+   "en": "She dances every Friday.",
+   "tokens": [
+    {
+     "w": "Ea",
+     "he": "היא",
+     "en": "she",
+     "base": "ea",
+     "dict": [
+      "el (pron) [feminine]: he; him",
+      "ea (pron): she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "dansează",
+     "he": "היא רוקדת",
+     "en": "she dances",
+     "base": "a dansa",
+     "dict": [
+      "dansa (verb) [present singular third-person]: to dance"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "on",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "fiecare",
+     "he": "כל",
+     "en": "every",
+     "base": "fiecare",
+     "dict": [
+      "fiecare (det): every, each",
+      "fiecare (pron): everyone, each one"
+     ]
+    },
+    {
+     "w": "vineri",
+     "he": "יום שישי",
+     "en": "Friday",
+     "base": "vineri",
+     "dict": [
+      "vineri (noun): Friday"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Tu asculți muzică acasă.",
+   "he": "אתה שומע מוזיקה בבית.",
+   "en": "You listen to music at home.",
+   "tokens": [
+    {
+     "w": "Tu",
+     "he": "אתה",
+     "en": "you",
+     "base": "tu",
+     "dict": [
+      "tu (pron): you (singular), thou"
+     ]
+    },
+    {
+     "w": "asculți",
+     "he": "אתה שומע",
+     "en": "you listen",
+     "base": "a asculta",
+     "dict": [
+      "asculta (verb) [indicative present second-person singular]: to listen; to listen to someone (do what one says); to hear"
+     ]
+    },
+    {
+     "w": "muzică",
+     "he": "מוזיקה",
+     "en": "music",
+     "base": "muzică",
+     "dict": [
+      "muzică (noun): music"
+     ]
+    },
+    {
+     "w": "acasă",
+     "he": "בבית",
+     "en": "at home",
+     "base": "acasă",
+     "dict": [
+      "acasă (adv): at home (as a location); to home (as a destination)"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Scriu poezii în timpul liber.",
+   "he": "",
+   "en": "",
+   "tokens": [
+    {
+     "w": "Scriu",
+     "he": "אני כותב/ת",
+     "en": "I write",
+     "base": "a scrie",
+     "dict": [
+      "scrie (verb) [first-person indicative present singular]: to write; (of something in/on which something is written) to indicate in written form, to say"
+     ]
+    },
+    {
+     "w": "poezii",
+     "he": "שירים",
+     "en": "poems",
+     "base": "poezie",
+     "dict": [
+      "poezie (noun) [plural]: poetry (type of literature); poetry (body of work of a poet); poem"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "timpul",
+     "he": "הזמן",
+     "en": "the time",
+     "base": "timp",
+     "dict": [
+      "timp (noun) [accusative definite nominative singular]: time; weather",
+      "pierde timpul (verb) [canonical]: to waste time"
+     ]
+    },
+    {
+     "w": "liber",
+     "he": "הפנוי",
+     "en": "free",
+     "base": "liber",
+     "dict": [
+      "liber (adj): free, at liberty",
+      "muzeu în aer liber (noun) [plural]: open-air museum"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 2,
+     "to": 4,
+     "he": "בזמן הפנוי",
+     "en": "in my free time"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place să fotografiez natura.",
+   "he": "אני אוהב/ת לצלם את הטבע.",
+   "en": "I like photographing nature.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "fotografiez",
+     "he": "לצלם (אני)",
+     "en": "photograph (I)",
+     "base": "a fotografia",
+     "dict": [
+      "fotografia (verb) [first-person indicative present singular]: to photograph; to take a photograph"
+     ]
+    },
+    {
+     "w": "natura",
+     "he": "הטבע",
+     "en": "nature",
+     "base": "natură",
+     "dict": [
+      "natură (noun) [accusative definite nominative singular]: nature"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Voi faceți sport dimineața.",
+   "he": "אתם עושים ספורט בבוקר.",
+   "en": "You (pl.) do sport in the morning.",
+   "tokens": [
+    {
+     "w": "Voi",
+     "he": "אתם",
+     "en": "you (pl.)",
+     "base": "voi",
+     "dict": [
+      "voi (pron): you (group being addressed)",
+      "voi (verb): will; to want; to want to, intend, be inclined to",
+      "voie (noun) [plural]: will; permission",
+      "vrea (verb) [first-person indicative present singular]: to want; Used to form other tenses.",
+      "veți (verb) [alternative]: will"
+     ]
+    },
+    {
+     "w": "faceți",
+     "he": "אתם עושים",
+     "en": "you do (pl.)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative plural present second-person]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative plural present second-person]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative plural present second-person]: to have sex"
+     ]
+    },
+    {
+     "w": "sport",
+     "he": "ספורט",
+     "en": "sport",
+     "base": "sport",
+     "dict": [
+      "sport (noun): sport"
+     ]
+    },
+    {
+     "w": "dimineața",
+     "he": "בבוקר",
+     "en": "in the morning",
+     "base": "dimineață",
+     "dict": [
+      "dimineață (noun) [accusative definite nominative singular]: morning",
+      "dimineața (adv): in the morning"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Noi dansăm în parc. (a dansa)",
+   "he": "אנחנו רוקדים בפארק.",
+   "en": "We dance in the park.",
+   "tokens": [
+    {
+     "w": "Noi",
+     "he": "אנחנו",
+     "en": "we",
+     "base": "noi",
+     "dict": [
+      "noi (pron): we; us",
+      "nou (adj) [accusative feminine form-of masculine neuter nominative plural]: new",
+      "lună nouă (noun) [plural]: new moon",
+      "nou venit (noun) [plural]: new comer"
+     ]
+    },
+    {
+     "w": "dansăm",
+     "he": "אנחנו רוקדים",
+     "en": "we dance",
+     "base": "a dansa",
+     "dict": [
+      "dansa (verb) [first-person indicative plural present]: to dance"
+     ]
+    },
+    {
+     "w": "în",
+     "he": "ב־",
+     "en": "in",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "parc",
+     "he": "פארק",
+     "en": "park",
+     "base": "parc",
+     "dict": [
+      "parc (noun): park; garden; terrace"
+     ],
+     "teacher": "פארק"
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "dansa",
+     "he": "לרקוד",
+     "en": "dance",
+     "base": "a dansa",
+     "dict": [
+      "dansa (verb): to dance"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "— Ce îți place să faci? — Îmi place să dansez.",
+   "he": "— מה אתה אוהב לעשות? — אני אוהב/ת לרקוד.",
+   "en": "— What do you like doing? — I like dancing.",
+   "tokens": [
+    {
+     "w": "Ce",
+     "he": "מה",
+     "en": "what",
+     "base": "ce",
+     "dict": [
+      "ce (pron): what",
+      "pentru că (conj) [alternative obsolete]: because",
+      "nu ai pentru ce (intj) [alternative]: you're welcome",
+      "nu aveți pentru ce (intj) [alternative]: you're welcome (polite singular, familiar plural, or polite plural)",
+      "ce se naște din pisică, șoareci mănâncă (proverb) [alternative]: the apple does not fall far from the tree, like father, like son, like mother, like daughter"
+     ],
+     "teacher": "מה?"
+    },
+    {
+     "w": "îți",
+     "he": "לך",
+     "en": "to you",
+     "base": "îți",
+     "dict": [
+      "tu (pron) [dative error-unrecognized-form]: you (singular), thou",
+      "îți (pron): to you"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "faci",
+     "he": "לעשות (את/ה)",
+     "en": "do (you)",
+     "base": "a face",
+     "dict": [
+      "face (verb) [indicative present second-person singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [indicative present second-person singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [indicative present second-person singular]: to have sex"
+     ]
+    },
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "dansez",
+     "he": "לרקוד (אני)",
+     "en": "dance (I)",
+     "base": "a dansa",
+     "dict": [
+      "dansa (verb) [first-person indicative present singular]: to dance"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 1,
+     "to": 2,
+     "he": "את/ה אוהב/ת",
+     "en": "you like"
+    },
+    {
+     "from": 5,
+     "to": 6,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Lui îi place sportul.",
+   "he": "הוא אוהב ספורט.",
+   "en": "He likes sport.",
+   "tokens": [
+    {
+     "w": "Lui",
+     "he": "לו (בהדגשה)",
+     "en": "to him (stressed)",
+     "base": "lui",
+     "dict": [
+      "june (name) [dative genitive]: a surname",
+      "el (pron) [dative stressed]: he; him",
+      "leon (name) [dative genitive]: a male given name from Latin",
+      "lui (pron): his; to him",
+      "lui (article): genitive/dative article for proper names designating people that morphologically don't permit a suffix"
+     ]
+    },
+    {
+     "w": "îi",
+     "he": "לו",
+     "en": "to him",
+     "base": "îi",
+     "dict": [
+      "el (pron) [dative error-unrecognized-form]: he; him",
+      "ea (pron) [dative error-unrecognized-form]: she; her",
+      "ei (pron) [accusative error-unrecognized-form]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "îi (pron): to him; to her; them",
+      "fi (verb) [form-of indicative present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "sportul",
+     "he": "הספורט",
+     "en": "the sport",
+     "base": "sport",
+     "dict": [
+      "sport (noun) [accusative definite nominative singular]: sport"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 2,
+     "he": "הוא אוהב",
+     "en": "he likes"
+    }
+   ]
+  },
+  {
+   "ro": "Vă place teatrul?",
+   "he": "אתם אוהבים תיאטרון? (או: אתה, בנימוס)",
+   "en": "Do you like the theatre? (plural / formal)",
+   "tokens": [
+    {
+     "w": "Vă",
+     "he": "לכם / לך (מנומס)",
+     "en": "to you (pl. / polite)",
+     "base": "vă",
+     "dict": [
+      "voi (pron) [accusative error-unrecognized-form]: you (group being addressed)",
+      "va (verb) [alternative rare]: will; only used in mai va (see usage notes).; go (imperative) (plural vați)",
+      "vă (pron): you (group being addressed); (to) you (group being addressed)"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "teatrul",
+     "he": "התיאטרון",
+     "en": "the theatre",
+     "base": "teatru",
+     "dict": [
+      "teatru (noun) [accusative definite nominative singular]: theatre"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אתם אוהבים / את/ה אוהב/ת (מנומס)",
+     "en": "you like (pl. / polite)"
+    }
+   ]
+  },
+  {
+   "ro": "Le plac jocurile. (a plăcea)",
+   "he": "הם אוהבים את המשחקים.",
+   "en": "They like the games.",
+   "tokens": [
+    {
+     "w": "Le",
+     "he": "להם",
+     "en": "to them",
+     "base": "le",
+     "dict": [
+      "ei (pron) [dative error-unrecognized-form]: they (used for an all-male or mixed-sex group); them (all-male or mixed-sex group); her",
+      "ele (pron) [accusative error-unrecognized-form]: they (for a group composed completely of females); them (all-female group)",
+      "le (pron): to them (all-male or mixed group); to them (all-female group); them (all-female group)",
+      "entomostraceu (noun) [accusative definite nominative plural]: entomostracean"
+     ]
+    },
+    {
+     "w": "plac",
+     "he": "מוצאים חן",
+     "en": "please (pl.)",
+     "base": "a plăcea",
+     "dict": [
+      "plac (noun): liking",
+      "plăcea (verb) [first-person form-of indicative present singular subjunctive]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "jocurile",
+     "he": "המשחקים",
+     "en": "the games",
+     "base": "joc",
+     "dict": [
+      "joc (noun) [accusative definite nominative plural]: game, play; dance"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "plăcea",
+     "he": "למצוא חן",
+     "en": "be pleasing",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb): to please; to be pleasant, pleasing"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "הם אוהבים",
+     "en": "they like"
+    }
+   ]
+  },
+  {
+   "ro": "Este o melodie frumoasă.",
+   "he": "זה שיר יפה.",
+   "en": "It's a beautiful song.",
+   "tokens": [
+    {
+     "w": "Este",
+     "he": "זה (להיות)",
+     "en": "it is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "o",
+     "he": "(תווית סתמית, נ׳)",
+     "en": "a / an (f.)",
+     "base": "o",
+     "dict": [
+      "o (character): The eighteenth letter of the Romanian alphabet, called o and written in the Latin script.",
+      "un (article) [accusative feminine form-of nominative singular]: a, an (indefinite article)",
+      "o (intj): oh",
+      "o (pron): her",
+      "o (verb): might; Used to form a variant of the future tense together with the verb in the subjunctive mood.; alternative form of a (“has (auxiliary)”)"
+     ]
+    },
+    {
+     "w": "melodie",
+     "he": "שיר",
+     "en": "song",
+     "base": "melodie",
+     "dict": [
+      "melodie (noun): melody; song"
+     ]
+    },
+    {
+     "w": "frumoasă",
+     "he": "יפה (נ׳)",
+     "en": "beautiful (f.)",
+     "base": "frumos",
+     "dict": [
+      "frumos (adj) [feminine singular]: beautiful; handsome",
+      "frumos (noun) [feminine form-of]: beautiful; handsome"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Hobby-ul meu este să citesc.",
+   "he": "התחביב שלי הוא לקרוא.",
+   "en": "My hobby is reading.",
+   "tokens": [
+    {
+     "w": "Hobby-ul",
+     "he": "התחביב",
+     "en": "the hobby",
+     "base": "hobby",
+     "dict": [
+      "hobby (noun) [accusative definite nominative singular]: hobby"
+     ]
+    },
+    {
+     "w": "meu",
+     "he": "שלי",
+     "en": "my",
+     "base": "meu",
+     "dict": [
+      "eu (pron) [masculine possessive singular]: I",
+      "meu (det): my",
+      "meu (pron): mine"
+     ]
+    },
+    {
+     "w": "este",
+     "he": "הוא/היא (להיות)",
+     "en": "is",
+     "base": "a fi",
+     "dict": [
+      "fi (verb) [present singular third-person]: to be; to feel (to experience a certain condition); to be it in a game of tag",
+      "есте (verb) [romanization]: Post-1930s Cyrillic spelling of este.",
+      "hoțul neprins e negustor cinstit (proverb) [alternative]: one is innocent until proven guilty; one is given the benefit of the doubt",
+      "fi chit (verb) [present singular third-person]: be even (on equal moral terms)",
+      "fi sănătos (verb) [present singular third-person]: let be (a person), not care (about a person); Used other than figuratively or idiomatically: see fi, sănătos."
+     ],
+     "teacher": "האם יש?"
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "citesc",
+     "he": "לקרוא (אני)",
+     "en": "read (I)",
+     "base": "a citi",
+     "dict": [
+      "citi (verb) [first-person indicative present singular]: to read"
+     ]
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "El scrie poezii. (a scrie)",
+   "he": "הוא כותב שירים.",
+   "en": "He writes poems.",
+   "tokens": [
+    {
+     "w": "El",
+     "he": "הוא",
+     "en": "he",
+     "base": "el",
+     "dict": [
+      "el (pron): he; him",
+      "ea (pron) [masculine]: she; her",
+      "sine (pron) [stressed]: himself, herself, itself, themselves"
+     ]
+    },
+    {
+     "w": "scrie",
+     "he": "הוא כותב",
+     "en": "he writes",
+     "base": "a scrie",
+     "dict": [
+      "scrie (verb): to write; (of something in/on which something is written) to indicate in written form, to say",
+      "scri (verb) [present singular third-person]: alternative form of scrie"
+     ],
+     "teacher": "לכתוב"
+    },
+    {
+     "w": "poezii",
+     "he": "שירים",
+     "en": "poems",
+     "base": "poezie",
+     "dict": [
+      "poezie (noun) [plural]: poetry (type of literature); poetry (body of work of a poet); poem"
+     ]
+    },
+    {
+     "w": "a",
+     "he": "ל־ (סימן המקור)",
+     "en": "to (infinitive marker)",
+     "base": "a",
+     "dict": [
+      "a (character): The first letter of the Romanian alphabet, called a and written in the Latin script.; The first letter of the Romanian alphabet, written in the Latin script.",
+      "abate (verb) [canonical]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [canonical]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [canonical]: to marinate",
+      "replica (verb) [canonical]: to replicate"
+     ]
+    },
+    {
+     "w": "scrie",
+     "he": "לכתוב",
+     "en": "write",
+     "base": "a scrie",
+     "dict": [
+      "scrie (verb): to write; (of something in/on which something is written) to indicate in written form, to say",
+      "scri (verb) [present singular third-person]: alternative form of scrie"
+     ],
+     "teacher": "לכתוב"
+    }
+   ],
+   "phrases": []
+  },
+  {
+   "ro": "Îmi place să citesc și să ascult muzică. În weekend fac sport.",
+   "he": "אני אוהב/ת לקרוא ולשמוע מוזיקה. בסוף השבוע אני עושה ספורט.",
+   "en": "I like reading and listening to music. At the weekend I do sport.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "citesc",
+     "he": "לקרוא (אני)",
+     "en": "read (I)",
+     "base": "a citi",
+     "dict": [
+      "citi (verb) [first-person indicative present singular]: to read"
+     ]
+    },
+    {
+     "w": "și",
+     "he": "ו־",
+     "en": "and",
+     "base": "și",
+     "dict": [
+      "douăzeci și una (num) [canonical neuter]: twenty-one",
+      "douăzeci și una (adj) [canonical feminine]: twenty-first",
+      "douăzeci și două (num) [canonical neuter]: twenty-two",
+      "nouăzeci și una (adj) [canonical feminine]: ninety-first",
+      "cincizeci și una (num) [canonical neuter]: fifty-one"
+     ],
+     "teacher": "ו־"
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "ascult",
+     "he": "לשמוע (אני)",
+     "en": "listen (I)",
+     "base": "a asculta",
+     "dict": [
+      "asculta (verb) [first-person indicative present singular]: to listen; to listen to someone (do what one says); to hear"
+     ]
+    },
+    {
+     "w": "muzică",
+     "he": "מוזיקה",
+     "en": "music",
+     "base": "muzică",
+     "dict": [
+      "muzică (noun): music"
+     ]
+    },
+    {
+     "w": "În",
+     "he": "ב־",
+     "en": "at",
+     "base": "în",
+     "dict": [
+      "lua în considerație (verb) [canonical]: alternative form of lua în considerare (“take into consideration”)",
+      "în (prep): in, into, within; in, on",
+      "lua în seamă (verb) [canonical]: synonym of băga în seamă (“give attention”)",
+      "rupe în bătaie (verb) [canonical]: to beat (someone) severely",
+      "îngrășa porcul în ajun (verb) [canonical]: to hurriedly prepare for something in the eleventh hour"
+     ],
+     "teacher": "ב־"
+    },
+    {
+     "w": "weekend",
+     "he": "סוף שבוע",
+     "en": "weekend",
+     "base": "weekend",
+     "dict": [
+      "weekend (noun): weekend"
+     ]
+    },
+    {
+     "w": "fac",
+     "he": "אני עושה",
+     "en": "I do",
+     "base": "a face",
+     "dict": [
+      "face (verb) [first-person indicative present singular]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something",
+      "face labă (verb) [first-person indicative present singular]: to jerk off (someone); to jerk off (oneself)",
+      "face sex (verb) [first-person indicative present singular]: to have sex"
+     ]
+    },
+    {
+     "w": "sport",
+     "he": "ספורט",
+     "en": "sport",
+     "base": "sport",
+     "dict": [
+      "sport (noun): sport"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Îmi place filmul.",
+   "he": "אני אוהב/ת את הסרט.",
+   "en": "I like the film.",
+   "tokens": [
+    {
+     "w": "Îmi",
+     "he": "לי",
+     "en": "to me",
+     "base": "îmi",
+     "dict": [
+      "eu (pron) [dative error-unrecognized-form]: I",
+      "îmi (pron): (to) me",
+      "bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit",
+      "bag pula (phrase) [alternative]: fuck... motherfuck... (used to show great displeasure against someone or something)",
+      "să-mi bag pula (intj) [alternative]: fuck, for fuck's sake, fucking hell; fuck it, fuck this, fuck that, fuck this shit"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "filmul",
+     "he": "הסרט",
+     "en": "the film",
+     "base": "film",
+     "dict": [
+      "film (noun) [accusative definite nominative singular]: movie, film"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אני אוהב/ת",
+     "en": "I like"
+    }
+   ]
+  },
+  {
+   "ro": "Ne place să citim.",
+   "he": "אנחנו אוהבים לקרוא.",
+   "en": "We like reading.",
+   "tokens": [
+    {
+     "w": "Ne",
+     "he": "לנו",
+     "en": "to us",
+     "base": "ne",
+     "dict": [
+      "ne (pron): us; (to) us",
+      "noi (pron) [accusative error-unrecognized-form]: we; us"
+     ]
+    },
+    {
+     "w": "place",
+     "he": "מוצא חן",
+     "en": "pleases",
+     "base": "a plăcea",
+     "dict": [
+      "plăcea (verb) [form-of]: to please; to be pleasant, pleasing"
+     ]
+    },
+    {
+     "w": "să",
+     "he": "ש־ / ל־",
+     "en": "to / that",
+     "base": "să",
+     "dict": [
+      "abate (verb) [first-person present singular subjunctive]: to stray (often figuratively in a moral sense), derogate, deviate, divert from, digress; to change paths, swerve from, wander from; to stop (going a certain way)",
+      "pupa (verb) [first-person present singular subjunctive]: to kiss; to match, to coincide, make for a good fit; to obtain or stay in possession of something desired",
+      "marina (verb) [first-person present singular subjunctive]: to marinate",
+      "replica (verb) [first-person present singular subjunctive]: to replicate",
+      "face (verb) [first-person present singular subjunctive]: to do, act; to make (construct, build, prepare, create, transform); to cause someone to do something"
+     ]
+    },
+    {
+     "w": "citim",
+     "he": "לקרוא (אנחנו)",
+     "en": "read (we)",
+     "base": "a citi",
+     "dict": [
+      "citi (verb) [first-person indicative plural present]: to read"
+     ]
+    }
+   ],
+   "phrases": [
+    {
+     "from": 0,
+     "to": 1,
+     "he": "אנחנו אוהבים",
+     "en": "we like"
+    }
+   ]
+  }
+ ]
+}

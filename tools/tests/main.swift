@@ -92,6 +92,8 @@ for ex in content.exerciseIndex.values {
             if let base = content.glosses.base(ofForm: tile) {
                 expect(!answerBases.contains(base), "\(ex.id): borrowed tile '\(tile)' is a form of an answer word")
             }
+            // A subject pronoun can be added to almost any sentence and keep it correct, so none is lent out.
+            expect(!ContentStore.subjectPronouns.contains(tile.lowercased()), "\(ex.id): borrowed tile '\(tile)' is a subject pronoun")
         }
     }
     if ex.type == .choice || ex.type == .cloze || (ex.type == .listen && ex.options != nil) {

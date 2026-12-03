@@ -201,6 +201,10 @@ enum RomaniaGeo {
         "București": (26.10, 44.43),
         // Practice exams at the end of "Primii pași", west of Satu Mare.
         "Carei": (22.47, 47.68), "Marghita": (22.34, 47.35),
+        // Lessons 16–20 of "Primii pași": down through the Apuseni hills, in the open area between
+        // Oradea, Cluj-Napoca and Alba Iulia, then back north to the practice exams.
+        "Jibou": (23.25, 47.26), "Huedin": (23.03, 46.87), "Câmpeni": (23.05, 46.36),
+        "Beiuș": (22.35, 46.67), "Tășnad": (22.58, 47.48),
         // "Partea a doua": up through the Szekler lands and the north of Transylvania.
         "Făgăraș": (24.97, 45.84), "Sfântu Gheorghe": (25.79, 45.87), "Miercurea Ciuc": (25.80, 46.36),
         "Odorheiu Secuiesc": (25.29, 46.30), "Gheorgheni": (25.59, 46.72), "Toplița": (25.35, 46.93),
